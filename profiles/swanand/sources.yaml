@@ -108,3 +108,13 @@
   excerpt: the training has happened on text written for human to human and so the models mimic that.
   original: true
   confidence: medium
+- id: S12
+  url: https://x.com/_swanand/status/2126671935761498480
+  author: Swanand
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: A reply about something worn in a photo. The object is not named in the stored text. No new principle.
+  excerpt: I haven’t yet set it up to its full utility though.
+  original: true
+  confidence: low

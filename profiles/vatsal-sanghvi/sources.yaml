@@ -118,3 +118,23 @@
   excerpt: the best consumer products don't necessarily create new behaviours.
   original: true
   confidence: medium
+- id: S13
+  url: https://x.com/vatsal_sanghvi/status/2126723147705856188
+  author: Vatsal Sanghvi
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says he is at an Instagram creator party and that tech Twitter needs to raise its game.
+  excerpt: at an Instagram creator party, able tech twitter really needs to up its game
+  original: true
+  confidence: high
+- id: S14
+  url: https://x.com/vatsal_sanghvi/status/2126769776353751412
+  author: Vatsal Sanghvi
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says people take things too seriously, then lists AI taking over, Anthropic being worth trillions, a competitor raising, and an ex. The sentence is cut off. The trillion figure is his aside, not a valuation study.
+  excerpt: we all need to flirt a little more with life
+  original: true
+  confidence: medium

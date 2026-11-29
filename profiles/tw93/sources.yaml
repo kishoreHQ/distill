@@ -251,3 +251,83 @@
   excerpt: Mole 我不太喜欢有任何营销
   original: true
   confidence: high
+- id: S26
+  url: https://x.com/HiTw93/status/2126663404723323269
+  author: Tw93
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says every indie-product engineer should treat themselves as a company whose costs are mostly tokens, SaaS, and equipment, and that the machine running the agent is like an employee, a buy-out Mac Mini. His model.
+  excerpt: 每个做独立产品的工程师都应该把自己当做一家公司
+  original: true
+  confidence: high
+- id: S27
+  url: https://x.com/HiTw93/status/2126664974135394662
+  author: Tw93
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: A reply says it should be called hiring a new silicon-based employee. His metaphor, next to the Mac Mini post.
+  excerpt: 招聘了一个新硅基员工
+  original: true
+  confidence: high
+- id: S28
+  url: https://x.com/HiTw93/status/2126554198926065934
+  author: Tw93
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says earn a bit more, invest a bit in real AI, and live the way you like. His feeling about an essay. The essay was not fetched.
+  excerpt: 多赚一点钱，多投资一点真 AI
+  original: true
+  confidence: high
+- id: S29
+  url: https://x.com/HiTw93/status/2126540052625051655
+  author: Tw93
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says it is not appropriate to promote a product by having employees of companies use it, because those employees are not representing their companies.
+  excerpt: not really appropriate to promote it by having people from these companies use it
+  original: true
+  confidence: high
+- id: S30
+  url: https://x.com/HiTw93/status/2126687269717467588
+  author: Tw93
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says that after an open-source plan ended he switched to Claude, and that Google came up so he is organizing a Google one. The '200' in the same post is not defined in the stored text.
+  excerpt: 就转claude了，哎，谷歌上来了
+  original: true
+  confidence: medium
+- id: S31
+  url: https://x.com/HiTw93/status/2126690122771165577
+  author: Tw93
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says he likes using agy to review copy and to use its long context for aesthetic and product review. What agy expands to is not in the stored text. Uncertain.
+  excerpt: 我喜欢用 agy 来帮我review一些文案
+  original: true
+  confidence: medium
+- id: S32
+  url: https://x.com/HiTw93/status/2126673047780462666
+  author: Tw93
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: A support reply thanks a buyer of Mole and Pake and says two screenshots are settings, not bugs. The explanation is cut off. Hand support continues.
+  excerpt: Thank you so much for buying Mole and Pake
+  original: true
+  confidence: high
+- id: S33
+  url: https://x.com/HiTw93/status/2126667011312980033
+  author: Tw93
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says Black Friday has only two days left. No new dollar price is in the stored text.
+  excerpt: 当前黑五，只有2天就结束啦
+  original: true
+  confidence: high

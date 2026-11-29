@@ -8,7 +8,7 @@ other_identities: ["https://github.com/mckaywrigley", "https://www.mckaywrigley.
 website: "https://www.mckaywrigley.com"
 organization: "Takeoff AI (renamed MagicLearn per third-party source)"
 role: "Founder"
-research_date: "2026-11-24"
+research_date: 2026-11-29
 confidence: "high"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -35,12 +35,14 @@ status: "verified"
 - **Communities:** AI builders/vibe-coders, Cursor/Claude Code users.
 
 ## C. Core philosophy
+- **2026-11-29.** He says Neon feels like google-flavored Claude, fast and inexpensive, and that Google is so back [S25] (https://x.com/mckaywrigley/status/2126712755575255524). A reply says that experience seems to be the outlier and that many people find Neon very good but slow [S26] (https://x.com/mckaywrigley/status/2126729420815897032). Another reply says his own app uses a derivation of Pi as the harness [S27] (https://x.com/mckaywrigley/status/2126740989545242875). The warning about competing with labs is not in this window. [observed statement]
 - **AI:** maximalist / "AGI-pilled" optimist; believes capability is compounding fast and most people underestimate it [S10][S20]. Strong pro-Anthropic sentiment in 2026 posts (also political commentary; excluded from distillation).
 - **Software dev:** humans move to directing agents; quality comes from giving agents context (comments, rules, specs) [S5][S6]; multi-agent/swarm execution beats single agent [S13].
 - **Entrepreneurship:** don't fight the labs on their own turf [S9]; build on top of new primitives early (MCP apps, agent-SDK apps) [S12][S14].
 - **Monetization:** education + open-source credibility; early-customer pre-sales (raised $20k from customers before building out) [S1].
 
 ## D. Distilled knowledge
+- **Tools, 2026-11-29.** A derivation of Pi as the harness of his own app [S27]. No repo in the stored text.
 1. **Ship demos the day a capability lands** — his biggest posts are concrete capability demos (whiteboard→code, 29k likes) [S4]. [demonstrated result: engagement metrics]
 2. **Document code for the AI reader** — "adding comments *everywhere*" to boost codegen [S5]. [observed statement]
 3. **Use persistent rules/system prompts as leverage** — tutor-mode rules for beginners [S6]; "You are AGI-pilled." for agents [S15]. [observed statement; efficacy anecdotal]
@@ -77,6 +79,7 @@ status: "verified"
 - **Risks:** merge conflicts, token cost, silent quality loss. **Success metric:** wall-clock time per feature at equal defect rate.
 
 ## F. Evidence summary
+- **2026-11-29 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 98 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 24 sources in `sources.yaml` (89 X posts read; 4 non-X). Top sources: [S21] GitHub, [S1] pinned origin post, [S4] top demo, [S13] swarm claim, [S9] labs warning.
 
 ## G. Strengths and weaknesses
@@ -98,3 +101,7 @@ status: "verified"
 - **2024:** Cursor workflows & o1; agents "toys to tools" [S5][S8]; AI+crypto thesis [S19].
 - **2026:** Claude Code/Codex multi-agent, Agent SDK apps, MCP apps, model routing; coding model preference flipped Claude→GPT within 3 months [S11]; increasingly AGI-timeline focused [S10][S20].
 - **Change to track:** whether course business (MagicLearn) and AgentShare become primary focus; prediction accuracy.
+- **2026-11-29.** Before, the standing lines were not to compete with the labs [S9] and a joke about approving a diff unread [S17]. After, he praises Neon [S25] and records that others find it slow [S26]. Those taste notes do not withdraw [S9] or adopt the joke.
+
+## Changelog
+- **2026-11-29.** Neon praise [S25], with a slow-outlier reply [S26]. Pi harness on his own app [S27]. The lab-competition warning [S9] stands.

@@ -8,7 +8,7 @@ other_identities: [https://projectminimi.com]
 website: https://projectminimi.com
 organization: minimi (@minimi_ai / @project_minimi)
 role: Founder (self-described)
-research_date: 2026-11-28
+research_date: 2026-11-29
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -31,12 +31,14 @@ status: partial
 - **Community:** Bangalore founder scene (hosts in-person sessions) [S5].
 
 ## C. Core philosophy
+- **2026-11-29.** She again asks founders, PMs, and operators in Bangalore who have a Mac and have never tried minimi to come to Indiranagar for feedback [S14] (https://x.com/Ozacle23/status/2126571216194634057). A later post says X helped fill about 8 seats within an hour. She also says offering to work for free does not make you more hireable, because good founders are short on people they trust with their time, not on money for an intern [S13] (https://x.com/Ozacle23/status/2126628419026702610). The longer context was not fetched. [observed statement]
 - **2026-11-27.** She invites 5 to 8 people with a Mac to a villa in Indiranagar for a second Minimi try-out, and says people who had never used it came two weeks earlier [S12] (https://x.com/Ozacle23/status/2125901628871971214). What they said is cut off. [observed statement]
 - **Product/PMF:** dependence is the signal ("missing a limb") [S6]; watch real users onboard in person [S5].
 - **AI:** don't delegate thinking to AI (CTO quote she endorses) [S7]; problems an LLM can't help with are worth solving [S8].
 - **Startups:** viral fundraising stories aren't copyable playbooks [S11].
 
 ## D. Distilled knowledge
+- **Voice, 2026-11-29.** Direct and specific about a room in Indiranagar [S14], then a hiring PSA [S13].
 - In-person onboarding sessions with non-users for fast UX feedback [demonstrated practice][S5].
 - PMF heuristic: would users feel lost if it went down? [observed statement][S6].
 - Product-account short-form video for consumer AI distribution [observed statement, self-reported metrics][S4].
@@ -56,6 +58,7 @@ status: partial
 - **Success metric:** onboarding completion rate; % "very disappointed" answers.
 
 ## F. Evidence summary
+- **2026-11-29 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 101 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z. Deepen pass until_id 1983392670157549588 returned no older posts. Research status stays partial.
 - **2026-11-27 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 85 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 89 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z. Research status stays partial.
 - **2026-11-26 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 81 rows. Window 2026-11-24T22:19:55Z → 2026-11-26T00:20Z. Deepen: no posts older than 2025-10-29.
@@ -69,6 +72,7 @@ status: partial
 - **Conflict:** promotes her own product.
 
 ## H. Practical applications for Kishore
+- **2026-11-29.** The free-work line [S13] is a reason not to lead with unpaid labour. It does not fill the identity gap.
 1. **Startup:** Playbook 1 is a zero-cost validation habit for any app he builds.
 2. **Opportunity signal:** "commitment/open-loop tracking" is an active consumer-AI category — could inspire a developer-focused variant (e.g. PR/issue commitments) — speculative idea.
 - **Board eligibility:** startup (early-stage, Indian consumer-AI founder perspective) — low weight. Not others.
@@ -82,3 +86,7 @@ status: partial
 - **2026-11-26.** Four new rows are short reactions ("brilliant", "wow", a story comment). No product claim. A deepen read returned no post older than the repo's oldest, 2025-10-29. The official timeline looks exhausted. Research status stays partial. Surname is still absent.
 - **2026-11-27.** The in-person test [S12] continues the user-testing note already in the profile. Surname is still absent. The product site is still the JS-rendered title only. Research status stays partial.
 - **2026-11-28.** Four short rows, including "day is made" next to an image that was not read (https://x.com/Ozacle23/status/2126241909551333560). No section A–H change. Research status stays partial.
+- **2026-11-29.** Before, the in-person session was already the method [S5][S12]. After, she repeats it [S14] and adds a hiring line against free work [S13]. A deepen pass with until_id 1983392670157549588 returned no older posts. She is not promoted. The surname is still not in the sources. Research status stays partial.
+
+## Changelog
+- **2026-11-29.** Hiring PSA [S13] and another minimi session [S14]. Deepen returned nothing. Not promoted.

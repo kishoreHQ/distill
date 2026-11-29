@@ -179,3 +179,13 @@
   excerpt: People who build things. And people who rent access to things other people built.
   original: true
   confidence: high
+- id: S19
+  url: https://x.com/mischavdburg/status/2126707707566592306
+  author: Mischa van den Burg
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says a homelab is the most relevant work experience you have. A slogan. No placement rate is in the post.
+  excerpt: Your homelab is the most relevant work experience you have.
+  original: true
+  confidence: high

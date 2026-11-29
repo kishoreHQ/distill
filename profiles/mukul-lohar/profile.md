@@ -8,7 +8,7 @@ other_identities: ["https://github.com/ironfisto", "https://lohar.me", "https://
 website: "https://lohar.me"
 organization: "closed (founder); LiveShortly (building); ex-ServiceNow"
 role: "Product security engineer / indie builder"
-research_date: 2026-11-28
+research_date: 2026-11-29
 confidence: "medium"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -31,6 +31,7 @@ status: "verified"
 - **Evidence:** CVE-2025-66021 (high severity) credited to ironfisto [S8].
 
 ## C. Core philosophy (inferred from products and long post)
+- **2026-11-29.** He says the pre-AI interview bar was DSA and the post-AI bar is being able to code, plus DSA [S14] (https://x.com/ironfisto/status/2126583307555246560). He also says a screenshot is what it takes to boot his own OS in Firecracker [S15] (https://x.com/ironfisto/status/2126701217657332014). The image was not read. The bearer-token identity line is not in this window. [observed statement]
 - **2026-11-28.** He says he is experimenting with FTL, running inside Firecracker [S13] (https://x.com/ironfisto/status/2126376616888807912). The repo was not fetched. The bearer-token stance is not restated. [observed statement]
 - **2026-11-27.** He says he is playing with Google's Fuchsia OS [S12] (https://x.com/ironfisto/status/2125931480723698037). A reply says a Zircon deploy via WSL takes huge storage and 2 to 4 hours (https://x.com/ironfisto/status/2125952848559313305). A personal experiment. [observed statement]
 - **Agent identity:** bearer tokens are the wrong identity primitive for agents; requests should be attributable to an owner [S2]. [observed statement]
@@ -38,6 +39,7 @@ status: "verified"
 - **Observability of agents:** make agent sessions watchable/replayable [S9]. [our interpretation]
 
 ## D. Distilled knowledge
+- **Tools, 2026-11-29.** Firecracker, named as the way he boots his own OS [S15]. Not a guide. A separate reply calls Google Neon cool. That is taste, not a stack change.
 - **Tools, 2026-11-28.** FTL inside Firecracker, an experiment he names [S13]. Not a runbook.
 1. Agent-auth threat model: tokens get copied across laptops/CI/clouds, rarely expire, can't distinguish a leaked copy [S2]. [observed statement]
 2. Provenance-first AI UX: each value tagged Measured/Rule/Catalogue/Calculated/Customer/You; approval gates per stage; reject separated from approve [S10]. [observed statement]
@@ -58,6 +60,7 @@ status: "verified"
 - **Steps:** stream/record coding-agent sessions for team review and client demos; add notifications for permission prompts. **Cost:** free tier. **Risk:** leaking secrets in streamed terminals.
 
 ## F. Evidence summary
+- **2026-11-29 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 77 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 70 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 71 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
 - **2026-11-25 refresh.** Appended 3 posts (3 in the daily window from 2026-11-23T22:21:18Z, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 68 rows.
@@ -81,3 +84,7 @@ status: "verified"
 - **2026-11-25.** Three new rows: a birthday wish, a VFX line, and a bare link. The bearer-token argument [S2] is not updated. No section A–H change.
 - **2026-11-27.** The bearer-token identity line [S2] is not revisited. Fuchsia [S12] is a side experiment, not a new principle.
 - **2026-11-28.** No change to the identity rule. The new row is a named experiment [S13].
+- **2026-11-29.** Before, the identity line was that an agent should not identify with a bearer token [S2]. After, this window does not mention tokens. The new line is code plus DSA [S14], and a Firecracker boot [S15]. [S2] is not withdrawn.
+
+## Changelog
+- **2026-11-29.** Interview bar is code plus DSA [S14]. Firecracker boot [S15] is a screenshot, not a procedure.

@@ -400,3 +400,73 @@
   excerpt: A future where people build whatever they want for themselves is exciting
   original: true
   confidence: medium
+- id: S41
+  url: https://x.com/AravSrinivas/status/2126529117466345619
+  author: Aravind Srinivas
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says Teammates automations for external users grew 27x since launch three weeks ago and 9x in ten days, and that Thanksgiving automation runs exceeded human messages. His figures. Employer product.
+  excerpt: have grown 27x since launch day three weeks ago
+  original: true
+  confidence: high
+- id: S42
+  url: https://x.com/AravSrinivas/status/2126582346937930238
+  author: Aravind Srinivas
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says internal spend share grew 4x after Teammates and that Perplexity is tracking at one third of Anthropic. The sentence is cut off. His comparison.
+  excerpt: we’re tracking at one third of Anthropic right now
+  original: true
+  confidence: medium
+- id: S43
+  url: https://x.com/AravSrinivas/status/2126731322123227495
+  author: Aravind Srinivas
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says multi-agent mode, with Fable 5.2 as orchestrator and Gemini Neon subagents, built a browser game at a cost he states of about $1,160. His figure.
+  excerpt: 'Total cost: about $1,160 in multi-agent mode.'
+  original: true
+  confidence: high
+- id: S44
+  url: https://x.com/AravSrinivas/status/2126780881729957894
+  author: Aravind Srinivas
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says 3D, CAD, physical design, and game-making requests on Computer roughly doubled in three months, with game making up 158% and CAD the largest category at 96%. His figures.
+  excerpt: Game making grew fastest (+158%)
+  original: true
+  confidence: high
+- id: S45
+  url: https://x.com/AravSrinivas/status/2126780887912403438
+  author: Aravind Srinivas
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says users pick a model or effort mode 1.7x as often for this design work and prefer Multiagent and Ultra Effort. His measurement.
+  excerpt: prefer Multiagent and Ultra Effort modes
+  original: true
+  confidence: high
+- id: S46
+  url: https://x.com/AravSrinivas/status/2126824634473734381
+  author: Aravind Srinivas
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says Perplexity's share of OpenRouter decision-model traffic is growing at 170% month over month. His figure.
+  excerpt: growing at 170% MoM
+  original: true
+  confidence: high
+- id: S47
+  url: https://x.com/AravSrinivas/status/2126726509285294148
+  author: Aravind Srinivas
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says litigation firms are on Perplexity and can build apps on Box, Filevine, and Office 365, and that legal is one of the fastest growing verticals. His claim.
+  excerpt: Legal is one of the fastest growing verticals on Perplexity.
+  original: true
+  confidence: high

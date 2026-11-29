@@ -200,3 +200,13 @@
   excerpt: Up to 50% off black friday
   original: true
   confidence: high
+- id: S21
+  url: https://x.com/thedankoe/status/2126717365765218401
+  author: Dan Koe
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says if you feel lost, build something, and that the right thing is discovered by choosing the wrong thing. The sentence is cut off.
+  excerpt: the right thing isn't chosen, it's discovered by choosing the wrong thing
+  original: true
+  confidence: high

@@ -119,3 +119,33 @@
   excerpt: phone-harness lets Claude Code or Codex operate a real iPhone or Android
   original: true
   confidence: medium
+- id: S13
+  url: https://x.com/GithubProjects/status/2126528515638190171
+  author: GitHub Projects Community
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: Aggregator describes an open-source tool that shows bloated and duplicated node_modules packages. The repo was not fetched. Not a recommendation.
+  excerpt: which packages bloat your node_modules and which are duplicated
+  original: true
+  confidence: medium
+- id: S14
+  url: https://x.com/GithubProjects/status/2126586145819812050
+  author: GitHub Projects Community
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: Aggregator describes OpenGame as turning a local coding agent into a game studio with 25 templates. The repo was not fetched. Not a recommendation.
+  excerpt: OpenGame turns your local coding agent into a game studio
+  original: true
+  confidence: medium
+- id: S15
+  url: https://x.com/GithubProjects/status/2126634715889434892
+  author: GitHub Projects Community
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: Aggregator describes Concat as an offline open-source editor without a watermark. The repo was not fetched. Not a recommendation.
+  excerpt: Concat is the open-source CapCut alternative
+  original: true
+  confidence: medium

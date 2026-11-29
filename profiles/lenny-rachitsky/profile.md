@@ -8,7 +8,7 @@ other_identities: [https://www.lennysnewsletter.com, https://linktr.ee/lennyspod
 website: https://www.lennysnewsletter.com
 organization: Lenny's Newsletter / Lenny's Podcast
 role: Author and podcast host (newsletter + podcast)
-research_date: 2026-11-28
+research_date: 2026-11-29
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -31,6 +31,7 @@ status: verified
 - Note: Much of his content transmits guests' ideas (Atlassian, Google Labs, Linear). Those are labelled as guest statements.
 
 ## C. Core philosophy
+- **2026-11-29.** Two replies. One says he had no idea and that it is an important reminder [S15] (https://x.com/lennysan/status/2126475374620184647). The parent was not fetched, so the lesson is not known. The other is a link with no claim in the stored text. No new principle. [observed statement]
 - **2026-11-26.** He posts three product-manager archetypes, Scientist, Artist, and General manager, and a line that very few people do all three well [S14] (https://x.com/lennysan/status/2125737906782560552). The window also says to watch the full conversation. The stored text does not name the speaker. Treat the quote as his post of someone else's line until a transcript names them. Uncertain. [observed statement]
 - **2026-11-25.** He restates the Atlassian all-builder experiment in his own post: faster for a few weeks, then people went back to their old jobs [S13] (https://x.com/lennysan/status/2125350795411685880). Same direction as the earlier clip [S5]. A separate takeaway about juniors was already in `posts.jsonl` before this append and is not re-derived here.
 - AI: Skeptical of hype; collects "genuine, repeatable" AI workflows [S6]; showcases both "operate like a labs team" [S11] and "nothing has really changed" [S12].
@@ -40,6 +41,7 @@ status: verified
 - Monetization: Paid subscription + bundled perks + workshops + jobs [S2][S9].
 
 ## D. Distilled knowledge
+- **Voice, 2026-11-29.** Short replies. The substance is in a parent this file does not contain [S15].
 - Framework (guest, Dan Hockenmaier): four compounding advantages - switching costs, network effects, scale economies, data effects; check which one a startup could build, how strong, and whether it's working [observed statement] [S3].
 - Framework (guest, Tamar Yehoshua): Row (vibe-code alpha) -> show pull -> add engineers -> Steer [observed statement, secondary] [S4].
 - Insight (guest, Sherif Mansour): All-builder teams reverted because direction, not throughput, was the bottleneck [observed statement, secondary] [S5].
@@ -66,6 +68,7 @@ status: verified
 - Steps: Vibe-code alpha alone -> test with 5-10 users -> only add effort/engineers when pull is measurable.
 
 ## F. Evidence summary
+- **2026-11-29 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 112 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 109 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 110 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
 - **2026-11-26 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 107 rows. Window 2026-11-24T22:19:55Z → 2026-11-26T00:20Z.
@@ -89,3 +92,7 @@ status: verified
 - **2026-11-26.** No reversal of the Atlassian all-builder note [S13]. The archetype card [S14] is a new posted framework with an uncertain speaker.
 - **2026-11-27.** A congratulations (https://x.com/lennysan/status/2125854951213818075) and a one-word reply. No section A–H change. The archetype card [S14] is unchanged.
 - **2026-11-28.** One post resurfaces a Black Friday link (https://x.com/lennysan/status/2126458332559073448). No section A–H change.
+- **2026-11-29.** No stance change. The reminder [S15] cannot be quoted as a lesson because the parent was not fetched.
+
+## Changelog
+- **2026-11-29.** Two replies. No new position [S15].

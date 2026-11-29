@@ -8,7 +8,7 @@ other_identities: [https://t3.gg, https://github.com/t3dotgg, https://github.com
 website: https://t3.gg
 organization: T3 (t3.codes / t3.chat), Ping.gg
 role: CEO (self-described "Full time CEO @t3dotcodes & @t3dotchat")
-research_date: 2026-11-28
+research_date: 2026-11-29
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -32,6 +32,7 @@ status: verified
 - **Projects:** T3 Code [S3], T3 Chat [S1], create-t3-app (linked on t3.gg), UploadThing (named in [S6]), tstack [S5].
 
 ## C. Core philosophy
+- **2026-11-29.** One reply. He says a post is the type that should get someone a job [S27] (https://x.com/theo/status/2126820632117825893). The parent was not fetched. The reply does not mention telemetry. [observed statement]
 - **2026-11-26.** Before: he said invasive telemetry was removed [S22] (https://x.com/theo/status/2125318643357745548). After, the same dispute is still the focus, and the posts do not line up. He posts a denial list that T3 Code has never sold data or uploaded a file, prompt, response, or user id, and the stored text is cut off [S24] (https://x.com/theo/status/2125700717935841479). He also says a few lapses in the telemetry promises, mostly windows and webhooks, should be fixed now [S25] (https://x.com/theo/status/2125710934492770709). A reply says they removed zero telemetry and were not exposed [S26] (https://x.com/theo/status/2125433204484272266). [observed statement] The collection was capped at 100 rows.
 - **2026-11-25.** The day's focus is T3 Code's telemetry and license, not a new harness design. He wrote that the source would be closed that night [S20], walked that back the same hour as an overreaction [S21], and said the invasive telemetry had been removed [S22]. He still says remote execution is the point of the product [S23]. [observed statement]
 - **AI:** models differ in usability, not just capability — choose per role [S7][S8]. Pinned Nov-2026 view: open-weight models are far behind frontier [S17].
@@ -40,6 +41,7 @@ status: verified
 - **Careers:** provocative claim that stack-defined engineers are at risk [S9].
 
 ## D. Distilled knowledge
+- **Tools, 2026-11-29.** No new tool.
 - **2026-11-26.** What he says the telemetry is for, in a reply the same day, is user counts, which harnesses they use, and which errors they hit. That reply is in `posts.jsonl` and is not given its own source id. The standing open-source position is still the walkback [S21], not the close-source threat [S20]. [observed statement]
 - **2026-11-25.** Open source, as he argued in the replies around [S20], does not hand over the trademark. That is the same MIT point he was already making; the new event is the close-source threat and its retraction. [observed statement]
 - **Principles**
@@ -86,6 +88,7 @@ status: verified
 - **Cost/Time:** minutes per issue once set up. **Complexity:** low. **Risk:** merging unreviewed agent code. **Metric:** median time-to-fix.
 
 ## F. Evidence summary
+- **2026-11-29 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 386 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 384 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 385 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
 - **2026-11-26 refresh.** Appended 95 posts (95 in the daily window 2026-11-24T22:19:55Z → 2026-11-26T00:20Z, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 383 rows. The collection was capped at 100 rows.
@@ -118,3 +121,7 @@ status: verified
 - **2026-11-26.** Stance on telemetry, before and after. Before, on 2026-11-24, invasive telemetry was removed [S22]. After, on 2026-11-25, he says they removed zero telemetry [S26] and also that a few promise lapses should be fixed [S25], next to a never-uploaded list that the file truncates [S24]. Open source remains the standing license position [S21]. Research status stays verified. The file was capped.
 - **2026-11-27.** One reply, a salute emoji (https://x.com/theo/status/2125759254019838028). No section A–H change. The telemetry posts from 2026-11-26 still do not agree with each other [S24][S26].
 - **2026-11-28.** One reply, a salute emoji (https://x.com/theo/status/2126433118592839933). No section A–H change. The telemetry posts [S24][S26] are not settled.
+- **2026-11-29.** Before, the telemetry posts do not agree [S24][S26]. After, this reply [S27] does not settle them.
+
+## Changelog
+- **2026-11-29.** A job-post reply [S27]. Telemetry disagreement [S24][S26] stands.

@@ -119,3 +119,23 @@
   excerpt: inviting 5 to 8 people with a mac to come over to our villa
   original: true
   confidence: medium
+- id: S13
+  url: https://x.com/Ozacle23/status/2126628419026702610
+  author: Ojasvika
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: She says offering to work for free does not make you more hireable, and that good founders are short on people they trust with their time. The context link was not fetched.
+  excerpt: offering to work for free doesn't make you more hireable.
+  original: true
+  confidence: high
+- id: S14
+  url: https://x.com/Ozacle23/status/2126571216194634057
+  author: Ojasvika
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: She looks for two people in Bangalore who have a Mac and have never tried minimi, for feedback at a villa in Indiranagar. A later post says they are hosting about 8.
+  excerpt: have never tried minimi
+  original: true
+  confidence: high

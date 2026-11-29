@@ -242,3 +242,23 @@
   excerpt: Mentioned steps are about fundamentals, not the guide to build agents
   original: true
   confidence: high
+- id: S25
+  url: https://x.com/livingdevops/status/2126664626826060137
+  author: Akhilesh Mishra
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He tells people switching DevOps, SRE, platform, or cloud jobs to explain impact, tradeoffs, and work they owned. The list is cut off.
+  excerpt: Learn to explain your decisions through tradeoffs
+  original: true
+  confidence: high
+- id: S26
+  url: https://x.com/livingdevops/status/2126718369516925325
+  author: Akhilesh Mishra
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: A reply states a 2022 resignation share and a hike range. His generalization. Not a labour-market study.
+  excerpt: 2022 where 90% people resigned and got great 100-300% hikes
+  original: true
+  confidence: medium

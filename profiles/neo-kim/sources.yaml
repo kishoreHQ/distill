@@ -240,3 +240,23 @@
   excerpt: 1 big monolith is real.
   original: true
   confidence: low
+- id: S25
+  url: https://x.com/systemdesignone/status/2126709479206961617
+  author: Neo Kim
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He asks readers to name one job AI has replaced completely. A question. Not a finding that the count is zero.
+  excerpt: name one job that AI has replaced completely.
+  original: true
+  confidence: high
+- id: S26
+  url: https://x.com/systemdesignone/status/2126737137970135301
+  author: Neo Kim
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: 'He posts a system-design checklist: CDN, cache, queue, Saga, SQL, NoSQL, shard. The list is cut off.'
+  excerpt: High global latency? Use a CDN.
+  original: true
+  confidence: high

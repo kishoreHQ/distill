@@ -8,7 +8,7 @@ other_identities: [https://github.com/tw93, https://tw93.fun, https://weekly.tw9
 website: https://tw93.fun
 organization: Independent developer (Mole, Pake, Kami, MiaoYan, Waza, Kaku)
 role: Indie open-source developer / product maker (legal name not stated in sources read)
-research_date: 2026-11-28
+research_date: 2026-11-29
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -32,6 +32,7 @@ status: verified
 - **Communities:** Chinese dev community on X/blog; global OSS users (multi-language READMEs) [S5][S6].
 
 ## C. Core philosophy
+- **2026-11-29.** He says every indie-product engineer should treat themselves as a company whose costs are mostly tokens, SaaS, and equipment, and that the machine running the agent is like an employee, a cheap buy-out Mac Mini [S26] (https://x.com/HiTw93/status/2126663404723323269). A reply calls that hiring a silicon-based employee [S27] (https://x.com/HiTw93/status/2126664974135394662). He says earn a bit more, invest a bit in real AI, and live the way you like [S28] (https://x.com/HiTw93/status/2126554198926065934). He says it is not appropriate to promote a product by having company employees use it, because they are not representing the company [S29] (https://x.com/HiTw93/status/2126540052625051655). He says he switched to Claude and is now organizing a Google one because Google came up [S30] (https://x.com/HiTw93/status/2126687269717467588). The number 200 in that post is not defined. He says he likes agy for copy review and for long-context aesthetic and product review [S31] (https://x.com/HiTw93/status/2126690122771165577). What agy expands to is not in the text. Uncertain. A buyer reply thanks someone for Mole and Pake and says the screenshots are settings [S32] (https://x.com/HiTw93/status/2126673047780462666). He says Black Friday has two days left [S33] (https://x.com/HiTw93/status/2126667011312980033). No new dollar price. The Mac build staying free is not withdrawn. [observed statement]
 - **2026-11-28.** He says an 8折 discount is a psychological burden because of people who paid the normal price, that he does not like marketing Mole, and that Black Friday was mainly because domestic users asked [S25] (https://x.com/HiTw93/status/2126202160740524186). The 8折 is his. It is not a new dollar price. The $15.20 line [S20] is not repeated. Most of the other 69 rows are food, music, a monitor question, and short replies. [observed statement]
 - **2026-11-27.** The $15.20 figure returns as a Black Friday price for Mac and Windows, one purchase, with a 14-day refund he states [S20] (https://x.com/HiTw93/status/2125916971908866280). Mole buyers get a Pake code he says stacks to 0.72 of list [S21] (https://x.com/HiTw93/status/2125940244637942085). He says Mole is not a CleanMyMac substitute [S22] (https://x.com/HiTw93/status/2125957204780224700). He says the Mac open-source build stays free, and the App Store version at 88 covers Mac, iPhone, and iPad [S23] (https://x.com/HiTw93/status/2125768705309331769). A December duo plan for any 3 devices is a plan he prices around $29 [S24] (https://x.com/HiTw93/status/2125919328403161223). Prices are his. [observed statement]
 - **2026-11-26.** Mole's paid app is on a stated sale: 20% off, $15.20 until December 1, once a year [S17] (https://x.com/HiTw93/status/2125598323327508840). That price is his. A Chinese update says installed CLIs can be uninstalled and that all his products add no telemetry and no extra interface access beyond activation binding [S18] (https://x.com/HiTw93/status/2125450228455383474). A reply says basic features ship on CLI and GUI together, and the GUI has many features the CLI does not [S19] (https://x.com/HiTw93/status/2125736229828518143). [observed statement]
@@ -43,6 +44,7 @@ status: verified
 - **Trust:** protect account reputation; avoid grey-market AI accounts [S11].
 
 ## D. Distilled knowledge
+- **Tools, 2026-11-29.** Mac Mini as the agent machine, in his company metaphor [S26]. He names a 48GB M5 Pro as his main machine in replies, and recommends an M6 mini. Those are his. agy is a review tool whose expansion is uncertain [S31]. Mole and Pake support continues [S32].
 - **Tools, 2026-11-28.** No new Mole feature. The new line is discomfort with discounting and with marketing [S25]. The Mac build staying free [S23] is not withdrawn.
 - **Tools, 2026-11-27.** Mole on Windows as well as Mac, at the same $15.20 he already posted [S20]. Pake stays a separate early-bird purchase [S21].
 - **2026-11-26.** The no-telemetry line [S18] is a product constraint he states, next to activation binding. It does not replace the executable-check essay [S3]. A separate reply wonders whether a later period might judge by effect instead of reading code. That reply is hedged and is in `posts.jsonl`. It is not a reversal of [S3].
@@ -89,6 +91,7 @@ status: verified
 - Problem: testing across OSs/devices. Steps: wipe old laptops/phones, install target OSs, connect via SSH/remote, let agents run builds/tests there. Cost: ~$0. Complexity: low–medium. Metric: platforms covered per release.
 
 ## F. Evidence summary
+- **2026-11-29 refresh.** Appended 49 posts (49 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 333 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 58 posts (58 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 214 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 70 posts (70 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 284 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
 - **2026-11-26 refresh.** Appended 36 posts (36 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 156 rows. Window 2026-11-24T22:19:55Z → 2026-11-26T00:20Z. Most new rows are short thank-you replies.
@@ -104,6 +107,7 @@ status: verified
 - Many X posts are lifestyle (concerts, gadgets) — low signal.
 
 ## H. Practical applications for Kishore
+- **2026-11-29.** The Mac Mini sentence [S26] is his operating note. It is not a new price and not a forecast. Do not cite the undefined 200 [S30].
 1. **Agents/automation:** copy the 21-practice loop (Playbook 1) into AGENTS.md for every repo; install Waza-like skills.
 2. **Products/income:** open-core path — publish a genuinely useful Linux/DevOps CLI, grow stars, then sell a GUI/"pro" convenience layer (Playbook 2). Low capital, but slow.
 3. **Productivity:** fewer tools; let one always-on agent CLI replace many apps [S10].
@@ -118,3 +122,7 @@ status: verified
 - **2026-11-26.** Before, the open-core split was CLI free and native app paid [S7], and Mole cleaned AI-tool residue [S15]. After, he posts a $15.20 sale [S17], a no-telemetry rule except activation [S18], and a GUI that carries features the CLI does not [S19]. Same product shape.
 - **2026-11-27.** Before, Mole was a $15.20 sale and a no-telemetry line [S17][S18]. After, the same dollar figure is a Black Friday price that now names Windows [S20], the Mac CLI stays free [S23], and he refuses the CleanMyMac comparison [S22]. No reversal of the free-CLI / paid-app split [S7]. Voice in the replies is hands-on support: discount codes, refunds, and a promise to look at a 20 MB cleanup.
 - **2026-11-28.** Before, the public price was $15.20 with the Mac open-source build free [S20][S23]. After, he says he does not like marketing Mole and that an 8折 is a burden relative to full-price buyers [S25]. The dollar price is not revised in this window.
+- **2026-11-29.** Before, he disliked marketing Mole and called an 8折 a burden [S25], and the dollar price stayed $15.20 with the Mac CLI free [S20][S23]. After, this window does not restate the dollar price. The new model is the one-person company whose employee is a Mac Mini [S26][S27]. The free Mac build is not withdrawn.
+
+## Changelog
+- **2026-11-29.** New model: indie engineer as a company, Mac Mini as the employee [S26][S27]. Dollar price [S20] not revised. Black Friday still on, two days left [S33], no new price.

@@ -58,3 +58,23 @@
   excerpt: "Jev 应用圈又燃爆了"
   original: true
   confidence: medium
+- id: S7
+  url: https://x.com/GitTrend0x/status/2126473697674322144
+  author: GitTrend0x
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: Aggregator names cathrynlavery/diagram-design as an agent drawing skill, plus other star-surge repos. A feed item. Not a recommendation.
+  excerpt: 给 Agent 装的「编辑部级」画图技能
+  original: true
+  confidence: medium
+- id: S8
+  url: https://x.com/GitTrend0x/status/2126639867463442511
+  author: GitTrend0x
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: Aggregator lists agent skills including a Trail of Bits security-audit skill market. The repos were not fetched. Not build instructions and not a recommendation.
+  excerpt: Trail of Bits 的安全审计技能市场
+  original: true
+  confidence: medium

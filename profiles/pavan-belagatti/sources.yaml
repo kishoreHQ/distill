@@ -229,3 +229,13 @@
   excerpt: hiring engineering managers aren't interested in your GitHub repos anymore.
   original: true
   confidence: medium
+- id: S24
+  url: https://x.com/Pavan_Belagatti/status/2126717755449901426
+  author: Pavan Belagatti
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says staying ahead in 2027 means understanding how agentic engineering reshapes the SDLC, and he points at six Markdown files. The file names are not in the stored text.
+  excerpt: how agentic engineering is reshaping the SDLC
+  original: true
+  confidence: medium

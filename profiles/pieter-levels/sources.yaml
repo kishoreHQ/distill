@@ -313,3 +313,53 @@
   excerpt: I will submit what I learnt and all my data and lists and algos to detect it to X
   original: true
   confidence: medium
+- id: S32
+  url: https://x.com/levelsio/status/2126664029938577795
+  author: Pieter Levels
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says there have now been 5 false positives, still a 0.01% error rate or 99.99% success, removed within hours on average. His rate. He does not restate the denominator.
+  excerpt: 5 false positives so still 0.01% error rate
+  original: true
+  confidence: high
+- id: S33
+  url: https://x.com/levelsio/status/2126591801528082451
+  author: Pieter Levels
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says a criticism treats him as against AI or automation, which he says he is not, and that a social network of bots talking to bots will not be for humans. The 90% sentence is cut off.
+  excerpt: I'm obviously not
+  original: true
+  confidence: high
+- id: S34
+  url: https://x.com/levelsio/status/2126543261309555159
+  author: Pieter Levels
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says the site has had round-the-clock DDOS, fake reports to Cloudflare, and a fake report to Xfinity/Comcast, and that it is still up. His account of the attacks.
+  excerpt: 24/7 DDOS'ing, fake reports to Cloudflare
+  original: true
+  confidence: medium
+- id: S35
+  url: https://x.com/levelsio/status/2126565715855679621
+  author: Pieter Levels
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: A reply says most people can no longer distinguish AI-written text. His observation.
+  excerpt: most people can't distinguish AI written text anymore
+  original: true
+  confidence: medium
+- id: S36
+  url: https://x.com/levelsio/status/2126740332264198353
+  author: Pieter Levels
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says hotels built in the last five years are also the highest rated, and that the pattern is real. His reading of ratings. Not a business result for a product of his.
+  excerpt: the most recently built hotels
+  original: true
+  confidence: medium

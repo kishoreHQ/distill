@@ -129,3 +129,23 @@
   excerpt: reading a negative test against the clinic's own written rule
   original: true
   confidence: medium
+- id: S14
+  url: https://x.com/heynavtoor/status/2126650683554488765
+  author: Nav Toor
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says open-source models built for medicine are rare and points at Ling Sante 3.1 Flash and a 20-question test. The test page was not fetched.
+  excerpt: open-source models built specifically for the medical field
+  original: true
+  confidence: medium
+- id: S15
+  url: https://x.com/heynavtoor/status/2126651077965803548
+  author: Nav Toor
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He retells a 1998 Bezos offer for Netflix at about $15 million and a present value of about $250 billion. His figures. Not an audit.
+  excerpt: Jeff Bezos tried to buy Netflix for about $15 million.
+  original: true
+  confidence: low

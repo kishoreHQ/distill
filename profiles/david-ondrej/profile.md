@@ -8,7 +8,7 @@ other_identities: [https://github.com/davidondrej, https://www.youtube.com/@Davi
 website: https://www.cloudroom.dev
 organization: Cloudroom
 role: Founder (self-described "founder of Cloudroom" on GitHub)
-research_date: 2026-11-28
+research_date: 2026-11-29
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: verified
 - **Projects:** Cloudroom (~1.8K★), skills (~4.4K★), superbot (self-hosted assistant), autogit [S2][S3].
 
 ## C. Core philosophy
+- **2026-11-29.** He says Claude Code users are 9x more likely to have multiple accounts than Codex, and that OpenAI is losing the AI coding battle [S23] (https://x.com/DavidOndrej1/status/2126646106453106874). The multiple is his. The chart was not read. He again says each parallel agent gets its own sandbox, and that Cloudroom does this and is open source and free [S24] (https://x.com/DavidOndrej1/status/2126691905257742455). A reply says it can run in a DeepSeek harness, or Pi, or Hermes [S25] (https://x.com/DavidOndrej1/status/2126795245014933915). The never-says-no ad is not in this window. [observed statement]
 - **2026-11-28.** He says Neon is destroying Claude's share [S19] (https://x.com/DavidOndrej1/status/2126270560640381106). The images were not read. That is not a measurement. He says people are using models from 1998 because frontier models are refusing [S20] (https://x.com/DavidOndrej1/status/2126445292807389256). He says Anthropic is poaching Cloudflare employees and that this signals upcoming moves [S21] (https://x.com/DavidOndrej1/status/2126425626525761928). His reading, not an audited hire. He says he is focused on building Cloudroom into the best product possible [S22] (https://x.com/DavidOndrej1/status/2126433889212137963). The never-says-no line is not in this window. [observed statement]
 - **2026-11-27.** He says worktrees beat a shared checkout, and that an isolated sandbox per agent is what Cloudroom does, which he calls 10x better [S18] (https://x.com/DavidOndrej1/status/2126003441965080822). A nearby reply says Cloudroom is open source (https://x.com/DavidOndrej1/status/2126003270179246097). The 10x is his. Much of the window is reactions to images that were not read. Those reactions do not name a new product. [observed statement]
 - **2026-11-26.** He markets an agent that is "100% abliterated", runs 24/7 on your own VPS, and never says no [S16] (https://x.com/DavidOndrej1/status/2125731090719506935). That is a product claim, and it cuts against a human gate. He also posts that faking GitHub stars is the lowest of lows [S17] (https://x.com/DavidOndrej1/status/2125512871153148056). That is his accusation in the T3 Code dispute. This repo does not adopt it as a fact about anyone else. Much of the window is short reactions and Cloudroom links. [observed statement]
@@ -40,6 +41,7 @@ status: verified
 - **Entrepreneurship/monetization:** distribution ≥50% of time; master one channel where your customer lives [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-11-29.** Cloudroom, restated as an isolated sandbox and as open source and free [S24], usable from a DeepSeek harness, Pi, or Hermes [S25]. His product.
 - **Tools, 2026-11-28.** Cloudroom remains the product he says he is building [S22]. He also asks when Jev 1.15 is coming. That is a question, not a release he shipped. Several other rows are reactions to images that were not read.
 - **Tools, 2026-11-27.** Cloudroom as an isolated sandbox per agent, which he also calls open source [S18]. The never-says-no claim [S16] is not repeated in this window.
 - **2026-11-26.** Cloudroom remains the product he points at. A reply says he uses Antigravity every day inside Cloudroom. That reply is in `posts.jsonl` and is not a new architecture.
@@ -72,6 +74,7 @@ status: verified
 - **Cost:** time. **Complexity:** low. **Risks:** slow feedback if channel is wrong; switch only after a set period. **Metric:** qualified conversations/week, paying users.
 
 ## F. Evidence summary
+- **2026-11-29 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 194 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 171 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 13 posts (13 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 184 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
 - **2026-11-26 refresh.** Appended 32 posts (32 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 159 rows. Window 2026-11-24T22:19:55Z → 2026-11-26T00:20Z.
@@ -86,6 +89,7 @@ status: verified
 - **Conflicts of interest:** sells a paid community promoted in videos [S4][S6]; discount/affiliate promos [S12]; promotes his own Cloudroom.
 
 ## H. Practical applications for Kishore
+- **2026-11-29.** The 9x line [S23] is not a reason to open a second coding account. The sandbox sentence [S24] is a product pitch.
 1. **AI agents:** adopt Playbook 1 skills (free, OSS) to reduce agent rework.
 2. **Infra/DevOps opportunity:** Cloudroom validates demand for "cloud sandboxes for agents" — Kishore's DevOps skills fit self-hosted agent sandboxes/consulting for teams (evidence: product exists and claims fast ARR — unverified).
 3. **Startup:** distribution-first rule (Playbook 2) for any product he ships.
@@ -100,3 +104,7 @@ status: verified
 - **2026-11-26.** Distribution and the paid community were already the focus [S6][S5]. The new product sentence is an agent that never refuses [S16]. No shift away from selling the audience a tool. The star-faking line [S17] is recorded as his words only.
 - **2026-11-27.** Before, the product sentence was an agent that never refuses [S16]. After, the architecture sentence is one sandbox per agent [S18]. The never-says-no line is not withdrawn. Image reactions in this window are not evidence about a named person.
 - **2026-11-28.** Before, the product sentences were an agent that never refuses [S16] and one sandbox per agent [S18]. After, he says frontier models are refusing, so people use models from 1998 [S20], and that he is focused on Cloudroom [S22]. The never-says-no ad is not withdrawn. The Neon-share line [S19] and the Cloudflare line [S21] are his readings of images that were not read.
+- **2026-11-29.** Before, he said frontier models are refusing [S20] and that he is focused on Cloudroom [S22], and the never-says-no ad [S16] was still up. After, the new claim is a 9x multi-account line and a verdict that OpenAI is losing [S23]. The sandbox line is repeated [S24]. The never-says-no ad is not withdrawn.
+
+## Changelog
+- **2026-11-29.** New claim is the 9x Codex comparison [S23]. Cloudroom sandbox [S24] continues [S18]. The never-says-no ad is not withdrawn.

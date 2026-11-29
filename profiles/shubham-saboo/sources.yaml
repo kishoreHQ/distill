@@ -199,3 +199,23 @@
   excerpt: New GitHub PR experience is now LIVE in Antigravity.
   original: true
   confidence: high
+- id: S21
+  url: https://x.com/Saboo_Shubham_/status/2126563374897250542
+  author: Shubham Saboo
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says Scarlet, from Matthew Berman, with Gemini 4 Neon, is what the future of video editing looks like, that it is 100% open source, and that it can be driven from Antigravity. He works on the employer's product. He does not say he built Scarlet.
+  excerpt: Just tried Scarlet from @MatthewBerman with Gemini 4 Neon
+  original: true
+  confidence: high
+- id: S22
+  url: https://x.com/Saboo_Shubham_/status/2126743792950952291
+  author: Shubham Saboo
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says Gemini 4 Neon's advice to a 20-year-old founder is spot on. The advice is in an image that was not read. The advice text is not stored.
+  excerpt: Gemini 4 Neon's advice to a 20 year old building a startup. Pretty spot on.
+  original: true
+  confidence: medium

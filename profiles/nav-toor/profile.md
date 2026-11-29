@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/navtoor]
 website: https://linktr.ee/navtoor
 organization:
 role: AI content creator (self-described; sponsorships)
-research_date: 2026-11-28
+research_date: 2026-11-29
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -30,12 +30,14 @@ status: verified
 - No evidence of building products or technical systems.
 
 ## C. Core philosophy
+- **2026-11-29.** He says open-source medical models are rare and points at Ling Sante 3.1 Flash [S14] (https://x.com/heynavtoor/status/2126650683554488765). The 20-question test was not fetched. He also posts missed-acquisition stories with his own figures, including a 1998 Bezos offer for Netflix at about $15 million and a present value of about $250 billion [S15] (https://x.com/heynavtoor/status/2126651077965803548). Those amounts are his retelling. A Dreamina post uses campaign hashtags. Whether it was paid is uncertain. The partnership field was not in the archive. [observed statement]
 - **2026-11-28.** He says AI finds weak spots faster than any human team, and that this helps hackers first and defenders later [S12] (https://x.com/heynavtoor/status/2126299854217658554). He also posts a truncated benchmark about Ling Sante 3.1 Flash reading a negative test against a clinic's written rule [S13] (https://x.com/heynavtoor/status/2126305915917975824). The verdict is not in the stored text. A Nvidia history post the same day (https://x.com/heynavtoor/status/2126309111080030313) is a business anecdote. The $3.6 trillion figure is his telling of a story, not a method. [observed statement]
 - **2026-11-27.** The window is historical business anecdotes. One says Elon Musk reportedly shook hands on selling Tesla to Google for about $6 billion [S11] (https://x.com/heynavtoor/status/2125949636447977659). Others retell an Airbnb seed round and an LCD price-fixing case. The articles were not fetched. The figures are his retelling, including the word reportedly. [observed statement]
 - **2026-11-26.** One technical post is his: two runs of six questions gave Ling Sante 3.1 Flash 100% and 93% [S10] (https://x.com/heynavtoor/status/2125630210058137741). He says the gap is one word and that the set checks whether confidence matches evidence. Six questions are not a public leaderboard. The other long posts are business anecdotes (Marvel, Tesla, Instagram). They are the feed's story format, not a new method. [observed statement]
 - Only content strategy can be inferred (our interpretation): storytelling + practical free tools + consistency. One early prompting opinion: don't have AI write its own prompts [S7].
 
 ## D. Distilled knowledge
+- **Tools, 2026-11-29.** Ling Sante 3.1 Flash, named as an open-weight medical model [S14]. The model card was not fetched. Not a recommendation to use it for clinical decisions.
 - **Tools, 2026-11-28.** Ling Sante 3.1 Flash is named in a benchmark story that is cut off [S13]. The model card link is in a follow-up post and was not fetched.
 - **Voice, 2026-11-25.** New rows continue a historical business-story format. One opening is Apple and Be in 1996 [S9] (https://x.com/heynavtoor/status/2125244041805877392). The dates and prices in that post were not checked here. The format is the evidence. The history is unverified in this repo. [observed statement]
 - **Formats that performed in sample** [our interpretation from posts.jsonl metrics]:
@@ -58,6 +60,7 @@ status: verified
 - **Success metric:** median impressions/post, follower growth/week.
 
 ## F. Evidence summary
+- **2026-11-29 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 126 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 112 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 118 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
 - **2026-11-26 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 103 rows. Window 2026-11-24T22:19:55Z → 2026-11-26T00:20Z.
@@ -84,3 +87,7 @@ status: verified
 - **2026-11-26.** The account stays a format case, not an advisor. The new model scores [S10] stay attached to his six-question set.
 - **2026-11-27.** Format unchanged: long historical threads with approximate figures [S11]. No new product and no method that was checked against a source article.
 - **2026-11-28.** The new stance is that finding weak spots helps attackers before defenders [S12]. The medical bench [S13] does not state a conclusion in the stored text.
+- **2026-11-29.** No change to the audience-building lines already in the profile. The new material is a medical-model pointer [S14] and valuation stories [S15]. The dollar figures are not audited here.
+
+## Changelog
+- **2026-11-29.** Ling Sante pointer [S14]. Acquisition dollars [S15] stay his retelling. Dreamina paid status is uncertain.

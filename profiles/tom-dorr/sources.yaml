@@ -230,3 +230,33 @@
   excerpt: Runs self-hosted project management with custom workflows
   original: true
   confidence: medium
+- id: S24
+  url: https://x.com/tom_doerr/status/2126546641872105559
+  author: Tom Dörr
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He links a project the post describes as an Android SMS gateway with an HTTP API. He does not say he built it. Not a setup guide.
+  excerpt: Converts your Android phone into an SMS gateway
+  original: true
+  confidence: medium
+- id: S25
+  url: https://x.com/tom_doerr/status/2126592140599762998
+  author: Tom Dörr
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says he keeps being surprised how useful it is to read the reasoning text. The linked example was not fetched.
+  excerpt: how useful it is to read the reasoning text
+  original: true
+  confidence: high
+- id: S26
+  url: https://x.com/tom_doerr/status/2126702237078417817
+  author: Tom Dörr
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He links a catalog the post describes as installing 753+ OSINT and security tools across 50 categories. He does not say he built it. The repo was not fetched. Not build instructions.
+  excerpt: Installs 753+ open-source intelligence and security tools
+  original: true
+  confidence: medium

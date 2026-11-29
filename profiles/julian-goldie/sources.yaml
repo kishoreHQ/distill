@@ -311,3 +311,73 @@
   excerpt: These 4 services are selling fast right now
   original: true
   confidence: high
+- id: S32
+  url: https://x.com/JulianGoldieSEO/status/2126514122921787668
+  author: Julian Goldie
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: A reply says SaaS is not going anywhere and asks what SaaS the other person is building.
+  excerpt: Yes SaaS is not going anywhere.
+  original: true
+  confidence: high
+- id: S33
+  url: https://x.com/JulianGoldieSEO/status/2126722804418842966
+  author: Julian Goldie
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says people skip the work because agents, faceless channels, and automations feel more exciting, and that Google cares whether the page gives the best answer. The sentence is cut off.
+  excerpt: It cares if your page gives the best answer.
+  original: true
+  confidence: high
+- id: S34
+  url: https://x.com/JulianGoldieSEO/status/2126722804729119026
+  author: Julian Goldie
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: 'Same-hour disclaimer: educational only, no rankings or income guaranteed, results not typical.'
+  excerpt: No rankings or income are guaranteed.
+  original: true
+  confidence: high
+- id: S35
+  url: https://x.com/JulianGoldieSEO/status/2126813398285337073
+  author: Julian Goldie
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: Income-idea list still includes a faceless AI YouTube channel. Marketing. Not an opportunity.
+  excerpt: Faceless AI YouTube channel
+  original: true
+  confidence: high
+- id: S36
+  url: https://x.com/JulianGoldieSEO/status/2126768092869251479
+  author: Julian Goldie
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says Claude can take a YouTube channel from zero subs to monetized in 90 days. A prompt pack. His claim.
+  excerpt: from zero subs to monetized in 90 days
+  original: true
+  confidence: high
+- id: S37
+  url: https://x.com/JulianGoldieSEO/status/2126541601597997547
+  author: Julian Goldie
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says to let Grok Bot set up five SEO bots and to approve everything first. The human gate is restated. Results are not shown.
+  excerpt: you approve everything first
+  original: true
+  confidence: high
+- id: S38
+  url: https://x.com/JulianGoldieSEO/status/2126586555964027353
+  author: Julian Goldie
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says Black Friday was extended 24 hours, the boardroom is 51% off forever, and DR 70+ links are $181, normally $390. His prices. Not an opportunity.
+  excerpt: 'AI Profit Boardroom: 51% off forever.'
+  original: true
+  confidence: high

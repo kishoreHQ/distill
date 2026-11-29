@@ -1,6 +1,6 @@
 id: open-core-cli
 title: Free DevOps CLI with a paid desktop app, shipped slowly
-as_of: "2026-11-28"
+as_of: "2026-11-29"
 status: hypothesis
 disclaimer: "Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore."
 hypothesis: >
@@ -74,3 +74,4 @@ risks:
 non_claims:
   - Not a claim that a DevOps CLI will reach Mole's star count or refund rate.
   - Not a claim that Tw93 advised Kishore.
+  - His 2026-11-29 Mac Mini sentence is an operating note. It is not a new dollar price. The $15.20 line and the free Mac build are not revised. This does not change the score.

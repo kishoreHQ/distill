@@ -258,3 +258,13 @@
   excerpt: We have no invasive telemetry. We removed zero telemetry. We were not exposed in any
   original: true
   confidence: high
+- id: S27
+  url: https://x.com/theo/status/2126820632117825893
+  author: Theo Browne (Theo - t3.gg)
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: A reply says a post should get someone a job. The parent was not fetched. It does not mention telemetry.
+  excerpt: This is the type of post that should get you a job imo
+  original: true
+  confidence: medium

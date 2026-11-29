@@ -229,3 +229,13 @@
   excerpt: pricing model stays the same with the chatgpt integration
   original: true
   confidence: high
+- id: S24
+  url: https://x.com/techie_piyush/status/2126485978961392050
+  author: Piyush Sachdeva
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He extends a Black Friday sale by one day. No price and no MRR are in the stored text.
+  excerpt: Extended the Black Friday sale for another day!
+  original: true
+  confidence: high

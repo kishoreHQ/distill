@@ -1622,3 +1622,73 @@
   excerpt: omg is Ant raiding the entire CF platform team!
   original: true
   confidence: low
+- id: R-19
+  url: https://x.com/championswimmer/status/2126478762837413930
+  author: Arnav Gupta
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says Railway has 5M users. First person, self-reported. It does not retract the Meta timeline in the bundle.
+  excerpt: 5M users on Railway
+  original: true
+  confidence: high
+- id: R-20
+  url: https://x.com/championswimmer/status/2126695073005912279
+  author: Arnav Gupta
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: 'He repeats three ''you are not Google'' lines: architecture, hiring, and customer service.'
+  excerpt: you should not use the same tech architecture as Google because you are not Google
+  original: true
+  confidence: high
+- id: R-21
+  url: https://x.com/championswimmer/status/2126749421199364180
+  author: Arnav Gupta
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: A reply says computers are not accountable, so they need to be always right. His standard, not a control design.
+  excerpt: The computers are not accountable so they need to be always right.
+  original: true
+  confidence: high
+- id: R-22
+  url: https://x.com/championswimmer/status/2126813611666620726
+  author: Arnav Gupta
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: 'He compares Carbon and Neon to Sonnet and Opus: Carbon knows more, Neon is more agentic. His reading. The chart was not fetched.'
+  excerpt: Carbon does know more than Neon, although not that agentic.
+  original: true
+  confidence: medium
+- id: R-23
+  url: https://x.com/championswimmer/status/2126800200035418203
+  author: Arnav Gupta
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says one-person product companies are more possible than ever and points at an intro video of clove by Pierre. He says the heavy lifting was Opus. He does not say he built clove.
+  excerpt: 1-person product companies are more possible than ever.
+  original: true
+  confidence: medium
+- id: R-24
+  url: https://x.com/championswimmer/status/2126745054396002711
+  author: Arnav Gupta
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says a director of AI at Meta superintelligence labs nuked her inbox with OpenClaw, and that Google is morally liable for allowing send in the MCP. His allegation. The linked post was not fetched.
+  excerpt: Google is morally liable (even if not legally) when they allow send in the MCP
+  original: true
+  confidence: low
+- id: R-25
+  url: https://x.com/championswimmer/status/2126748226384728219
+  author: Arnav Gupta
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says a friend at work, Pierre, made copy-on-write worktrees that spin up faster than git worktree, and that he moved off worktrunk. The repo link was not fetched. He does not say he wrote it.
+  excerpt: Moved over my worktree functionality entirely to this
+  original: true
+  confidence: medium

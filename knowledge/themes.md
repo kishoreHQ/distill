@@ -88,3 +88,15 @@ Levels says he will submit data, lists, and algorithms to X [pieter-levels S31].
 Goldie's threads disagree with each other. Faceless accounts are hype [julian-goldie S27] and also the system he tells people to build [julian-goldie S28], next to the no-guarantee line [julian-goldie S29]. Those lines are not opportunities. Saini says quality is the metric, not AI commit volume [akshay-saini S23].
 
 Arnav stays partial. Swanand, Vatsal, Kushal, Ojasvika, Suman, and Wojak stay partial. Wojak's deepen pass added nothing.
+
+## 2026-11-29 refresh
+
+The window is 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z. 347 new rows across 27 profiles. No handle failed. julian-goldie was capped at 75 fetched posts. Deepen passes for kushal-gangil and ojasvika returned no older posts. Neither is promoted.
+
+The harness notes pick up employer counts again. Srinivas says Teammates automations grew 27x in three weeks and that a multi-agent game cost about $1,160 [aravind-srinivas S41] [aravind-srinivas S43]. Those figures are his. Saboo points at Scarlet, an open-source editor he does not claim to have built, driven from Antigravity [shubham-saboo S21]. Tw93 says the indie engineer is a company and the Mac Mini is the employee [tw93 S26]. That is his model, not a price.
+
+Levels moves the false-positive count from 4 on about 4000 [pieter-levels S26] to 5, and states 0.01% [pieter-levels S32]. The two rates do not describe the same fraction unless the list grew, and he does not say it grew. He says he is not against automation [pieter-levels S33]. There is still no receipt for the handoff to X.
+
+Goldie's reply says SaaS is not going anywhere [julian-goldie S32], against the prior skip-SaaS line [julian-goldie S28]. The same day he says Google cares about the best answer [julian-goldie S33] and the income list still includes a faceless channel [julian-goldie S35], next to the disclaimer [julian-goldie S34]. Those lines are not opportunities.
+
+Arnav states 5M Railway users [arnav-gupta R-19] and still does not retract the Meta timeline. He stays partial. Swanand, Vatsal, Kushal, Ojasvika, and Suman stay partial. Suman has no new rows. Wojak has no new rows.

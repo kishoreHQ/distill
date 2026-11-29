@@ -138,3 +138,13 @@
   excerpt: 'three archetypes of product managers: 1. Scientist 2. Artist 3. General manager "The'
   original: true
   confidence: medium
+- id: S15
+  url: https://x.com/lennysan/status/2126475374620184647
+  author: Lenny Rachitsky
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: A reply says he had no idea and that it is a reminder. The parent post was not fetched, so the lesson is not in this file.
+  excerpt: Had no idea. And such an important reminder/lesson to us all.
+  original: true
+  confidence: low

@@ -191,3 +191,35 @@
   evidence:
     - profile: tom-dorr
       source: S22
+- name: Teammates automations
+  note: >
+    Srinivas says external Teammates automations grew 27x since launch three weeks earlier, and that a multi-agent game cost about $1,160 [aravind-srinivas S41] [aravind-srinivas S43]. Both figures are his. Employer product. Computer's game-making requests, he says, grew 158% [aravind-srinivas S44].
+  evidence:
+    - profile: aravind-srinivas
+      source: S41
+    - profile: aravind-srinivas
+      source: S43
+    - profile: aravind-srinivas
+      source: S44
+- name: Scarlet
+  note: >
+    Saboo says Scarlet, from Matthew Berman, with Gemini 4 Neon, is an open-source editor that can be driven from Antigravity [shubham-saboo S21]. He does not say he built Scarlet. He works on Antigravity.
+  evidence:
+    - profile: shubham-saboo
+      source: S21
+- name: Mac Mini as the agent employee
+  note: >
+    Tw93 says an indie engineer should count the machine that runs the agent as an employee, and he names a buy-out Mac Mini [tw93 S26]. A reply calls that a silicon-based hire [tw93 S27]. His model. Not a price.
+  evidence:
+    - profile: tw93
+      source: S26
+    - profile: tw93
+      source: S27
+- name: Firecracker
+  note: >
+    Lohar says a screenshot is what it takes to boot his own OS in Firecracker [mukul-lohar S15]. The image was not read. Not a guide. An earlier post says he is experimenting [mukul-lohar S13].
+  evidence:
+    - profile: mukul-lohar
+      source: S15
+    - profile: mukul-lohar
+      source: S13

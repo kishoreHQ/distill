@@ -66,3 +66,13 @@ The aggregator `x-githubprojects` described gitai as Git hosting where many agen
 - **Mole, discount discomfort.** Tw93 says an 8折 is a burden and that he does not like marketing Mole [tw93 S25]. Not a new dollar price.
 
 Polar Rank is named again inside Goldie's disclaimer thread [julian-goldie S29]. It stays a funnel.
+
+## 2026-11-29 names
+
+- **Teammates automations.** Srinivas states 27x growth in three weeks and a $1,160 multi-agent game [aravind-srinivas S41] [aravind-srinivas S43]. Employer figures. Game-making requests up 158%, in his words [aravind-srinivas S44].
+- **Scarlet.** Saboo names Matthew Berman's open-source editor, driven from Antigravity with Neon [shubham-saboo S21]. He does not say he built it.
+- **Mac Mini.** Tw93's company metaphor treats the agent machine as an employee [tw93 S26] [tw93 S27]. Not a new Mole price.
+- **Firecracker.** Lohar says he boots his own OS in it [mukul-lohar S15]. The image was not read. Not a guide.
+- **agy.** Tw93 says he uses it to review copy [tw93 S31]. The expansion of the name is not in the stored text. Uncertain.
+
+Aggregator feeds also named OpenGame, Concat, and a node_modules bloat viewer [x-githubprojects S14] [x-githubprojects S15] [x-githubprojects S13]. Those stay feed items. Dörr's SMS gateway and OSINT catalog [tom-dorr S24] [tom-dorr S26] are links. He does not say he built them. They are not procedures. Polar Rank stays a funnel inside Goldie's disclaimer [julian-goldie S34].

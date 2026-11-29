@@ -8,7 +8,7 @@ other_identities: [https://www.alexfinn.ai, https://www.skool.com/vibe-coding-ac
 website: https://www.alexfinn.ai
 organization: Henry Intelligent Machines (HIM); Creator Buddy
 role: Founder/CEO (self-described)
-research_date: 2026-11-28
+research_date: 2026-11-29
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -32,6 +32,7 @@ status: verified
 - **Products:** Creator Buddy, Vibe Coding Academy ($99/mo), HIM [S2][S3][S4].
 
 ## C. Core philosophy
+- **2026-11-29.** He calls Google Gemini Neon the best model on the planet and says the issue is that people do not know Antigravity [S18] (https://x.com/AlexFinn/status/2126496133300007067). The /swarm tip is cut off. Later he says stop using AI to build things that already exist, because that is 0 moat, and stop using it to clear a to-do list [S19] (https://x.com/AlexFinn/status/2126798685396963513). The systems sentence is cut off. Both are his. [observed statement]
 - **2026-11-28.** He posts a reverse prompt that asks the model for the most ambitious project from facts it already knows. The prompt sentence is cut off [S16] (https://x.com/AlexFinn/status/2126158673659470254). The same day he says Vibe Coding Academy is 60% off the annual plan until Monday [S17] (https://x.com/AlexFinn/status/2126348009646494124). That sale is not an opportunity. [observed statement]
 - **2026-11-26.** He says Google Antigravity swarms spun up 7 Gemini Neon agents on one problem in his app, and an orchestrator picks a winner [S14] (https://x.com/AlexFinn/status/2125706884023992374). He also says he open-sourced Herdr HUD to manage agents while gaming, and that he has used it for a month [S15] (https://x.com/AlexFinn/status/2125640063216123947). [observed statement]
 - **Content:** consistency + heavy replying + giving value; know audience problems, then build for them [S5][S6].
@@ -40,6 +41,7 @@ status: verified
 - **Mission:** HIM to spread AI value to people who don't use AI [S2].
 
 ## D. Distilled knowledge
+- **Tools, 2026-11-29.** Antigravity, named as the official Google harness [S18]. The tip list is truncated. No new sale price in this window.
 - **Tools, 2026-11-28.** The sale list names a Grok Bot masterclass and Hermes and is cut off [S17]. No new product architecture beyond the seven-agent demo already stored.
 - **Tools, 2026-11-26.** Antigravity swarms and Herdr HUD [S14][S15]. Herdr HUD is his claim of an open-source release. This file does not merge that with anyone else's herdr mention.
 - **Frameworks**
@@ -66,6 +68,7 @@ status: verified
 - Problem: API spend/limits. Steps: run an open-weight coding model locally (or on a rented GPU), point agent runtime at it for bulk tasks, keep frontier models for hard steps. Cost: hardware is expensive ($ thousands) — for Kishore prefer rented GPU/cheap APIs. Risk: his quality claims are personal tests. Metric: $/task, success rate.
 
 ## F. Evidence summary
+- **2026-11-29 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 112 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 95 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 107 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
 - **2026-11-26 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 93 rows. Window 2026-11-24T22:19:55Z → 2026-11-26T00:20Z.
@@ -80,6 +83,7 @@ status: verified
 - **Disagreement:** open-weights optimism [S10] vs Theo's "never so behind" [Theo S17]; urges heavy replying while levelsio campaigns against AI-generated replies.
 
 ## H. Practical applications for Kishore
+- **2026-11-29.** The 0-moat line [S19] is a reason not to ship a clone. It is not a business plan, and the post is cut off.
 1. **Content:** Playbook 1 is the most directly usable growth method in this batch — manual, cheap, measurable.
 2. **AI income:** "audience → tool for that audience" pattern; a DevOps-focused creator could later sell a niche tool or community.
 3. **Avoid:** promises of quick app revenue; treat as motivation, not evidence.
@@ -94,3 +98,7 @@ status: verified
 - **2026-11-26.** Reply-first growth [S6] is not restated. The new lines are a multi-agent demo [S14] and a HUD he says he open-sourced [S15]. The self-reported ARR in the bio [S1] is untouched.
 - **2026-11-27.** A thanksgiving note (https://x.com/AlexFinn/status/2125988033979924503) and encouragement to a team. No section A–H change. The seven-agent demo [S14] is unchanged.
 - **2026-11-28.** No shift in the reply-then-build line. The new posts are a reverse prompt whose text is truncated [S16] and a Monday deadline on a community discount [S17]. Voice is still the direct offer.
+- **2026-11-29.** Before, the newest lines were a truncated reverse prompt [S16] and a 60% off sale until Monday [S17]. After, the model line is that Neon is the best [S18], and the build line is not to rebuild what exists [S19]. The sale is not repeated here. The seven-agent demo [S14] is not withdrawn.
+
+## Changelog
+- **2026-11-29.** Neon is called the best model [S18]. The new build rule is 0 moat on things that already exist [S19].

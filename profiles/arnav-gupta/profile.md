@@ -8,7 +8,7 @@ other_identities: [https://arnav.tech, https://linktr.ee/championswimmer, https:
 website: http://arnav.tech
 organization: "First-person posts on 2026-11-24 say Railway. PROFILE.json said Railway. The bundle README timeline still ends at Meta. See section A."
 role: "Engineer; ex EM/PM/founder (wording of PROFILE.json summary)"
-research_date: 2026-11-28
+research_date: 2026-11-29
 confidence: medium
 account_type: person
 primary_domain: ai-engineering
@@ -36,6 +36,7 @@ Converted from `extra/arnav-gupta/` on the 2026-11-24 import. That import did no
 - Gap: no list of communities he runs was in PROFILE.json. The skill README mentions teaching and talks; see [O-TCH-2].
 
 ## C. Core philosophy
+- **2026-11-29.** He says Railway has 5M users [R-19] (https://x.com/championswimmer/status/2126478762837413930). That count is his. He says not to copy Google's architecture, hiring, or customer service, because you are not Google [R-20] (https://x.com/championswimmer/status/2126695073005912279). A reply says computers are not accountable, so they need to be always right [R-21] (https://x.com/championswimmer/status/2126749421199364180). He says Carbon knows more than Neon and is less agentic, on the Sonnet-versus-Opus pattern [R-22] (https://x.com/championswimmer/status/2126813611666620726). He says one-person product companies are more possible than ever [R-23] (https://x.com/championswimmer/status/2126800200035418203). He says Google is morally liable for allowing send in an MCP [R-24] (https://x.com/championswimmer/status/2126745054396002711). That is his allegation. The linked post was not fetched. [observed statement]
 - **2026-11-28.** He points at a goal config and says it is mostly simple and not overengineered [R-17] (https://x.com/championswimmer/status/2126113484220084305). The link was not fetched. He asks whether Ant is raiding the entire CF platform team [R-18] (https://x.com/championswimmer/status/2126424970599276601). That is a question. The parent was not fetched. It is not a job title. Other rows are food and a joke. [observed statement]
 - **2026-11-27.** He says Terminal Bench 4.1 makes Claude API costs unbelievable next to Neon, and that he is starting to feel bearish on Anthropic if that pricing stays [R-13] (https://x.com/championswimmer/status/2125806856140734940). That continues the overpriced-Claude line [R-7]. He points at pi-faster, a `/fast` toggle he says works across three labs whose fast-mode configs differ [R-14] (https://x.com/championswimmer/status/2126091939946660269). A reply says there is a small Pi community inside Meta. The sentence is cut off at "I was in" and does not state a job title [R-15] (https://x.com/championswimmer/status/2126055404891185433). He also ranks a paper password diary above non-end-to-end managers such as Chrome sync [R-16] (https://x.com/championswimmer/status/2125778925347319925). [observed statement]
 - **2026-11-26.** He says he has never used xhigh or max, because the work gets 2x–3x slower for almost no benefit [R-9] (https://x.com/championswimmer/status/2125721965621387759). He wishes agents had a /dev-mode toggle so an unreleased feature would skip backwards-compatibility caution [R-10] (https://x.com/championswimmer/status/2125720732445327645). He says the phrase neo cloud is abused and that the company after the three big ones, if there is one, is CF [R-11] (https://x.com/championswimmer/status/2125635454792032750). CF is not spelled in the post. Reading it as Cloudflare is uncertain. [observed statement]
@@ -46,6 +47,7 @@ Converted from `extra/arnav-gupta/` on the 2026-11-24 import. That import did no
 - Monetization of attention: the evidence includes "skill-selling pied pipers" as a criticism [O-AI-6] [observed statement]. No price list for a product of his was in the extra bundle.
 
 ## D. Distilled knowledge
+- **Tools, 2026-11-29.** He says he moved worktrees to a copy-on-write tool a friend at work, Pierre, made, and off worktrunk [R-25] (https://x.com/championswimmer/status/2126748226384728219). The repo was not fetched. He does not say he wrote it. Clove, in a later post, is Pierre's intro video [R-23]. The posts do not say clove is the worktree tool. That link is uncertain.
 - **Tools, 2026-11-28.** A goal config he calls simple [R-17]. Not a new named product. pi-faster [R-14] is unchanged.
 - **Tools, 2026-11-27.** pi-faster, his cross-lab fast-mode toggle for Pi [R-14]. The repo was not fetched. Antigravity GCP login replies in this window are a how-to for a quota, not a new principle.
 - **Tools, 2026-11-26.** He says he is still on herdr and is waiting for Rex to leave beta [R-12] (https://x.com/championswimmer/status/2125742817754440167). That is a personal stack note, not a product he claims to have built. OpenCode MCP env replies in this window are a bug report, not a new principle.
@@ -70,6 +72,7 @@ Converted from `extra/arnav-gupta/` on the 2026-11-24 import. That import did no
 - Success metric: no evidence found.
 
 ## F. Evidence summary
+- **2026-11-29 refresh.** Appended 25 posts (25 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 181 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z. Research status stays partial. The missing 200-post file is still missing. This window was not a deepen pass.
 - **2026-11-27 refresh.** Appended 15 posts (15 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 150 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 156 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z. Deepen pass returned no posts older than the oldest stored row (until_id 1077678842360332289). Research status stays partial.
 - **2026-11-26 refresh.** Appended 24 posts (24 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 135 rows. Window 2026-11-24T22:19:55Z → 2026-11-26T00:20Z.
@@ -87,6 +90,7 @@ Converted from `extra/arnav-gupta/` on the 2026-11-24 import. That import did no
 - Weakness for this repo: employer wording disagrees inside the bundle (section A). Status stays partial.
 
 ## H. Practical applications for Kishore
+- **2026-11-29.** The not-Google line [R-20] is a constraint on copying a lab's architecture. The 5M user line [R-19] is his, and it is not a market size for Kishore.
 Kishore, in the research spec, is a Linux/DevOps-capable engineer in India who wants agents and software products at low capital and low maintenance.
 - A minimal harness with project-local skills fits that constraint better than a global skill catalogue [O-AI-5] [O-AI-8] [our interpretation].
 - His public dislike of Kubernetes-style orchestration [B-2] [O-ENG-4] is a real disagreement with DevOps teaching in the rest of this corpus. It is recorded on the careers board. It is not a reason to invent a "he would tell Kishore to quit DevOps" line.
@@ -100,3 +104,7 @@ Kishore, in the research spec, is a Linux/DevOps-capable engineer in India who w
 - **2026-11-26.** No change to the Railway-versus-Meta gap [R-1]. The new lines are effort-level [R-9] and a wished-for dev-mode [R-10]. Research status stays partial. The missing 200-post file is still missing.
 - **2026-11-27.** No change to the Railway-versus-Meta gap. The Meta sentence [R-15] is truncated and is not a title. The new stance is price: Claude at API rates versus Neon [R-13]. Research status stays partial. The missing 200-post file is still missing.
 - **2026-11-28.** No change to the Railway-versus-Meta gap. The deepen pass returned no posts older than the oldest stored row. He is not promoted. The Meta sentence [R-15] is still truncated. The new lines are a simple config [R-17] and an unanswered hiring question [R-18]. Research status stays partial. The missing 200-post file is still missing.
+- **2026-11-29.** Before, the Railway-versus-Meta gap was unchanged and the Meta sentence [R-15] was truncated. After, he states 5M Railway users [R-19] and still does not retract the Meta timeline. The new stance is do not copy Google [R-20] and hold computers to being always right because they are not accountable [R-21]. Research status stays partial. The missing 200-post file is still missing. This window was not a deepen pass.
+
+## Changelog
+- **2026-11-29.** Railway 5M users [R-19] does not close the Meta gap. Not promoted. New lines: do not copy Google [R-20], computers must be always right [R-21].

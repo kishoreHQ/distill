@@ -152,3 +152,13 @@
   excerpt: 'Your Black Friday tech bundle: 100+ guides, 65% OFF'
   original: true
   confidence: high
+- id: S16
+  url: https://x.com/techyoutbe/status/2126579049913061738
+  author: Kushal Gangil
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He posts a three-subscription giveaway. The products are in images that were not read. Not an opportunity. No employer is named.
+  excerpt: 3 Annual Subscription Giveaway
+  original: true
+  confidence: medium

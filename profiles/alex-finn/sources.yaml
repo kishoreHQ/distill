@@ -168,3 +168,23 @@
   excerpt: The Vibe Coding Academy is 60% off the annual plan until Monday
   original: true
   confidence: high
+- id: S18
+  url: https://x.com/AlexFinn/status/2126496133300007067
+  author: Alex Finn
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He calls Gemini Neon the best model and says most people do not know Antigravity. The /swarm tip is cut off.
+  excerpt: Google Gemini Neon is the best AI model on planet Earth right now
+  original: true
+  confidence: high
+- id: S19
+  url: https://x.com/AlexFinn/status/2126798685396963513
+  author: Alex Finn
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says a Neon answer told him to stop building things that already exist and to build systems instead of clearing a to-do list. The rest is cut off.
+  excerpt: Stop using AI to build things that already exist. 0 moat
+  original: true
+  confidence: high

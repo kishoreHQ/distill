@@ -8,7 +8,7 @@ other_identities: [https://levels.io, https://github.com/levelsio, https://readm
 website: https://levels.io
 organization: Solo founder (Nomads.com, Remote OK, Photo AI, Interior AI, Hoodmaps)
 role: Solo bootstrapped founder / developer
-research_date: 2026-11-28
+research_date: 2026-11-29
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -35,6 +35,7 @@ status: verified
 - **Communities:** indie hackers / build-in-public X, digital nomads.
 
 ## C. Core philosophy
+- **2026-11-29.** The false-positive count moves again. Before, 4 on about 4000 [S26]. After, he says 5 false positives, still a 0.01% error rate or 99.99% success, removed within hours on average [S32] (https://x.com/levelsio/status/2126664029938577795). He does not restate the denominator. Five on about 4000 is not 0.01%. Which number he means is uncertain. He says he is not against AI or automation, and that a network of bots talking to bots will not be for any human [S33] (https://x.com/levelsio/status/2126591801528082451). The 90% sentence is cut off. He says the site has faced 24/7 DDOS, fake Cloudflare reports, and a fake report to Xfinity/Comcast, and that it is still up [S34] (https://x.com/levelsio/status/2126543261309555159). That is his account. A reply says most people can no longer tell AI-written text [S35] (https://x.com/levelsio/status/2126565715855679621). He also says hotels built in the last five years are the highest rated [S36] (https://x.com/levelsio/status/2126740332264198353). That is a ratings note, not a product metric. No new MRR. [observed statement]
 - **2026-11-28.** He says he does not want that, and that he will submit what he learned, plus his data, lists, and algorithms, to X [S31] (https://x.com/levelsio/status/2126362699990987028). This continues the earlier intent to hand over a detector [S19]. He does not say X accepted it. What "that" refers to is uncertain because the parent post was not fetched. The other 20 rows are short replies, including gym and a jab at "let's connect" posts. No new revenue figure. [observed statement]
 - **2026-11-27.** The no-false-positives line moves. Before, a block only when it is conclusive and there are no false positives [S22]. After, he writes 4 false positives on about 4000 accounts, a 0.1% figure the post cuts off, and 500+ suspensions [S26] (https://x.com/levelsio/status/2125923307002470407). A reply states a median 1.9 hours from appeal to removal [S27] (https://x.com/levelsio/status/2125923971019481550). Those counts are his. He calls Zapier an acquisition target for Anthropic or OpenAI [S28] (https://x.com/levelsio/status/2125856543690342764), then writes that the replies say it is too expensive and that AI can code the integration [S29] (https://x.com/levelsio/status/2126055942647345658). He also writes that many businesses no longer have a reason to exist. The sentence about which businesses survive a post-AGI era is cut off before it names them [S30] (https://x.com/levelsio/status/2125899647336272276). [observed statement]
 - **2026-11-26.** The spam fight is now a honeypot plus a shared blocklist. He writes that all his tweets are AI-spammer honeypots, blocked and pushed to people using the list, and that each account is investigated by Grok 4.7 [S21] (https://x.com/levelsio/status/2125592280505704637). He says there are no false positives and a block happens only when it is conclusive [S22] (https://x.com/levelsio/status/2125606495056449835). That no-false-positive line is his claim. He also says running the check at mass scale is too expensive [S25] (https://x.com/levelsio/status/2125616550917149174). Separately he restates the labs-eat-software line as an OS takeover [S24] (https://x.com/levelsio/status/2125515439770104282), which continues [S6] rather than reversing it. A 2.74 million requests in 10 minutes figure is his DDOS post [S23] (https://x.com/levelsio/status/2125613519873995002), not the vendor-bill audit [S3]. [observed statement]
@@ -46,6 +47,7 @@ status: verified
 - **AI and markets (2026 view):** most SaaS cannot survive general AI from big labs; "riches in the niches" no longer a moat — and he says he is unsure even of survivors [S6].
 
 ## D. Distilled knowledge
+- **Voice, 2026-11-29.** Still numeric. The 0.01% line [S32] does not reconcile with 5 divided by the earlier about-4000 figure [S26]. He marks the attacks as an industry [S34].
 - **Tools, 2026-11-28.** The detector handoff now includes data and lists, in his words [S31]. No code was added to this repo. The false-positive count [S26] is not revised again.
 - **Tools, 2026-11-27.** The blocklist now has a stated false-positive count [S26] and an appeal median he states [S27]. No detector code is in this repo. The Zapier guess [S28] is not a vendor he says he bought.
 - **Tools, 2026-11-26.** Grok 4.7, extra-high reasoning, over recent replies, as the investigator he describes for the blocklist [S21]. No detector code is in this repo. The $600/day line [S18] is still a different spend from [S3].
@@ -99,6 +101,7 @@ status: verified
 - **Success metric:** monthly spend delta.
 
 ## F. Evidence summary
+- **2026-11-29 refresh.** Appended 48 posts (48 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 399 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 65 posts (65 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 330 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 21 posts (21 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 351 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
 - **2026-11-26 refresh.** Appended 43 posts (43 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 265 rows. Window 2026-11-24T22:19:55Z → 2026-11-26T00:20Z.
@@ -116,6 +119,7 @@ status: verified
 - Large share of X output is non-business (politics/Europe, travel, fitness) — low signal for this project.
 
 ## H. Practical applications for Kishore
+- **2026-11-29.** Do not treat 0.01% [S32] as an audited error rate for a blocklist someone else should ship. The hotel line [S36] is not the vendor-spend audit.
 1. **AI income:** run Playbook 1 for small paid utilities/boards aimed at Indian devs/DevOps; charge from day one.
 2. **Automation/time:** Playbook 2 for any product Kishore runs; Playbook 3 on his own cloud bills (fits his Linux/DevOps skills).
 3. **Products:** VPS-first, single-server deployments keep costs ~$5–50/mo — aligns with low-capital constraint.
@@ -132,3 +136,7 @@ status: verified
 - **2026-11-26.** Focus stays anti-spam, and the mechanism shifts. Before: a block list [S14] and a stated $600/day [S18] plus a detector he said he would submit to X [S19]. After: honeypots, a shared blocklist, and Grok 4.7 on the account's other replies [S21], with a no-false-positives claim [S22] and a mass-scale cost objection [S25]. The OS-takeover sentence [S24] is the same direction as the checkmate essay [S6].
 - **2026-11-27.** Stance on false positives, before and after. Before: no false positives [S22]. After: 4 on about 4000, stated as 0.1% with the rest cut off [S26], plus a 1.9 hour median appeal [S27]. The Zapier guess [S28] aims the labs-eat-software line [S6] at an integration company, and the same day he records replies that say AI can just code the integration [S29]. The post-AGI sentence [S30] does not name the survivors. Voice stays numeric and blunt.
 - **2026-11-28.** Before, he said he would submit an AI-detection algorithm [S19], then stated 4 false positives on about 4000 accounts [S26]. After, he says he will submit the data, lists, and algorithms, and that he does not want "that" [S31]. Still no receipt. No new MRR.
+- **2026-11-29.** Before, the handoff to X had no receipt [S31], and the false-positive line was 4 on about 4000 [S26]. After, the count is 5 and the stated rate is 0.01% [S32], without a new denominator. He clarifies that he is not against automation [S33]. What "that" was in [S31] is still not defined by these posts. No receipt is in this window.
+
+## Changelog
+- **2026-11-29.** False positives 4 to 5, and the stated rate moves to 0.01% without a new denominator [S26][S32]. He says he is not anti-automation [S33]. No new MRR.

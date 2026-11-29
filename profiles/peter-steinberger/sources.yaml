@@ -280,3 +280,13 @@
   excerpt: use peekaboo to work around the alerts
   original: true
   confidence: medium
+- id: S29
+  url: https://x.com/steipete/status/2126799076167680084
+  author: Peter Steinberger
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: A reply asks to leave the browser tab open and his viewport, because app switches drop state. It does not restate the CLI gate.
+  excerpt: Leave the browser tab open and my viewport.
+  original: true
+  confidence: high

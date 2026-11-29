@@ -129,3 +129,23 @@
   excerpt: Experimenting with FTL by @seiyanuta , running within Firecracker
   original: true
   confidence: medium
+- id: S14
+  url: https://x.com/ironfisto/status/2126583307555246560
+  author: Mukul Lohar
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says the pre-AI bar was DSA and the post-AI bar is being able to code, plus DSA.
+  excerpt: 'post ai: can you actually code + dsa'
+  original: true
+  confidence: high
+- id: S15
+  url: https://x.com/ironfisto/status/2126701217657332014
+  author: Mukul Lohar
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says a screenshot is what it takes to boot his own OS in Firecracker. The image was not read. Not a guide.
+  excerpt: boot my own os in Firecracker
+  original: true
+  confidence: medium

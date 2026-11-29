@@ -70,3 +70,13 @@ Goldie, same day, lists faceless content accounts as hype [julian-goldie S27] an
 Ondrej still markets an agent that never says no [david-ondrej S16]. On 2026-11-28 he says people are using models from 1998 because frontier models are refusing [david-ondrej S20]. Refusal and a product that never refuses are both in his public posts. They are not the same claim.
 
 Saini says measuring AI-generated commits is as useless as measuring lines typed [akshay-saini S23]. That sits next to posts elsewhere that treat agent output volume as the story. He does not name those posts. The metric he states is quality.
+
+## 2026-11-29 additions
+
+Goldie on 2026-11-28: skip SaaS and build a faceless page [julian-goldie S28]. Goldie on 2026-11-29: SaaS is not going anywhere [julian-goldie S32]. The same day he says the faceless setup is the exciting thing to skip because Google wants the best answer [julian-goldie S33], and the income list still includes a faceless channel [julian-goldie S35]. All of these are his. The disclaimer is repeated [julian-goldie S34].
+
+Levels on 2026-11-27: 4 false positives on about 4000 [pieter-levels S26]. Levels on 2026-11-29: 5 false positives and a 0.01% error rate [pieter-levels S32]. He does not restate the denominator. Five divided by about 4000 is not 0.01%. Both sentences are his.
+
+Wrigley says Neon feels like google-flavored Claude and is fast [mckay-wrigley S25]. A reply the same hour says many people find it very good but slow [mckay-wrigley S26]. Both are his. Finn the same day calls Neon the best model [alex-finn S18]. That is Finn's, not a measurement.
+
+Ondrej's never-says-no ad [david-ondrej S16] is not in this window and is not withdrawn. His new line is that OpenAI is losing the coding battle because Claude Code users are 9x more likely to hold multiple accounts [david-ondrej S23]. The multiple is his. The chart was not read.

@@ -1,6 +1,6 @@
 id: agentic-devops-pipeline
 title: Issue-to-PR pipeline with a human gate and owner-attributable identity
-as_of: "2026-11-27"
+as_of: "2026-11-29"
 status: hypothesis
 disclaimer: "Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore."
 hypothesis: >
@@ -79,3 +79,4 @@ risks:
 non_claims:
   - Not a claim of a signed pipeline customer.
   - Not a claim that these four people agreed with each other or with this offer.
+  - Pavan's 2026-11-29 six Markdown files are not named in the stored text. Arnav's line that computers must be always right is his standard. Neither changes these dimension scores.

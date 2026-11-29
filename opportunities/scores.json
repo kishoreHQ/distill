@@ -7,7 +7,7 @@
       "id": "infra-cost-audit",
       "title": "Agent-assisted infra and vendor cost audit for a small SaaS",
       "file": "opportunities/infra-cost-audit.yaml",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-29",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -70,6 +70,7 @@
       "non_claims": [
         "Levels' 2026-11-24 line of about $600/day to block AI spammers is a different, self-reported spend. It is not an audit result and does not change this score.",
         "His 2026-11-26 count of 4 false positives on about 4000 blocklist accounts is about the spam list, not about a vendor-bill audit. It does not change this score.",
+        "His 2026-11-29 line of 5 false positives and a 0.01% error rate is the same blocklist, and it does not restate a denominator. It does not change this score.",
         "Not a claim that Kishore can save a client $34k a month.",
         "Not a claim that Levels endorsed this offer."
       ],
@@ -79,7 +80,7 @@
       "id": "agentic-devops-pipeline",
       "title": "Issue-to-PR pipeline with a human gate and owner-attributable identity",
       "file": "opportunities/agentic-devops-pipeline.yaml",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-29",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -189,7 +190,8 @@
       ],
       "non_claims": [
         "Not a claim of a signed pipeline customer.",
-        "Not a claim that these four people agreed with each other or with this offer."
+        "Not a claim that these four people agreed with each other or with this offer.",
+        "Pavan's 2026-11-29 six Markdown files are not named in the stored text. Arnav's line that computers must be always right is his standard. Neither changes these dimension scores."
       ],
       "rank": 2
     },
@@ -197,7 +199,7 @@
       "id": "open-core-cli",
       "title": "Free DevOps CLI with a paid desktop app, shipped slowly",
       "file": "opportunities/open-core-cli.yaml",
-      "as_of": "2026-11-28",
+      "as_of": "2026-11-29",
       "status": "hypothesis",
       "domains": [
         "developer-tools-oss",
@@ -301,7 +303,8 @@
       ],
       "non_claims": [
         "Not a claim that a DevOps CLI will reach Mole's star count or refund rate.",
-        "Not a claim that Tw93 advised Kishore."
+        "Not a claim that Tw93 advised Kishore.",
+        "His 2026-11-29 Mac Mini sentence is an operating note. It is not a new dollar price. The $15.20 line and the free Mac build are not revised. This does not change the score."
       ],
       "rank": 3
     },
@@ -309,7 +312,7 @@
       "id": "cited-runbook-answers",
       "title": "Cited answers over a team's own Linux and incident notes",
       "file": "opportunities/cited-runbook-answers.yaml",
-      "as_of": "2026-11-24",
+      "as_of": "2026-11-29",
       "status": "hypothesis",
       "domains": [
         "ai-engineering-agents",
@@ -377,7 +380,8 @@
       ],
       "non_claims": [
         "Not a plan to reproduce Perplexity's traffic, valuation, or $1B ARR line.",
-        "Not an endorsement by Aravind Srinivas."
+        "Not an endorsement by Aravind Srinivas.",
+        "His 2026-11-29 figures, 27x automations, about $1,160, and 170% month-over-month OpenRouter share, are employer metrics. They are not a runbook corpus. They do not change this score."
       ],
       "rank": 4
     },
@@ -385,7 +389,7 @@
       "id": "narrow-workflow-saas",
       "title": "One narrow workflow tool, kept beside a day job",
       "file": "opportunities/narrow-workflow-saas.yaml",
-      "as_of": "2026-11-28",
+      "as_of": "2026-11-29",
       "status": "hypothesis",
       "domains": [
         "indie-hacking",
@@ -478,7 +482,8 @@
       "non_claims": [
         "Not a recommendation to build an Instagram DM product.",
         "Not a claim that $694 MRR is typical, transferable, or desirable as a forecast.",
-        "Not a claim that an approval announcement is a store listing this repo opened, or a revenue event."
+        "Not a claim that an approval announcement is a store listing this repo opened, or a revenue event.",
+        "Piyush's 2026-11-29 sale extension states no new MRR. Levels' 0.01% line is about the blocklist, not about this tool's price. Neither changes this score."
       ],
       "rank": 5
     }

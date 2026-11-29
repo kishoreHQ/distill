@@ -238,3 +238,33 @@
   excerpt: "$17/month $200 billed annually"
   original: true
   confidence: "medium"
+- id: S25
+  url: https://x.com/mckaywrigley/status/2126712755575255524
+  author: Mckay Wrigley
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says he cannot believe how good Neon is, calls it google-flavored Claude, and says it is fast and inexpensive. His taste.
+  excerpt: feels like google-flavored claude
+  original: true
+  confidence: high
+- id: S26
+  url: https://x.com/mckaywrigley/status/2126729420815897032
+  author: Mckay Wrigley
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: A reply says his Neon experience seems to be the outlier and that many find it very good but slow.
+  excerpt: sounds like many find it to be very good but slow
+  original: true
+  confidence: high
+- id: S27
+  url: https://x.com/mckaywrigley/status/2126740989545242875
+  author: Mckay Wrigley
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: A reply says his own app uses a derivation of Pi as the harness. No repo link in the stored text.
+  excerpt: my own app with a derivation of pi as harness
+  original: true
+  confidence: medium

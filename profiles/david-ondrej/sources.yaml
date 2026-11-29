@@ -219,3 +219,33 @@
   excerpt: i'm just focused on building Cloudroom into the best product possible
   original: true
   confidence: high
+- id: S23
+  url: https://x.com/DavidOndrej1/status/2126646106453106874
+  author: David Ondrej
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says Claude Code users are 9x more likely to have multiple accounts than Codex, and that OpenAI is losing the AI coding battle. The multiple is his. The chart was not read.
+  excerpt: OpenAI is losing the AI coding battle.
+  original: true
+  confidence: medium
+- id: S24
+  url: https://x.com/DavidOndrej1/status/2126691905257742455
+  author: David Ondrej
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: He says parallel agents should each have an isolated sandbox, and that Cloudroom does this and is open source and free. Product pitch. Continues the sandbox line.
+  excerpt: put each one in its own isolated sandbox
+  original: true
+  confidence: high
+- id: S25
+  url: https://x.com/DavidOndrej1/status/2126795245014933915
+  author: David Ondrej
+  published: '2026-11-28'
+  researched: '2026-11-29'
+  type: x_post
+  description: A reply says Cloudroom can be used in a DeepSeek harness, or Pi, or Hermes. His compatibility claim.
+  excerpt: you can use it in deepseek harness, or pi, or hermes
+  original: true
+  confidence: medium
