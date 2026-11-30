@@ -8,7 +8,7 @@ other_identities: [https://www.alexfinn.ai, https://www.skool.com/vibe-coding-ac
 website: https://www.alexfinn.ai
 organization: Henry Intelligent Machines (HIM); Creator Buddy
 role: Founder/CEO (self-described)
-research_date: 2026-11-29
+research_date: 2026-11-30
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -68,6 +68,7 @@ status: verified
 - Problem: API spend/limits. Steps: run an open-weight coding model locally (or on a rented GPU), point agent runtime at it for bulk tasks, keep frontier models for hard steps. Cost: hardware is expensive ($ thousands) — for Kishore prefer rented GPU/cheap APIs. Risk: his quality claims are personal tests. Metric: $/task, success rate.
 
 ## F. Evidence summary
+- **2026-11-30 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 113 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. The only row is a two-word reply. No new ARR.
 - **2026-11-29 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 112 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 95 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 107 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
@@ -83,6 +84,7 @@ status: verified
 - **Disagreement:** open-weights optimism [S10] vs Theo's "never so behind" [Theo S17]; urges heavy replying while levelsio campaigns against AI-generated replies.
 
 ## H. Practical applications for Kishore
+- **2026-11-30.** The only new row is a two-word reply (https://x.com/AlexFinn/status/2126921024562450459). It does not move the 0-moat line [S19] or the Neon line [S18].
 - **2026-11-29.** The 0-moat line [S19] is a reason not to ship a clone. It is not a business plan, and the post is cut off.
 1. **Content:** Playbook 1 is the most directly usable growth method in this batch — manual, cheap, measurable.
 2. **AI income:** "audience → tool for that audience" pattern; a DevOps-focused creator could later sell a niche tool or community.
@@ -90,6 +92,7 @@ status: verified
 - **Board eligibility:** creator (core), startup (audience-to-product funnel, but self-reported metrics → lower weight). Not ai-engineering (user, not builder of AI systems), not master.
 
 ## I. Profile evolution
+- **2026-11-30.** Before, he said stop building things that already exist because that is 0 moat [S19]. After, the only new row does not discuss a product, a price, or a moat. No new ARR.
 - **2026-11-24 baseline.**
 - 2024: pure X-growth teacher (algorithm tips, cadence, 200K milestone) [S5][S7].
 - 2025: vibe-coding + Creator Buddy founder story; "build an app with Claude Code" messaging [S3][S8].
@@ -101,4 +104,5 @@ status: verified
 - **2026-11-29.** Before, the newest lines were a truncated reverse prompt [S16] and a 60% off sale until Monday [S17]. After, the model line is that Neon is the best [S18], and the build line is not to rebuild what exists [S19]. The sale is not repeated here. The seven-agent demo [S14] is not withdrawn.
 
 ## Changelog
+- **2026-11-30.** One reply, "come on." No stance change. No new ARR.
 - **2026-11-29.** Neon is called the best model [S18]. The new build rule is 0 moat on things that already exist [S19].

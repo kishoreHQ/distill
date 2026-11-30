@@ -8,7 +8,7 @@ other_identities: [https://www.perplexity.ai, https://x.com/perplexity_ai, https
 website: https://www.perplexity.ai
 organization: Perplexity AI, Inc.
 role: Co-founder and CEO, Perplexity; ex-OpenAI research scientist; UC Berkeley CS PhD (2021)
-research_date: 2026-11-29
+research_date: 2026-11-30
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -34,6 +34,7 @@ status: verified
 - **Not a fit for:** solo or bootstrapped income tactics. His playbook depends on VC money and frontier-lab access.
 
 ## C. Core philosophy
+- **2026-11-30.** The volume line changes shape. Before, Teammates automations grew 27x and a game cost about $1,160 [S41][S43]. After, he says about 70% of external token consumption last full week was Computer and Teammates, and about 30% was Ask [S48] (https://x.com/AravSrinivas/status/2126900633471246499). The next sentence cuts off. Those shares are his. He says they built a Teammate that uses Neon to audit Claude-generated code for bugs, hidden overrides, or misaligned token usage [S49] (https://x.com/AravSrinivas/status/2127165008266318202). He says an explorer used half a terabyte of NVIDIA physical 3D assets [S50] (https://x.com/AravSrinivas/status/2127112261907128468), and that a video skill for Computer ships next week [S51] (https://x.com/AravSrinivas/status/2127105289426202915). He states a 9 figure API run rate [S52] (https://x.com/AravSrinivas/status/2126852659995083214). He says they are not ignoring Pro users and do not want to overpromise, and that many persistent coworker products run on negative gross margins [S53] (https://x.com/AravSrinivas/status/2127131211093229797). That sentence cuts off. All of these are his, and they are his employer's product. [observed statement]
 - **2026-11-29.** The product sentences move from simulations to automations and to design tools. He says Teammates automations grew 27x since launch three weeks ago, 9x in ten days, and that Thanksgiving automation runs beat human messages [S41] (https://x.com/AravSrinivas/status/2126529117466345619). He says internal spend share grew 4x and that they are tracking at one third of Anthropic [S42] (https://x.com/AravSrinivas/status/2126582346937930238). The comparison is cut off. He says a multi-agent run, Fable 5.2 orchestrating Gemini Neon subagents, built a browser game for about $1,160 [S43] (https://x.com/AravSrinivas/status/2126731322123227495). He says Computer's 3D, CAD, and game requests roughly doubled, game making up 158% [S44] (https://x.com/AravSrinivas/status/2126780881729957894), and that users prefer Multiagent and Ultra Effort on that work [S45] (https://x.com/AravSrinivas/status/2126780887912403438). He says OpenRouter decision-model share is growing 170% month over month [S46] (https://x.com/AravSrinivas/status/2126824634473734381). He says legal is one of the fastest growing verticals [S47] (https://x.com/AravSrinivas/status/2126726509285294148). Every figure is his. The grounding rule is not in these posts. [observed statement]
 - **2026-11-28.** The volume line is not repeated. He says to onboard Teammates for bottleneck roles and to let a chief-of-staff teammate orchestrate the others [S37] (https://x.com/AravSrinivas/status/2126176806885884184). He says simulations close the loop without waiting for real-world feedback, and that Perplexity Computer is getting good at practical simulations for business owners [S38] (https://x.com/AravSrinivas/status/2126379252665004391). He says Perplexity is becoming the workspace those owners use for brand and marketing [S39] (https://x.com/AravSrinivas/status/2126412288320213496). He says a future where people build whatever they want is worth creating, and that Perplexity will do that [S40] (https://x.com/AravSrinivas/status/2126439722746785869). These are his product claims. They do not mention the grounding rule. [observed statement]
 - **2026-11-27.** The volume line moves again. Before, Tuesday was 44.52B tokens [S31] and three days were 120B [S26]. After, he says Neon doubled day over day with no default routing, did 100B+ tokens in a single day, and that formatting harness fixes were merged [S33] (https://x.com/AravSrinivas/status/2125816545897312752). The personal sentence is cut off. He says Teammates adoption doubles every ten days among external Max users at a $200/mo tier he names [S34] (https://x.com/AravSrinivas/status/2126038741622104256). He says the Orchestrator API can use all leading models [S35] (https://x.com/AravSrinivas/status/2126022323069419777). A reply says Neon hardly hallucinates [S36] (https://x.com/AravSrinivas/status/2125822730566267135). That is his description, not a measurement. [observed statement]
@@ -48,6 +49,7 @@ status: verified
 - **Model-neutral product:** picks default models by retention stats and swaps orchestrators freely [S21][S17].
 
 ## D. Distilled knowledge
+- **Tools, 2026-11-30.** The new surfaces are a Neon code-audit Teammate [S49], a simulation explorer [S50], and a video skill he says is next week [S51]. The 70/30 mix [S48] and the 9 figure API line [S52] are his counts, not a runbook.
 - **Tools, 2026-11-29.** Teammates automations [S41], Fable 5.2 as orchestrator with Gemini Neon subagents [S43], and Computer on three.js, CadQuery, OpenCascade, Blender, and 3D-printer slicers. The toolchain multiples are in the thread under [S44] and are his. No new token-count day.
 - **Tools, 2026-11-28.** Perplexity Computer, named for simulations [S38], and Teammates with a chief-of-staff role [S37]. Employer products. No new token count.
 - **Tools, 2026-11-27.** Perplexity Teammates and the Orchestrator API, in his posts [S34][S35]. Employer products. The 100B figure [S33] is another self-reported Neon volume, not a runbook.
@@ -92,6 +94,7 @@ status: verified
 - Log every complaint and feature request per vertical. Ship the most frequent fix fast and announce it publicly. Choose defaults (models, UX) by retention data, not opinion. Metric: complaint-to-ship time and retention change after each default switch.
 
 ## F. Evidence summary
+- **2026-11-30 refresh.** Appended 13 posts (13 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 206 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. The 70/30 line is his and cuts off [S48].
 - **2026-11-29 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 193 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 13 posts (13 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 172 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 181 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
@@ -108,6 +111,7 @@ status: verified
 - **Limits for Kishore:** VC-scale playbook, which doesn't transfer directly to a solo builder with low capital.
 
 ## H. Practical applications for Kishore
+- **2026-11-30.** The 70/30 mix [S48], the audit Teammate [S49], and the 9 figure run rate [S52] are employer metrics. They are not the cited-runbook helper.
 - **2026-11-29.** The $1,160 [S43], the 27x [S41], and the 170% [S46] are his employer's figures. They are not a budget for a runbook helper.
 1. **AI income:** build a small "AI-complete" cited answer engine for one niche Kishore knows (Linux, DevOps, cloud incident runbooks) and charge teams for it, as in Playbook 1. As models improve, the product gets better on its own.
 2. **Automation:** add a council or reviewer model and a prompt-injection "safe fetch" step to DISTILL's own research agents (Playbook 2). This matters because DISTILL ingests untrusted web content.
@@ -115,6 +119,7 @@ status: verified
 - **Board eligibility:** ai-engineering (agent and RAG architecture), startup (founder lessons, traction signals), master (high-signal, verified founder). Not creator (his X is product promotion, not a content-growth system).
 
 ## I. Profile evolution
+- **2026-11-30.** Before, the public volume line was 27x automations and about $1,160 [S41][S43]. After, the mix he states is about 70% Computer and Teammates and about 30% Ask [S48], and the new product sentence is a Teammate that audits Claude-generated code with Neon [S49]. The API run rate [S52] is new in this file and is his. None of these is a runbook corpus.
 - **2026-11-24 baseline.**
 - 2023: early product posts (Chrome extension "search copilot", iOS waitlist, mission "world's most trusted information service") [posts 2023-02/03].
 - 2024: consumer search push (NBA Finals ad, Pages, publisher relations) [S23].
@@ -127,4 +132,5 @@ status: verified
 - **2026-11-29.** Before, this window's predecessor talked about a chief-of-staff teammate [S37], simulations [S38], and a brand workspace [S39], with no new token count. After, the numbers are automation growth [S41], a one-third-of-Anthropic spend line [S42], a $1,160 game [S43], and 170% month-over-month OpenRouter share [S46]. The grounding rule [S7] is still not in these posts.
 
 ## Changelog
+- **2026-11-30.** Mix line moves to about 70% Computer and Teammates, 30% Ask [S48]. Neon code-audit Teammate [S49]. 9 figure API run rate is his [S52].
 - **2026-11-29.** Focus shifts to Teammates automations [S41] and Computer as a 3D and CAD tool [S44]. Figures stay his.

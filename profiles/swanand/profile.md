@@ -8,7 +8,7 @@ other_identities: [https://superlinear.tech]
 website: https://superlinear.tech
 organization: Superlinear (enterprise AI services) — linked from X bio and site names him
 role: CTO (self-described in X bio; exact title at Superlinear not stated on site)
-research_date: 2026-11-29
+research_date: 2026-11-30
 confidence: medium
 account_type: person
 primary_domain: automation
@@ -31,6 +31,7 @@ status: partial
 - **Case studies listed (company claims):** VC-firm AI OS, LegalTech inside MS Word, six-language emergency voice agent for Bangalore police, text-to-SQL for a family office [S2].
 
 ## C. Core philosophy
+- **2026-11-30.** The deepen pass returned no post older than the repo's oldest row. No new daily rows. No new principle. Research status stays partial. [observed statement]
 - **2026-11-29.** Two replies. One is about shade. The other says something worn in a photo is easy to wear and has not been set up to its full utility [S12] (https://x.com/_swanand/status/2126671935761498480). The object is not named. No new principle. [observed statement]
 - **2026-11-28.** He asks whether people who use euphemisms with humans have switched to direct instructions with AI, and he gives pairs such as "our goal is clarity" versus "be clear" [S10] (https://x.com/_swanand/status/2126313532157493539). He says models mimic human-to-human training text, and that direct speech helps when you keep a quality bar. That sentence is cut off [S11] (https://x.com/_swanand/status/2126336030253191604). A price-and-discount jab is not a revenue figure. Research status stays partial. [observed statement]
 - **2026-11-25.** One reply with a method point: a small sample "smells of post rationalisation" [S9] (https://x.com/_swanand/status/2125258265747763674). He says he will read the whole piece. The other new rows are short replies. Identity is still thin. Status stays partial. [observed statement]
@@ -60,6 +61,7 @@ status: partial
 - **Success metric:** cycle time before/after; pilot→production rate.
 
 ## F. Evidence summary
+- **2026-11-30 refresh.** Appended 0 posts (0 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 104 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Deepen pass returned no older posts. Research status stays partial. No new rows.
 - **2026-11-29 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 104 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z. Research status stays partial. This window was not a deepen pass.
 - **2026-11-27 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 91 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z. Deepen pass returned no older posts. Research status stays partial.
 - **2026-11-28 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 102 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z. Research status stays partial.
@@ -74,11 +76,13 @@ status: partial
 - **Conflict of interest:** runs/works at an AI services firm — recommendations favour bespoke enterprise builds.
 
 ## H. Practical applications for Kishore
+- **2026-11-30.** Nothing in this pass promotes him. The direct-speech lines already in the file stay the sample.
 1. **AI income (services):** Superlinear's model shows a services path: India-based enterprise AI integration (Word/email/CRM add-ins, text-to-SQL) — leverages DevOps/backend skills, needs sales effort.
 2. **Productivity:** apply the AI ROI ranking [S4] when choosing what to automate: pick tasks where speed matters or waste is accidental.
 - **Board eligibility:** automation (enterprise workflow automation perspective). Not others yet — too little first-party evidence; revisit after finding talks/blog.
 
 ## I. Profile evolution
+- **2026-11-30.** Before, two replies did not add a principle and he stayed partial. After, a deepen pass returned no older posts. Still partial.
 - **2026-11-24 baseline.**
 - 2024: career/leadership advice (pinned career framework, negotiation) [S5][S6].
 - 2025: casual tech commentary (skeptical of Gemini in Jul 2025 post) [posts 2025-07].
@@ -90,4 +94,5 @@ status: partial
 - **2026-11-29.** Before, the new lines were about direct speech to a model [S10]. After, these two replies do not add a principle. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-11-30.** Not promoted. Deepen pass returned no older posts.
 - **2026-11-29.** Two replies [S12]. No stance change. Not promoted.

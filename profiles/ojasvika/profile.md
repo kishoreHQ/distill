@@ -8,7 +8,7 @@ other_identities: [https://projectminimi.com]
 website: https://projectminimi.com
 organization: minimi (@minimi_ai / @project_minimi)
 role: Founder (self-described)
-research_date: 2026-11-29
+research_date: 2026-11-30
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -31,6 +31,7 @@ status: partial
 - **Community:** Bangalore founder scene (hosts in-person sessions) [S5].
 
 ## C. Core philosophy
+- **2026-11-30.** Three replies. One says she has yet to make one, and that it has been 1.5 years [S15] (https://x.com/ojasvika/status/2126960030532706492). The parent was not fetched, so what one is is uncertain. The other two are a city line and a laugh. No product description. Research status stays partial. [observed statement]
 - **2026-11-29.** She again asks founders, PMs, and operators in Bangalore who have a Mac and have never tried minimi to come to Indiranagar for feedback [S14] (https://x.com/Ozacle23/status/2126571216194634057). A later post says X helped fill about 8 seats within an hour. She also says offering to work for free does not make you more hireable, because good founders are short on people they trust with their time, not on money for an intern [S13] (https://x.com/Ozacle23/status/2126628419026702610). The longer context was not fetched. [observed statement]
 - **2026-11-27.** She invites 5 to 8 people with a Mac to a villa in Indiranagar for a second Minimi try-out, and says people who had never used it came two weeks earlier [S12] (https://x.com/Ozacle23/status/2125901628871971214). What they said is cut off. [observed statement]
 - **Product/PMF:** dependence is the signal ("missing a limb") [S6]; watch real users onboard in person [S5].
@@ -38,6 +39,7 @@ status: partial
 - **Startups:** viral fundraising stories aren't copyable playbooks [S11].
 
 ## D. Distilled knowledge
+- **Voice, 2026-11-30.** The 1.5 year line [S15] does not name the thing. Uncertain.
 - **Voice, 2026-11-29.** Direct and specific about a room in Indiranagar [S14], then a hiring PSA [S13].
 - In-person onboarding sessions with non-users for fast UX feedback [demonstrated practice][S5].
 - PMF heuristic: would users feel lost if it went down? [observed statement][S6].
@@ -58,6 +60,7 @@ status: partial
 - **Success metric:** onboarding completion rate; % "very disappointed" answers.
 
 ## F. Evidence summary
+- **2026-11-30 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 104 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Research status stays partial. The parent of the 1.5 year reply was not fetched.
 - **2026-11-29 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 101 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z. Deepen pass until_id 1983392670157549588 returned no older posts. Research status stays partial.
 - **2026-11-27 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 85 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 89 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z. Research status stays partial.
@@ -72,12 +75,14 @@ status: partial
 - **Conflict:** promotes her own product.
 
 ## H. Practical applications for Kishore
+- **2026-11-30.** Do not infer a product from [S15]. She stays partial.
 - **2026-11-29.** The free-work line [S13] is a reason not to lead with unpaid labour. It does not fill the identity gap.
 1. **Startup:** Playbook 1 is a zero-cost validation habit for any app he builds.
 2. **Opportunity signal:** "commitment/open-loop tracking" is an active consumer-AI category — could inspire a developer-focused variant (e.g. PR/issue commitments) — speculative idea.
 - **Board eligibility:** startup (early-stage, Indian consumer-AI founder perspective) — low weight. Not others.
 
 ## I. Profile evolution
+- **2026-11-30.** Before, the official older read looked exhausted and status stayed partial. After, a reply says something has not been made for 1.5 years [S15], without a name. Not a promotion.
 - **2026-11-24 baseline.**
 - Late 2025: hardware day, office/team-building posts, career switch story [S10].
 - Aug 2026: minimi launch, IG growth, unicorn-founder users (self-reported) [S2][S4].
@@ -89,4 +94,5 @@ status: partial
 - **2026-11-29.** Before, the in-person session was already the method [S5][S12]. After, she repeats it [S14] and adds a hiring line against free work [S13]. A deepen pass with until_id 1983392670157549588 returned no older posts. She is not promoted. The surname is still not in the sources. Research status stays partial.
 
 ## Changelog
+- **2026-11-30.** Not promoted. "Yet to make one" does not name the thing [S15].
 - **2026-11-29.** Hiring PSA [S13] and another minimi session [S14]. Deepen returned nothing. Not promoted.

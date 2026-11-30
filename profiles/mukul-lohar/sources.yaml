@@ -149,3 +149,23 @@
   excerpt: boot my own os in Firecracker
   original: true
   confidence: medium
+- id: S16
+  url: "https://x.com/ironfisto/status/2126997459864084710"
+  author: "Mukul Lohar"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says almost nobody has tamper-proof abuse detection for Firecracker microVMs, that host eBPF cannot see guest syscalls, and that in-guest agents get killed or bypassed. He says he built fc-guard in Rust to monitor Firecracker VMs. The sentence cuts off at completely. The repo was not fetched. Not a guide."
+  excerpt: "Built fc-guard in Rust: monitors Firecracker VMs completely https://t.co/ucvwHk16Vz"
+  original: true
+  confidence: high
+- id: S17
+  url: "https://x.com/ironfisto/status/2126945349168492583"
+  author: "Mukul Lohar"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says Google's direct ban of accounts over suspicious activity is bad, and that this is why he only buys subscriptions from another account. His practice."
+  excerpt: "only buy subscriptions from another account. https://t.co/eMtEbgSyBu"
+  original: true
+  confidence: high

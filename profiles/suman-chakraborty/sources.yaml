@@ -138,3 +138,33 @@
   excerpt: Developing LLM as it has importance in understanding the Generative AI landscape and
   original: true
   confidence: medium
+- id: S15
+  url: "https://x.com/itsmesumanc/status/1896248155639107981"
+  author: "Suman Chakraborty"
+  published: "2025-03-02"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "A reply says Kubernetes is primarily driven for stateless applications, and that a VM can be ideal for a stateful application unless there is an utmost requirement to containerise. His opinion. One sentence. The deepen sample around it is mostly tool links, events, and news shares."
+  excerpt: "Kubernetes is primarily driven for Stateless application..VM can be an ideal solution for Stateful"
+  original: true
+  confidence: high
+- id: S16
+  url: "https://x.com/itsmesumanc/status/1891565299096236047"
+  author: "Suman Chakraborty"
+  published: "2025-02-17"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says he is starting a new position as Solutions Architect at Platform9, and that he looks forward to simplifying private-cloud adoption through KubeVirt, Kubernetes, and OpenStack. This confirms the role already on the profile. It is not a new identity."
+  excerpt: "Solutions Architect at @Platform9Sys"
+  original: true
+  confidence: high
+- id: S17
+  url: "https://x.com/itsmesumanc/status/1889531318431604868"
+  author: "Suman Chakraborty"
+  published: "2025-02-12"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says stuck Terminating pods or PVCs that will not release are the finalizers' fault, and he shares a kubectl patch that clears them. The post does not discuss what that patch skips. Not copied forward as a playbook."
+  excerpt: "Blame your finalizers!! "
+  original: true
+  confidence: medium

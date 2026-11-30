@@ -363,3 +363,23 @@
   excerpt: the most recently built hotels
   original: true
   confidence: medium
+- id: S37
+  url: "https://x.com/levelsio/status/2127099729783951839"
+  author: "Pieter Levels"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says a Google suspension should hit the one product where someone did something bad, with an appeal, and should not wipe the whole account. His proposal. He does not say Google adopted it. No new false-positive count and no new MRR in this post."
+  excerpt: "Not a domino effect where your entire account gets wiped https://t.co/wjFlLu8lRS"
+  original: true
+  confidence: high
+- id: S38
+  url: "https://x.com/levelsio/status/2127077578100125985"
+  author: "Pieter Levels"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says someone else built him a Furniture Tinder so furniture choices can be swiped. He does not say he built it, and it is not a revenue figure."
+  excerpt: "Furniture Tinder so she can find out what we both like without having to bug me"
+  original: true
+  confidence: medium

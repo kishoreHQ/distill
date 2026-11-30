@@ -219,3 +219,43 @@
   excerpt: Gemini 4 Neon's advice to a 20 year old building a startup. Pretty spot on.
   original: true
   confidence: medium
+- id: S23
+  url: "https://x.com/Saboo_Shubham_/status/2127146950957167067"
+  author: "Shubham Saboo"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says this is now an MCP app that runs inside Antigravity, Claude Code, and Codex, and that an animated diagram is drawn in the chat. He says it is open source. The post does not name the repository. He works on Antigravity."
+  excerpt: "This is NOW an MCP App."
+  original: true
+  confidence: high
+- id: S24
+  url: "https://x.com/Saboo_Shubham_/status/2127147374388838630"
+  author: "Shubham Saboo"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "The adjacent post says an open-source GitHub repo already has 146,000+ stars. The repository name is not in the text. Tying that star count to the MCP app post is uncertain because this post does not say so."
+  excerpt: "146,000+stars already): https://t.co/Sce88yQpi6"
+  original: true
+  confidence: medium
+- id: S25
+  url: "https://x.com/Saboo_Shubham_/status/2126898569819087178"
+  author: "Shubham Saboo"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says the Google AI Ultra plan includes $100 of Gemini API credits and 2000 Google Colab compute units a month with priority GPUs. His description of his employer's plan. The pricing page was not fetched."
+  excerpt: "$100 Gemini API credits and 2000 Google Colab compute units per month with priority GPUs (crazy!)"
+  original: true
+  confidence: high
+- id: S26
+  url: "https://x.com/Saboo_Shubham_/status/2127124480237711606"
+  author: "Shubham Saboo"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says he lets Gemini in Antigravity drive Scarlet and opens the app for him to review after the first pass. He does not say he built Scarlet. This continues the earlier Scarlet line."
+  excerpt: "let gemini directly in Antigravity drive it and open the app for me to review after the first pass. It's"
+  original: true
+  confidence: high

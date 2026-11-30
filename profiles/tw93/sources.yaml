@@ -331,3 +331,33 @@
   excerpt: 当前黑五，只有2天就结束啦
   original: true
   confidence: high
+- id: S34
+  url: "https://x.com/HiTw93/status/2127176026304475429"
+  author: "Tw93"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says less than a day is left on Mole's Black Friday, the only sale he runs all year. Mac and Windows apps are 20% off at $15.20, a one-time purchase with no subscription. Same dollar price as the earlier sale posts. This post does not withdraw the free Mac build."
+  excerpt: "20% off at $15.20, a one-time purchase with no subscription. Thank you all for supporting Mole this year."
+  original: true
+  confidence: high
+- id: S35
+  url: "https://x.com/HiTw93/status/2126882002297356482"
+  author: "Tw93"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says system-file repair uses DISM rather than sfc, that the repair can reinstall removed AI components unless Prevent AI Package Reinstall was on, and that AI-component removal and Copilot-key changes are not going into Mole for now. He points at PowerToys for the key and says WSL and Docker disk compression are noted for later. A product boundary, not a new price."
+  excerpt: "暂时不打算放进 Mole，Copilot 键可以先用 PowerToys 的键盘管理器改成右 Ctrl，WSL 和 Docker 的磁盘压缩我记一下，等下次来整！"
+  original: true
+  confidence: high
+- id: S36
+  url: "https://x.com/HiTw93/status/2127021775146123728"
+  author: "Tw93"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "A reply says storage is expensive and points at the money Mole earned him, with the word for money in quotes. No amount is in the text. Not a revenue figure."
+  excerpt: "存储太贵了，看 Mole 给我赚的“钱” https://t.co/6qiQK0q8r2"
+  original: true
+  confidence: low

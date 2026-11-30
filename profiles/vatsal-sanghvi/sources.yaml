@@ -138,3 +138,13 @@
   excerpt: we all need to flirt a little more with life
   original: true
   confidence: medium
+- id: S15
+  url: "https://x.com/vatsal_sanghvi/status/2127105869838200971"
+  author: "Vatsal Sanghvi"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says he tried Instinct, Claude Code, Hermes, Dots, and Grok Bot. He assigns Hermes to collaborative Slack, Grok Bot to personal multi-account use, Claude Code to coding, and Instinct to free email, research, and an ambient assistant. He says Codex with Dots is not there on UX yet. His trial notes. He stays partial."
+  excerpt: "grok bot is actually incredible"
+  original: true
+  confidence: medium

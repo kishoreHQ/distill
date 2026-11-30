@@ -239,3 +239,43 @@
   excerpt: Extended the Black Friday sale for another day!
   original: true
   confidence: high
+- id: S25
+  url: "https://x.com/techie_piyush/status/2127052770570359057"
+  author: "Piyush Sachdeva"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says close to $10k ARR in just above 3 months of launch. The product is not named in the text. The image was not read. Self-reported. He does not tie the line to the earlier $694 MRR post."
+  excerpt: "Close to $10k ARR in just above 3 months of launch https://t.co/q6gLymkoIJ"
+  original: true
+  confidence: medium
+- id: S26
+  url: "https://x.com/techie_piyush/status/2127005226779783168"
+  author: "Piyush Sachdeva"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says every morning Claude Opus reads his product analytics, finds users who got stuck, and drafts an email to each group. He says he reads them and sends them himself. A human send gate. No new MRR in this post."
+  excerpt: "I read them and send them myself. Results: new customers, win back churn and eliminate the manual work."
+  original: true
+  confidence: high
+- id: S27
+  url: "https://x.com/techie_piyush/status/2127085429010907362"
+  author: "Piyush Sachdeva"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says he cannot afford more free lunch, that some free usage will remain according to marketing standards, and that he will roll the change out in a couple of days. No price is in the text."
+  excerpt: "cannot afford more free lunch. There will be some free usage but it will be as per the marketing standards."
+  original: true
+  confidence: high
+- id: S28
+  url: "https://x.com/techie_piyush/status/2127027773244158247"
+  author: "Piyush Sachdeva"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says he already explained what he does, and that agents are not needed to reply to every tweet. His line. The parent was not fetched."
+  excerpt: "need agents to reply every tweet. Maybe you shouldnt as well"
+  original: true
+  confidence: medium

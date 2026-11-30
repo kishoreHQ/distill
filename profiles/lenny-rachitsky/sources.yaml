@@ -148,3 +148,23 @@
   excerpt: Had no idea. And such an important reminder/lesson to us all.
   original: true
   confidence: low
+- id: S16
+  url: "https://x.com/lennysan/status/2127179231037956572"
+  author: "Lenny Rachitsky"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He relays Simon Willison. The stored line says ex-managers are thriving with AI coding agents and lifelong ICs are most at sea, and quotes that suddenly that is what the job is. A guest, as the profile already warns. Not Lenny's own engineering diary."
+  excerpt: "ex-managers are thriving with AI coding agents, and why lifelong ICs are most at sea. https://t.co/ZE0JudwKG0"
+  original: true
+  confidence: medium
+- id: S17
+  url: "https://x.com/lennysan/status/2127139254367338638"
+  author: "Lenny Rachitsky"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says Simon Willison has been an engineer for 27 years and that in the last 6 months 98% of his code was written by AI, yet he has never worked harder. Those figures are stated as the guest's. The episode was not transcribed here. The sentence cuts off."
+  excerpt: "98% of his code was written by AI."
+  original: true
+  confidence: medium

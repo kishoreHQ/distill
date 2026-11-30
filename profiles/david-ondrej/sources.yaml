@@ -249,3 +249,23 @@
   excerpt: you can use it in deepseek harness, or pi, or hermes
   original: true
   confidence: medium
+- id: S26
+  url: "https://x.com/DavidOndrej1/status/2127168569192468704"
+  author: "David Ondrej"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says a benchmarker should disclose a sponsorship by Theo, and that the benchmarks are rigged. His accusation. This repo did not verify a payment. He sells Cloudroom, which his other replies say was left out of the chart."
+  excerpt: "disclose you are sponsored by Theo"
+  original: true
+  confidence: low
+- id: S27
+  url: "https://x.com/DavidOndrej1/status/2126979578568806867"
+  author: "David Ondrej"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says people cannot risk their main Google accounts because of something done with Antigravity, and that the accounts need to be decoupled. His warning. A Google statement was not fetched."
+  excerpt: "cannot risk their main Google accounts just becaue they did something with Antigravity"
+  original: true
+  confidence: high

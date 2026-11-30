@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/techfusionist, http://t3pacademy.gumroad.co
 website: https://linktr.ee/techfusionist
 organization:            # "Tech Fusionist" brand; no company verified
 role:                    # not verified
-research_date: 2026-11-29
+research_date: 2026-11-30
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -30,6 +30,7 @@ status: partial
 - Technical depth: not established from evidence; content is mostly summaries/visuals. 47 of 75 sampled posts have <80 characters of text (image/link posts).
 
 ## C. Core philosophy
+- **2026-11-30.** Most rows are guide links and a 60% off sale for 24 hours [S18] (https://x.com/techyoutbe/status/2127100738463777096). That sale is not an opportunity. One post summarizes a 1Password breach via an employee's corporate GitHub account and says customer passwords and vault contents stayed secure [S17] (https://x.com/techyoutbe/status/2126912129760694334). His summary. The incident page was not fetched. A Google layoff post states about 30 cuts and denies a mass layoff. That is his summary of a company statement, and the statement was not fetched. He stays partial. [observed statement]
 - **2026-11-29.** Seven rows. The original post is a three-subscription giveaway [S16] (https://x.com/techyoutbe/status/2126579049913061738). The images were not read. Other rows are thanks and cricket. No new principle and no employer. The sale is not an opportunity. [observed statement]
 - **2026-11-28.** He says that if you use someone's creativity you should at least give credit [S14] (https://x.com/techyoutbe/status/2126326198989103431). He also posts an Educative subscription giveaway and repeats a 65% off guide bundle [S15] (https://x.com/techyoutbe/status/2126383226478559576). The sale is not an opportunity. A Kubernetes reply says a question helps see whether a candidate knows Kubernetes. No new principle beyond that. Research status stays partial. [observed statement]
 - **2026-11-27.** He posts a weak Kubernetes interview pattern: objects first, kubectl from memory, "increase replicas" on failure, and an assumption that Kubernetes guarantees HA [S11] (https://x.com/techyoutbe/status/2125852114010423345). The following post starts a stronger pattern at architecture, events, logs, metrics, and traces, and is cut off (https://x.com/techyoutbe/status/2125852117474938931). He poses 95% GPU utilization, 88% GPU memory, and 12 second latency, and quotes an engineer who says a nearly full GPU means the system is fine [S12] (https://x.com/techyoutbe/status/2126065188524920981). The verdict is not in the stored text. He also posts a 24-hour 65% off sale of a guide bundle [S13] (https://x.com/techyoutbe/status/2126053234368508103). That sale is not an opportunity. [observed statement]
@@ -40,6 +41,7 @@ status: partial
 - Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **Tools, 2026-11-30.** No new stack. The security post is a news summary [S17].
 - **Tools, 2026-11-29.** No new stack. The giveaway [S16] does not name a product in the stored text.
 - **Tools, 2026-11-28.** No new stack. The bundle sale [S15] does not verify an employer.
 - **2026-11-25.** The rest of the new rows are the same visual pattern: interview scenarios, roadmaps, and link posts. Images were not read. A "2 FAANG companies" line in the collection was already in `posts.jsonl` and is still only a title, not a verified job history.
@@ -62,6 +64,7 @@ status: partial
 - Steps: Bundle existing guides/cheat sheets -> Gumroad -> discount events -> pin + reply links. Cost: platform fees. Risk: low price = needs volume. Metric: sales/week.
 
 ## F. Evidence summary
+- **2026-11-30 refresh.** Appended 21 posts (21 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 162 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Research status stays partial. Mostly guide promos.
 - **2026-11-29 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 141 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z. Deepen pass until_id 1961450944572608780 returned no older posts. Research status stays partial.
 - **2026-11-27 refresh.** Appended 28 posts (28 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 123 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 134 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z. Research status stays partial.
@@ -76,11 +79,13 @@ status: partial
 - Popularity ≠ expertise.
 
 ## H. Practical applications for Kishore
+- **2026-11-30.** Do not treat the 60% sale [S18] as a plan, and do not treat the breach summary [S17] as an audit. He stays partial.
 - Content: Validates that DevOps/AI cheat-sheet visuals + roadmaps attract an Indian/global learner audience; Kishore could automate an accurate, original version with DISTILL-sourced insights [S4][S7][S8].
 - Income: Low-ticket bundle model as a first product; cheap to validate [S3].
 - Board eligibility: creator (format and distribution evidence only). Not advisor-grade for engineering.
 
 ## I. Profile evolution
+- **2026-11-30.** The deepen pass on 2026-11-29 returned nothing and he stayed partial. This window is daily rows, mostly promos, plus a breach summary [S17]. Not a promotion.
 - 2026-11-24 baseline. Aug 2025: DevOps roadmaps, free certs, cheat sheets. Apr 2026: more AI tools, app-building experiments, guide bundle sales, sponsored AI tool promos. Nov 2026: AI engineering roadmaps, MCP, AI FDE, RAG debugging visuals - shift toward AI topics.
 - **2026-11-25.** Deepen sample (older than the daily window) adds the two slogans above. Identity is still unverified. Research status stays partial. Principles were thin; these two lines are the first explicit cautions, and they are one sentence each.
 - **2026-11-26.** One post praising a bookshelf, with a link (https://x.com/techyoutbe/status/2125606199370682525). The image was not read. No new slogan and no employer evidence. Research status stays partial.
@@ -89,4 +94,5 @@ status: partial
 - **2026-11-29.** No stance change from the credit line [S14] or the Kubernetes slogans [S9][S10]. A deepen pass with until_id 1961450944572608780 returned no older posts. He is not promoted on that basis. Research status stays partial.
 
 ## Changelog
+- **2026-11-30.** Not promoted. 60% off guides [S18]. 1Password breach is his summary [S17].
 - **2026-11-29.** Giveaway and cricket [S16]. Deepen returned nothing. Not promoted.

@@ -100,3 +100,13 @@ Levels moves the false-positive count from 4 on about 4000 [pieter-levels S26] t
 Goldie's reply says SaaS is not going anywhere [julian-goldie S32], against the prior skip-SaaS line [julian-goldie S28]. The same day he says Google cares about the best answer [julian-goldie S33] and the income list still includes a faceless channel [julian-goldie S35], next to the disclaimer [julian-goldie S34]. Those lines are not opportunities.
 
 Arnav states 5M Railway users [arnav-gupta R-19] and still does not retract the Meta timeline. He stays partial. Swanand, Vatsal, Kushal, Ojasvika, and Suman stay partial. Suman has no new rows. Wojak has no new rows.
+
+## 2026-11-30 refresh
+
+The window is 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z. 462 new rows across 25 profiles. No handle failed. pieter-levels was capped at 75 fetched posts. A deepen pass added 50 older posts for suman-chakraborty. A deepen pass for swanand returned none. Neither is promoted.
+
+Account bans are the overlapping argument. Theo says a viral ban was fixed and was not because of Antigravity or Gemini [theo-browne S28]. Arnav says he will argue it was, because people were trying to use Antigravity [arnav-gupta R-26], and that Gemini enforcement should stay off Gmail [arnav-gupta R-29]. Levels says a suspension should stay on one product [pieter-levels S37]. Ondrej and Lohar both say the account you live in should not be the account you subscribe with [david-ondrej S27] [mukul-lohar S17]. Those are their accounts of the risk. A Google statement was not fetched.
+
+Srinivas's mix line is about 70% Computer and Teammates and about 30% Ask [aravind-srinivas S48]. The sentence cuts off. The code-audit Teammate is his employer's product [aravind-srinivas S49]. The 9 figure API run rate is his [aravind-srinivas S52].
+
+Piyush's new ARR line does not name the product [piyush-sachdeva S25]. He still sends the drafted emails himself [piyush-sachdeva S26]. Goldie's study summary was not checked against the paper [julian-goldie S39]. Suman's 50 older posts add one short opinion and do not promote him [suman-chakraborty S15]. Swanand's deepen pass returned nothing.

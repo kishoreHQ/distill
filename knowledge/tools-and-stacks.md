@@ -76,3 +76,15 @@ Polar Rank is named again inside Goldie's disclaimer thread [julian-goldie S29].
 - **agy.** Tw93 says he uses it to review copy [tw93 S31]. The expansion of the name is not in the stored text. Uncertain.
 
 Aggregator feeds also named OpenGame, Concat, and a node_modules bloat viewer [x-githubprojects S14] [x-githubprojects S15] [x-githubprojects S13]. Those stay feed items. Dörr's SMS gateway and OSINT catalog [tom-dorr S24] [tom-dorr S26] are links. He does not say he built them. They are not procedures. Polar Rank stays a funnel inside Goldie's disclaimer [julian-goldie S34].
+
+## 2026-11-30 names
+
+- **Neon code-audit Teammate.** Srinivas says it uses Neon to audit Claude-generated code [aravind-srinivas S49]. The 70/30 mix is the same window [aravind-srinivas S48]. Employer product. The 9 figure API line is his [aravind-srinivas S52].
+- **MCP app.** Saboo says it runs in Antigravity, Claude Code, and Codex [shubham-saboo S23]. The star count does not name a repo [shubham-saboo S24].
+- **Mole, same price, narrower scope.** Still $15.20 on the last sale day [tw93 S34]. Windows AI-component removal is not entering Mole for now [tw93 S35].
+- **fc-guard.** Lohar says he built it to watch Firecracker VMs [mukul-lohar S16]. The repo was not fetched. Not a guide.
+- **MegaMemory.** A link in Dörr's feed [tom-dorr S27]. He does not say he built it. The draw.io converter is the same kind of link [tom-dorr S28].
+- **Front-End Checklist and OpenBitFun.** Aggregator descriptions only [x-githubprojects S16] [x-githubprojects S17]. The repos were not fetched.
+- **earendil-works/pi.** Named first on an aggregator day list [gittrend S9]. A feed item.
+
+Polar Rank is the close of Goldie's study summary [julian-goldie S39]. The paper was not fetched. It stays a funnel. The no-guarantee line is not in this window and is not withdrawn [julian-goldie S34].

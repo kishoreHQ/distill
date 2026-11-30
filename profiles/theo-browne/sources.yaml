@@ -268,3 +268,23 @@
   excerpt: This is the type of post that should get you a job imo
   original: true
   confidence: medium
+- id: S28
+  url: "https://x.com/theo/status/2127166757223928261"
+  author: "Theo Browne"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says the viral account ban that started this has been fixed, and that the ban was not because of Antigravity or Gemini. He also says this is still horrible and needs a more permanent fix. His account. It does not settle the earlier telemetry posts."
+  excerpt: "NOT because of antigravity/gemini."
+  original: true
+  confidence: high
+- id: S29
+  url: "https://x.com/theo/status/2127169881552593386"
+  author: "Theo Browne"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says he has been working on mobile app performance, that there were regressions he is not happy about, and that more profiling and automated testing are likely. The sentence cuts off. His status, not a benchmark."
+  excerpt: "more profiling and automated testing to catch this stuff in the future."
+  original: true
+  confidence: medium

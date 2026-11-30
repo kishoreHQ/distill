@@ -8,7 +8,7 @@ other_identities: [https://t3.gg, https://github.com/t3dotgg, https://github.com
 website: https://t3.gg
 organization: T3 (t3.codes / t3.chat), Ping.gg
 role: CEO (self-described "Full time CEO @t3dotcodes & @t3dotchat")
-research_date: 2026-11-29
+research_date: 2026-11-30
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -32,6 +32,7 @@ status: verified
 - **Projects:** T3 Code [S3], T3 Chat [S1], create-t3-app (linked on t3.gg), UploadThing (named in [S6]), tstack [S5].
 
 ## C. Core philosophy
+- **2026-11-30.** He says the viral account ban has been fixed and was not because of Antigravity or Gemini, and that it is still horrible and needs a more permanent fix [S28] (https://x.com/theo/status/2127166757223928261). That does not settle the telemetry posts [S24][S26]. A reply says mobile regressions are being met with more profiling and automated testing [S29] (https://x.com/theo/status/2127169881552593386). The sentence cuts off. [observed statement]
 - **2026-11-29.** One reply. He says a post is the type that should get someone a job [S27] (https://x.com/theo/status/2126820632117825893). The parent was not fetched. The reply does not mention telemetry. [observed statement]
 - **2026-11-26.** Before: he said invasive telemetry was removed [S22] (https://x.com/theo/status/2125318643357745548). After, the same dispute is still the focus, and the posts do not line up. He posts a denial list that T3 Code has never sold data or uploaded a file, prompt, response, or user id, and the stored text is cut off [S24] (https://x.com/theo/status/2125700717935841479). He also says a few lapses in the telemetry promises, mostly windows and webhooks, should be fixed now [S25] (https://x.com/theo/status/2125710934492770709). A reply says they removed zero telemetry and were not exposed [S26] (https://x.com/theo/status/2125433204484272266). [observed statement] The collection was capped at 100 rows.
 - **2026-11-25.** The day's focus is T3 Code's telemetry and license, not a new harness design. He wrote that the source would be closed that night [S20], walked that back the same hour as an overreaction [S21], and said the invasive telemetry had been removed [S22]. He still says remote execution is the point of the product [S23]. [observed statement]
@@ -41,6 +42,7 @@ status: verified
 - **Careers:** provocative claim that stack-defined engineers are at risk [S9].
 
 ## D. Distilled knowledge
+- **Tools, 2026-11-30.** More profiling and automated testing, in his words, for mobile regressions [S29]. Not a published suite.
 - **Tools, 2026-11-29.** No new tool.
 - **2026-11-26.** What he says the telemetry is for, in a reply the same day, is user counts, which harnesses they use, and which errors they hit. That reply is in `posts.jsonl` and is not given its own source id. The standing open-source position is still the walkback [S21], not the close-source threat [S20]. [observed statement]
 - **2026-11-25.** Open source, as he argued in the replies around [S20], does not hand over the trademark. That is the same MIT point he was already making; the new event is the close-source threat and its retraction. [observed statement]
@@ -88,6 +90,7 @@ status: verified
 - **Cost/Time:** minutes per issue once set up. **Complexity:** low. **Risk:** merging unreviewed agent code. **Metric:** median time-to-fix.
 
 ## F. Evidence summary
+- **2026-11-30 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 396 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. The ban sentence does not settle telemetry.
 - **2026-11-29 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 386 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 384 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 385 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
@@ -106,12 +109,14 @@ status: verified
 - **Differs from others:** says open weights are falling behind [S17], opposite of Alex Finn's 2026 open-weights enthusiasm (this batch).
 
 ## H. Practical applications for Kishore
+- **2026-11-30.** The ban sentence [S28] is his account of a platform incident. It is not a reason to drop the human gate, and it does not audit telemetry.
 1. **AI agents/automation:** adopt council review + PR babysitting (Playbook 1) for any side project to multiply output with little attention.
 2. **Software products:** use Playbook 2 if selling SaaS; ship small dev tools around agent workflows (agent skills packs are popular — tstack ~4.3K stars).
 3. **Content:** model "explain a confusing concept once, definitively" (harness essay) as an evergreen content format [S4].
 - **Board eligibility:** ai-engineering (core), creator (proven developer-content distribution), master (product + distribution combo). Not automation-specialist nor startup (no disclosed business metrics).
 
 ## I. Profile evolution
+- **2026-11-30.** Before, the telemetry posts did not agree with each other [S24][S26], and the later rows did not settle them. After, he says a viral account ban was not caused by Antigravity or Gemini and still needs a permanent fix [S28]. The telemetry disagreement is untouched.
 - **2026-11-24 baseline.**
 - 2023: web/TypeScript creator, Ping.gg, "turn off notifications" productivity [posts 2023-05].
 - 2024: framework/web content, X revenue math [posts 2024-11].
@@ -124,4 +129,5 @@ status: verified
 - **2026-11-29.** Before, the telemetry posts do not agree [S24][S26]. After, this reply [S27] does not settle them.
 
 ## Changelog
+- **2026-11-30.** Ban fixed, and he says it was not Antigravity or Gemini [S28]. Telemetry posts remain unsettled.
 - **2026-11-29.** A job-post reply [S27]. Telemetry disagreement [S24][S26] stands.

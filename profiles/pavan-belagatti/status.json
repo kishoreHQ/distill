@@ -4,7 +4,7 @@
  "x_user_id": "2199002832",
  "display_name": "Pavan Belagatti",
  "research_status": "verified",
- "posts_read": 106,
+ "posts_read": 107,
  "posts_by_band": {
   "last_6mo": 46,
   "6_24mo": 25,
@@ -18,10 +18,12 @@
   "refresh_2026_11_28_daily": 1,
   "refresh_2026_11_28_deepen": 0,
   "refresh_2026_11_29_daily": 1,
-  "refresh_2026_11_29_deepen": 0
+  "refresh_2026_11_29_deepen": 0,
+  "refresh_2026_11_30_daily": 1,
+  "refresh_2026_11_30_deepen": 0
  },
  "longform_fetched": 5,
- "last_post_id": "2126717755449901426",
+ "last_post_id": "2127086317515497528",
  "limitations": [
   "LinkedIn data via search snippet only",
   "No YouTube transcripts",
@@ -30,7 +32,8 @@
   "2026-11-26 append is a date window, not a full timeline. Added 3; 0 collected ids were already in the file.",
   "2026-11-27 append is a date window, not a full timeline. Added 4; 0 collected ids were already in the file.",
   "2026-11-28 append is a date window, not a full timeline. Added 1; 0 collected ids were already in the file.",
-  "2026-11-29 append is a date window, not a full timeline. Added 1; 0 collected ids were already in the file. Deepen pass was not a promotion."
+  "2026-11-29 append is a date window, not a full timeline. Added 1; 0 collected ids were already in the file. Deepen pass was not a promotion.",
+  "2026-11-30 append is a date window, not a full timeline. Added 1; 0 collected ids were already in the file."
  ],
  "completeness": {
   "identity": {
@@ -70,8 +73,8 @@
    "reason": "DevOps fit"
   }
  },
- "sources_count": 24,
+ "sources_count": 25,
  "researched_at": "2026-11-24T15:30:00+05:30",
- "last_refresh": "2026-11-29T00:13:27.068Z",
- "last_refresh_note": "Official public X read supplied for 2026-11-29. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z. This environment did not call the X API. Impression counts are API fields, not audited reach. Text is stored up to 280 characters. 347 new rows across 27 profiles. No handles failed. julian-goldie was capped at 75 fetched posts, so older posts in his window are missing. Deepen passes for kushal-gangil and ojasvika returned no older posts. They are not promoted on that basis."
+ "last_refresh": "2026-11-30T00:20:19.017Z",
+ "last_refresh_note": "Official public X read supplied for 2026-11-30. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z. This environment did not call the X API. Impression counts are API fields, not audited reach. Text is stored up to 280 characters. 462 new rows across 25 profiles. No handles failed. pieter-levels was capped at 75 fetched posts, so older posts in his window are missing. A deepen pass added 50 older posts for suman-chakraborty. They are mostly tool links, and he is not promoted. A deepen pass for swanand returned no older posts. He is not promoted."
 }

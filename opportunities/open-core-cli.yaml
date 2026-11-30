@@ -1,6 +1,6 @@
 id: open-core-cli
 title: Free DevOps CLI with a paid desktop app, shipped slowly
-as_of: "2026-11-29"
+as_of: "2026-11-30"
 status: hypothesis
 disclaimer: "Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore."
 hypothesis: >
@@ -27,7 +27,7 @@ dimensions:
     note: Devtools CLIs are crowded. The corpus does not show a protected niche.
   monetization_clarity:
     score: 8
-    note: The Pake launch post states the CLI stays free and the native app is a one-time purchase. On 2026-11-25 and again on 2026-11-26 he posts Mole at $15.20, the second time for Mac and Windows, and he says the Mac open-source build stays free. That price is his. On 2026-11-28 he says an 8折 discount is a psychological burden and that he does not like marketing Mole. The 8折 is his and is not converted here into a dollar price. It does not raise the score.
+    note: The Pake launch post states the CLI stays free and the native app is a one-time purchase. On 2026-11-25 and again on 2026-11-26 he posts Mole at $15.20, the second time for Mac and Windows, and he says the Mac open-source build stays free. That price is his. On 2026-11-28 he says an 8折 discount is a psychological burden and that he does not like marketing Mole. The 8折 is his and is not converted here into a dollar price. On 2026-11-30 the last day of the sale is still $15.20, and he says Windows AI removal is not entering Mole yet. It does not raise the score.
   risk_inverse:
     score: 7
     note: Low capital if support stays manual. Reputation risk if the paid app is a thin wrapper. Refund behaviour is his, not a template.
@@ -68,6 +68,18 @@ evidence:
     source: S25
     url: https://x.com/HiTw93/status/2126202160740524186
     note: He says an 8折 discount is a burden next to full-price buyers and that he does not like marketing Mole. Not a new dollar price. Score unchanged.
+  - profile: tw93
+    source: S34
+    url: https://x.com/HiTw93/status/2127176026304475429
+    note: Last day of the only sale. Mac and Windows apps still 20% off at $15.20, one-time, no subscription. Same price.
+  - profile: tw93
+    source: S35
+    url: https://x.com/HiTw93/status/2126882002297356482
+    note: AI-component removal and Copilot-key changes are not going into Mole for now. A scope boundary, not a new price.
+  - profile: tw93
+    source: S36
+    url: https://x.com/HiTw93/status/2127021775146123728
+    note: A reply puts the word for money in quotes and states no amount. Not a sales total.
 risks:
   - Star counts are not revenue. The ledger does not disclose his sales total.
   - Copying the shape without a painful workflow of one's own is how this becomes a wrapper.
@@ -75,3 +87,4 @@ non_claims:
   - Not a claim that a DevOps CLI will reach Mole's star count or refund rate.
   - Not a claim that Tw93 advised Kishore.
   - His 2026-11-29 Mac Mini sentence is an operating note. It is not a new dollar price. The $15.20 line and the free Mac build are not revised. This does not change the score.
+  - The 2026-11-30 sale post repeats $15.20. The Mole boundary on Windows AI removal is not a second price. A reply states no revenue amount. This does not change the score.

@@ -1,6 +1,6 @@
 id: narrow-workflow-saas
 title: One narrow workflow tool, kept beside a day job
-as_of: "2026-11-29"
+as_of: "2026-11-30"
 status: hypothesis
 disclaimer: "Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore."
 hypothesis: >
@@ -16,7 +16,7 @@ dimensions:
     note: One founder reports paying users for one tool. That is a data point, not a category study.
   evidence_strength:
     score: 6
-    note: The day-104 numbers are in his own post and are self-reported. The post text in the ledger is truncated.
+    note: The day-104 numbers are in his own post and are self-reported. The post text in the ledger is truncated. The 2026-11-30 ARR line is also self-reported and does not name the product, so the score stays 6.
   fit_with_kishore_skills:
     score: 7
     note: Shipping a small service fits the spec. ReelDrop's Instagram domain does not. Fit is for the operating shape, not for that market.
@@ -28,7 +28,7 @@ dimensions:
     note: His own later post says Claude shipped an Instagram scheduler and comment-DM tool. On 2026-11-25 Levels says labs will try to take over the OS. Same direction. The score stays 4. Piyush's 25% sale is not new demand.
   monetization_clarity:
     score: 7
-    note: He shows a paid tier and an MRR line. The ledger also says many of the payments were lifetime deals, so MRR is not the whole story. On 2026-11-28 he says the pricing model stays the same with the ChatGPT integration. No new MRR. The score stays 7.
+    note: He shows a paid tier and an MRR line. The ledger also says many of the payments were lifetime deals, so MRR is not the whole story. On 2026-11-28 he says the pricing model stays the same with the ChatGPT integration. No new MRR. On 2026-11-30 he says close to $10k ARR and does not name the product, and the free-lunch reply states no price. The score stays 7.
   risk_inverse:
     score: 5
     note: Platform approval, rate limits, and a lab shipping the same workflow are all in his posts. On 2026-11-26 he says the ChatGPT plugin was approved. The store page was not fetched, so the score moves only from 4 to 5. The structural risk remains.
@@ -61,6 +61,22 @@ evidence:
     source: S23
     url: https://x.com/techie_piyush/status/2126264529386631526
     note: He says the pricing model stays the same with the ChatGPT integration. No new MRR. Score unchanged.
+  - profile: piyush-sachdeva
+    source: S25
+    url: https://x.com/techie_piyush/status/2127052770570359057
+    note: Close to $10k ARR in just above 3 months. Product not named. Self-reported. Not tied to the $694 line in the text.
+  - profile: piyush-sachdeva
+    source: S26
+    url: https://x.com/techie_piyush/status/2127005226779783168
+    note: Claude Opus drafts stuck-user emails and he sends them himself. A human gate. No new MRR.
+  - profile: piyush-sachdeva
+    source: S27
+    url: https://x.com/techie_piyush/status/2127085429010907362
+    note: Free lunch is ending. No price in the text. Score unchanged.
+  - profile: piyush-sachdeva
+    source: S28
+    url: https://x.com/techie_piyush/status/2127027773244158247
+    note: He says agents are not needed to reply to every tweet.
 risks:
   - Using his MRR as a personal goal would turn one self-report into a promise. The score does not do that.
   - A tool that depends on another company's API can be cloned by that company or by a lab.
@@ -69,3 +85,4 @@ non_claims:
   - Not a claim that $694 MRR is typical, transferable, or desirable as a forecast.
   - Not a claim that an approval announcement is a store listing this repo opened, or a revenue event.
   - Piyush's 2026-11-29 sale extension states no new MRR. Levels' 0.01% line is about the blocklist, not about this tool's price. Neither changes this score.
+  - The 2026-11-30 close-to-$10k ARR line does not name the product and is not a forecast. The human-send line is a gate, not a revenue event. Neither changes this score.

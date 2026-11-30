@@ -139,3 +139,13 @@
   excerpt: have never tried minimi
   original: true
   confidence: high
+- id: S15
+  url: "https://x.com/Ozacle23/status/2126960030532706492"
+  author: "Ojasvika"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "A reply says she has yet to make one, and that it has been 1.5 years. The parent was not fetched, so what one refers to is uncertain. Not a product launch. Research status stays partial."
+  excerpt: "yet to make one - it’s been 1.5 y"
+  original: true
+  confidence: low

@@ -210,3 +210,13 @@
   excerpt: the right thing isn't chosen, it's discovered by choosing the wrong thing
   original: true
   confidence: high
+- id: S22
+  url: "https://x.com/thedankoe/status/2127106889146138715"
+  author: "Dan Koe"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says if you can spend 4 years getting a degree for work you do not care about, you can spend 1 year reeducating yourself to build your own thing. His line. It does not withdraw the 99.9% line."
+  excerpt: "1 year reeducating yourself to build your own thing."
+  original: true
+  confidence: high

@@ -8,7 +8,7 @@ other_identities: ["https://github.com/pavanbelagatti", "https://www.youtube.com
 website: "https://www.youtube.com/@pavanbelagatti"
 organization: "Port (port.io)"
 role: "Agentic Engineering Advocate / Developer Advocate"
-research_date: 2026-11-29
+research_date: 2026-11-30
 confidence: "high"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -31,6 +31,7 @@ status: "verified"
 - **Communities:** Bengaluru AI meetups ("Build with AI"), DevRel/DevOps audiences.
 
 ## C. Core philosophy
+- **2026-11-30.** He says the bottleneck is shifting from writing code to reviewing and validating it, because teams rely on AI coding assistants [S25] (https://x.com/Pavan_Belagatti/status/2127086317515497528). The article was not fetched. The sentence cuts off. This continues the review-and-guardrails line [S22]. [observed statement]
 - **2026-11-29.** He says a developer who wants to stay ahead in 2027 needs to understand how agentic engineering is reshaping the SDLC, and he points at six essential Markdown files [S24] (https://x.com/Pavan_Belagatti/status/2126717755449901426). The names of the files are not in the stored text. [observed statement]
 - **2026-11-28.** He says a developer who wants to stay relevant in 2027 should learn an AI-native stack, and that hiring engineering managers are no longer interested in GitHub repos. The sentence after "anybody can" is cut off [S23] (https://x.com/Pavan_Belagatti/status/2126361279350899019). The stack is not in the stored text. [observed statement]
 - **2026-11-27.** He writes a learning curve: prompts, then context engineering, then specifications, skills, tools, memory, guardrails, and evaluations [S22] (https://x.com/Pavan_Belagatti/status/2125992897514488079). A reply the same day says he focuses on the specs first (https://x.com/Pavan_Belagatti/status/2125815961974628564). [observed statement]
@@ -42,6 +43,7 @@ status: "verified"
 - **Careers:** devs should move to building agents/workflows, FDE-type roles [S9].
 
 ## D. Distilled knowledge
+- **Tools, 2026-11-30.** No new named tool. The claim is that review is now the bottleneck [S25].
 - **Tools, 2026-11-29.** Six Markdown files for an agentic SDLC [S24]. Unnamed in the text. Not a stack list.
 - **Tools, 2026-11-28.** The stack he points at is not named in the stored text [S23]. Guardrails and evaluations [S22] are not withdrawn.
 - **Tools, 2026-11-27.** The curve names specifications, skills, memory, guardrails, and evaluations as the layer after context [S22]. A second post says a single prompt is not enough for Cursor or Claude Code. That post is in `posts.jsonl` and is cut off.
@@ -68,6 +70,7 @@ status: "verified"
 - **Cost:** low. **Complexity:** medium. **Metric:** change-failure rate.
 
 ## F. Evidence summary
+- **2026-11-30 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 107 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. One row. The link was not fetched.
 - **2026-11-29 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 106 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 104 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 105 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
@@ -83,12 +86,14 @@ status: "verified"
 - **Provocative framings** ("DevOps is dead") [S6] are marketing hooks; his substantive position is "agentic DevOps augments DevOps" [S6][S7].
 
 ## H. Practical applications for Kishore
+- **2026-11-30.** The review bottleneck [S25] is the same gate as before. The article was not opened.
 1. **Directly relevant skill bridge (DevOps → agentic engineering):** build E1 on Kishore's own repos (including DISTILL), then publish the build as content/portfolio — the FDE/agentic-platform niche he describes [S9].
 2. **Service offering:** "agentic SDLC setup" for small teams (issue→PR factory + scorecard gates) as a consulting package; validate with 3 teams.
 3. **Content:** explain-then-build tutorial format with a repo per post.
 - **Board eligibility:** ai-engineering (harness/factory/RAG), automation (SDLC automation with human gates). Not creator (low engagement) or startup (no venture evidence).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-11-30.** Before, six Markdown files were unnamed [S24] and the curve ended at guardrails and evaluations [S22]. After, he says review and validation are becoming the bottleneck [S25]. The article is still unfetched.
 - **2024:** RAG, vector DBs, LLM frameworks; SingleStore-centric [S13][S14].
 - **2025:** agents vs workflows, MCP, context engineering, LangGraph, GraphRAG [S10][S11].
 - **2026 (Port):** harness engineering, AI software factories, spec-driven dev, graph engineering, agentic DevOps, FDE careers [S1][S2][S3][S5][S6][S9].
@@ -99,4 +104,5 @@ status: "verified"
 - **2026-11-29.** Before, the curve ended at guardrails and evaluations [S22], and a hiring line was truncated [S23]. After, the new sentence is agentic engineering reshaping the SDLC [S24]. The file names are missing, so this does not replace [S22].
 
 ## Changelog
+- **2026-11-30.** Bottleneck shifts from writing to review, in his words [S25]. Article not fetched.
 - **2026-11-29.** SDLC sentence [S24]. The six file names are not stored.

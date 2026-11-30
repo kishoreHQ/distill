@@ -1,6 +1,6 @@
 id: cited-runbook-answers
 title: Cited answers over a team's own Linux and incident notes
-as_of: "2026-11-29"
+as_of: "2026-11-30"
 status: hypothesis
 disclaimer: "Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore."
 hypothesis: >
@@ -51,3 +51,4 @@ non_claims:
   - Not a plan to reproduce Perplexity's traffic, valuation, or $1B ARR line.
   - Not an endorsement by Aravind Srinivas.
   - His 2026-11-29 figures, 27x automations, about $1,160, and 170% month-over-month OpenRouter share, are employer metrics. They are not a runbook corpus. They do not change this score.
+  - His 2026-11-30 70/30 mix, the Neon code-audit Teammate, and the 9 figure API run rate are also employer metrics. They do not change this score.

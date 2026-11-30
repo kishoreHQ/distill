@@ -1692,3 +1692,63 @@
   excerpt: Moved over my worktree functionality entirely to this
   original: true
   confidence: medium
+- id: R-26
+  url: "https://x.com/championswimmer/status/2127187584216383925"
+  author: "Arnav Gupta"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says he will argue the bans were because of Antigravity. He describes secondary Google accounts and dormant accounts being banned, and says he is in touch with the teams. His account. It disagrees with Theo's same-day sentence that the ban was not because of Antigravity or Gemini."
+  excerpt: "because of Antigravity. "
+  original: true
+  confidence: high
+- id: R-27
+  url: "https://x.com/championswimmer/status/2127165191666405443"
+  author: "Arnav Gupta"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says people who think a model was nerfed should try disabling memory. He says memory is the worst part of default coding agents because it injects past sessions into the context and some of that sabotages current work. His stance."
+  excerpt: "disabling memory. "
+  original: true
+  confidence: high
+- id: R-28
+  url: "https://x.com/championswimmer/status/2127163881105788937"
+  author: "Arnav Gupta"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says Anthropic created an official way to spend usage credits on third-party harnesses such as Pi, that $20 and $200 plans give that many dollars of tokens at a 1x multiplier rather than 40x subscription usage, and that the default mode rate-limits instead of banning. He says a ban now requires actively spoofing OAuth. His description of their policy. Not a procedure."
+  excerpt: "usage credits'. And on $20/$200 plans they give $20/$200 (at-price, 1x multiplier) tokens to use with 3rd"
+  original: true
+  confidence: medium
+- id: R-29
+  url: "https://x.com/championswimmer/status/2127089394956079318"
+  author: "Arnav Gupta"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says Gemini enforcement should stay separate from Gmail enforcement, declared in official terms rather than tweets, and that Meta does this for Muse. His recommendation. The terms pages were not fetched."
+  excerpt: "separate from Gmail enforcement. "
+  original: true
+  confidence: high
+- id: R-30
+  url: "https://x.com/championswimmer/status/2127194905009389970"
+  author: "Arnav Gupta"
+  published: "2026-11-30"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says the GitHub Copilot TUI is a good harness now. He says MAI Code 2 Flash is useless because it is not cheaper than DeepSeek Flash, and that MAI 2 is not bad. His trial note. The spelling Copilit is his."
+  excerpt: "good harness now. "
+  original: true
+  confidence: high
+- id: R-31
+  url: "https://x.com/championswimmer/status/2127087117956243961"
+  author: "Arnav Gupta"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says he uses tens of thousands of dollars of API-rate tokens every month, and that OpenAI does the same work for 70-80% less at API rates. His spend and his comparison. Not income, and not a guide."
+  excerpt: "70-80% less cost at API rates."
+  original: true
+  confidence: medium

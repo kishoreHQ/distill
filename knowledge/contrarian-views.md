@@ -80,3 +80,15 @@ Levels on 2026-11-27: 4 false positives on about 4000 [pieter-levels S26]. Level
 Wrigley says Neon feels like google-flavored Claude and is fast [mckay-wrigley S25]. A reply the same hour says many people find it very good but slow [mckay-wrigley S26]. Both are his. Finn the same day calls Neon the best model [alex-finn S18]. That is Finn's, not a measurement.
 
 Ondrej's never-says-no ad [david-ondrej S16] is not in this window and is not withdrawn. His new line is that OpenAI is losing the coding battle because Claude Code users are 9x more likely to hold multiple accounts [david-ondrej S23]. The multiple is his. The chart was not read.
+
+## 2026-11-30 additions
+
+Theo says the viral account ban was fixed and was not because of Antigravity or Gemini [theo-browne S28]. Arnav, the same day, says he will argue it was [arnav-gupta R-26]. Both sentences are public. Neither is a Google statement this repo fetched.
+
+Arnav says memory in default coding agents sabotages current work and should be disabled [arnav-gupta R-27]. Harness posts elsewhere in the corpus do not say to turn memory off. He does not name those posts.
+
+Levels says a Google suspension should hit one product and not wipe the account [pieter-levels S37]. The same day's ban posts describe whole-account risk [arnav-gupta R-29] [david-ondrej S27] [mukul-lohar S17]. He is saying how he thinks the policy should work. He does not say he measured it.
+
+Goldie's study summary says a brand the model already knows gets searched by name, and an unknown brand has to be on someone else's page [julian-goldie S39]. The paper was not fetched. The post does not repeat the faceless-channel line or the no-guarantee line. Those earlier lines are not withdrawn [julian-goldie S35] [julian-goldie S34].
+
+Ondrej says the benchmarks are rigged and that the author should disclose a Theo sponsorship [david-ondrej S26]. That is his accusation. It is not a finding that a payment happened. He sells Cloudroom. The never-says-no ad is not withdrawn [david-ondrej S16].

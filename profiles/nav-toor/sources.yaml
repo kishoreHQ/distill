@@ -149,3 +149,33 @@
   excerpt: Jeff Bezos tried to buy Netflix for about $15 million.
   original: true
   confidence: low
+- id: S16
+  url: "https://x.com/heynavtoor/status/2127030504126128491"
+  author: "Nav Toor"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He walks a relative-risk line. A drug that cuts hip-fracture risk by a third was about 1 woman out of 100 in the trial, and a patient reads that as a 1% drop per year. The sentence cuts off. His example. The leaflet was not fetched."
+  excerpt: "1 woman out of 100."
+  original: true
+  confidence: medium
+- id: S17
+  url: "https://x.com/heynavtoor/status/2127030528771830205"
+  author: "Nav Toor"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says Ling Sante 3.1 Flash is open-weight and that the model card is on Hugging Face. He does not say he trained it. The card was not fetched."
+  excerpt: "Ling Sante 3.1 Flash is open-weight; the model card is on Hugging Face:"
+  original: true
+  confidence: high
+- id: S18
+  url: "https://x.com/heynavtoor/status/2127055241682268179"
+  author: "Nav Toor"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He retells an Instagram founding anecdote, including that Facebook agreed to pay about $1 billion for a 13-person app with no revenue. The sentence cuts off. His retelling. This repo did not check the history."
+  excerpt: "about $1 billion for his 13-person app. It had no revenue."
+  original: true
+  confidence: low

@@ -260,3 +260,23 @@
   excerpt: Installs 753+ open-source intelligence and security tools
   original: true
   confidence: medium
+- id: S27
+  url: "https://x.com/tom_doerr/status/2127100947058905422"
+  author: "Tom Dörr"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He links MegaMemory as a persistent knowledge graph of concepts, architecture, and decisions for coding agents. He does not say he built it. The repo was not fetched. A link is not a procedure."
+  excerpt: "persistent knowledge graph of concepts, architecture, and decisions for coding agents."
+  original: true
+  confidence: high
+- id: S28
+  url: "https://x.com/tom_doerr/status/2126883479224742083"
+  author: "Tom Dörr"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He links a tool that converts natural language and real system sources into editable draw.io architecture diagrams. He does not say he built it. The repo was not fetched."
+  excerpt: "editable .drawio architecture diagrams."
+  original: true
+  confidence: high

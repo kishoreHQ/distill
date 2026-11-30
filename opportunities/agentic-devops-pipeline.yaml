@@ -1,6 +1,6 @@
 id: agentic-devops-pipeline
 title: Issue-to-PR pipeline with a human gate and owner-attributable identity
-as_of: "2026-11-29"
+as_of: "2026-11-30"
 status: hypothesis
 disclaimer: "Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore."
 hypothesis: >
@@ -16,7 +16,7 @@ dimensions:
     note: Several builders published the pattern. The corpus does not show a queue of teams paying for it.
   evidence_strength:
     score: 8
-    note: Four baseline sources, plus Suman's pager question, Saboo's human-in-the-loop note, Mishra's 2026-11-25 warning not to be only a Jira-to-Claude bridge, Mischa's per-project container credentials, and Pavan's 2026-11-26 curve that ends at guardrails and evaluations. They agree with a human gate. They are still single posts, so the score stays 8. None of this is a case study of Kishore's offer.
+    note: Four baseline sources, plus Suman's pager question, Saboo's human-in-the-loop note, Mishra's 2026-11-25 warning not to be only a Jira-to-Claude bridge, Mischa's per-project container credentials, and Pavan's 2026-11-26 curve that ends at guardrails and evaluations. On 2026-11-30 Pavan says review is the bottleneck, Mishra contrasts AWS control with GCP's managed path, and Suman's older reply prefers a VM for stateful work. They still agree with a human gate. They are still single posts, so the score stays 8. None of this is a case study of Kishore's offer.
   fit_with_kishore_skills:
     score: 9
     note: CI, pull requests, credentials, and approval gates sit on the spec's DevOps skills.
@@ -73,6 +73,22 @@ evidence:
     source: S22
     url: https://x.com/Pavan_Belagatti/status/2125992897514488079
     note: He places specifications, guardrails, and evaluations after prompts and context. A learning-curve post, not a paid pilot.
+  - profile: pavan-belagatti
+    source: S25
+    url: https://x.com/Pavan_Belagatti/status/2127086317515497528
+    note: He says the bottleneck is shifting from writing code to reviewing it. The article was not fetched. Score unchanged.
+  - profile: akhilesh-mishra
+    source: S27
+    url: https://x.com/livingdevops/status/2126938006795817374
+    note: AWS is a toolbox and GCP is closer to a finished product, until you need to change the managed layer. His reading. Not a pipeline customer.
+  - profile: suman-chakraborty
+    source: S15
+    url: https://x.com/itsmesumanc/status/1896248155639107981
+    note: Kubernetes primarily for stateless work, a VM for stateful work unless containerising is required. One sentence. He stays partial.
+  - profile: mukul-lohar
+    source: S16
+    url: https://x.com/ironfisto/status/2126997459864084710
+    note: He says he built fc-guard to monitor Firecracker VMs. The repo was not fetched. Not a replacement for the bearer-token rule.
 risks:
   - Pavan's article is also his public advocacy. Treat it as a design note, not as demand.
   - Steinberger is an OpenAI employee in this snapshot. His model comparisons carry that conflict of interest, as his own profile records.
@@ -80,3 +96,4 @@ non_claims:
   - Not a claim of a signed pipeline customer.
   - Not a claim that these four people agreed with each other or with this offer.
   - Pavan's 2026-11-29 six Markdown files are not named in the stored text. Arnav's line that computers must be always right is his standard. Neither changes these dimension scores.
+  - The 2026-11-30 review-bottleneck line, the AWS-versus-GCP tradeoff, Suman's one sentence, and fc-guard do not add a signed pilot. The scores stay.

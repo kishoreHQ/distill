@@ -381,3 +381,43 @@
   excerpt: 'AI Profit Boardroom: 51% off forever.'
   original: true
   confidence: high
+- id: S39
+  url: "https://x.com/JulianGoldieSEO/status/2126858687998550468"
+  author: "Julian Goldie"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He summarizes a University of Toronto study he says tracked 158,099 AI answers and 468,037 citations, and he states figures including 100% of cited ChatGPT URLs having been in ChatGPT search results, 32% retrieval, 2.8% page features, and 39.7x for a niche vendor named on one cited third-party page. The paper was not fetched. The post funnels to Polar Rank and a free audit. It does not repeat his no-guarantee line."
+  excerpt: "39.7 times."
+  original: true
+  confidence: medium
+- id: S40
+  url: "https://x.com/JulianGoldieSEO/status/2126975232087093651"
+  author: "Julian Goldie"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says Black Friday was extended 24 hours. He lists AI Profit Boardroom at $49 a month, normally $99, or $299 for the year, backlinks up to 54% off, and a Polar Rank line that cuts off. His prices. Not an opportunity."
+  excerpt: "$49/mo (normally $99), or $299 for the whole year"
+  original: true
+  confidence: high
+- id: S41
+  url: "https://x.com/JulianGoldieSEO/status/2126892357828387156"
+  author: "Julian Goldie"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says someone went from 77 impressions on day one to 1 million AI mentions by using AI agents. His hook. The method is not in the stored text. Not an opportunity."
+  excerpt: "1 MILLION AI MENTIONS just by using AI Agents"
+  original: true
+  confidence: low
+- id: S42
+  url: "https://x.com/JulianGoldieSEO/status/2127153628293013957"
+  author: "Julian Goldie"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He posts a free Obsidian tutorial hook that says the video teaches how to build and automate anything with Obsidian. A funnel. Not an opportunity."
+  excerpt: "BUILD and AUTOMATE anything with Obsidian "
+  original: true
+  confidence: low

@@ -4,7 +4,7 @@
  "x_user_id": "16391036",
  "display_name": "Suman Chakraborty",
  "research_status": "partial",
- "posts_read": 96,
+ "posts_read": 146,
  "posts_by_band": {
   "recent": 25,
   "old": 14,
@@ -16,14 +16,16 @@
   "refresh_2026_11_27_daily": 2,
   "refresh_2026_11_27_deepen": 0,
   "refresh_2026_11_28_daily": 2,
-  "refresh_2026_11_28_deepen": 0
+  "refresh_2026_11_28_deepen": 0,
+  "refresh_2026_11_30_daily": 0,
+  "refresh_2026_11_30_deepen": 50
  },
  "posts_date_range": [
-  "2025-03-16",
-  "2026-11-25"
+  "2025-02-05",
+  "2026-11-27"
  ],
  "longform_fetched": 3,
- "sources_count": 14,
+ "sources_count": 17,
  "last_post_id": "2126363594455671170",
  "researched_at": "2026-11-24T14:45:00+05:30",
  "limitations": [
@@ -34,7 +36,8 @@
   "2026-11-25 append is a date window, not a full timeline. Added 2; 0 collected ids were already in the file.",
   "2026-11-26 append is a date window, not a full timeline. Added 26; 0 collected ids were already in the file.",
   "2026-11-27 append is a date window, not a full timeline. Added 2; 0 collected ids were already in the file.",
-  "2026-11-28 append is a date window, not a full timeline. Added 2; 0 collected ids were already in the file."
+  "2026-11-28 append is a date window, not a full timeline. Added 2; 0 collected ids were already in the file.",
+  "2026-11-30 append is a date window, not a full timeline. Added 50; 0 collected ids were already in the file. Deepen pass was not a promotion."
  ],
  "completeness": {
   "identity": {
@@ -43,15 +46,15 @@
   },
   "source_coverage": {
    "score": 1,
-   "reason": "92 posts; deepen sample is mostly tool links"
+   "reason": "146 posts; deepen samples are mostly tool links"
   },
   "expertise": {
    "score": 2,
    "reason": "talks + certs"
   },
   "principles": {
-   "score": 0,
-   "reason": "one LLM sentence; still thin"
+   "score": 1,
+   "reason": "two short X opinions; still not a method"
   },
   "frameworks": {
    "score": 1,
@@ -74,6 +77,6 @@
    "reason": "niche DevOps"
   }
  },
- "last_refresh": "2026-11-28T00:17:25.371Z",
- "last_refresh_note": "Official public X read supplied for 2026-11-28. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z. This environment did not call the X API. Impression counts are API fields, not audited reach. Text is stored up to 280 characters. No handles failed. julian-goldie was capped at 75 fetched posts, so older posts in his window are missing. Deepen passes for x-wojakcodes and arnav-gupta returned no posts older than the repo's oldest rows. They are not promoted on that basis."
+ "last_refresh": "2026-11-30T00:20:19.017Z",
+ "last_refresh_note": "Official public X read supplied for 2026-11-30. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z. This environment did not call the X API. Impression counts are API fields, not audited reach. Text is stored up to 280 characters. 462 new rows across 25 profiles. No handles failed. pieter-levels was capped at 75 fetched posts, so older posts in his window are missing. A deepen pass added 50 older posts for suman-chakraborty. They are mostly tool links, and he is not promoted. A deepen pass for swanand returned no older posts. He is not promoted."
 }

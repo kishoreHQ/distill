@@ -8,7 +8,7 @@ other_identities: ["https://github.com/ironfisto", "https://lohar.me", "https://
 website: "https://lohar.me"
 organization: "closed (founder); LiveShortly (building); ex-ServiceNow"
 role: "Product security engineer / indie builder"
-research_date: 2026-11-29
+research_date: 2026-11-30
 confidence: "medium"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -31,6 +31,7 @@ status: "verified"
 - **Evidence:** CVE-2025-66021 (high severity) credited to ironfisto [S8].
 
 ## C. Core philosophy (inferred from products and long post)
+- **2026-11-30.** He says he built fc-guard in Rust to monitor Firecracker VMs because host eBPF cannot see guest syscalls and in-guest agents get killed or bypassed [S16] (https://x.com/ironfisto/status/2126997459864084710). The sentence cuts off. The repo was not fetched. Not a guide. He also says Google's direct bans are why he only buys subscriptions from another account [S17] (https://x.com/ironfisto/status/2126945349168492583). [observed statement]
 - **2026-11-29.** He says the pre-AI interview bar was DSA and the post-AI bar is being able to code, plus DSA [S14] (https://x.com/ironfisto/status/2126583307555246560). He also says a screenshot is what it takes to boot his own OS in Firecracker [S15] (https://x.com/ironfisto/status/2126701217657332014). The image was not read. The bearer-token identity line is not in this window. [observed statement]
 - **2026-11-28.** He says he is experimenting with FTL, running inside Firecracker [S13] (https://x.com/ironfisto/status/2126376616888807912). The repo was not fetched. The bearer-token stance is not restated. [observed statement]
 - **2026-11-27.** He says he is playing with Google's Fuchsia OS [S12] (https://x.com/ironfisto/status/2125931480723698037). A reply says a Zircon deploy via WSL takes huge storage and 2 to 4 hours (https://x.com/ironfisto/status/2125952848559313305). A personal experiment. [observed statement]
@@ -39,6 +40,7 @@ status: "verified"
 - **Observability of agents:** make agent sessions watchable/replayable [S9]. [our interpretation]
 
 ## D. Distilled knowledge
+- **Tools, 2026-11-30.** fc-guard, his announcement [S16]. The repo was not fetched. The bearer-token rule [S2] is not revised.
 - **Tools, 2026-11-29.** Firecracker, named as the way he boots his own OS [S15]. Not a guide. A separate reply calls Google Neon cool. That is taste, not a stack change.
 - **Tools, 2026-11-28.** FTL inside Firecracker, an experiment he names [S13]. Not a runbook.
 1. Agent-auth threat model: tokens get copied across laptops/CI/clouds, rarely expire, can't distinguish a leaked copy [S2]. [observed statement]
@@ -60,6 +62,7 @@ status: "verified"
 - **Steps:** stream/record coding-agent sessions for team review and client demos; add notifications for permission prompts. **Cost:** free tier. **Risk:** leaking secrets in streamed terminals.
 
 ## F. Evidence summary
+- **2026-11-30 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 89 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. The fc-guard sentence is cut off. The repo was not fetched.
 - **2026-11-29 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 77 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 70 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 71 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
@@ -72,12 +75,14 @@ status: "verified"
 - **Conflicts:** promotes own products [S3].
 
 ## H. Practical applications for Kishore
+- **2026-11-30.** fc-guard [S16] is not a how-to. The separate-account line [S17] does not replace the bearer-token rule.
 1. **E2** directly upgrades Kishore's DevOps practice: agent credentials as a security service offering.
 2. **E1 pattern** for any automation he sells: deterministic tools compute, agent orchestrates, human approves.
 3. **E3** for content: livestream/replay agent DevOps sessions as proof-of-work.
 - **Board eligibility:** ai-engineering (security-minded agent design). Not creator/startup — products unproven, audience small.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-11-30.** Before, a screenshot was what it took to boot his own OS in Firecracker [S15], and the image was not read. After, he names fc-guard as abuse detection around those VMs [S16] and says he keeps subscriptions off his main account [S17]. The bearer-token stance is not withdrawn.
 - **2022:** security-engineer chatter (Burp, bug bounty) and casual posts.
 - **2023-2025:** gap in our X sample; CVE published Nov 2025 [S8].
 - **2026:** shift to building AI-agent tooling (LiveShortly, ping) and a vertical AI product (closed) [S9][S10][S11].
@@ -87,4 +92,5 @@ status: "verified"
 - **2026-11-29.** Before, the identity line was that an agent should not identify with a bearer token [S2]. After, this window does not mention tokens. The new line is code plus DSA [S14], and a Firecracker boot [S15]. [S2] is not withdrawn.
 
 ## Changelog
+- **2026-11-30.** Announces fc-guard [S16]. Buys subscriptions from another account [S17]. Repo not fetched.
 - **2026-11-29.** Interview bar is code plus DSA [S14]. Firecracker boot [S15] is a screenshot, not a procedure.

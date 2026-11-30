@@ -8,7 +8,7 @@ other_identities: ["https://github.com/tom-doerr", "https://tom-doerr.github.io/
 website: "https://tom-doerr.github.io/repo_posts/"
 organization: ""
 role: ""
-research_date: 2026-11-29
+research_date: 2026-11-30
 confidence: "high"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -34,6 +34,7 @@ status: "verified"
 - **Communities:** AI developer X, DSPy users, self-hosters.
 
 ## C. Core philosophy (only where supported)
+- **2026-11-30.** Two links. MegaMemory is a persistent knowledge graph of concepts, architecture, and decisions for coding agents [S27] (https://x.com/tom_doerr/status/2127100947058905422). The other converts natural language and real system sources into editable draw.io diagrams [S28] (https://x.com/tom_doerr/status/2126883479224742083). He does not say he built either. The repos were not fetched. The links are not procedures. [observed statement]
 - **2026-11-29.** He links an Android SMS gateway with an HTTP API [S24] (https://x.com/tom_doerr/status/2126546641872105559) and a catalog the post describes as installing 753+ OSINT and security tools [S26] (https://x.com/tom_doerr/status/2126702237078417817). He does not say he built either. Those links are not setup steps. He also says reading the reasoning text keeps surprising him with how useful it is [S25] (https://x.com/tom_doerr/status/2126592140599762998). [observed statement]
 - **2026-11-28.** Three links, and he does not say he built them. Ix, a repository graph for agents [S21] (https://x.com/tom_doerr/status/2126180479908872398). Council of High Intelligence, debates between personas in Claude Code, Codex, and Gemini CLI [S22] (https://x.com/tom_doerr/status/2126289693629108281). A self-hosted project manager [S23] (https://x.com/tom_doerr/status/2126410628541649238). The repos were not fetched. [observed statement]
 - **2026-11-27.** He links other people's tools. HarnessRouter, one API over Codex, Claude Code, Hermes, Pi, and DeepSeek [S19] (https://x.com/tom_doerr/status/2125906942434365702). Homelable, diagrams of self-hosted devices [S20] (https://x.com/tom_doerr/status/2126081495148187855). He does not say he built either. A third link describes an 8 KB skill file for binary analysis (https://x.com/tom_doerr/status/2125990728245379454). The repo was not fetched. This file does not repeat that method. [observed statement]
@@ -42,6 +43,7 @@ status: "verified"
 - **Monetization:** X subscriptions ("Subscribe for top posts") and priority DMs for subscribers (bio). Earlier asked publicly how to monetize a service with hundreds of daily requests [S12].
 
 ## D. Distilled knowledge
+- **Tools, 2026-11-30.** MegaMemory [S27] and a draw.io converter [S28] are names in the feed. Not a stack he says he runs.
 - **Tools, 2026-11-29.** Names only, from his links: an SMS gateway [S24] and an OSINT catalog [S26]. Repos were not fetched. Not recommendations and not procedures.
 - **Tools, 2026-11-28.** Names in the feed, not a personal stack: Ix [S21], Council of High Intelligence [S22], and a self-hosted project manager [S23].
 - **Tools, 2026-11-27.** Names he posted, repos not fetched: HarnessRouter [S19] and Homelable [S20]. Not a personal stack.
@@ -68,6 +70,7 @@ status: "verified"
 - **Cost:** ~0. **Risk:** survivorship/hype bias; dual-use tools. **Metric:** trials that become part of Kishore's stack.
 
 ## F. Evidence summary
+- **2026-11-30 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 132 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Two links. Repos not fetched.
 - **2026-11-29 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 130 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 124 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 127 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
@@ -81,12 +84,14 @@ status: "verified"
 - **Incentives:** paid X subscriptions and DM prioritization for subscribers (bio); repo authors pitch him to get featured.
 
 ## H. Practical applications for Kishore
+- **2026-11-30.** Do not treat the two links [S27][S28] as build instructions.
 - **2026-11-29.** Do not turn the OSINT catalog [S26] or the SMS gateway [S24] into a build. He did not say he wrote them.
 1. **Automation/AI income:** replicate E1 for a narrower niche Kishore owns (DevOps/platform + AI agents, India-focused) — this is the most low-maintenance content model observed in this batch.
 2. **Tool intelligence:** wire @tom_doerr into DISTILL's daily scan as a "tools signal" source (E2), not as an advisor.
 - **Board eligibility:** ai-engineering (tool scouting, DSPy, agent orchestration observations), automation (demonstrated automated publishing pipeline). Not master/startup/creator-advisor: insufficient first-party reasoning.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-11-30.** Before, the SMS gateway and the OSINT catalog were links he did not claim to have built [S24][S26]. After, MegaMemory and a diagram converter are two more links of the same kind [S27][S28].
 - **2021-2023:** built LLM-in-terminal tools (zsh_codex, codex-readme) and posted personal experiments (GPT-4 configuring Proxmox [S10], GPU cost comparisons [S11]).
 - **2025:** repo_posts created Feb 2025 [S16]; Aug 2025 feed posting every ~30 min [S9].
 - **2026:** feed slowed to every few hours with longer summaries; focus shifted to agent skills, MCP servers, harness engineering, self-hosting [S2][S3][S13].
@@ -96,4 +101,5 @@ status: "verified"
 - **2026-11-29.** Before, he linked Ix [S21] and Council of High Intelligence [S22] without saying he built them. After, two more links [S24][S26] and a note that reasoning text is useful to read [S25]. Same pattern.
 
 ## Changelog
+- **2026-11-30.** Links MegaMemory [S27] and a draw.io converter [S28]. He does not say he built them.
 - **2026-11-29.** More links he did not claim to build [S24][S26]. Reasoning text is useful, in his words [S25].

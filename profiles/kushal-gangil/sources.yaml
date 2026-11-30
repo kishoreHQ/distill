@@ -162,3 +162,23 @@
   excerpt: 3 Annual Subscription Giveaway
   original: true
   confidence: medium
+- id: S17
+  url: "https://x.com/techyoutbe/status/2126912129760694334"
+  author: "Kushal Gangil"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He summarizes a 1Password breach. He says the entry point was an employee's corporate GitHub account, that malicious backend code was deployed, and that customer passwords and vault contents remained secure. His summary of a company statement. The incident page was not fetched. Not an audit."
+  excerpt: "Customer passwords remain safe, but this incident highlights why securing CI/CD infrastructure is critical."
+  original: true
+  confidence: medium
+- id: S18
+  url: "https://x.com/techyoutbe/status/2127100738463777096"
+  author: "Kushal Gangil"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He posts a Cyber Monday sale, 60% off 100+ tech guides, 24 hours only. His sale. Not an opportunity. The rest of the window is mostly guide links. Research status stays partial."
+  excerpt: "60% OFF 100+ tech guides!"
+  original: true
+  confidence: low

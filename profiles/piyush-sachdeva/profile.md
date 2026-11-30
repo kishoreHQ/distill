@@ -8,7 +8,7 @@ other_identities: ["https://github.com/piyushsachdeva", "https://youtube.com/tec
 website: "https://www.reeldrop.io"
 organization: "Google (technical solutions, per X bio/GitHub); founder of ReelDrop"
 role: "Technical solutions at Google; founder ReelDrop + CannerAI (self-described)"
-research_date: 2026-11-29
+research_date: 2026-11-30
 confidence: "high"
 account_type: "person"
 primary_domain: "startup-building"
@@ -30,6 +30,7 @@ status: "verified"
 - **Products:** ReelDrop (IG scheduler, comment→DM automation, AI captions/carousels, MCP server) [S18]; CannerAI (earlier micro-SaaS, $219 MRR in May 2026) [S9]; free LinkedIn post generator (lead tool) [S10].
 
 ## C. Core philosophy
+- **2026-11-30.** He says close to $10k ARR in just above 3 months of launch [S25] (https://x.com/techie_piyush/status/2127052770570359057). The product is not named. The image was not read. He does not tie it to the $694 MRR line [S1]. Self-reported. He says Claude Opus drafts stuck-user emails each morning and he sends them himself [S26] (https://x.com/techie_piyush/status/2127005226779783168). He says he cannot afford more free lunch, that some free usage will follow marketing standards, and that the change rolls out in a couple of days [S27] (https://x.com/techie_piyush/status/2127085429010907362). No price is in that reply. He also says agents are not needed to reply to every tweet [S28] (https://x.com/techie_piyush/status/2127027773244158247). [observed statement]
 - **2026-11-29.** He extends the Black Friday sale by another day [S24] (https://x.com/techie_piyush/status/2126485978961392050). No price and no MRR are in the stored text. The other two rows are a family trip and a childhood memory. [observed statement]
 - **2026-11-28.** He says the ReelDrop pricing model stays the same with the ChatGPT integration, which he says helps visibility on ChatGPT search and lets users connect workflows from a terminal or chat box [S23] (https://x.com/techie_piyush/status/2126264529386631526). No new MRR. Other rows are travel and a short SEO line. [observed statement]
 - **2026-11-27.** He says the ChatGPT plugin has been approved for ReelDrop [S22] (https://x.com/techie_piyush/status/2126010092134994273). The store page was not fetched. The post has no new user count or MRR. Other rows in the window are travel. [observed statement]
@@ -40,6 +41,7 @@ status: "verified"
 - **Distribution:** SEO as moat [S17]; transparent build-in-public numbers [S1][S18].
 
 ## D. Distilled knowledge
+- **Tools, 2026-11-30.** A morning Opus draft with a human send [S26]. Not an unattended reply bot [S28].
 - **Tools, 2026-11-29.** No new stack. The sale extension [S24] does not name a new price.
 - **Tools, 2026-11-28.** ChatGPT search visibility and a terminal or chat-box connection, in his description of ReelDrop [S23]. No new price.
 - **2026-11-25.** A reply calls his tool a Manychat alternative plus Buffer, analytics, and a carousel builder, and says it is cheaper than Manychat [S20] (https://x.com/techie_piyush/status/2125300162746814712). No new user or MRR number. The day-104 figures stay [S1]. [observed statement]
@@ -65,6 +67,7 @@ status: "verified"
 - **Steps:** use existing teaching audience (YouTube/GitHub repos) to seed first users; dogfood product on own content. **Metric:** % of first 50 customers from own audience.
 
 ## F. Evidence summary
+- **2026-11-30 refresh.** Appended 18 posts (18 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 138 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. The ARR line does not name the product.
 - **2026-11-29 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 120 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 110 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 117 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
@@ -79,6 +82,7 @@ status: "verified"
 - **Conflicts of interest:** promotes ReelDrop/CannerAI and his courses (Udemy with Hitesh) [S16].
 
 ## H. Practical applications for Kishore
+- **2026-11-30.** Do not adopt close to $10k ARR [S25] as a target. The product is unnamed. The send-it-yourself line [S26] is the usable gate.
 - **2026-11-29.** The extra sale day [S24] is not a traction number.
 1. **Startup template:** E1 is the most directly copyable path in this batch — a DevOps engineer, part-time, using official APIs + MCP, to first ~50 paying users.
 2. **Watch list:** track ReelDrop MRR over time as a reality check for "AI wrapper" economics vs lab competition [S8].
@@ -86,6 +90,7 @@ status: "verified"
 - **Board eligibility:** startup (live micro-SaaS metrics), creator (YouTube/teaching + IG growth tooling), automation (DM automation product).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-11-30.** Before, the evidenced money line was $694 MRR at day 104 [S1], the price stayed the same with ChatGPT [S23], and a sale was extended one day [S24]. After, he states close to $10k ARR without naming the product [S25], says free lunch is ending without a new price [S27], and says he still sends the agent-drafted emails himself [S26]. No reconciliation with $694 is in the text.
 - **2025-05:** DevOps educator; first Udemy Docker/K8s course [S16]; personal/news posts.
 - **2026-05:** CannerAI at $219 MRR [S9]; DevOps/observability video series; free LinkedIn tool [S10].
 - **2026-08 → 11:** ReelDrop public launch, Meta approval, ~1.4k users / ~56 paying / ~$700 MRR [S1][S3][S18]; shift of identity from DevOps creator to SaaS founder.
@@ -96,4 +101,5 @@ status: "verified"
 - **2026-11-29.** Before, he said the pricing model stays the same with the ChatGPT integration [S23]. After, the sale is extended one day [S24]. No new MRR. The day-104 figure [S1] is not updated.
 
 ## Changelog
+- **2026-11-30.** Close to $10k ARR, product unnamed, self-reported [S25]. Human sends the Opus drafts [S26]. Free-lunch change has no price [S27].
 - **2026-11-29.** Sale extended one day [S24]. No new MRR.

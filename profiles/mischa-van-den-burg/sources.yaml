@@ -189,3 +189,13 @@
   excerpt: Your homelab is the most relevant work experience you have.
   original: true
   confidence: high
+- id: S20
+  url: "https://x.com/mischavdburg/status/2127070090600329618"
+  author: "Mischa van den Burg"
+  published: "2026-11-29"
+  researched: "2026-11-30"
+  type: "x_post"
+  description: "He says you do not have a Kubernetes knowledge gap, you have a cluster you have not built yet. His line. A separate reply about a Dutch holding structure is tax talk and is not turned into a playbook."
+  excerpt: "Kubernetes knowledge gap."
+  original: true
+  confidence: high
