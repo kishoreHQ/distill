@@ -1,6 +1,6 @@
 {
   "ran": false,
   "date": "2026-12-01",
-  "reason": "X_BEARER_TOKEN absent; live refresh skipped. A supplied official X read for 2026-12-01 was imported separately and was not a call from this environment.",
+  "reason": "X_BEARER_TOKEN absent; live refresh skipped",
   "profiles": []
 }
