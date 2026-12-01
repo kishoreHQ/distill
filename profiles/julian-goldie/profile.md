@@ -8,7 +8,7 @@ other_identities: ["https://juliangoldie.com", "https://www.skool.com/ai-seo-wit
 website: "https://juliangoldie.com"
 organization: "Goldie Agency Limited (self-described)"
 role: "Founder (self-described)"
-research_date: 2026-11-30
+research_date: 2026-12-01
 confidence: "medium"
 account_type: "person"
 primary_domain: "content-creation"
@@ -32,6 +32,7 @@ status: "verified"
 - **Products:** Polar Rank (AI SEO SaaS, $99/mo after trial) [S16], Backlink Gameplan service, paid communities, book "Link Building Mastery" [S17].
 
 ## C. Core philosophy (supported)
+- **2026-12-01.** The window does not repeat the no-guarantee line [S34]. That line is not withdrawn. He again writes that he is a millionaire and lists seven AI plays to build it back [S43] (https://x.com/JulianGoldieSEO/status/2127514254643241171). The plays are his marketing math, including 9 members at $49 a month [S44] (https://x.com/JulianGoldieSEO/status/2127514256924975484), one client at $450 a month [S45] (https://x.com/JulianGoldieSEO/status/2127514254836175124), and a Polar Rank page rented at $450 a month [S46] (https://x.com/JulianGoldieSEO/status/2127514255133958167). Those figures are his. They are not opportunities, and the $49 line is not a restatement of the boardroom price [S40]. A six-stage thread says the agent cannot send, spend, or delete without your yes [S47] (https://x.com/JulianGoldieSEO/status/2127499156365222117), and stage 3 names MCP and connectors [S49] (https://x.com/JulianGoldieSEO/status/2127499155744395764). A later line says a cheaper model will beat the expensive one [S48] (https://x.com/JulianGoldieSEO/status/2127544455397875905). Those prompts are not opportunities. [observed statement]
 - **2026-11-30.** The new long post summarizes a study he attributes to the University of Toronto. He states 158,099 AI answers, 468,037 citations, 100% of cited ChatGPT URLs having been in ChatGPT's own search, 32% for retrieval, 2.8% for page features, and 39.7 times, not 39.7%, for a niche vendor named on one cited third-party page [S39] (https://x.com/JulianGoldieSEO/status/2126858687998550468). The paper was not fetched. The post then sells Polar Rank and a free audit. It does not repeat the no-guarantee line [S34]. That line is not withdrawn. He extends a sale 24 hours and lists AI Profit Boardroom at $49 a month or $299 a year, and backlinks up to 54% off [S40] (https://x.com/JulianGoldieSEO/status/2126975232087093651). Those prices are his. A hook says 77 impressions became 1 million AI mentions [S41] (https://x.com/JulianGoldieSEO/status/2126892357828387156), and another says a free Obsidian video teaches you to build and automate anything [S42] (https://x.com/JulianGoldieSEO/status/2127153628293013957). Those prompts are not opportunities. [observed statement]
 - **2026-11-29.** The hooks still disagree. A reply says SaaS is not going anywhere [S32] (https://x.com/JulianGoldieSEO/status/2126514122921787668). Later he says people skip the real work because AI agents, faceless channels, and automations feel more exciting, and that Google cares whether the page gives the best answer [S33] (https://x.com/JulianGoldieSEO/status/2126722804418842966). The same hour he repeats that no rankings or income are guaranteed [S34] (https://x.com/JulianGoldieSEO/status/2126722804729119026), and he says Claude can take a channel from zero subs to monetized in 90 days [S36] (https://x.com/JulianGoldieSEO/status/2126768092869251479). The income list that night still includes a faceless AI YouTube channel [S35] (https://x.com/JulianGoldieSEO/status/2126813398285337073). He also says the SEO bots run each week and you approve everything first [S37] (https://x.com/JulianGoldieSEO/status/2126541601597997547). A sale post extends Black Friday 24 hours, at 51% off forever, and prices DR 70+ links at $181, normally $390 [S38] (https://x.com/JulianGoldieSEO/status/2126586555964027353). Those prices and prompts are not opportunities. The fetch was capped at 75, so older posts in the window are missing. [observed statement]
 - **2026-11-28.** Same funnel, and the hooks disagree with each other. He lists faceless content accounts among ways that get too much hype [S27] (https://x.com/JulianGoldieSEO/status/2126224506549354861). Later he says skip SaaS, skip client work, and build a faceless page [S28] (https://x.com/JulianGoldieSEO/status/2126405704554832100). Between those, he says four services are selling fast, including local rankings [S31] (https://x.com/JulianGoldieSEO/status/2126315103872053407), which is client work. The Polar Rank thread prints the disclaimer again: no rankings or income are guaranteed, results are not typical [S29] (https://x.com/JulianGoldieSEO/status/2126360408919327162). A Black Friday post says 51% off forever [S30] (https://x.com/JulianGoldieSEO/status/2126220870658232483). Those prompts and prices are not opportunities. The fetch was capped, so older posts in the window are missing. [observed statement]
@@ -43,6 +44,7 @@ status: "verified"
 - **AI agents:** human approval gate before agents build/publish [S9]; shared notes vault as agent context [S10].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-01.** The rebuild math [S44][S45][S46] is a marketing claim. The no-guarantee line is absent in this window and is not withdrawn. The approval gate is restated as no send, spend, or delete [S47]. MCP is named again as a lesson [S49], not as a new stack.
 - **Voice, 2026-11-30.** The study figures [S39] are his summary of a paper this repo did not open. The sale prices [S40] sit next to the same funnel. The no-guarantee line is absent in this window and is not withdrawn.
 - **Tools, 2026-11-29.** Grok Bot for five SEO tasks, with approval first [S37]. Polar Rank is the product in the same-hour thread as the disclaimer [S34]. Not a new stack.
 - **Tools, 2026-11-28.** Polar Rank MCP is named again in the same disclaimer thread [S29]. Not a new stack. Antigravity plus Obsidian is a bookmark post (https://x.com/JulianGoldieSEO/status/2126133915001688439) and is not a build log.
@@ -71,6 +73,7 @@ status: "verified"
 - **Risks:** thin/AI-spam content penalties; link schemes violating Google policies; unverified claims of 55x growth [S1]. **Success metric:** Search Console clicks & impressions vs a 90-day baseline.
 
 ## F. Evidence summary
+- **2026-12-01 refresh.** Appended 75 posts (75 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 718 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Collection was capped at 75 fetched posts, so older posts in the window are missing. The income math is his. The no-guarantee line is not in this window.
 - **2026-11-30 refresh.** Appended 58 posts (58 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 643 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. 58 rows. The study post is his summary. The paper was not fetched.
 - **2026-11-29 refresh.** Appended 75 posts (75 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 585 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z. The fetch was capped at 75, so older posts in the window are missing.
 - **2026-11-27 refresh.** Appended 92 posts (92 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 441 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
@@ -87,6 +90,7 @@ status: "verified"
 - **Disagreement with others:** contrasts with evidence-first technical advisors (e.g., Pavan Belagatti, Neo Kim) who teach mechanisms rather than income claims.
 
 ## H. Practical applications for Kishore
+- **2026-12-01.** Do not score the millionaire line [S43] or the $100-a-week plays [S44][S45][S46].
 - **2026-11-30.** Do not score the 39.7x line [S39], the $49 plan [S40], or the million-mentions hook [S41].
 - **2026-11-29.** Do not use the 90-day monetization line [S36] or the $181 link price [S38] as a plan. His own disclaimer [S34] says results are not typical.
 1. **Content/funnel mechanics (use):** E1 lead magnet + funnel ladder for a DevOps/AI niche.
@@ -95,6 +99,7 @@ status: "verified"
 - **Board eligibility:** creator (distribution/funnel tactics), automation (agent-based SEO ops). Excluded from master/startup: business claims not independently verifiable.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-01.** Before, the disclaimer sat next to income hooks [S34] and was absent on 2026-11-30 without being withdrawn, and AI Profit Boardroom was listed at $49 a month or $299 a year [S40]. After, this window does not repeat the disclaimer or that boardroom price. It repeats the millionaire line [S43] and prices hypothetical plays, including a community at $49 a month [S44] and Polar Rank again [S46]. The disclaimer is not withdrawn. Before, the human gate was approve everything first [S37]. After, stage 5 says the agent cannot send, spend, or delete without your yes [S47]. Collection was capped at 75 fetched posts, so older posts in the window are missing.
 - **2026-11-30.** Before, he said SaaS is not going anywhere [S32], said Google wants the best answer rather than a faceless setup [S33], and still listed a faceless channel next to the disclaimer [S35][S34]. After, this window does not repeat faceless or the disclaimer. It summarizes a citation study [S39] and still ends at Polar Rank. The disclaimer is not withdrawn. The 90-day claim is not repeated here.
 - **2024:** agency/LinkedIn/Facebook-ads lead-gen tips, "reply YES" magnets [S12][S14].
 - **Aug 2025:** AI-news hype at very high frequency ("Chinese AI MURDERED Google Veo 3") [S13].
@@ -106,5 +111,6 @@ status: "verified"
 - **2026-11-29.** Before, he listed faceless accounts as hype [S27] and also told people to skip SaaS and client work and build a faceless page [S28]. After, a reply says SaaS is not going anywhere [S32], a thread says Google cares about the best answer rather than the faceless setup [S33], and the income list still includes a faceless channel [S35]. The disclaimer is repeated [S34]. The conflict is not resolved. The 90-day claim [S36] sits next to that disclaimer.
 
 ## Changelog
+- **2026-12-01.** Millionaire line repeated [S43]. Hypothetical $100-a-week prices [S44][S45][S46]. Not opportunities. Disclaimer not in the window and not withdrawn. Human gate restated [S47]. Capped at 75.
 - **2026-11-30.** Study summary with figures he states and a paper that was not fetched [S39]. Sale at $49 a month or $299 a year [S40]. Not opportunities. Disclaimer not repeated and not withdrawn.
 - **2026-11-29.** SaaS line flips in a reply [S32] against the prior skip-SaaS post [S28]. Faceless channels are both the thing to skip [S33] and income idea 2 [S35]. Capped at 75 posts.

@@ -383,3 +383,23 @@
   excerpt: "Furniture Tinder so she can find out what we both like without having to bug me"
   original: true
   confidence: medium
+- id: S39
+  url: "https://x.com/levelsio/status/2127404707245359207"
+  author: "Pieter Levels"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says there is no legal case against the blocklist, that GDPR allows public username, profile, and reply data for blocking automated reply accounts, that people can appeal, and that automated replies are not allowed on X. The unfounded-requests sentence cuts off. His argument. This repo did not check the law. No new MRR."
+  excerpt: "Automated replies are not allowed on X!"
+  original: true
+  confidence: high
+- id: S40
+  url: "https://x.com/levelsio/status/2127462225984278565"
+  author: "Pieter Levels"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says he is not super against AI posts if they add something interesting to his timeline, and that at least the post is not AI replies. Continues the line that he is not against automation. Not a new error rate."
+  excerpt: "I'm not super against AI posts if it actually adds something interesting to my timeline"
+  original: true
+  confidence: high

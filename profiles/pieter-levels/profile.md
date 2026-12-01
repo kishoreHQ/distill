@@ -8,7 +8,7 @@ other_identities: [https://levels.io, https://github.com/levelsio, https://readm
 website: https://levels.io
 organization: Solo founder (Nomads.com, Remote OK, Photo AI, Interior AI, Hoodmaps)
 role: Solo bootstrapped founder / developer
-research_date: 2026-11-30
+research_date: 2026-12-01
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -35,6 +35,7 @@ status: verified
 - **Communities:** indie hackers / build-in-public X, digital nomads.
 
 ## C. Core philosophy
+- **2026-12-01.** He does not restate the false-positive count or the Google suspension proposal [S37]. The new product sentence is a legal argument for the blocklist. He says there is no legal case, that GDPR allows public data (username, profile, and public replies) with a legitimate interest in blocking automated reply accounts, that freedom of expression also applies, and that someone can appeal and they review it [S39] (https://x.com/levelsio/status/2127404707245359207). He says they refuse unfounded requests, and that sentence cuts off. He says the real legal case is X suing spammers, and he writes "Automated replies are not allowed on X!" That is his argument. This repo did not check the law. A reply says he is not super against AI posts if they add something interesting, and that at least it is not AI replies [S40] (https://x.com/levelsio/status/2127462225984278565). That continues the not-against-automation line [S33]. There is still no receipt for the handoff to X [S31] and no new MRR. The other rows are a house-interior argument, an Emirates WiFi complaint, and cafe-laptop lines. [observed statement]
 - **2026-11-30.** He does not restate the false-positive count. The new product-adjacent sentence is about Google suspensions. He says a bad act on one product should suspend that product, with an appeal, and should not wipe the whole account [S37] (https://x.com/levelsio/status/2127099729783951839). That is his proposal. He does not say Google adopted it. There is still no receipt for the handoff to X [S31] and no new MRR. A separate post says someone else built him Furniture Tinder [S38] (https://x.com/levelsio/status/2127077578100125985). That is not his revenue. The other rows in this window are mostly cafe-laptop arguments. The collection was capped at 75 fetched posts, so older posts in the window are missing. [observed statement]
 - **2026-11-29.** The false-positive count moves again. Before, 4 on about 4000 [S26]. After, he says 5 false positives, still a 0.01% error rate or 99.99% success, removed within hours on average [S32] (https://x.com/levelsio/status/2126664029938577795). He does not restate the denominator. Five on about 4000 is not 0.01%. Which number he means is uncertain. He says he is not against AI or automation, and that a network of bots talking to bots will not be for any human [S33] (https://x.com/levelsio/status/2126591801528082451). The 90% sentence is cut off. He says the site has faced 24/7 DDOS, fake Cloudflare reports, and a fake report to Xfinity/Comcast, and that it is still up [S34] (https://x.com/levelsio/status/2126543261309555159). That is his account. A reply says most people can no longer tell AI-written text [S35] (https://x.com/levelsio/status/2126565715855679621). He also says hotels built in the last five years are the highest rated [S36] (https://x.com/levelsio/status/2126740332264198353). That is a ratings note, not a product metric. No new MRR. [observed statement]
 - **2026-11-28.** He says he does not want that, and that he will submit what he learned, plus his data, lists, and algorithms, to X [S31] (https://x.com/levelsio/status/2126362699990987028). This continues the earlier intent to hand over a detector [S19]. He does not say X accepted it. What "that" refers to is uncertain because the parent post was not fetched. The other 20 rows are short replies, including gym and a jab at "let's connect" posts. No new revenue figure. [observed statement]
@@ -48,6 +49,7 @@ status: verified
 - **AI and markets (2026 view):** most SaaS cannot survive general AI from big labs; "riches in the niches" no longer a moat — and he says he is unsure even of survivors [S6].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-01.** The blocklist post [S39] is a legal argument, and the unfounded-requests sentence cuts off. He still separates AI replies from AI posts that add something [S40]. No new error rate.
 - **Voice, 2026-11-30.** The 0.01% line [S32] is not revised. The new sentence is a suspension-scope proposal [S37], not a new error rate.
 - **Voice, 2026-11-29.** Still numeric. The 0.01% line [S32] does not reconcile with 5 divided by the earlier about-4000 figure [S26]. He marks the attacks as an industry [S34].
 - **Tools, 2026-11-28.** The detector handoff now includes data and lists, in his words [S31]. No code was added to this repo. The false-positive count [S26] is not revised again.
@@ -103,6 +105,7 @@ status: verified
 - **Success metric:** monthly spend delta.
 
 ## F. Evidence summary
+- **2026-12-01 refresh.** Appended 35 posts (35 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 509 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z.
 - **2026-11-30 refresh.** Appended 75 posts (75 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 474 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Capped at 75 fetched posts. No new MRR.
 - **2026-11-29 refresh.** Appended 48 posts (48 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 399 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 65 posts (65 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 330 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
@@ -122,6 +125,7 @@ status: verified
 - Large share of X output is non-business (politics/Europe, travel, fitness) — low signal for this project.
 
 ## H. Practical applications for Kishore
+- **2026-12-01.** Do not treat the GDPR argument [S39] as legal advice for a blocklist on a low-capital Linux host, and do not treat the missing handoff receipt [S31] as closed.
 - **2026-11-30.** Do not treat the suspension proposal [S37] as a vendor-spend audit, and do not treat the missing older posts under the 75 cap as silence.
 - **2026-11-29.** Do not treat 0.01% [S32] as an audited error rate for a blocklist someone else should ship. The hotel line [S36] is not the vendor-spend audit.
 1. **AI income:** run Playbook 1 for small paid utilities/boards aimed at Indian devs/DevOps; charge from day one.
@@ -131,6 +135,7 @@ status: verified
 - **Board eligibility:** master (long track record in solo leverage), startup (core expertise), automation (zero-employee ops). Not ai-engineering (uses AI tools but no AI-systems depth shown) nor creator (huge audience, but no teachable creator method was extracted here).
 
 ## I. Profile evolution
+- **2026-12-01.** Before, he did not restate the false-positive count and said a Google suspension should stay on one product [S37], with no receipt for the handoff [S31]. After, he argues GDPR allows the blocklist and writes "Automated replies are not allowed on X!" [S39]. The unfounded-requests sentence cuts off. He says he is not super against AI posts that add something [S40], which continues [S33]. No new false-positive count, no receipt, and no new MRR.
 - **2026-11-30.** Before, the false-positive line was 5 and a stated 0.01% without a new denominator [S32], and the handoff had no receipt [S31]. After, he does not restate either number. He says a Google suspension should stay on one product [S37]. What "that" was in [S31] is still not defined. No receipt and no new MRR are in this window. The fetch was capped at 75.
 - **2026-11-24 baseline.**
 - 2014 → 2021: "12 startups in 12 months", ship-many approach; ~5% hit rate post (2021) [S2][S8].
@@ -144,5 +149,6 @@ status: verified
 - **2026-11-29.** Before, the handoff to X had no receipt [S31], and the false-positive line was 4 on about 4000 [S26]. After, the count is 5 and the stated rate is 0.01% [S32], without a new denominator. He clarifies that he is not against automation [S33]. What "that" was in [S31] is still not defined by these posts. No receipt is in this window.
 
 ## Changelog
+- **2026-12-01.** He says automated replies are not allowed on X and that GDPR allows the blocklist [S39]. The unfounded-requests sentence cuts off. No new false-positive count and no new MRR.
 - **2026-11-30.** No new false-positive count. He says a Google suspension should not wipe the whole account [S37]. No new MRR. Capped at 75.
 - **2026-11-29.** False positives 4 to 5, and the stated rate moves to 0.01% without a new denominator [S26][S32]. He says he is not anti-automation [S33]. No new MRR.

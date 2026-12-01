@@ -88,3 +88,14 @@ Aggregator feeds also named OpenGame, Concat, and a node_modules bloat viewer [x
 - **earendil-works/pi.** Named first on an aggregator day list [gittrend S9]. A feed item.
 
 Polar Rank is the close of Goldie's study summary [julian-goldie S39]. The paper was not fetched. It stays a funnel. The no-guarantee line is not in this window and is not withdrawn [julian-goldie S34].
+
+## 2026-12-01 names
+
+- **T3 Connect.** Theo says it is free, sets up a GitHub-auth tunnel, and auto promotes to lan [theo-browne S33] [theo-browne S32]. He also says you can call T3 Code a harness [theo-browne S30]. His product.
+- **Website-to-app Teammate.** Srinivas says it turns a website into an iOS or Android app [aravind-srinivas S56]. The same window he states about $1,240 [aravind-srinivas S55] and 141 agent hours [aravind-srinivas S58]. Employer figures.
+- **fc-guard, still outside the guest.** Lohar says the update puts zero bytes inside the guest and that he will open source it [mukul-lohar S18] [mukul-lohar S19]. The repo was not fetched.
+- **HYPEREXTRACT.** A link in Dörr's feed [tom-dorr S29]. He does not say he built it. Not a procedure.
+- **mailflare.** Named first on an aggregator day list [gittrend S10]. A feed item. The repo was not fetched.
+- **Mole price.** Not restated. Tw93's 250-刀 and 99-刀 lines are subscription notes [tw93 S37], not a new $15.20. The fetch was capped at 75.
+
+Saboo's 98% Neon line names Carbon, Hydrogen, and Orchestrator inside Antigravity [shubham-saboo S27]. That mix is his. Polar Rank stays a funnel. The no-guarantee line is not in Goldie's capped window and is not withdrawn [julian-goldie S34].

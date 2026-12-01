@@ -279,3 +279,23 @@
   excerpt: "need agents to reply every tweet. Maybe you shouldnt as well"
   original: true
   confidence: medium
+- id: S29
+  url: "https://x.com/techie_piyush/status/2127403386824016100"
+  author: "Piyush Sachdeva"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "The caption says give this to Claude and get customers on autopilot. The images were not read, so the prompt is not in the text. It does not say he stopped sending mail himself. No new ARR."
+  excerpt: "Give this to claude and get customers on autopilot"
+  original: true
+  confidence: medium
+- id: S30
+  url: "https://x.com/techie_piyush/status/2127489697689784646"
+  author: "Piyush Sachdeva"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "A reply says they stick around if they see the email and act upon it. The parent was not fetched, so who they are is uncertain. No price and no new ARR."
+  excerpt: "yes they do stick around if they see the email and act upon it"
+  original: true
+  confidence: medium

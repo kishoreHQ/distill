@@ -8,7 +8,7 @@ other_identities: ["https://newsletter.systemdesign.one", "https://linkedin.com/
 website: "https://newsletter.systemdesign.one"
 organization: "System Design One"
 role: "Founder / newsletter author"
-research_date: 2026-11-30
+research_date: 2026-12-01
 confidence: "medium"
 account_type: "person"
 primary_domain: "content-creation"
@@ -30,6 +30,7 @@ status: "verified"
 - **Products:** The System Design Newsletter (#205 issues by Nov 2026, guest co-authors) [S17]; free playbooks as lead magnets [S9].
 
 ## C. Core philosophy (supported)
+- **2026-12-01.** A reply says a system is only as reliable as its observability [S29] (https://x.com/systemdesignone/status/2127405538350600300). The parent was not fetched. He says a later Optimus demo had humans remotely controlling the interactions, and the question that follows is cut off [S30] (https://x.com/systemdesignone/status/2127453059089351012). A reply says a robot that works without remote control would matter at home [S31] (https://x.com/systemdesignone/status/2127450381147898337). A forgotten-subscription post is followed by a line that says to try Viktor [S32] (https://x.com/systemdesignone/status/2127432745341039024). The page was not fetched. Not advice to buy it. Other rows are a case-study list cut off at Slack and a newsletter signup. [observed statement]
 - **2026-11-30.** He says learn fundamentals before vibe coding [S27] (https://x.com/neo_kim/status/2126961298755801595). The link was not fetched. A reply says he picks the cheapest model and then switches [S28] (https://x.com/neo_kim/status/2127102958697316797). The parent was not fetched. Other rows are guide links, including a 2027 architect post whose body is not in the text. [observed statement]
 - **2026-11-29.** He asks readers to name one job AI has replaced completely [S25] (https://x.com/systemdesignone/status/2126709479206961617). That is a question, not a count of zero. A reply says build is what matters most. He also posts a system-design list: CDN, cache, queue, Saga, SQL, NoSQL, shard [S26] (https://x.com/systemdesignone/status/2126737137970135301). The list is cut off. A reply says one day on the AI timeline is like ten years for humans. That ratio is his simile. [observed statement]
 - **2026-11-28.** He says that when an agent picks the wrong tool he traces it the way he would trace a bug [S23] (https://x.com/systemdesignone/status/2126313769030570308). The post is cut off. A later line says one big monolith is real [S24] (https://x.com/systemdesignone/status/2126403089431155037). The parent was not fetched. An API-design list the same day is cut off at status codes and is not copied as a method. [observed statement]
@@ -39,6 +40,7 @@ status: "verified"
 - **AI engineering:** AI-written code still needs systematic review/debugging; prompts as checklists [S3]; agents orchestrated around existing dev tooling (Sentry → agent → PR) [S15].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-01.** Viktor is a name in a follow-up [S32]. Not a stack he says he runs. The observability line [S29] is a reply.
 - **Tools, 2026-11-30.** Cheapest model, then switch [S28]. Fundamentals before vibe coding [S27]. No new stack list.
 - **Voice, 2026-11-29.** Questions and a compressed checklist [S26]. Newsletter signup lines repeat. The subscriber count in them is his.
 - **Tools, 2026-11-28.** No new product name. The tracing line [S23] is a habit he states.
@@ -62,6 +64,7 @@ status: "verified"
 - **Steps:** paid tier with deep-dives; publish a "send this to your manager" template; target engineers at companies with L&D budgets. **Metric:** paid conversion %.
 
 ## F. Evidence summary
+- **2026-12-01 refresh.** Appended 18 posts (18 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 224 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The Optimus sentence is cut off. The Viktor page was not fetched.
 - **2026-11-30 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 206 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Links in the guide posts were not fetched.
 - **2026-11-29 refresh.** Appended 16 posts (16 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 194 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 23 posts (23 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 169 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
@@ -78,6 +81,7 @@ status: "verified"
 - **Engagement tactics:** engagement-gated freebies [S9] and "SOFTWARE ENGINEERS ONLY" question posts.
 
 ## H. Practical applications for Kishore
+- **2026-12-01.** The observability line [S29] is a reply whose parent was not fetched, and the Viktor line [S32] is not a product to buy.
 - **2026-11-30.** The fundamentals line [S27] is the usable caution. The links were not opened.
 1. **Content system:** E1 with an agent drafting from Kishore's DevOps notes; this is a strong low-capital audience-building template.
 2. **Monetization:** E2 (L&D-expensable deep-dive newsletter) for an "agentic DevOps" niche.
@@ -85,6 +89,7 @@ status: "verified"
 - **Board eligibility:** creator only (distribution + newsletter business). Not ai-engineering advisor: mostly curated/explanatory content.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-01.** Before, the explicit lines were fundamentals before vibe coding [S27] and cheapest model, then switch [S28]. After, a reply ties reliability to observability [S29], and the Optimus post says the interactions were remotely controlled [S30]. The case-study format is unchanged. Viktor is a name, not a method [S32].
 - **2026-11-30.** The new explicit line is fundamentals before vibe coding [S27], plus a cheapest-then-switch tactic [S28]. Guide headlines do not add a method beyond the title.
 - **2024:** system design + LeetCode resources, newsletter at 83k [S10][S11].
 - **2025:** engagement-gated lead magnets, case-study summaries [S9].
@@ -96,5 +101,6 @@ status: "verified"
 - **2026-11-29.** The checklist format was already his teaching shape. This window adds an explicit job-replacement question [S25] and a latency-to-shard list [S26]. Neither is a new claim that AI has replaced no jobs.
 
 ## Changelog
+- **2026-12-01.** Observability reply [S29]. Optimus interactions were remote, and the sentence is cut off [S30]. Viktor named, page not fetched [S32].
 - **2026-11-30.** Fundamentals before vibe coding [S27]. Cheapest model, then switch [S28].
 - **2026-11-29.** Job-replacement question [S25]. System-design list [S26]. No finding that the number of replaced jobs is zero.

@@ -188,3 +188,63 @@
   excerpt: Stop using AI to build things that already exist. 0 moat
   original: true
   confidence: high
+- id: S20
+  url: "https://x.com/AlexFinn/status/2127497630343463001"
+  author: "Alex Finn"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says Cursor is dead and that Grok Build takes its place, with an orchestrator handing work to subagents across any frontier model. He says SpaceXSI will launch data centers into space in the next year and will have the most compute and the cheapest rates. That forecast is his. This repo did not check it. No new ARR."
+  excerpt: "Cursor is dead. Long live Cursor."
+  original: true
+  confidence: high
+- id: S21
+  url: "https://x.com/AlexFinn/status/2127218587203141975"
+  author: "Alex Finn"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "A list headed as what to master in 2027 to get rich names agent swarms, local AI, Grok Bot, Gemini Neon, Hermes, a home AI lab, and an X audience, and says distribution is everything. Get rich is his hook, not a result. No new ARR."
+  excerpt: "Building an X audience (distribution is everything)"
+  original: true
+  confidence: high
+- id: S22
+  url: "https://x.com/AlexFinn/status/2127498365613343055"
+  author: "Alex Finn"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says paid quote tweets are not effective, hurt the creator and the company, and that the strategy will be dead within the next 12 months. That timeline is his."
+  excerpt: "this whole strategy will be dead within the next 12 months."
+  original: true
+  confidence: high
+- id: S23
+  url: "https://x.com/AlexFinn/status/2127550958704140299"
+  author: "Alex Finn"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "His summary of an Anthropic announcement. He says unreleased Claude models theoretically found weaknesses in some post-quantum keys, ML-KEM and ML-DSA, not all, and that in a lot of scenarios no threat was found. He calls it a warning sign, then an imminent threat, in his wording, and says the larger point is that AI found an original answer. The announcement was not fetched. That conclusion is his."
+  excerpt: "Unreleased Claude models theoretically found weaknesses in this encryption"
+  original: true
+  confidence: medium
+- id: S24
+  url: "https://x.com/AlexFinn/status/2127505830362935358"
+  author: "Alex Finn"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says rental fees will pay for the data centers in under 12 months and that the money will fund further Grok development. He says Grok is not the best model right now and that the plan is for it to be frontier later. Those timelines are his. Not his revenue."
+  excerpt: "In under 12 months the rental fees (which keep going up) will pay for the data centers."
+  original: true
+  confidence: medium
+- id: S25
+  url: "https://x.com/AlexFinn/status/2127514941636911111"
+  author: "Alex Finn"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says the alternative to paid quote tweets is a non-lazy integration: the creator uses the product and shares unfiltered thoughts in video. His advice. Not a price."
+  excerpt: "Have the creator use the product inside and out and have them share their legit, unfiltered thoughts in video form."
+  original: true
+  confidence: high

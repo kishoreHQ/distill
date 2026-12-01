@@ -169,3 +169,33 @@
   excerpt: "OpenBitFun installs on Windows, macOS, or Linux; you configure a model and open a workspace to start."
   original: true
   confidence: low
+- id: S18
+  url: "https://x.com/GithubProjects/status/2127312934368104465"
+  author: "x-githubprojects"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "Aggregator post. It describes Doory as a self-hosted design app that runs on your server and exports PNG, PDF, or MP4 with no account. The repo was not fetched. A feed item."
+  excerpt: "Doory runs on your own server: design in the browser, export PNG, PDF or MP4, no account needed."
+  original: true
+  confidence: low
+- id: S19
+  url: "https://x.com/GithubProjects/status/2127234164923785403"
+  author: "x-githubprojects"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "Aggregator post. It describes Trilium Notes as a self-hosted notes app scaling past 100,000 notes. The repo was not fetched. A feed item."
+  excerpt: "scaling past 100,000 notes."
+  original: true
+  confidence: low
+- id: S20
+  url: "https://x.com/GithubProjects/status/2127432522204357089"
+  author: "x-githubprojects"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "Aggregator post. It describes Switch as bringing Claude Code, Codex, or Cursor agents into Slack, Teams, Discord, Telegram, or Mattermost. The repo was not fetched. A feed item."
+  excerpt: "Bring your Claude Code, Codex, or Cursor agents into Slack, Teams, Discord, Telegram, or Mattermost."
+  original: true
+  confidence: low

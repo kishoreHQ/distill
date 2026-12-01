@@ -8,7 +8,7 @@ other_identities: ["https://github.com/mckaywrigley", "https://www.mckaywrigley.
 website: "https://www.mckaywrigley.com"
 organization: "Takeoff AI (renamed MagicLearn per third-party source)"
 role: "Founder"
-research_date: 2026-11-29
+research_date: 2026-12-01
 confidence: "high"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -35,6 +35,7 @@ status: "verified"
 - **Communities:** AI builders/vibe-coders, Cursor/Claude Code users.
 
 ## C. Core philosophy
+- **2026-12-01.** Before, Cursor was a tool he recommended [S5]. After, he says the Cursor and Grok pairing now seems like a mistake, that the product does not need Grok at all, and that he wanted a world-class model-agnostic company that stayed independent [S28] (https://x.com/mckaywrigley/status/2127481992514334902). He says SpaceX is explicitly out of the frontier-model game, so the "new lab" vision never panned out, and he would prefer Cursor still independent [S29] (https://x.com/mckaywrigley/status/2127491674112971209). He says they are selling compute to competitors, which he says you do not do if you are trying to make the best model, and that Elon has said the Grok bot will use the best model regardless of provider, and that it is not Grok itself [S30] (https://x.com/mckaywrigley/status/2127497758303297931). The reply does not name the company in the stored text, and this repo did not check those remarks. He says he is not criticizing the SpaceX acquisition, that it was a swing worth taking, and that as a consumer he still wanted Cursor independent [S31] (https://x.com/mckaywrigley/status/2127487390357045713). He says they are barred from using OpenAI models specifically because of the SpaceX affiliation [S32] (https://x.com/mckaywrigley/status/2127500450266329515). That bar was not checked. He says people at Cursor are some of the most earnest people he has encountered in tech [S33] (https://x.com/mckaywrigley/status/2127484512229839114). The Neon note [S25] is not in this window. [observed statement]
 - **2026-11-29.** He says Neon feels like google-flavored Claude, fast and inexpensive, and that Google is so back [S25] (https://x.com/mckaywrigley/status/2126712755575255524). A reply says that experience seems to be the outlier and that many people find Neon very good but slow [S26] (https://x.com/mckaywrigley/status/2126729420815897032). Another reply says his own app uses a derivation of Pi as the harness [S27] (https://x.com/mckaywrigley/status/2126740989545242875). The warning about competing with labs is not in this window. [observed statement]
 - **AI:** maximalist / "AGI-pilled" optimist; believes capability is compounding fast and most people underestimate it [S10][S20]. Strong pro-Anthropic sentiment in 2026 posts (also political commentary; excluded from distillation).
 - **Software dev:** humans move to directing agents; quality comes from giving agents context (comments, rules, specs) [S5][S6]; multi-agent/swarm execution beats single agent [S13].
@@ -42,6 +43,7 @@ status: "verified"
 - **Monetization:** education + open-source credibility; early-customer pre-sales (raised $20k from customers before building out) [S1].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-01.** He still names Cursor, and he says he wanted it to stay model-agnostic and independent of Grok [S28]. He says an OpenAI-model bar follows the SpaceX affiliation [S32]. That bar was not checked. Pi [S27] is not restated.
 - **Tools, 2026-11-29.** A derivation of Pi as the harness of his own app [S27]. No repo in the stored text.
 1. **Ship demos the day a capability lands** — his biggest posts are concrete capability demos (whiteboard→code, 29k likes) [S4]. [demonstrated result: engagement metrics]
 2. **Document code for the AI reader** — "adding comments *everywhere*" to boost codegen [S5]. [observed statement]
@@ -79,6 +81,7 @@ status: "verified"
 - **Risks:** merge conflicts, token cost, silent quality loss. **Success metric:** wall-clock time per feature at equal defect rate.
 
 ## F. Evidence summary
+- **2026-12-01 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 110 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The independence preference is his. The OpenAI-model bar was not checked.
 - **2026-11-29 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 98 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 24 sources in `sources.yaml` (89 X posts read; 4 non-X). Top sources: [S21] GitHub, [S1] pinned origin post, [S4] top demo, [S13] swarm claim, [S9] labs warning.
 
@@ -89,6 +92,7 @@ status: "verified"
 - **Differs from others:** more maximalist than pragmatic voices (e.g. Pavan Belagatti's governance-first "software factory" framing).
 
 ## H. Practical applications for Kishore
+- **2026-12-01.** His wish that Cursor had stayed independent [S28] is not a runbook and not a forecast, and it does not change the human merge gate for a Linux/DevOps operator.
 1. **AI income (content → product):** copy E1 for an Indian DevOps/AI audience: "capability-day" demos applied to DevOps tasks (k8s, Terraform), funnel to a low-price course or template.
 2. **Agents/automation:** adopt E2 + E3 in Kishore's own repos (DISTILL itself) — rules files + parallel agents with a human merge gate.
 3. **Products:** templates/starter kits sell (mckays-app-template 1.9k★ is a lead magnet) [S21] — a "DevOps-ready AI app template" is a low-maintenance asset.
@@ -96,6 +100,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (hands-on AI coding practice), creator (demo-driven audience growth), startup (customer pre-sales, edu business), master (frontier-capability outlook; weight as optimistic outlier).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-01.** Before, he praised Neon [S25] and used a Pi-derived harness [S27], and the warning not to compete with the labs stood [S9]. After, this window is about Cursor. He says the Grok pairing seems like a mistake and that he wanted Cursor independent and model-agnostic [S28], while also saying the acquisition was a swing worth taking [S31]. [S9] is not withdrawn. The OpenAI-model bar [S32] is his claim and was not checked.
 - **2020:** non-coder → founder raising from customers [S1].
 - **2023:** GPT-4V/ChatGPT Vision demos, Chatbot UI open source [S4][S3].
 - **2024:** Cursor workflows & o1; agents "toys to tools" [S5][S8]; AI+crypto thesis [S19].
@@ -104,4 +109,5 @@ status: "verified"
 - **2026-11-29.** Before, the standing lines were not to compete with the labs [S9] and a joke about approving a diff unread [S17]. After, he praises Neon [S25] and records that others find it slow [S26]. Those taste notes do not withdraw [S9] or adopt the joke.
 
 ## Changelog
+- **2026-12-01.** The Cursor-Grok pairing seems like a mistake to him; he wanted an independent model-agnostic Cursor [S28]. He is not criticizing the acquisition itself [S31]. The OpenAI-model bar is his and unchecked [S32].
 - **2026-11-29.** Neon praise [S25], with a slow-outlier reply [S26]. Pi harness on his own app [S27]. The lab-competition warning [S9] stands.

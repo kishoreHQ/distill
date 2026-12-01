@@ -182,3 +182,35 @@
   excerpt: "60% OFF 100+ tech guides!"
   original: true
   confidence: low
+- id: S19
+  url: "https://x.com/techyoutbe/status/2127385677029585077"
+  author: "Kushal Gangil"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He lists a weak AI-engineer interview pattern: start with GPT, LangChain, and vector databases, say RAG for every problem, pick the largest model, treat prompts as the fix for hallucinations, add agents when a workflow would do, and skip cost, evaluation, and security. The post cuts off at the high-value heading. No employer is named."
+  excerpt: "Adds multiple AI agents when a simple workflow would work"
+  original: true
+  confidence: medium
+
+- id: S20
+  url: "https://x.com/techyoutbe/status/2127385679667806221"
+  author: "Kushal Gangil"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "The follow-up lists the high-value pattern: start from the business problem, decide whether AI is required, use RAG only when external knowledge is needed, test failures, and keep human approval where needed. He says they are hired to build systems that work past the demo. No employer is named."
+  excerpt: "AI Engineers aren't hired to connect APIs to LLMs. They're hired to build AI systems that work reliably beyond the demo."
+  original: true
+  confidence: medium
+
+- id: S21
+  url: "https://x.com/techyoutbe/status/2127401624511664217"
+  author: "Kushal Gangil"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He splits an AI engineer, who builds LLM applications, RAG, agents, prompts, and workflows, from an AI infrastructure engineer, who manages GPUs, inference, serving, distributed training, and cost per token. His contrast. He does not say he holds either job."
+  excerpt: "The other builds the infrastructure that makes them work at scale."
+  original: true
+  confidence: medium

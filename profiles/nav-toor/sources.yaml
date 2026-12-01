@@ -179,3 +179,46 @@
   excerpt: "about $1 billion for his 13-person app. It had no revenue."
   original: true
   confidence: low
+- id: S19
+  url: "https://x.com/heynavtoor/status/2127424983584641121"
+  author: "Nav Toor"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He retells the 1997 Apple event. He states that Microsoft agreed to invest $150 million, that Apple lost more than $1 billion that year and sales fell 28%, and that Apple is worth more than $5 trillion now. He attributes to Jobs, via Walter Isaacson, the line that Apple was less than ninety days from insolvent. His retelling. This repo did not check it."
+  excerpt: "Microsoft had just agreed to invest $150 million in Apple."
+  original: true
+  confidence: low
+
+- id: S20
+  url: "https://x.com/heynavtoor/status/2127406961184608616"
+  author: "Nav Toor"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He retells Yahoo putting $1 billion and its China business into Alibaba for about 40%. He also states a later sale of about half the stake for about $7.1 billion, Verizon buying Yahoo's main business for about $4.48 billion, and remaining Alibaba shares worth about $51.8 billion. His figures. Not checked here."
+  excerpt: "Yahoo put $1 billion and its China business into his company for about 40%."
+  original: true
+  confidence: low
+
+- id: S21
+  url: "https://x.com/heynavtoor/status/2127449214817083491"
+  author: "Nav Toor"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "A reply. He says privacy should not be a premium feature. The parent thread was not fetched."
+  excerpt: "privacy shouldn't be a premium feature"
+  original: true
+  confidence: high
+
+- id: S22
+  url: "https://x.com/heynavtoor/status/2127405996524048459"
+  author: "Nav Toor"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He asks what the 71% used AI for, the product or only the logo and the plan. The 71% is not defined in this post. The parent was not fetched. Not a finding."
+  excerpt: "what did the 71% use ai for"
+  original: true
+  confidence: medium

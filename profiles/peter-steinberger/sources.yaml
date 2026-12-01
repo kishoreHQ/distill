@@ -290,3 +290,53 @@
   excerpt: Leave the browser tab open and my viewport.
   original: true
   confidence: high
+- id: S30
+  url: https://x.com/steipete/status/2127518999961559512
+  author: Peter Steinberger
+  published: '2026-11-30'
+  researched: '2026-12-01'
+  type: x_post
+  description: He says that was 2025, that code mode and tool search make it not matter anymore, and that MCP is now the better move because it standardizes auth. His judgment. The parent was not fetched.
+  excerpt: "with code mode and tool search none of that matters anymore. Really MCP is now the better move since it standardizes auth."
+  original: true
+  confidence: high
+- id: S31
+  url: https://x.com/steipete/status/2127519424739774929
+  author: Peter Steinberger
+  published: '2026-11-30'
+  researched: '2026-12-01'
+  type: x_post
+  description: He says to highlight bad actors that limit MCP by client, and labs that want everyone to create MCPs but do not expose their own services. He names Claude Whiteboard as a data-export worry. His example. Those services were not checked.
+  excerpt: "labs want everyone to create MCPs, but don't expose any of their services as MCPs."
+  original: true
+  confidence: high
+- id: S32
+  url: https://x.com/steipete/status/2127518604203864384
+  author: Peter Steinberger
+  published: '2026-11-30'
+  researched: '2026-12-01'
+  type: x_post
+  description: He calls the Cursor to Grok Build rename puzzling and says the Grok brand, to him, is not a serious enterprise product. His brand perception, not a product audit.
+  excerpt: "not a serious enterprise product."
+  original: true
+  confidence: high
+- id: S33
+  url: https://x.com/steipete/status/2127525347046645916
+  author: Peter Steinberger
+  published: '2026-11-30'
+  researched: '2026-12-01'
+  type: x_post
+  description: He says the rename comment is purely brand perception, and that he knows people at Cursor. His caveat on the brand line.
+  excerpt: Purely talking brand perception.
+  original: true
+  confidence: high
+- id: S34
+  url: https://x.com/steipete/status/2127532984257695868
+  author: Peter Steinberger
+  published: '2026-11-30'
+  researched: '2026-12-01'
+  type: x_post
+  description: He says everyone makes things up, and that is why he used the word imagine. His caveat on the brand line. Not a measured claim.
+  excerpt: "We all make shit up. Thus the 'imagine'"
+  original: true
+  confidence: high

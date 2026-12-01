@@ -280,3 +280,46 @@
   excerpt: "cheapest model and then switch"
   original: true
   confidence: medium
+- id: S29
+  url: "https://x.com/systemdesignone/status/2127405538350600300"
+  author: "Neo Kim"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "A reply. He says a system is only as reliable as its observability. The parent was not fetched."
+  excerpt: "system is only as reliable as its observability. right"
+  original: true
+  confidence: medium
+
+- id: S30
+  url: "https://x.com/systemdesignone/status/2127453059089351012"
+  author: "Neo Kim"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says an early humanoid reveal was a person in a costume, and that a later Optimus demo of serving drinks and talking had humans remotely controlling those interactions. The question that follows is cut off. His retelling. Not checked here."
+  excerpt: "Except humans were remotely controlling those interactions."
+  original: true
+  confidence: medium
+
+- id: S31
+  url: "https://x.com/systemdesignone/status/2127450381147898337"
+  author: "Neo Kim"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "A reply. He says a robot that can do things on its own, without remote control, would matter for daily help at home. He does not say he built one."
+  excerpt: "Having a robot that can take care of things on its own without someone controlling it remotely"
+  original: true
+  confidence: medium
+
+- id: S32
+  url: "https://x.com/systemdesignone/status/2127432745341039024"
+  author: "Neo Kim"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "A follow-up to a post about forgotten subscriptions. He says to try Viktor. The page was not fetched. Not advice to buy it. Paid status is not in the text."
+  excerpt: "Try Viktor Today:"
+  original: true
+  confidence: low

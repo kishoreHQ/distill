@@ -4,22 +4,25 @@
  "x_user_id": "2786431437",
  "display_name": "Mckay Wrigley",
  "research_status": "verified",
- "posts_read": 98,
+ "posts_read": 110,
  "posts_by_band": {
   "last_6mo": 13,
   "6_24mo": 25,
   "older": 51,
   "refresh_2026_11_29_daily": 9,
-  "refresh_2026_11_29_deepen": 0
+  "refresh_2026_11_29_deepen": 0,
+  "refresh_2026_12_01_daily": 12,
+  "refresh_2026_12_01_deepen": 0
  },
  "longform_fetched": 4,
- "last_post_id": "2126773177825255515",
+ "last_post_id": "2127509857872064817",
  "limitations": [
   "Only 13 original posts found in last 6 months (low volume or search coverage)",
   "Takeoff→MagicLearn rename from third-party source only",
   "No podcast/YouTube transcripts fetched",
   "X min_likes filter appeared unreliable; older bands are date-window samples",
-  "2026-11-29 append is a date window, not a full timeline. Added 9; 0 collected ids were already in the file. Deepen pass was not a promotion."
+  "2026-11-29 append is a date window, not a full timeline. Added 9; 0 collected ids were already in the file. Deepen pass was not a promotion.",
+  "2026-12-01 append is a date window, not a full timeline. Added 12; 0 collected ids were already in the file."
  ],
  "completeness": {
   "identity": {
@@ -59,8 +62,8 @@
    "reason": "specific to Kishore"
   }
  },
- "sources_count": 27,
+ "sources_count": 33,
  "researched_at": "2026-11-24T15:30:00+05:30",
- "last_refresh": "2026-11-29T00:13:27.068Z",
- "last_refresh_note": "Official public X read supplied for 2026-11-29. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z. This environment did not call the X API. Impression counts are API fields, not audited reach. Text is stored up to 280 characters. 347 new rows across 27 profiles. No handles failed. julian-goldie was capped at 75 fetched posts, so older posts in his window are missing. Deepen passes for kushal-gangil and ojasvika returned no older posts. They are not promoted on that basis."
+ "last_refresh": "2026-12-01T00:12:30.525Z",
+ "last_refresh_note": "Official public X read supplied for 2026-12-01. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 431 new rows across 28 profiles before dedupe. No handles failed. julian-goldie and tw93 were capped at 75 fetched posts, so older posts in their windows are missing. Deepen passes for vatsal-sanghvi and x-wojakcodes returned no older posts. Neither is promoted."
 }

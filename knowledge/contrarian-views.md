@@ -92,3 +92,13 @@ Levels says a Google suspension should hit one product and not wipe the account 
 Goldie's study summary says a brand the model already knows gets searched by name, and an unknown brand has to be on someone else's page [julian-goldie S39]. The paper was not fetched. The post does not repeat the faceless-channel line or the no-guarantee line. Those earlier lines are not withdrawn [julian-goldie S35] [julian-goldie S34].
 
 Ondrej says the benchmarks are rigged and that the author should disclose a Theo sponsorship [david-ondrej S26]. That is his accusation. It is not a finding that a payment happened. He sells Cloudroom. The never-says-no ad is not withdrawn [david-ondrej S16].
+
+## 2026-12-01 additions
+
+Finn says Cursor is dead and Grok Build takes its place [alex-finn S20]. Wrigley the same window says the Cursor and Grok pairing seems like a mistake and that he wanted Cursor to stay independent and model-agnostic [mckay-wrigley S28]. He also says the acquisition was a swing worth taking [mckay-wrigley S31]. Steinberger calls the rename puzzling and then says that is brand perception [peter-steinberger S32]. All three are public. None is a product audit.
+
+Steinberger on 2026-11-25 said a platform was forbidding CLIs like gog unless you pay more [peter-steinberger S23]. On 2026-12-01 he says MCP is now the better move because it standardizes auth [peter-steinberger S30]. The CLI-first line [peter-steinberger S5] is not withdrawn. Theo the same day says he is pro MCP [theo-browne S31]. That reply does not settle his telemetry posts [theo-browne S24] [theo-browne S26].
+
+Arnav on 2026-11-30 said he would argue the bans were because of Antigravity [arnav-gupta R-26]. On 2026-12-01 he says the Gemini ban was reverted [arnav-gupta R-32]. He does not restate the cause. Theo's earlier sentence that a ban was not because of Antigravity or Gemini [theo-browne S28] is not withdrawn.
+
+Lenny relays a guest line that prompt injection may have been solved [lenny-rachitsky S18]. The episode was not transcribed. The grounding and human-gate notes elsewhere in the corpus are not withdrawn by that sentence.

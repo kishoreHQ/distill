@@ -168,3 +168,23 @@
   excerpt: "98% of his code was written by AI."
   original: true
   confidence: medium
+- id: S18
+  url: "https://x.com/lennysan/status/2127435920890884112"
+  author: "Lenny Rachitsky"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "His biggest takeaways from Simon Willison include engineering changing more in 12 months than in 20 years, the hard part of a startup moving from building to GTM, and that prompt injection may have been solved. Guest takeaways as he states them. The episode was not transcribed. He does not define RSI. The 98% line is not in this post."
+  excerpt: "The hard part of a startup has moved from building to GTM"
+  original: true
+  confidence: medium
+- id: S19
+  url: "https://x.com/lennysan/status/2127506882172731486"
+  author: "Lenny Rachitsky"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He posts the 42 most recommended books from his podcast guests. The titles are not in the text. The page was not fetched."
+  excerpt: "The 42 most recommended books from Lenny’s Podcast guests"
+  original: true
+  confidence: medium

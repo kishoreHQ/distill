@@ -8,7 +8,7 @@ other_identities: [https://thedankoe.com, https://thedankoe.eden.so]
 website: https://thedankoe.com
 organization:            # not verified (promotes Eden; ownership not verified)
 role: Writer/creator; publisher of The Koe Letters newsletter (self-described)
-research_date: 2026-11-30
+research_date: 2026-12-01
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -33,6 +33,7 @@ status: verified
 - Communities: creator economy, "one-person business" audience.
 
 ## C. Core philosophy
+- **2026-12-01.** One post. He says if he could go back he would learn marketing, sales, persuasion, social media, and offer creation, then turn any of his interests into a business, because he was so focused on his interests that he forgot he needed actual people to pay him [S23] (https://x.com/thedankoe/status/2127442966318833798). He does not name a price or a revenue figure. It does not withdraw the 99.9% line [S18] or the one-year line [S22]. [observed statement]
 - **2026-11-30.** One post. He says four years on a degree for work you do not care about can be one year of reeducating yourself to build your own thing [S22] (https://x.com/thedankoe/status/2127106889146138715). It does not withdraw the 99.9% line [S18]. [observed statement]
 - **2026-11-29.** One post. He says if you feel lost, build something, and that the right thing is discovered by choosing the wrong thing, over and over [S21] (https://x.com/thedankoe/status/2126717365765218401). The sentence is cut off. [observed statement]
 - **2026-11-28.** He addresses writers, creators, and coaches and lists schedulers, course hosts, research tools, forms, auto-DMs, swipe files, funnels, and drafts. The list cuts off at Email [S19] (https://x.com/thedankoe/status/2126377239235477689). The next post says up to 50% off for Black Friday [S20] (https://x.com/thedankoe/status/2126377342075539604). The page was not fetched. Not an opportunity. A third post links Claude workflows and was not fetched as a page. [observed statement]
@@ -45,6 +46,7 @@ status: verified
 - Monetization: Owns the funnel - free letters -> paid guides/books/software [S2].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-01.** The five names are subjects he would study [S23]. No steps, no price, and no new percentage.
 - **Voice, 2026-11-30.** The one-year line [S22] is a duration he states, not a syllabus.
 - **Voice, 2026-11-29.** An aphorism, cut off mid-sentence [S21]. No new percentage and no new sale.
 - **Tools, 2026-11-28.** The named categories are a creator stack, truncated [S19]. He does not say he built them. Claude workflow links in the same hour are links only.
@@ -80,6 +82,7 @@ status: verified
 - Success metric: email->paid conversion rate.
 
 ## F. Evidence summary
+- **2026-12-01 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 107 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. One row. No price.
 - **2026-11-30 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 106 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. One row.
 - **2026-11-29 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 105 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 100 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
@@ -97,6 +100,7 @@ status: verified
 - Opinion differences: Writes without AI [S12] vs AI-content automation advocates; quality-over-volume vs high-frequency posting creators.
 
 ## H. Practical applications for Kishore
+- **2026-12-01.** Do not turn the five subjects [S23] into a plan for a low-capital Linux operator, and do not drop the 99.9% warning [S18].
 - **2026-11-30.** Do not turn one year [S22] into a plan, and do not drop the 99.9% warning [S18].
 1. Content creation (primary): Use point-of-view positioning - "DevOps engineer building an AI research department for himself" is a unique lens; avoid tutorial-checklist content AI can clone [S3].
 2. AI income: Package real working artifacts (DISTILL skills, agent configs) as an updated paid guide - the Future Proof model [S2].
@@ -104,6 +108,7 @@ status: verified
 - Board eligibility: creator (core: positioning, writing, funnel), master (contrarian take on AI commoditization and quality over volume). Not ai-engineering/automation (no technical evidence).
 
 ## I. Profile evolution
+- **2026-12-01.** Before, a year of reeducation could replace four years aimed at work you do not care about [S22], and the 99.9% line stood [S18]. After, he names marketing, sales, persuasion, social media, and offer creation as what he would learn, then turn interests into a business, because he forgot he needed people to pay him [S23]. No price. The 99.9% line is not withdrawn.
 - **2026-11-30.** Before, the 99.9% line stood [S18] and the later sentence was cut off [S21]. After, he says a year of reeducation can replace four years aimed at work you do not care about [S22]. The 99.9% line is not withdrawn.
 - 2026-11-24 baseline.
 - May 2024 sample: self-education, "control the product and price", 1 hour/day, anti-"side hustle" framing [S14][S15].
@@ -116,5 +121,6 @@ status: verified
 - **2026-11-29.** Before, the warning was that 99.9% of a guru's followers do not make money [S18]. After, this post does not repeat that percent. It says the right project is found by building the wrong ones [S21]. The 99.9% line is not withdrawn.
 
 ## Changelog
+- **2026-12-01.** He would learn marketing, sales, persuasion, social media, and offer creation, then turn interests into a business [S23]. No price. The 99.9% line stands.
 - **2026-11-30.** One year to build your own thing, his line [S22]. The 99.9% line stands.
 - **2026-11-29.** One truncated aphorism [S21]. The 99.9% line [S18] still stands.

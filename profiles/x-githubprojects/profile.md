@@ -8,7 +8,7 @@ other_identities: [https://ko-fi.com/githubprojects]
 website: https://ko-fi.com/githubprojects
 organization:            # unofficial; operator not identified
 role:
-research_date: 2026-11-30
+research_date: 2026-12-01
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: verified
 - No first-party expertise, philosophy or products evidenced.
 
 ## C. Core philosophy
+- **2026-12-01.** Twelve aggregator posts. Doory is a self-hosted design app the post says runs on your server and exports PNG, PDF, or MP4 with no account [S18] (https://x.com/GithubProjects/status/2127312934368104465). Trilium Notes is a self-hosted notes app the post says scales past 100,000 notes [S19] (https://x.com/GithubProjects/status/2127234164923785403). Switch is described as bringing Claude Code, Codex, or Cursor agents into Slack, Teams, Discord, Telegram, or Mattermost [S20] (https://x.com/GithubProjects/status/2127432522204357089). Others name ShieldFont, Clipy, WebBrain, and Hacker Laws. One post does not name a repo. Three rows are only an explore link. The repos were not fetched. Feed items, not recommendations. Not a person. [observed statement]
 - **2026-11-30.** Fourteen aggregator posts. Two with a described behavior are Front-End Checklist, 386 rules an MCP-capable agent can audit against [S16] (https://x.com/GithubProjects/status/2127013976466927843), and OpenBitFun, a desktop app for agent tasks checked from a phone [S17] (https://x.com/GithubProjects/status/2127077903653568713). Others name MyGo, a self-hosted YouTube client, CodeSandbox, and four smaller tools including a diagram skill. The repos were not fetched. Feed items, not recommendations. [observed statement]
 - **2026-11-29.** The feed describes a node_modules bloat viewer [S13] (https://x.com/GithubProjects/status/2126528515638190171), OpenGame as a local coding agent that remixes 25 game templates [S14] (https://x.com/GithubProjects/status/2126586145819812050), and Concat as an offline open-source editor without a watermark [S15] (https://x.com/GithubProjects/status/2126634715889434892). Other rows name DiscordChatExporter and Apple Notes clients for Windows and Linux. Repos were not fetched. A feed is not a recommendation. [observed statement]
 - **2026-11-28.** Still an aggregator. The feed describes Tracekit, which approves or blocks each tool call and signs a log the agent cannot alter [S11] (https://x.com/GithubProjects/status/2126286672157606245), and phone-harness, which it says lets Claude Code or Codex operate a real phone [S12] (https://x.com/GithubProjects/status/2126425083334070457). The repos were not fetched. Not recommendations. Other rows name Zen, Chatterbox, Chili3D, Ollama's Python library, and Nod. Those stay feed items.
@@ -39,6 +40,7 @@ status: verified
 - No evidence found (aggregator). Implicit editorial stance: "open-source alternative to paid tool" [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-01.** Doory [S18], Trilium Notes [S19], and Switch [S20] are feed names. Repos not fetched.
 - **Tools, 2026-11-30.** Front-End Checklist [S16] and OpenBitFun [S17] are feed names. Repos not fetched.
 - **Tools, 2026-11-29.** Names only: a node_modules viewer [S13], OpenGame [S14], Concat [S15]. Not installed here.
 - **Tools, 2026-11-28.** Feed names only: Tracekit [S11] and phone-harness [S12]. Not a stack this account uses.
@@ -59,6 +61,7 @@ status: verified
 - Success metric: % of surfaced tools Kishore actually trials.
 
 ## F. Evidence summary
+- **2026-12-01 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 151 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Aggregator. Repos not fetched.
 - **2026-11-30 refresh.** Appended 14 posts (14 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 139 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Aggregator. Repos not fetched.
 - **2026-11-29 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 125 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 103 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
@@ -73,11 +76,13 @@ status: verified
 - Popularity ≠ expertise: large follower count does not imply vetted recommendations.
 
 ## H. Practical applications for Kishore
+- **2026-12-01.** Do not install Doory [S18], Trilium Notes [S19], or Switch [S20] from the post, because the repos were not fetched.
 - **2026-11-30.** Do not treat the checklist [S16] as a control this operator has adopted.
 - Use as a raw signal source for the daily "new tools" section; never as an advisor.
 - Board eligibility: none (aggregator; not an expert). Signal-feed only.
 
 ## I. Profile evolution
+- **2026-12-01.** Still an aggregator. New names are Doory [S18], Trilium Notes [S19], and Switch [S20]. No person.
 - **2026-11-30.** Still an aggregator. New names are a 386-rule checklist [S16] and OpenBitFun [S17].
 - 2026-11-24 baseline. 2025 sample: broader dev/DB/AI tools (Dify, Whisper, Airflow); 2026: more agent skills, Claude-related tools, local AI agents, self-hosting.
 - **2026-11-25.** Aggregator cadence unchanged. Three of ten collected ids were duplicates.
@@ -87,5 +92,6 @@ status: verified
 - **2026-11-29.** Still an aggregator. No person to put on a board. The new names do not change that.
 
 ## Changelog
+- **2026-12-01.** Feed. Doory [S18]. Trilium Notes [S19]. Switch [S20]. Repos not fetched. Not a person.
 - **2026-11-30.** Feed. Front-End Checklist [S16]. OpenBitFun [S17]. Not a person.
 - **2026-11-29.** Feed items [S13][S14][S15]. Not a biography.

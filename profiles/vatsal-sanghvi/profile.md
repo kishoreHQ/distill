@@ -8,7 +8,7 @@ other_identities: [https://ugcpulse.app]
 website: https://ugcpulse.app
 organization:            # self-described agent-led consumer app studio; name not verified
 role:                    # self-described "chief distribution officer" (bio wording); not verified
-research_date: 2026-11-30
+research_date: 2026-12-01
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -31,6 +31,7 @@ status: partial
 - Communities: Bengaluru startup scene; Gujarat manufacturing contacts (offers RL-data access) (see posts.jsonl 2026-11-15).
 
 ## C. Core philosophy
+- **2026-12-01.** He says he compared the top 100 apps in India and the US, on Android and iOS. He states 31 grossing slots for dating, matrimony, and live video chat in India versus 10 in the US, 32 short-drama apps versus 18, and 21 AI apps on India's grossing charts versus 12 in the US [S16] (https://x.com/vatsal_sanghvi/status/2127332178623394254). He says Android and iOS are almost two different markets in India, and that US Android and iOS behave much more similarly, with video and media at 44% of grossing on Android and 39% on iOS. Those counts are his. The store charts were not fetched. His takeaway is that India is a market of people, entertainment, relationships, local needs, and financial utility, and the US is a market of subscriptions, lifestyle, productivity, health, and services. A second post says he came across at least 5 people in the past few weeks, 35+, working, and single, who spend hours talking to GPT, not for work but about pretty much everything persona, in his wording, and also use Instinct or similar agents, and he writes that there is "a massive whitespace for an AI assistant x companion" [S17] (https://x.com/vatsal_sanghvi/status/2127365905646866739). That is his hypothesis. It is not a shipped product and not revenue. The tool split [S15] is not withdrawn. He stays partial. [observed statement]
 - **2026-11-30.** He splits five tools by job. Hermes for collaborative Slack, Grok Bot for personal multi-account use, Claude Code for coding, Instinct for email, research, and an ambient assistant, and Codex with Dots as not there on UX yet [S15] (https://x.com/vatsal_sanghvi/status/2127105869838200971). His trial notes. A reply says he would have paid for Instinct before Grok Bot and maybe not after. That is one line. He stays partial. [observed statement]
 - **2026-11-29.** He says he is at an Instagram creator party and that tech Twitter needs to raise its game [S13] (https://x.com/vatsal_sanghvi/status/2126723147705856188). He says people should flirt more with life and take things less seriously, listing AI taking over, Anthropic worth trillions, a competitor raising, and an ex [S14] (https://x.com/vatsal_sanghvi/status/2126769776353751412). The sentence is cut off. The trillion figure is his aside. One other row is song lyrics and is not a product claim. The lyric text is not copied here. [observed statement]
 - **2026-11-28.** He says the best consumer products do not necessarily create new behaviours. They make existing ones better [S12] (https://x.com/vatsal_sanghvi/status/2126306620745658467). The linked product was not fetched. A discipline post is cut off at "friend 1 - no" (https://x.com/vatsal_sanghvi/status/2126373945242984684). A line about tokens getting to your head is not specific enough to record as a method. Research status stays partial. [observed statement]
@@ -43,6 +44,7 @@ status: partial
 - Large share of posts are personal/lifestyle (coffee, life reflections) - low signal.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-01.** The companion note names GPT, Instinct, and Grok as the mix he has in mind [S17]. No setup steps. The chart post does not name a stack to install [S16].
 - **Tools, 2026-11-30.** The split in [S15] is a personal assignment, not a benchmark.
 - **Voice, 2026-11-29.** Casual, then a list of anxieties he says not to take so seriously [S14]. The list is cut off.
 - **Tools, 2026-11-28.** No new tool name.
@@ -68,6 +70,7 @@ status: partial
 - Cost: AI video tools + small ad spend. Complexity: medium. Risks: platform policy on AI UGC; ad fatigue. Metric: CTR, install CPA.
 
 ## F. Evidence summary
+- **2026-12-01 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 122 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Deepen pass returned no older posts. Not promoted.
 - **2026-11-30 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 117 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Research status stays partial. This window was not a deepen pass.
 - **2026-11-29 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 108 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z. Research status stays partial. This window was not a deepen pass. One row is song lyrics and the lyric text is not copied into the profile.
 - **2026-11-27 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 93 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z. Deepen pass returned no older posts. Research status stays partial.
@@ -82,6 +85,7 @@ status: partial
 - Conflicts: advice on UGC/distribution aligns with UGC Pulse product [S2].
 
 ## H. Practical applications for Kishore
+- **2026-12-01.** Do not build the assistant-companion idea [S17] as a low-capital business from this partial note, and do not treat the chart counts [S16] as a market you have checked.
 - **2026-11-30.** The tool split [S15] does not promote him and is not a stack to copy as a business.
 - **2026-11-29.** The trillion aside [S14] is not a market size. He stays partial.
 1. Startup/AI income: "AI-first version of a proven app category + strong paywall + UGC distribution" is a concrete, low-capital app-factory model to evaluate [S4].
@@ -90,6 +94,7 @@ status: partial
 - Board eligibility: startup (distribution/app-factory), creator (UGC/hook workflows). Confidence medium.
 
 ## I. Profile evolution
+- **2026-12-01.** Before, the newest line was a personal tool split [S15] and he stayed partial. After, he adds an India-versus-US app-chart comparison with counts he states [S16] and a consumer AI hypothesis [S17]. A deepen pass returned no older posts. Still partial. Not promoted.
 - **2026-11-30.** Before, he said take the takeover story less seriously [S14] and stayed partial. After, he publishes a personal tool split [S15]. Still partial. This window was not a deepen pass.
 - 2026-11-24 baseline. Mar 2026: studio/holdco models, viral-app anatomy, AI UGC creative workflow, bootstrapping pain [S4][S5][S7][S8]. Sep-Nov 2026: growth-as-muscle thread, solo-with-agents bottleneck, manufacturing RL-data offer, more personal posts [S3][S6].
 - **2026-11-25.** Not promoted. The window does not add a product or a revenue line.
@@ -99,5 +104,6 @@ status: partial
 - **2026-11-29.** Before, good consumer products improve an existing behaviour [S12], and automation cannot replace finding what works [S3]. After, this window does not revise those lines. The new sentence is to take the takeover story less seriously [S14]. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-01.** Not promoted. India versus US app charts, counts are his [S16]. Assistant-companion idea is a hypothesis [S17]. Deepen pass returned no older posts.
 - **2026-11-30.** Not promoted. Personal tool split across Hermes, Grok Bot, Claude Code, and Instinct [S15].
 - **2026-11-29.** Take the takeover story less seriously [S14]. [S3] and [S12] stand. Not promoted.

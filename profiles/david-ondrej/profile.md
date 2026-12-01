@@ -8,7 +8,7 @@ other_identities: [https://github.com/davidondrej, https://www.youtube.com/@Davi
 website: https://www.cloudroom.dev
 organization: Cloudroom
 role: Founder (self-described "founder of Cloudroom" on GitHub)
-research_date: 2026-11-30
+research_date: 2026-12-01
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: verified
 - **Projects:** Cloudroom (~1.8K★), skills (~4.4K★), superbot (self-hosted assistant), autogit [S2][S3].
 
 ## C. Core philosophy
+- **2026-12-01.** Most of the window is short replies and media markers whose images were not read. The line that matters is his. He says he has spent 3,000 hours coding with AI and that the result is 213 commits per day [S28] (https://x.com/DavidOndrej1/status/2127503126118691098). Those counts are his. The how is a video that was not read, so no method is stored. A post in the same minute links Cloudroom and My Skills [S29] (https://x.com/DavidOndrej1/status/2127504106449207755). Those pages were not fetched. He agrees with Mckay Wrigley [S30] (https://x.com/DavidOndrej1/status/2127497959210369484). The parent text is not in this digest, so the agreement is not stored as a new Cursor claim. This does not move the benchmark accusation [S26], the account-split warning [S27], or the never-says-no ad [S16]. [observed statement]
 - **2026-11-30.** He says a benchmarker should disclose a Theo sponsorship and that the benchmarks are rigged [S26] (https://x.com/DavidOndrej1/status/2127168569192468704). That is his accusation. This repo did not verify a payment. He sells Cloudroom, and his other replies say Cloudroom was left out of the chart. He also says people cannot risk a main Google account because of Antigravity and that the accounts should be decoupled [S27] (https://x.com/DavidOndrej1/status/2126979578568806867). The never-says-no ad [S16] is not in this window and is not withdrawn. A post says this is why Google is eating Anthropic's lunch. The image was not read, so the reason is uncertain and is not used. [observed statement]
 - **2026-11-29.** He says Claude Code users are 9x more likely to have multiple accounts than Codex, and that OpenAI is losing the AI coding battle [S23] (https://x.com/DavidOndrej1/status/2126646106453106874). The multiple is his. The chart was not read. He again says each parallel agent gets its own sandbox, and that Cloudroom does this and is open source and free [S24] (https://x.com/DavidOndrej1/status/2126691905257742455). A reply says it can run in a DeepSeek harness, or Pi, or Hermes [S25] (https://x.com/DavidOndrej1/status/2126795245014933915). The never-says-no ad is not in this window. [observed statement]
 - **2026-11-28.** He says Neon is destroying Claude's share [S19] (https://x.com/DavidOndrej1/status/2126270560640381106). The images were not read. That is not a measurement. He says people are using models from 1998 because frontier models are refusing [S20] (https://x.com/DavidOndrej1/status/2126445292807389256). He says Anthropic is poaching Cloudflare employees and that this signals upcoming moves [S21] (https://x.com/DavidOndrej1/status/2126425626525761928). His reading, not an audited hire. He says he is focused on building Cloudroom into the best product possible [S22] (https://x.com/DavidOndrej1/status/2126433889212137963). The never-says-no line is not in this window. [observed statement]
@@ -42,6 +43,7 @@ status: verified
 - **Entrepreneurship/monetization:** distribution ≥50% of time; master one channel where your customer lives [S6].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-01.** The 3,000 hours and 213 commits per day are his [S28]. They are not a method. Cloudroom and My Skills are linked again [S29], with no new architecture sentence.
 - **Voice, 2026-11-30.** The sponsorship accusation [S26] stays his, and it is uncertain. The account-split warning [S27] is the usable sentence.
 - **Tools, 2026-11-29.** Cloudroom, restated as an isolated sandbox and as open source and free [S24], usable from a DeepSeek harness, Pi, or Hermes [S25]. His product.
 - **Tools, 2026-11-28.** Cloudroom remains the product he says he is building [S22]. He also asks when Jev 1.15 is coming. That is a question, not a release he shipped. Several other rows are reactions to images that were not read.
@@ -76,6 +78,7 @@ status: verified
 - **Cost:** time. **Complexity:** low. **Risks:** slow feedback if channel is wrong; switch only after a set period. **Metric:** qualified conversations/week, paying users.
 
 ## F. Evidence summary
+- **2026-12-01 refresh.** Appended 14 posts (14 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 228 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The hours and the commit rate are his. The video was not read.
 - **2026-11-30 refresh.** Appended 20 posts (20 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 214 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. The accusation is not a finding. The image post was not read.
 - **2026-11-29 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 194 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 171 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
@@ -92,6 +95,7 @@ status: verified
 - **Conflicts of interest:** sells a paid community promoted in videos [S4][S6]; discount/affiliate promos [S12]; promotes his own Cloudroom.
 
 ## H. Practical applications for Kishore
+- **2026-12-01.** The 3,000 hours and 213 commits per day [S28] are his counts, not a runbook and not a forecast, and they do not change the decision-first helper for a Linux/DevOps operator.
 - **2026-11-30.** Do not treat the rigged-benchmark claim [S26] as a finding about Theo. The never-says-no ad is not withdrawn.
 - **2026-11-29.** The 9x line [S23] is not a reason to open a second coding account. The sandbox sentence [S24] is a product pitch.
 1. **AI agents:** adopt Playbook 1 skills (free, OSS) to reduce agent rework.
@@ -100,6 +104,7 @@ status: verified
 - **Board eligibility:** ai-engineering (harness tooling), creator (large YouTube education business, self-reported). Not startup (revenue unverified), not master.
 
 ## I. Profile evolution
+- **2026-12-01.** Before, the benchmark accusation [S26] and the account-split warning [S27] were his, and the never-says-no ad [S16] stood. After, he states 3,000 hours and 213 commits per day [S28]. That does not move those lines. The video method was not read.
 - **2026-11-30.** Before, the 9x multiple was his [S23] and the never-says-no ad [S16] stood. After, he accuses a public benchmark of being a paid Theo ranking [S26] and says main Google accounts should be kept off Antigravity [S27]. The ad is not withdrawn. The payment was not checked.
 - **2026-11-24 baseline.**
 - 2024: generalist AI commentary (Gemini, Ilya, "uneducated" about AI/Bitcoin) [posts 2024-05].
@@ -112,5 +117,6 @@ status: verified
 - **2026-11-29.** Before, he said frontier models are refusing [S20] and that he is focused on Cloudroom [S22], and the never-says-no ad [S16] was still up. After, the new claim is a 9x multi-account line and a verdict that OpenAI is losing [S23]. The sandbox line is repeated [S24]. The never-says-no ad is not withdrawn.
 
 ## Changelog
+- **2026-12-01.** Self-reported 3,000 hours and 213 commits per day [S28]. No method in the text. The benchmark accusation and the never-says-no ad stand.
 - **2026-11-30.** Benchmark accusation is his and unverified [S26]. Main Google accounts should be decoupled from Antigravity, in his words [S27].
 - **2026-11-29.** New claim is the 9x Codex comparison [S23]. Cloudroom sandbox [S24] continues [S18]. The never-says-no ad is not withdrawn.

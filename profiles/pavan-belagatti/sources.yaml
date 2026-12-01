@@ -249,3 +249,23 @@
   excerpt: "bottleneck is now shifting from writing code to reviewing and validating it."
   original: true
   confidence: high
+- id: S26
+  url: "https://x.com/Pavan_Belagatti/status/2127301567066132571"
+  author: "Pavan Belagatti"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He points at a skills readiness checklist for an AI software factory. The linked page was not fetched."
+  excerpt: "Prep your AI software factory with this skills readiness checklist for agents."
+  original: true
+  confidence: high
+- id: S27
+  url: "https://x.com/Pavan_Belagatti/status/2127420667348009171"
+  author: "Pavan Belagatti"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He asks whether developers have explored Virtual MCP Servers, and says they can help reduce token consumption and improve tool selection. The sentence cuts off at exposing. The linked page was not fetched."
+  excerpt: "have you explored Virtual MCP Servers?"
+  original: true
+  confidence: medium

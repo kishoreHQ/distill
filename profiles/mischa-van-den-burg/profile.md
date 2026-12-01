@@ -8,7 +8,7 @@ other_identities: [https://kubecraft.dev, https://roadmap.kubecraft.dev/]
 website: https://kubecraft.dev
 organization: KubeCraft (founder)
 role: Founder, KubeCraft; DevOps/Kubernetes YouTuber (self-described 120K subs)
-research_date: 2026-11-30
+research_date: 2026-12-01
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -31,6 +31,7 @@ status: verified
 - Communities: career-switchers into DevOps, homelab community.
 
 ## C. Core philosophy
+- **2026-12-01.** He says if your app goes down when a node reboots, you do not have a patching strategy, you have a reason not to patch [S21] (https://x.com/mischavdburg/status/2127432553783021574). He also links a page for help landing a Kubernetes job [S22] (https://x.com/mischavdburg/status/2127420393954709735). The page was not fetched. No placement rate is in the post. A separate post says deadlifts worked for his back pain [S23] (https://x.com/mischavdburg/status/2127388584315367522). That is personal and is not a method. [observed statement]
 - **2026-11-30.** He says you do not have a Kubernetes knowledge gap, you have a cluster you have not built yet [S20] (https://x.com/mischavdburg/status/2127070090600329618). A reply about a Dutch holding company and dividends is tax talk. It is not turned into a playbook. The homelab job link is his offer, and the page was not fetched. [observed statement]
 - **2026-11-29.** He says a homelab is the most relevant work experience you have [S19] (https://x.com/mischavdburg/status/2126707707566592306). Another post is a caption, "Game over for slackers," over an image that was not read, so the claim under the image is not stored. A third post offers a free roadmap for six-figure DevOps jobs. No placement rate is in the text. [observed statement]
 - **2026-11-28.** He says there are people who build things and people who rent access to things other people built, and that most people are on the renting side without having chosen it [S18] (https://x.com/mischavdburg/status/2126345312629362974). [observed statement]
@@ -42,6 +43,7 @@ status: verified
 - Infra: Self-host on cheap dedicated servers rather than cloud for his own business [S8].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-01.** The reboot line [S21] is an operations test. The job link [S22] states no placement number.
 - **Voice, 2026-11-30.** The cluster line [S20] is a slogan with a practice behind it, not a curriculum.
 - **Voice, 2026-11-29.** Short slogans. The homelab line [S19] is the only complete sentence with a claim.
 - **Tools, 2026-11-28.** No new tool name. The build-versus-rent line [S18] is a stance, not a stack.
@@ -72,6 +74,7 @@ status: verified
 - Risks: You own ops/on-call; backups essential. Metric: monthly infra cost, uptime.
 
 ## F. Evidence summary
+- **2026-12-01 refresh.** Appended 15 posts (15 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 142 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The deadlift line is not a playbook.
 - **2026-11-30 refresh.** Appended 17 posts (17 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 127 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. The tax reply is not a playbook.
 - **2026-11-29 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 110 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 105 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
@@ -87,6 +90,7 @@ status: verified
 - Risks: high-ticket coaching requires calls/coaching time - not low-maintenance.
 
 ## H. Practical applications for Kishore
+- **2026-12-01.** The reboot line [S21] is a patching test, the job link [S22] states no placement rate, and the deadlift line [S23] is not advice this file repeats.
 - **2026-11-30.** The cluster line [S20] matches building a small lab. The tax reply is not advice this file repeats.
 1. Content/startup: Copy the funnel structure (content -> quiz -> stage report -> offer) for an "AI agents for DevOps engineers" niche [S2][S3].
 2. DevOps/cost: Self-host DISTILL dashboards/agents on a cheap dedicated box or the existing box instead of paid cloud [S8].
@@ -94,6 +98,7 @@ status: verified
 - Board eligibility: creator (YouTube + funnel), startup (productized education business). Not ai-engineering.
 
 ## I. Profile evolution
+- **2026-12-01.** Before, the gap was an unbuilt cluster [S20]. After, he adds that an app which dies on reboot is a reason not to patch [S21]. That does not replace the cluster line. The job link states no placement rate [S22].
 - **2026-11-30.** The new line is that the gap is an unbuilt cluster [S20]. It does not replace the earlier per-project container note.
 - 2026-11-24 baseline. Nov 2024: generic cloud/DevOps motivation, homelab-on-resume [S10]. Feb 2026: career/salary/anti-tutorial messaging, AI-proof framing, Claude Code mention. Nov 2026: business infra expansion (Hetzner), Talos->Rancher, AI subscription pricing commentary, NVIDIA/Docker news takes [S8][S11][S12].
 - **2026-11-25.** The new cluster narrative is more specific than the baseline sample. It is still his telling of his own boxes.
@@ -103,5 +108,6 @@ status: verified
 - **2026-11-29.** Before, the isolation note was a rootless per-project container [S16]. After, the new line is that a homelab is the most relevant experience [S19]. That is a hiring slogan, not a measured placement result. The container line is not withdrawn.
 
 ## Changelog
+- **2026-12-01.** Reboot means no patching strategy [S21]. Job link has no placement rate [S22]. Deadlift line not used as advice.
 - **2026-11-30.** No Kubernetes knowledge gap, an unbuilt cluster [S20]. Tax reply not used.
 - **2026-11-29.** Homelab slogan [S19]. No new placement number.

@@ -169,3 +169,23 @@
   excerpt: "only buy subscriptions from another account. https://t.co/eMtEbgSyBu"
   original: true
   confidence: high
+- id: S18
+  url: "https://x.com/ironfisto/status/2127454047309570240"
+  author: "Mukul Lohar"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says he shipped a major update to fc-guard, an agentless host-side microVM monitor in Rust and C eBPF that runs outside the KVM boundary with zero bytes inside the guest. He states a 0-100 risk score with containment at 40, 70, and 90, and zero false positives on a cargo build --release. Those figures are his. He says the frontend was rebuilt in Next.js. The screenshot was not read. The repo was not fetched. Not a guide."
+  excerpt: "Today I shipped a major update to fc-guard an agentless, host-side microVM IDS/IPS and sub-second containment daemon written in Rust + C eBPF that runs 100% outside the KVM"
+  original: true
+  confidence: high
+- id: S19
+  url: "https://x.com/ironfisto/status/2127491383321878777"
+  author: "Mukul Lohar"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "A reply says he is going to open source fc-guard. That is a plan. The repo was not fetched."
+  excerpt: "soon i am going to open source"
+  original: true
+  confidence: high

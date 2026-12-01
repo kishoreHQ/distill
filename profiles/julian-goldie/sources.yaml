@@ -421,3 +421,79 @@
   excerpt: "BUILD and AUTOMATE anything with Obsidian "
   original: true
   confidence: low
+- id: S43
+  url: "https://x.com/JulianGoldieSEO/status/2127514254643241171"
+  author: "Julian Goldie"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He repeats that he is a millionaire and says that if he lost everything he would use seven AI plays to build it back. A marketing claim. This post does not contain the no-guarantee line. Not an opportunity."
+  excerpt: "If I lost everything tonight, I'd use these 7 AI plays to build it back:"
+  original: true
+  confidence: medium
+
+- id: S44
+  url: "https://x.com/JulianGoldieSEO/status/2127514256924975484"
+  author: "Julian Goldie"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "In the rebuild thread he says nine members at $49 a month would make $100 a week. His hypothetical. It is not a restatement of the AI Profit Boardroom price. Not an opportunity."
+  excerpt: "To make $100/week: 9 members at $49/month"
+  original: true
+  confidence: low
+
+- id: S45
+  url: "https://x.com/JulianGoldieSEO/status/2127514254836175124"
+  author: "Julian Goldie"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says one local-business client paying $450 a month would make $100 a week. His hypothetical. Not an opportunity."
+  excerpt: "To make $100/week: one client paying $450/month"
+  original: true
+  confidence: low
+
+- id: S46
+  url: "https://x.com/JulianGoldieSEO/status/2127514255133958167"
+  author: "Julian Goldie"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He names Polar Rank as the tool he would use to rank one page, and says renting one site for $450 a month would make $100 a week. His figure. Not an opportunity."
+  excerpt: "We use Polar Rank for this"
+  original: true
+  confidence: medium
+
+- id: S47
+  url: "https://x.com/JulianGoldieSEO/status/2127499156365222117"
+  author: "Julian Goldie"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "Stage 5 of a six-stage agent thread. He says the agent cannot send, spend, or delete without your yes. The human gate, restated. Results are not shown."
+  excerpt: "an agent that can't send, spend or delete without your yes"
+  original: true
+  confidence: high
+
+- id: S48
+  url: "https://x.com/JulianGoldieSEO/status/2127544455397875905"
+  author: "Julian Goldie"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says that after the six setup gaps are fixed, a cheaper model will beat the expensive one. His claim. Not an opportunity."
+  excerpt: "a cheaper model will beat the expensive one you're paying for."
+  original: true
+  confidence: medium
+
+- id: S49
+  url: "https://x.com/JulianGoldieSEO/status/2127499155744395764"
+  author: "Julian Goldie"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "Stage 3 of the same agent thread. He says to learn MCP and connectors so an agent can read a calendar, files, and an inbox. Not a new product. Results are not shown."
+  excerpt: "Learn: MCP + connectors"
+  original: true
+  confidence: high

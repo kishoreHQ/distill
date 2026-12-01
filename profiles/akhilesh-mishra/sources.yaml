@@ -282,3 +282,13 @@
   excerpt: "90% of comments are x posts add no value to either content or conversation. "
   original: true
   confidence: high
+- id: S29
+  url: "https://x.com/livingdevops/status/2127505927582761280"
+  author: "Akhilesh Mishra"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He points at Docker best practices for production. The linked page was not fetched. The stored text is one sentence."
+  excerpt: "Docker best practices that you must use in productions"
+  original: true
+  confidence: high

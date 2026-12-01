@@ -199,3 +199,35 @@
   excerpt: "Kubernetes knowledge gap."
   original: true
   confidence: high
+- id: S21
+  url: "https://x.com/mischavdburg/status/2127432553783021574"
+  author: "Mischa van den Burg"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says an app that goes down when a node reboots is not a patching strategy. It is a reason not to patch. His line."
+  excerpt: "If your app goes down when a node reboots, you don't have a patching strategy."
+  original: true
+  confidence: high
+
+- id: S22
+  url: "https://x.com/mischavdburg/status/2127420393954709735"
+  author: "Mischa van den Burg"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He links a page for help landing a Kubernetes job. The page was not fetched. No placement rate is in the post. His offer."
+  excerpt: "If you want help landing a Kubernetes job, go here:"
+  original: true
+  confidence: high
+
+- id: S23
+  url: "https://x.com/mischavdburg/status/2127388584315367522"
+  author: "Mischa van den Burg"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says deadlifts worked for his back pain. Personal. Not a Kubernetes method and not advice this file repeats."
+  excerpt: "It worked for me too. If you have back pain, do deadlifts"
+  original: true
+  confidence: high

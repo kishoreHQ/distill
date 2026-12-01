@@ -118,3 +118,43 @@
   excerpt: I haven’t yet set it up to its full utility though.
   original: true
   confidence: low
+- id: S13
+  url: "https://x.com/_swanand/status/2127440287048028596"
+  author: "Swanand"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says Gemini Neon's deep research artefacts are 10x better than Opus 5.5, and that Neon generates a readable report with tables, charts, colour-coding, and interactive elements. The 10x is his comparison. Not a benchmark this repo ran."
+  excerpt: "Gemini Neon's deep research artefacts are 10x better than Opus 5.5."
+  original: true
+  confidence: medium
+- id: S14
+  url: "https://x.com/_swanand/status/2127456998975541685"
+  author: "Swanand"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "A reply says deep research is a synonym for digging through a pile of information in a systematic manner and uncovering things."
+  excerpt: "dig through all this pile of information for me in a systematic manner"
+  original: true
+  confidence: high
+- id: S15
+  url: "https://x.com/_swanand/status/2127483607505846599"
+  author: "Swanand"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says Google digs deeper and looks at more links, or at least says it does, and that the most important stuff is usually buried near the top."
+  excerpt: "the most important stuff is usually buried near the top"
+  original: true
+  confidence: high
+- id: S16
+  url: "https://x.com/_swanand/status/2127483787529581025"
+  author: "Swanand"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says not to waste time getting the first report into the desired format, because a later chat can do the formatting."
+  excerpt: "Don't waste time getting the first report the way you want."
+  original: true
+  confidence: high

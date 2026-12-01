@@ -148,3 +148,23 @@
   excerpt: "grok bot is actually incredible"
   original: true
   confidence: medium
+- id: S16
+  url: "https://x.com/vatsal_sanghvi/status/2127332178623394254"
+  author: "Vatsal Sanghvi"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says he compared the top 100 apps in India and the US on Android and iOS. He states 31 versus 10 grossing slots for dating, matrimony, and live video chat, 32 versus 18 short-drama apps, and 21 versus 12 AI apps on grossing charts. He also states 44% and 39% for US video and media on Android and iOS. Those counts are his. The store charts were not fetched. He stays partial."
+  excerpt: "There are 31 grossing app slots across dating, matrimony and live video chat in India, versus just 10 in the US."
+  original: true
+  confidence: medium
+- id: S17
+  url: "https://x.com/vatsal_sanghvi/status/2127365905646866739"
+  author: "Vatsal Sanghvi"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says he came across at least 5 people, 35 or older, working, and single, who talk to GPT for hours about personal life and also use Instinct or similar agents. He calls an AI assistant crossed with a companion an underrated consumer opportunity. His hypothesis. Not a shipped product and not revenue. He stays partial."
+  excerpt: "there's a massive whitespace for an AI assistant x companion"
+  original: true
+  confidence: medium

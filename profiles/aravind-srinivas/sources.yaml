@@ -530,3 +530,53 @@
   excerpt: "not ignoring Pro users. We don’t want to overpromise and underdeliver. A lot of persistent coworker products"
   original: true
   confidence: medium
+- id: S54
+  url: "https://x.com/AravSrinivas/status/2127431063932948988"
+  author: "Aravind Srinivas"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He shows an RSA tutorial video he says the agent generated, and says they will share the skill inside the harness that lets Computer produce educational videos during the week. His product plan. The skill file is not in this repo."
+  excerpt: "We will be sharing the skill inside the harness that allows Computer to produce educational videos like these during the week."
+  original: true
+  confidence: high
+- id: S55
+  url: "https://x.com/AravSrinivas/status/2127435993674641499"
+  author: "Aravind Srinivas"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says another game, Aphelion Station, was built in multi-agent mode with Fable 5.2 as orchestrator and Gemini Neon subagents, at a total cost of about $1240. His cost. Employer product."
+  excerpt: "Total cost: about $1240 in multi-agent mode."
+  original: true
+  confidence: high
+- id: S56
+  url: "https://x.com/AravSrinivas/status/2127500549990002950"
+  author: "Aravind Srinivas"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says they now have a Perplexity Teammate that can turn any website into an iOS or Android app, closing the loop with an emulator and preview. His product claim."
+  excerpt: "turn any website into an iOS or Android app, closing the loop with an emulator and preview."
+  original: true
+  confidence: high
+- id: S57
+  url: "https://x.com/AravSrinivas/status/2127500717888004339"
+  author: "Aravind Srinivas"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "The next post names the website-to-app Teammate Mobile Developer Teammate and points at a link. His product name."
+  excerpt: "Mobile Developer Teammate"
+  original: true
+  confidence: high
+- id: S58
+  url: "https://x.com/AravSrinivas/status/2127537949768372703"
+  author: "Aravind Srinivas"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says the 90th percentile Perplexity employee uses 141 agent hours weekly, growing at 28% week over week and 8x-ing in two months. His count of his employees. Not a forecast."
+  excerpt: "The 90th percentile Perplexity employee uses 141 agent hours weekly"
+  original: true
+  confidence: high

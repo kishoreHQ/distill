@@ -1,14 +1,14 @@
 id: open-core-cli
 title: Free DevOps CLI with a paid desktop app, shipped slowly
-as_of: "2026-11-30"
+as_of: '2026-12-01'
 status: hypothesis
-disclaimer: "Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore."
-hypothesis: >
-  Keep a small DevOps or agent utility as a free open-source CLI, and charge once for a desktop app
-  for people who do not live in the terminal. Tw93 describes that split for Mole and for Pake.
-  He also says he answered support by hand and automated a reply only after the question repeated.
-  That is a slow path. It fits low capital. It does not fit a wish for fast revenue.
-domains: [developer-tools-oss, indie-hacking]
+disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
+hypothesis: 'Keep a small DevOps or agent utility as a free open-source CLI, and charge once for a desktop app for people who do not live in the terminal. Tw93 describes that split for Mole and for Pake. He also says he answered support by hand and automated a reply only after the question repeated. That is a slow path. It fits low capital. It does not fit a wish for fast revenue.
+
+  '
+domains:
+- developer-tools-oss
+- indie-hacking
 dimensions:
   market_pull:
     score: 6
@@ -32,59 +32,60 @@ dimensions:
     score: 7
     note: Low capital if support stays manual. Reputation risk if the paid app is a thin wrapper. Refund behaviour is his, not a template.
 evidence:
-  - profile: tw93
-    source: S7
-    url: https://x.com/HiTw93/status/2122339080101060730
-    note: Launch post. CLI stays free. Native app is one purchase.
-  - profile: tw93
-    source: S4
-    url: https://tw93.fun/2026-08-16/mole-mac.html
-    note: Mole essay. Ledger description records manual support, a later automation threshold, and a self-reported refund rate under 0.8%.
-  - profile: tw93
-    source: S6
-    url: https://github.com/tw93/Pake
-    note: README line in the ledger. Free open-source CLI plus a desktop app.
-  - profile: tw93
-    source: S17
-    url: https://x.com/HiTw93/status/2125598323327508840
-    note: His Black Friday price, $15.20 until December 1. Not a market rate.
-  - profile: tw93
-    source: S19
-    url: https://x.com/HiTw93/status/2125736229828518143
-    note: Basic features on CLI and GUI. He says the GUI has features the CLI does not.
-  - profile: tw93
-    source: S18
-    url: https://x.com/HiTw93/status/2125450228455383474
-    note: Chinese post. No telemetry beyond activation binding, in his words.
-  - profile: tw93
-    source: S20
-    url: https://x.com/HiTw93/status/2125916971908866280
-    note: Same $15.20, now named for Mac and Windows, with a 14-day refund he states. Not a new price.
-  - profile: tw93
-    source: S23
-    url: https://x.com/HiTw93/status/2125768705309331769
-    note: He says the Mac open-source build stays free. The App Store price of 88 is his.
-  - profile: tw93
-    source: S25
-    url: https://x.com/HiTw93/status/2126202160740524186
-    note: He says an 8折 discount is a burden next to full-price buyers and that he does not like marketing Mole. Not a new dollar price. Score unchanged.
-  - profile: tw93
-    source: S34
-    url: https://x.com/HiTw93/status/2127176026304475429
-    note: Last day of the only sale. Mac and Windows apps still 20% off at $15.20, one-time, no subscription. Same price.
-  - profile: tw93
-    source: S35
-    url: https://x.com/HiTw93/status/2126882002297356482
-    note: AI-component removal and Copilot-key changes are not going into Mole for now. A scope boundary, not a new price.
-  - profile: tw93
-    source: S36
-    url: https://x.com/HiTw93/status/2127021775146123728
-    note: A reply puts the word for money in quotes and states no amount. Not a sales total.
+- profile: tw93
+  source: S7
+  url: https://x.com/HiTw93/status/2122339080101060730
+  note: Launch post. CLI stays free. Native app is one purchase.
+- profile: tw93
+  source: S4
+  url: https://tw93.fun/2026-08-16/mole-mac.html
+  note: Mole essay. Ledger description records manual support, a later automation threshold, and a self-reported refund rate under 0.8%.
+- profile: tw93
+  source: S6
+  url: https://github.com/tw93/Pake
+  note: README line in the ledger. Free open-source CLI plus a desktop app.
+- profile: tw93
+  source: S17
+  url: https://x.com/HiTw93/status/2125598323327508840
+  note: His Black Friday price, $15.20 until December 1. Not a market rate.
+- profile: tw93
+  source: S19
+  url: https://x.com/HiTw93/status/2125736229828518143
+  note: Basic features on CLI and GUI. He says the GUI has features the CLI does not.
+- profile: tw93
+  source: S18
+  url: https://x.com/HiTw93/status/2125450228455383474
+  note: Chinese post. No telemetry beyond activation binding, in his words.
+- profile: tw93
+  source: S20
+  url: https://x.com/HiTw93/status/2125916971908866280
+  note: Same $15.20, now named for Mac and Windows, with a 14-day refund he states. Not a new price.
+- profile: tw93
+  source: S23
+  url: https://x.com/HiTw93/status/2125768705309331769
+  note: He says the Mac open-source build stays free. The App Store price of 88 is his.
+- profile: tw93
+  source: S25
+  url: https://x.com/HiTw93/status/2126202160740524186
+  note: He says an 8折 discount is a burden next to full-price buyers and that he does not like marketing Mole. Not a new dollar price. Score unchanged.
+- profile: tw93
+  source: S34
+  url: https://x.com/HiTw93/status/2127176026304475429
+  note: Last day of the only sale. Mac and Windows apps still 20% off at $15.20, one-time, no subscription. Same price.
+- profile: tw93
+  source: S35
+  url: https://x.com/HiTw93/status/2126882002297356482
+  note: AI-component removal and Copilot-key changes are not going into Mole for now. A scope boundary, not a new price.
+- profile: tw93
+  source: S36
+  url: https://x.com/HiTw93/status/2127021775146123728
+  note: A reply puts the word for money in quotes and states no amount. Not a sales total.
 risks:
-  - Star counts are not revenue. The ledger does not disclose his sales total.
-  - Copying the shape without a painful workflow of one's own is how this becomes a wrapper.
+- Star counts are not revenue. The ledger does not disclose his sales total.
+- Copying the shape without a painful workflow of one's own is how this becomes a wrapper.
 non_claims:
-  - Not a claim that a DevOps CLI will reach Mole's star count or refund rate.
-  - Not a claim that Tw93 advised Kishore.
-  - His 2026-11-29 Mac Mini sentence is an operating note. It is not a new dollar price. The $15.20 line and the free Mac build are not revised. This does not change the score.
-  - The 2026-11-30 sale post repeats $15.20. The Mole boundary on Windows AI removal is not a second price. A reply states no revenue amount. This does not change the score.
+- Not a claim that a DevOps CLI will reach Mole's star count or refund rate.
+- Not a claim that Tw93 advised Kishore.
+- His 2026-11-29 Mac Mini sentence is an operating note. It is not a new dollar price. The $15.20 line and the free Mac build are not revised. This does not change the score.
+- The 2026-11-30 sale post repeats $15.20. The Mole boundary on Windows AI removal is not a second price. A reply states no revenue amount. This does not change the score.
+- Tw93's 2026-12-01 window does not restate the $15.20 price. The 250-刀 and 99-刀 lines are his subscription notes, not a new list price. The fetch was capped at 75. This does not change the score.

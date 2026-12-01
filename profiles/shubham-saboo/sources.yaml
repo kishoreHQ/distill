@@ -259,3 +259,23 @@
   excerpt: "let gemini directly in Antigravity drive it and open the app for me to review after the first pass. It's"
   original: true
   confidence: high
+- id: S27
+  url: "https://x.com/Saboo_Shubham_/status/2127479470835855467"
+  author: "Shubham Saboo"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says he is using Neon for 98% of the stuff, sometimes Carbon for very hard tasks, and he recommends experimenting with Orchestrator with Neon and Hydrogen in Antigravity. The 98% is his usage, not a plan price."
+  excerpt: "I am using Neon for 98% of the stuff. Sometimes use Carbon for very hard tasks. Feel free to experiment, or better, I would recommend experimenting with Orchestrator with Neon and Hydrogen in Antigravity."
+  original: true
+  confidence: high
+- id: S28
+  url: "https://x.com/Saboo_Shubham_/status/2127295116964745352"
+  author: "Shubham Saboo"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says to be delusional with prompts, and shows a prompt asking Gemini 4 Neon with an Antigravity agent swarm to shrink Gemma 4 for 16 GB laptops by driving Colab GPUs headless via CLI. His prompt. Not a published method."
+  excerpt: "Shrink Gemma 4 for 16 GB laptops by driving Colab GPUs headless via CLI"
+  original: true
+  confidence: high

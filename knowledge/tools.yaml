@@ -1,265 +1,305 @@
-# Tools and stacks named in the imported sources. A row is not a recommendation.
 - name: Claude Code
-  note: >
-    Levels uses it for a vendor-spend audit and for coding on a VPS [pieter-levels S3] [pieter-levels S5].
-    Tw93's annual app list says the Claude Code CLI is part of a smaller daily set [tw93 S10].
+  note: 'Levels uses it for a vendor-spend audit and for coding on a VPS [pieter-levels S3] [pieter-levels S5]. Tw93''s annual app list says the Claude Code CLI is part of a smaller daily set [tw93 S10].
+
+    '
   evidence:
-    - profile: pieter-levels
-      source: S3
-    - profile: pieter-levels
-      source: S5
-    - profile: tw93
-      source: S10
+  - profile: pieter-levels
+    source: S3
+  - profile: pieter-levels
+    source: S5
+  - profile: tw93
+    source: S10
 - name: Codex CLI
-  note: >
-    Steinberger describes running many Codex instances for review [peter-steinberger S7].
-    Dörr notes, as his own observation, that Claude is good at driving Codex [tom-dorr S7].
+  note: 'Steinberger describes running many Codex instances for review [peter-steinberger S7]. Dörr notes, as his own observation, that Claude is good at driving Codex [tom-dorr S7].
+
+    '
   evidence:
-    - profile: peter-steinberger
-      source: S7
-    - profile: tom-dorr
-      source: S7
+  - profile: peter-steinberger
+    source: S7
+  - profile: tom-dorr
+    source: S7
 - name: OpenClaw
-  note: >
-    The OpenClaw README in Steinberger's ledger calls it an agent that acts across platforms [peter-steinberger S3].
-    Saboo says his agent group started on OpenClaw and later also used Hermes, both from Telegram [shubham-saboo S7].
+  note: 'The OpenClaw README in Steinberger''s ledger calls it an agent that acts across platforms [peter-steinberger S3]. Saboo says his agent group started on OpenClaw and later also used Hermes, both from Telegram [shubham-saboo S7].
+
+    '
   evidence:
-    - profile: peter-steinberger
-      source: S3
-    - profile: shubham-saboo
-      source: S7
+  - profile: peter-steinberger
+    source: S3
+  - profile: shubham-saboo
+    source: S7
 - name: MCP servers
-  note: >
-    Mishra's post comments on AWS shipping an official EKS MCP server [akhilesh-mishra S10].
-    That is a cloud-operations surface, not a general endorsement of every MCP server in the feeds.
+  note: 'Mishra''s post comments on AWS shipping an official EKS MCP server [akhilesh-mishra S10]. That is a cloud-operations surface, not a general endorsement of every MCP server in the feeds.
+
+    '
   evidence:
-    - profile: akhilesh-mishra
-      source: S10
+  - profile: akhilesh-mishra
+    source: S10
 - name: Cron-scheduled LLM scripts
-  note: >
-    Levels describes worker scripts on an hourly, daily, weekly, or monthly schedule for work he says humans used to do, including moderation and sales [pieter-levels S4].
+  note: 'Levels describes worker scripts on an hourly, daily, weekly, or monthly schedule for work he says humans used to do, including moderation and sales [pieter-levels S4].
+
+    '
   evidence:
-    - profile: pieter-levels
-      source: S4
+  - profile: pieter-levels
+    source: S4
 - name: Hetzner VPS
-  note: >
-    Levels posts that he shipped from a phone via SSH onto a Hetzner VPS running Claude Code [pieter-levels S13].
-    The ledger's description of his cost post also names Hetzner consolidation. That figure is self-reported.
+  note: 'Levels posts that he shipped from a phone via SSH onto a Hetzner VPS running Claude Code [pieter-levels S13]. The ledger''s description of his cost post also names Hetzner consolidation. That figure is self-reported.
+
+    '
   evidence:
-    - profile: pieter-levels
-      source: S13
+  - profile: pieter-levels
+    source: S13
 - name: GitHub Actions as a curator
-  note: >
-    Dörr's repo_posts README says a scheduled GitHub Actions workflow rebuilds the showcase and that suggestions via issues are not accepted [tom-dorr S16].
+  note: 'Dörr''s repo_posts README says a scheduled GitHub Actions workflow rebuilds the showcase and that suggestions via issues are not accepted [tom-dorr S16].
+
+    '
   evidence:
-    - profile: tom-dorr
-      source: S16
+  - profile: tom-dorr
+    source: S16
 - name: Kestra
-  note: >
-    Mishra's essay walks through a ServiceNow-triggered Kestra flow (repo, Terraform, approval, Ansible, Slack). The ledger says the sponsorship status of that post was not established [akhilesh-mishra S4].
+  note: 'Mishra''s essay walks through a ServiceNow-triggered Kestra flow (repo, Terraform, approval, Ansible, Slack). The ledger says the sponsorship status of that post was not established [akhilesh-mishra S4].
+
+    '
   evidence:
-    - profile: akhilesh-mishra
-      source: S4
+  - profile: akhilesh-mishra
+    source: S4
 - name: Gemini 4 Neon harness
-  note: >
-    Srinivas says Perplexity passed 120B Neon tokens in three days and will tune the harness
-    for formatting and task duration [aravind-srinivas S26]. The token count is his statement.
+  note: 'Srinivas says Perplexity passed 120B Neon tokens in three days and will tune the harness for formatting and task duration [aravind-srinivas S26]. The token count is his statement.
+
+    '
   evidence:
-    - profile: aravind-srinivas
-      source: S26
+  - profile: aravind-srinivas
+    source: S26
 - name: Google Workspace MCP
-  note: >
-    Saboo says the Workspace MCP server and CLI are generally available, with DLP and
-    human-in-the-loop controls [shubham-saboo S14]. He already promotes his employer's agent work.
+  note: 'Saboo says the Workspace MCP server and CLI are generally available, with DLP and human-in-the-loop controls [shubham-saboo S14]. He already promotes his employer''s agent work.
+
+    '
   evidence:
-    - profile: shubham-saboo
-      source: S14
+  - profile: shubham-saboo
+    source: S14
 - name: Mole
-  note: >
-    Tw93 says Mole can now clean idle AI tools, dead hooks, finished worktrees, and leftovers
-    from uninstalled AI tools [tw93 S15]. On 2026-11-25 he says his products add no telemetry
-    beyond activation binding [tw93 S18], and he posts a $15.20 sale [tw93 S17]. The price is his.
-    On 2026-11-30 the last day of that sale is still $15.20, one-time, no subscription [tw93 S34].
-    He says AI-component removal and Copilot-key changes are not going into Mole for now [tw93 S35].
+  note: 'Tw93 says Mole can now clean idle AI tools, dead hooks, finished worktrees, and leftovers from uninstalled AI tools [tw93 S15]. On 2026-11-25 he says his products add no telemetry beyond activation binding [tw93 S18], and he posts a $15.20 sale [tw93 S17]. The price is his. On 2026-11-30 the last day of that sale is still $15.20, one-time, no subscription [tw93 S34]. He says AI-component removal and Copilot-key changes are not going into Mole for now [tw93 S35].
+
+    '
   evidence:
-    - profile: tw93
-      source: S15
-    - profile: tw93
-      source: S17
-    - profile: tw93
-      source: S18
-    - profile: tw93
-      source: S34
-    - profile: tw93
-      source: S35
+  - profile: tw93
+    source: S15
+  - profile: tw93
+    source: S17
+  - profile: tw93
+    source: S18
+  - profile: tw93
+    source: S34
+  - profile: tw93
+    source: S35
 - name: Perplexity Time Machine
-  note: >
-    Srinivas says it shows a model the web as of a chosen date so post-training can score
-    predictions without the live page leaking the answer [aravind-srinivas S29]. He states
-    Search API at $5 per 1,000 requests and Context API at $1 per 1,000 URLs [aravind-srinivas S30].
-    Those prices are his. This is his employer's API, not a runbook helper.
+  note: 'Srinivas says it shows a model the web as of a chosen date so post-training can score predictions without the live page leaking the answer [aravind-srinivas S29]. He states Search API at $5 per 1,000 requests and Context API at $1 per 1,000 URLs [aravind-srinivas S30]. Those prices are his. This is his employer''s API, not a runbook helper.
+
+    '
   evidence:
-    - profile: aravind-srinivas
-      source: S29
-    - profile: aravind-srinivas
-      source: S30
+  - profile: aravind-srinivas
+    source: S29
+  - profile: aravind-srinivas
+    source: S30
 - name: Antigravity harness
-  note: >
-    Saboo says caching and harness improvements raised Gemini 4 Neon subscription usage by
-    close to 75% in five days [shubham-saboo S15]. Finn says a swarm spun up seven Gemini Neon
-    agents and an orchestrator picked a winner on his app [alex-finn S14]. Both figures and
-    demos are theirs. Saboo works on the product.
+  note: 'Saboo says caching and harness improvements raised Gemini 4 Neon subscription usage by close to 75% in five days [shubham-saboo S15]. Finn says a swarm spun up seven Gemini Neon agents and an orchestrator picked a winner on his app [alex-finn S14]. Both figures and demos are theirs. Saboo works on the product.
+
+    '
   evidence:
-    - profile: shubham-saboo
-      source: S15
-    - profile: alex-finn
-      source: S14
+  - profile: shubham-saboo
+    source: S15
+  - profile: alex-finn
+    source: S14
 - name: gog
-  note: >
-    Steinberger says Google built an MCP and is forbidding CLIs like gog unless you pay more
-    [peter-steinberger S23]. He says he built gog so agents call the API [peter-steinberger S24].
-    The terms page was not fetched.
+  note: 'Steinberger says Google built an MCP and is forbidding CLIs like gog unless you pay more [peter-steinberger S23]. He says he built gog so agents call the API [peter-steinberger S24]. The terms page was not fetched.
+
+    '
   evidence:
-    - profile: peter-steinberger
-      source: S23
-    - profile: peter-steinberger
-      source: S24
+  - profile: peter-steinberger
+    source: S23
+  - profile: peter-steinberger
+    source: S24
 - name: snowOps
-  note: >
-    Mishra points at snowOps as a game per Kubernetes incident [akhilesh-mishra S15].
-    A learning drill he is promoting, not a production control plane.
+  note: 'Mishra points at snowOps as a game per Kubernetes incident [akhilesh-mishra S15]. A learning drill he is promoting, not a production control plane.
+
+    '
   evidence:
-    - profile: akhilesh-mishra
-      source: S15
+  - profile: akhilesh-mishra
+    source: S15
 - name: pi-faster
-  note: >
-    Gupta points at pi-faster as a `/fast` toggle in Pi across three labs whose fast-mode
-    configs differ [arnav-gupta R-14]. The repo was not fetched. He does not publish a benchmark.
+  note: 'Gupta points at pi-faster as a `/fast` toggle in Pi across three labs whose fast-mode configs differ [arnav-gupta R-14]. The repo was not fetched. He does not publish a benchmark.
+
+    '
   evidence:
-    - profile: arnav-gupta
-      source: R-14
+  - profile: arnav-gupta
+    source: R-14
 - name: HarnessRouter
-  note: >
-    Dörr links HarnessRouter as one API over Codex, Claude Code, Hermes, Pi, and DeepSeek
-    [tom-dorr S19]. He does not say he built it. The repo was not fetched. A mention is not a recommendation.
+  note: 'Dörr links HarnessRouter as one API over Codex, Claude Code, Hermes, Pi, and DeepSeek [tom-dorr S19]. He does not say he built it. The repo was not fetched. A mention is not a recommendation.
+
+    '
   evidence:
-    - profile: tom-dorr
-      source: S19
+  - profile: tom-dorr
+    source: S19
 - name: Perplexity Teammates
-  note: >
-    Srinivas says Teammates adoption doubles every ten days among external Max users at a
-    $200/mo tier he names [aravind-srinivas S34]. The same day he says Neon did 100B+ tokens
-    in one day [aravind-srinivas S33]. Both figures are his. This is his employer's product.
+  note: 'Srinivas says Teammates adoption doubles every ten days among external Max users at a $200/mo tier he names [aravind-srinivas S34]. The same day he says Neon did 100B+ tokens in one day [aravind-srinivas S33]. Both figures are his. This is his employer''s product.
+
+    '
   evidence:
-    - profile: aravind-srinivas
-      source: S34
-    - profile: aravind-srinivas
-      source: S33
+  - profile: aravind-srinivas
+    source: S34
+  - profile: aravind-srinivas
+    source: S33
 - name: Perplexity Computer simulations
-  note: >
-    Srinivas says simulations close the loop faster than waiting for real-world feedback, and that Perplexity Computer is getting good at practical simulations for business owners [aravind-srinivas S38]. His claim. Employer product. The same window he says a chief-of-staff teammate can orchestrate others [aravind-srinivas S37].
+  note: 'Srinivas says simulations close the loop faster than waiting for real-world feedback, and that Perplexity Computer is getting good at practical simulations for business owners [aravind-srinivas S38]. His claim. Employer product. The same window he says a chief-of-staff teammate can orchestrate others [aravind-srinivas S37].
+
+    '
   evidence:
-    - profile: aravind-srinivas
-      source: S38
-    - profile: aravind-srinivas
-      source: S37
+  - profile: aravind-srinivas
+    source: S38
+  - profile: aravind-srinivas
+    source: S37
 - name: Antigravity pull requests
-  note: >
-    Saboo says a GitHub pull-request view is live in Antigravity chat [shubham-saboo S20]. The same day he says two prompts nearly solved video editing [shubham-saboo S18]. Both are his, and he works on the product. A 16-line research skill is named and the file was not fetched [shubham-saboo S19].
+  note: 'Saboo says a GitHub pull-request view is live in Antigravity chat [shubham-saboo S20]. The same day he says two prompts nearly solved video editing [shubham-saboo S18]. Both are his, and he works on the product. A 16-line research skill is named and the file was not fetched [shubham-saboo S19].
+
+    '
   evidence:
-    - profile: shubham-saboo
-      source: S20
-    - profile: shubham-saboo
-      source: S18
-    - profile: shubham-saboo
-      source: S19
+  - profile: shubham-saboo
+    source: S20
+  - profile: shubham-saboo
+    source: S18
+  - profile: shubham-saboo
+    source: S19
 - name: Tracekit
-  note: >
-    An aggregator post describes Tracekit as a recorder that approves or blocks each agent tool call and signs a log the agent cannot alter [x-githubprojects S11]. The repo was not fetched. A feed item, not a recommendation.
+  note: 'An aggregator post describes Tracekit as a recorder that approves or blocks each agent tool call and signs a log the agent cannot alter [x-githubprojects S11]. The repo was not fetched. A feed item, not a recommendation.
+
+    '
   evidence:
-    - profile: x-githubprojects
-      source: S11
+  - profile: x-githubprojects
+    source: S11
 - name: phone-harness
-  note: >
-    An aggregator post says phone-harness lets Claude Code or Codex operate a real iPhone or Android [x-githubprojects S12]. The repo was not fetched. Not a recommendation to point an agent at a phone.
+  note: 'An aggregator post says phone-harness lets Claude Code or Codex operate a real iPhone or Android [x-githubprojects S12]. The repo was not fetched. Not a recommendation to point an agent at a phone.
+
+    '
   evidence:
-    - profile: x-githubprojects
-      source: S12
+  - profile: x-githubprojects
+    source: S12
 - name: Ix
-  note: >
-    Dörr links Ix as a persistent graph of symbols, calls, imports, and relationships so agents can query structure instead of grepping [tom-dorr S21]. He does not say he built it. The repo was not fetched.
+  note: 'Dörr links Ix as a persistent graph of symbols, calls, imports, and relationships so agents can query structure instead of grepping [tom-dorr S21]. He does not say he built it. The repo was not fetched.
+
+    '
   evidence:
-    - profile: tom-dorr
-      source: S21
+  - profile: tom-dorr
+    source: S21
 - name: Council of High Intelligence
-  note: >
-    Dörr links Council of High Intelligence as structured debates between personas in Claude Code, Codex, and Gemini CLI [tom-dorr S22]. He does not say he built it. The repo was not fetched. A mention is not a recommendation.
+  note: 'Dörr links Council of High Intelligence as structured debates between personas in Claude Code, Codex, and Gemini CLI [tom-dorr S22]. He does not say he built it. The repo was not fetched. A mention is not a recommendation.
+
+    '
   evidence:
-    - profile: tom-dorr
-      source: S22
+  - profile: tom-dorr
+    source: S22
 - name: Teammates automations
-  note: >
-    Srinivas says external Teammates automations grew 27x since launch three weeks earlier, and that a multi-agent game cost about $1,160 [aravind-srinivas S41] [aravind-srinivas S43]. Both figures are his. Employer product. Computer's game-making requests, he says, grew 158% [aravind-srinivas S44].
+  note: 'Srinivas says external Teammates automations grew 27x since launch three weeks earlier, and that a multi-agent game cost about $1,160 [aravind-srinivas S41] [aravind-srinivas S43]. Both figures are his. Employer product. Computer''s game-making requests, he says, grew 158% [aravind-srinivas S44].
+
+    '
   evidence:
-    - profile: aravind-srinivas
-      source: S41
-    - profile: aravind-srinivas
-      source: S43
-    - profile: aravind-srinivas
-      source: S44
+  - profile: aravind-srinivas
+    source: S41
+  - profile: aravind-srinivas
+    source: S43
+  - profile: aravind-srinivas
+    source: S44
 - name: Scarlet
-  note: >
-    Saboo says Scarlet, from Matthew Berman, with Gemini 4 Neon, is an open-source editor that can be driven from Antigravity [shubham-saboo S21]. He does not say he built Scarlet. He works on Antigravity.
+  note: 'Saboo says Scarlet, from Matthew Berman, with Gemini 4 Neon, is an open-source editor that can be driven from Antigravity [shubham-saboo S21]. He does not say he built Scarlet. He works on Antigravity.
+
+    '
   evidence:
-    - profile: shubham-saboo
-      source: S21
+  - profile: shubham-saboo
+    source: S21
 - name: Mac Mini as the agent employee
-  note: >
-    Tw93 says an indie engineer should count the machine that runs the agent as an employee, and he names a buy-out Mac Mini [tw93 S26]. A reply calls that a silicon-based hire [tw93 S27]. His model. Not a price.
+  note: 'Tw93 says an indie engineer should count the machine that runs the agent as an employee, and he names a buy-out Mac Mini [tw93 S26]. A reply calls that a silicon-based hire [tw93 S27]. His model. Not a price.
+
+    '
   evidence:
-    - profile: tw93
-      source: S26
-    - profile: tw93
-      source: S27
+  - profile: tw93
+    source: S26
+  - profile: tw93
+    source: S27
 - name: Firecracker
-  note: >
-    Lohar says a screenshot is what it takes to boot his own OS in Firecracker [mukul-lohar S15]. The image was not read. Not a guide. An earlier post says he is experimenting [mukul-lohar S13].
+  note: 'Lohar says a screenshot is what it takes to boot his own OS in Firecracker [mukul-lohar S15]. The image was not read. Not a guide. An earlier post says he is experimenting [mukul-lohar S13].
+
+    '
   evidence:
-    - profile: mukul-lohar
-      source: S15
-    - profile: mukul-lohar
-      source: S13
+  - profile: mukul-lohar
+    source: S15
+  - profile: mukul-lohar
+    source: S13
 - name: Neon code-audit Teammate
-  note: >
-    Srinivas says they built a Teammate that uses Neon to audit code generated by Claude for bugs, hidden overrides, or misaligned token usage [aravind-srinivas S49]. The same window he says about 70% of external tokens were Computer and Teammates [aravind-srinivas S48]. Both are his. Employer product.
+  note: 'Srinivas says they built a Teammate that uses Neon to audit code generated by Claude for bugs, hidden overrides, or misaligned token usage [aravind-srinivas S49]. The same window he says about 70% of external tokens were Computer and Teammates [aravind-srinivas S48]. Both are his. Employer product.
+
+    '
   evidence:
-    - profile: aravind-srinivas
-      source: S49
-    - profile: aravind-srinivas
-      source: S48
+  - profile: aravind-srinivas
+    source: S49
+  - profile: aravind-srinivas
+    source: S48
 - name: MCP app in three harnesses
-  note: >
-    Saboo says an MCP app now runs inside Antigravity, Claude Code, and Codex and draws the diagram in the chat [shubham-saboo S23]. The adjacent star count does not name the repository [shubham-saboo S24]. He works on Antigravity.
+  note: 'Saboo says an MCP app now runs inside Antigravity, Claude Code, and Codex and draws the diagram in the chat [shubham-saboo S23]. The adjacent star count does not name the repository [shubham-saboo S24]. He works on Antigravity.
+
+    '
   evidence:
-    - profile: shubham-saboo
-      source: S23
-    - profile: shubham-saboo
-      source: S24
+  - profile: shubham-saboo
+    source: S23
+  - profile: shubham-saboo
+    source: S24
 - name: fc-guard
-  note: >
-    Lohar says he built fc-guard in Rust to monitor Firecracker VMs, because host eBPF cannot see guest syscalls [mukul-lohar S16]. The sentence cuts off. The repo was not fetched. Not a guide.
+  note: Lohar says he built fc-guard in Rust to monitor Firecracker VMs, because host eBPF cannot see guest syscalls [mukul-lohar S16]. The sentence cuts off. The repo was not fetched. Not a guide. On 2026-12-01 he says a major update stays outside the guest, with zero bytes inside, and that he will open source it [mukul-lohar S18] [mukul-lohar S19]. The repo was still not fetched.
   evidence:
-    - profile: mukul-lohar
-      source: S16
+  - profile: mukul-lohar
+    source: S16
+  - profile: mukul-lohar
+    source: S18
+  - profile: mukul-lohar
+    source: S19
 - name: MegaMemory
-  note: >
-    Dörr links MegaMemory as a persistent knowledge graph of concepts, architecture, and decisions for coding agents [tom-dorr S27]. He does not say he built it. The repo was not fetched.
+  note: 'Dörr links MegaMemory as a persistent knowledge graph of concepts, architecture, and decisions for coding agents [tom-dorr S27]. He does not say he built it. The repo was not fetched.
+
+    '
   evidence:
-    - profile: tom-dorr
-      source: S27
+  - profile: tom-dorr
+    source: S27
 - name: Front-End Checklist
-  note: >
-    An aggregator post describes Front-End Checklist as 386 frontend rules an MCP-capable agent can audit against [x-githubprojects S16]. The repo was not fetched. A feed item, not a recommendation.
+  note: 'An aggregator post describes Front-End Checklist as 386 frontend rules an MCP-capable agent can audit against [x-githubprojects S16]. The repo was not fetched. A feed item, not a recommendation.
+
+    '
   evidence:
-    - profile: x-githubprojects
-      source: S16
+  - profile: x-githubprojects
+    source: S16
+- name: T3 Connect
+  note: Theo says T3 Connect is free, sets up a tunnel with GitHub auth, and auto promotes to lan [theo-browne S33] [theo-browne S32]. He also says you can call T3 Code a harness [theo-browne S30] and that he is pro MCP [theo-browne S31]. His product. Telemetry posts are not settled by these lines.
+  evidence:
+  - profile: theo-browne
+    source: S33
+  - profile: theo-browne
+    source: S32
+  - profile: theo-browne
+    source: S30
+  - profile: theo-browne
+    source: S31
+- name: Website-to-app Teammate
+  note: Srinivas says a Perplexity Teammate can turn a website into an iOS or Android app [aravind-srinivas S56]. The same window he states about $1,240 for another multi-agent game [aravind-srinivas S55] and 141 agent hours a week at the 90th percentile of Perplexity employees [aravind-srinivas S58]. Those figures are his. Employer product.
+  evidence:
+  - profile: aravind-srinivas
+    source: S56
+  - profile: aravind-srinivas
+    source: S55
+  - profile: aravind-srinivas
+    source: S58
+- name: HYPEREXTRACT
+  note: Dörr links HYPEREXTRACT as a CLI that turns unstructured documents into lists, sets, graphs, hypergraphs, and timelines [tom-dorr S29]. He does not say he built it. The repo was not fetched. A link is not a procedure.
+  evidence:
+  - profile: tom-dorr
+    source: S29
+- name: mailflare
+  note: An aggregator day list leads with hieunc229/mailflare [gittrend S10]. The repo was not fetched. A feed item, not a recommendation.
+  evidence:
+  - profile: gittrend
+    source: S10

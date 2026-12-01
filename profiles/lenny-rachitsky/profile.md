@@ -8,7 +8,7 @@ other_identities: [https://www.lennysnewsletter.com, https://linktr.ee/lennyspod
 website: https://www.lennysnewsletter.com
 organization: Lenny's Newsletter / Lenny's Podcast
 role: Author and podcast host (newsletter + podcast)
-research_date: 2026-11-30
+research_date: 2026-12-01
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -31,6 +31,7 @@ status: verified
 - Note: Much of his content transmits guests' ideas (Atlassian, Google Labs, Linear). Those are labelled as guest statements.
 
 ## C. Core philosophy
+- **2026-12-01.** He posts his biggest takeaways from Simon Willison. They include that software engineering changed more in 12 months than in the last 20 years, that the hard part of a startup has moved from building to GTM, the line "It never gets easier. You just get faster.", that Simon is currently in the middle of AI mania, that game development is going through a major AI inflection point, that the AI cybersecurity crisis is here, that inference speed is the next big unlock, that "Prompt injection may have been solved", that the weak form of RSI is already happening, and to point AI at the hardest problem you have been putting off [S18] (https://x.com/lennysan/status/2127435920890884112). Those are his takeaways from the guest. The episode was not transcribed here. He does not define RSI in the post. The word "may" stays on the prompt-injection line. The 98% line [S17] is not restated and is not withdrawn. A separate post says the 42 most recommended books from his podcast guests [S19] (https://x.com/lennysan/status/2127506882172731486). The titles are not in the text. The page was not fetched. [observed statement]
 - **2026-11-30.** He relays Simon Willison. The posts say that in the last 6 months 98% of that guest's code was written by AI and that he has never worked harder [S17] (https://x.com/lennysan/status/2127139254367338638), and that ex-managers are thriving with coding agents while lifelong ICs are most at sea [S16] (https://x.com/lennysan/status/2127179231037956572). Those are the guest's claims as Lenny states them. The episode was not transcribed here. A sponsor thank-you is not a lesson. [observed statement]
 - **2026-11-29.** Two replies. One says he had no idea and that it is an important reminder [S15] (https://x.com/lennysan/status/2126475374620184647). The parent was not fetched, so the lesson is not known. The other is a link with no claim in the stored text. No new principle. [observed statement]
 - **2026-11-26.** He posts three product-manager archetypes, Scientist, Artist, and General manager, and a line that very few people do all three well [S14] (https://x.com/lennysan/status/2125737906782560552). The window also says to watch the full conversation. The stored text does not name the speaker. Treat the quote as his post of someone else's line until a transcript names them. Uncertain. [observed statement]
@@ -42,6 +43,7 @@ status: verified
 - Monetization: Paid subscription + bundled perks + workshops + jobs [S2][S9].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-01.** Ten takeaways, still a guest relay [S18]. The episode was not transcribed. He does not define RSI. The book list does not name the books in the text [S19].
 - **Voice, 2026-11-30.** Still a guest relay. The 98% line [S17] is not Lenny's own codebase.
 - **Voice, 2026-11-29.** Short replies. The substance is in a parent this file does not contain [S15].
 - Framework (guest, Dan Hockenmaier): four compounding advantages - switching costs, network effects, scale economies, data effects; check which one a startup could build, how strong, and whether it's working [observed statement] [S3].
@@ -70,6 +72,7 @@ status: verified
 - Steps: Vibe-code alpha alone -> test with 5-10 users -> only add effort/engineers when pull is measurable.
 
 ## F. Evidence summary
+- **2026-12-01 refresh.** Appended 24 posts (24 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 141 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Guest takeaways. The episode was not transcribed. Book titles are not in the text.
 - **2026-11-30 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 117 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Guest relay. The episode was not transcribed.
 - **2026-11-29 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 112 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 109 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
@@ -84,6 +87,7 @@ status: verified
 - Conflicts: sponsors, paid bundle partners (Product Pass), workshop partner Maven - promotional posts interleaved [S2][S9].
 
 ## H. Practical applications for Kishore
+- **2026-12-01.** Do not treat "prompt injection may have been solved" [S18] as a reason to skip review on a low-capital Linux host, and do not treat 98% [S17] as this operator's commit share.
 - **2026-11-30.** Do not treat 98% [S17] as this operator's commit share.
 1. Startup: Run the moat check on every DISTILL opportunity; label no-moat ideas as cash-flow experiments [S3].
 2. Content: Ship frameworks as runnable skills - DISTILL's skills could be public lead magnets [S8].
@@ -91,6 +95,7 @@ status: verified
 - Board eligibility: startup (frameworks), creator (proven newsletter/podcast business), master (synthesizes many operators; skeptic voice on hype).
 
 ## I. Profile evolution
+- **2026-12-01.** Before, the lesson he amplified was that the job became harder and more like management, as he relayed the guest [S16][S17]. After, his takeaway list says the hard part of a startup moved from building to GTM and that prompt injection may have been solved [S18]. It is still a guest. The episode was not transcribed. The 98% line is not restated and is not withdrawn.
 - **2026-11-30.** Before, a reply had no parent and no new lesson [S15]. After, the new material is a guest episode. The lesson he amplifies is that the job became harder and more like management [S16][S17]. It is still a guest.
 - 2026-11-24 baseline. May 2024: classic PM/growth content, podcast logistics, saying no [S10]. Feb 2026: heavy AI-PM focus (Claude Code team, AI-Native PM workshops) [S9]. Oct-Nov 2026: AI-era moats, hype skepticism, AI simulations, packaging content as skills, role-convergence debate [S3][S5][S6][S7][S8].
 - **2026-11-25.** No reversal. The new post is his wording of the experiment already cited from a clip [S5][S13]. Other new rows are "watch the full conversation" links.
@@ -100,5 +105,6 @@ status: verified
 - **2026-11-29.** No stance change. The reminder [S15] cannot be quoted as a lesson because the parent was not fetched.
 
 ## Changelog
+- **2026-12-01.** Takeaways from Simon Willison, as Lenny states them. Hard part moved from building to GTM. Prompt injection may have been solved [S18]. Episode not transcribed. The 42-book list has no titles in the text [S19].
 - **2026-11-30.** Relays Simon Willison. 98% of the guest's code by AI, as Lenny states it [S17]. Ex-managers thriving [S16].
 - **2026-11-29.** Two replies. No new position [S15].

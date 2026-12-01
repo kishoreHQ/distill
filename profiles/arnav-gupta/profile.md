@@ -8,7 +8,7 @@ other_identities: [https://arnav.tech, https://linktr.ee/championswimmer, https:
 website: http://arnav.tech
 organization: "First-person posts on 2026-11-24 say Railway. PROFILE.json said Railway. The bundle README timeline still ends at Meta. See section A."
 role: "Engineer; ex EM/PM/founder (wording of PROFILE.json summary)"
-research_date: 2026-11-30
+research_date: 2026-12-01
 confidence: medium
 account_type: person
 primary_domain: ai-engineering
@@ -36,6 +36,7 @@ Converted from `extra/arnav-gupta/` on the 2026-11-24 import. That import did no
 - Gap: no list of communities he runs was in PROFILE.json. The skill README mentions teaching and talks; see [O-TCH-2].
 
 ## C. Core philosophy
+- **2026-12-01.** He says it was a ban on Gemini and it was reverted, and that he does not think buying a domain is a safer thing than a Google account, after GoDaddy 5xed a renewal cost following five years [R-32] (https://x.com/championswimmer/status/2127371074891555276). That 5x is his. He says a Google appeal is a better chance than missing a domain renewal, and that writing passwords in a diary in a safe is better than a local password manager on a single device that can be bricked [R-33] (https://x.com/championswimmer/status/2127255187542667733). That extends the paper-diary ranking [R-16]. A later reply says he trusts a GitHub password over Google login, and that a shop storing its own password probably does not hash it [R-35] (https://x.com/championswimmer/status/2127409048588779664). He asks why people have Claude guess the sentence behind a hash when the subject is a known paper, and he guesses the model can keep throwing words until it hits [R-34] (https://x.com/championswimmer/status/2127426316987461701). The 5M Railway line is not repeated. The Meta timeline is not retracted. Not promoted. Research status stays partial. [observed statement]
 - **2026-11-30.** He says he will argue the bans were because of Antigravity, that he is in touch with the teams, and that calling it a Google ban rather than an Antigravity ban does not wash when people are trying to use Antigravity [R-26] (https://x.com/championswimmer/status/2127187584216383925). That disagrees with Theo's same-day sentence [theo-browne S28]. He says to disable memory in default coding agents because past sessions sabotage current work [R-27] (https://x.com/championswimmer/status/2127165191666405443). He describes Anthropic usage credits for third-party harnesses such as Pi, at 1x rather than 40x, rate-limited instead of banned unless someone spoofs OAuth [R-28] (https://x.com/championswimmer/status/2127163881105788937). That description is his, and it is not a procedure. He says Gemini enforcement should be declared separate from Gmail [R-29] (https://x.com/championswimmer/status/2127089394956079318). He calls the GitHub Copilot TUI a good harness and says MAI 2 Flash is not cheaper than DeepSeek Flash [R-30] (https://x.com/championswimmer/status/2127194905009389970). He says he spends tens of thousands of dollars of API-rate tokens a month and that OpenAI does the same work for 70-80% less [R-31] (https://x.com/championswimmer/status/2127087117956243961). Those figures are his. The 5M Railway line is not repeated. The Meta timeline is not retracted. He stays partial. [observed statement]
 - **2026-11-29.** He says Railway has 5M users [R-19] (https://x.com/championswimmer/status/2126478762837413930). That count is his. He says not to copy Google's architecture, hiring, or customer service, because you are not Google [R-20] (https://x.com/championswimmer/status/2126695073005912279). A reply says computers are not accountable, so they need to be always right [R-21] (https://x.com/championswimmer/status/2126749421199364180). He says Carbon knows more than Neon and is less agentic, on the Sonnet-versus-Opus pattern [R-22] (https://x.com/championswimmer/status/2126813611666620726). He says one-person product companies are more possible than ever [R-23] (https://x.com/championswimmer/status/2126800200035418203). He says Google is morally liable for allowing send in an MCP [R-24] (https://x.com/championswimmer/status/2126745054396002711). That is his allegation. The linked post was not fetched. [observed statement]
 - **2026-11-28.** He points at a goal config and says it is mostly simple and not overengineered [R-17] (https://x.com/championswimmer/status/2126113484220084305). The link was not fetched. He asks whether Ant is raiding the entire CF platform team [R-18] (https://x.com/championswimmer/status/2126424970599276601). That is a question. The parent was not fetched. It is not a job title. Other rows are food and a joke. [observed statement]
@@ -48,6 +49,7 @@ Converted from `extra/arnav-gupta/` on the 2026-11-24 import. That import did no
 - Monetization of attention: the evidence includes "skill-selling pied pipers" as a criticism [O-AI-6] [observed statement]. No price list for a product of his was in the extra bundle.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-01.** No new named product. The password ranking [R-33][R-35] is his, and the hash aside [R-34] is a question. No repo was fetched.
 - **Tools, 2026-11-30.** Copilot TUI, in his trial note [R-30]. Memory off, in his words [R-27]. Pi is the harness he names for Anthropic usage credits [R-28]. No repo was fetched.
 - **Tools, 2026-11-29.** He says he moved worktrees to a copy-on-write tool a friend at work, Pierre, made, and off worktrunk [R-25] (https://x.com/championswimmer/status/2126748226384728219). The repo was not fetched. He does not say he wrote it. Clove, in a later post, is Pierre's intro video [R-23]. The posts do not say clove is the worktree tool. That link is uncertain.
 - **Tools, 2026-11-28.** A goal config he calls simple [R-17]. Not a new named product. pi-faster [R-14] is unchanged.
@@ -74,6 +76,7 @@ Converted from `extra/arnav-gupta/` on the 2026-11-24 import. That import did no
 - Success metric: no evidence found.
 
 ## F. Evidence summary
+- **2026-12-01 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 217 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Not promoted. Research status stays partial. The missing 200-post file is still missing. The Meta-versus-Railway wording gap is not closed by these posts.
 - **2026-11-30 refresh.** Appended 27 posts (27 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 208 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Research status stays partial. The missing 200-post file is still missing. This window was not a deepen pass.
 - **2026-11-29 refresh.** Appended 25 posts (25 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 181 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z. Research status stays partial. The missing 200-post file is still missing. This window was not a deepen pass.
 - **2026-11-27 refresh.** Appended 15 posts (15 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 150 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
@@ -93,6 +96,7 @@ Converted from `extra/arnav-gupta/` on the 2026-11-24 import. That import did no
 - Weakness for this repo: employer wording disagrees inside the bundle (section A). Status stays partial.
 
 ## H. Practical applications for Kishore
+- **2026-12-01.** The diary-versus-manager ranking [R-33] and the domain-versus-Google-account line [R-32] are his, not a standard to copy, and he stays partial.
 - **2026-11-30.** The API-spend comparison [R-31] is his bill, not a target. The OAuth sentence [R-28] is a warning against spoofing, not a method. He stays partial.
 - **2026-11-29.** The not-Google line [R-20] is a constraint on copying a lab's architecture. The 5M user line [R-19] is his, and it is not a market size for Kishore.
 Kishore, in the research spec, is a Linux/DevOps-capable engineer in India who wants agents and software products at low capital and low maintenance.
@@ -102,6 +106,7 @@ Kishore, in the research spec, is a Linux/DevOps-capable engineer in India who w
 - Board eligibility: ai-engineering, because the 2025–2026 evidence is dense on harnesses. He has not joined a board. See the disclaimer on every file under `boards/`.
 
 ## I. Profile evolution
+- **2026-12-01.** Before, he argued the bans were because of Antigravity [R-26] and ranked a paper diary above Chrome sync [R-16]. After, he says the ban was on Gemini and was reverted [R-32], and that a diary in a safe beats a local password manager on one device [R-33]. The Meta timeline is not retracted. The 5M Railway line [R-19] is not repeated. Not promoted. Research status stays partial. The missing 200-post file is still missing.
 - **2026-11-30.** Before, he stated 5M Railway users and did not retract Meta [R-19], and he said not to copy Google [R-20]. After, the new stance is that the bans were because of Antigravity [R-26], that agent memory should be disabled [R-27], and that Gmail should be outside Gemini enforcement [R-29]. The 5M line is not repeated. Research status stays partial. The missing 200-post file is still missing. This window was not a deepen pass.
 - 2026-11-22 baseline from the extra bundle. Earlier vs later, as that bundle's OPINIONS.md states and [O-AI-21] supports in part: the 2025-01-28 post says "Mostly diminishing returns for real world since Claude 3.5 Sonnet." Later 2026 lines treat subagents as settled [O-AI-7]. The sentence "by 2026 I was fully agentic" is the bundle's synthesis in OPINIONS.md, not a single post.
 - Gap: the skill README says the 2016–2019 X history was only sampled from December 2018, and there is no speaker-labelled transcript.
@@ -112,5 +117,6 @@ Kishore, in the research spec, is a Linux/DevOps-capable engineer in India who w
 - **2026-11-29.** Before, the Railway-versus-Meta gap was unchanged and the Meta sentence [R-15] was truncated. After, he states 5M Railway users [R-19] and still does not retract the Meta timeline. The new stance is do not copy Google [R-20] and hold computers to being always right because they are not accountable [R-21]. Research status stays partial. The missing 200-post file is still missing. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-01.** Not promoted. Gemini ban reverted, in his words [R-32]. Diary in a safe over a local manager [R-33]. Meta gap stays open.
 - **2026-11-30.** Not promoted. Bans were Antigravity, in his argument [R-26]. Disable memory [R-27]. API spend comparison is his [R-31]. Meta gap stays open.
 - **2026-11-29.** Railway 5M users [R-19] does not close the Meta gap. Not promoted. New lines: do not copy Google [R-20], computers must be always right [R-21].

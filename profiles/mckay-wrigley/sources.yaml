@@ -268,3 +268,63 @@
   excerpt: my own app with a derivation of pi as harness
   original: true
   confidence: medium
+- id: S28
+  url: https://x.com/mckaywrigley/status/2127481992514334902
+  author: Mckay Wrigley
+  published: '2026-11-30'
+  researched: '2026-12-01'
+  type: x_post
+  description: He says the Cursor and Grok pairing now seems like a mistake, that the product does not need Grok, and that he wanted a model-agnostic company that stayed independent. His preference. Not an income claim.
+  excerpt: "the product doesn't need grok *at all*"
+  original: true
+  confidence: high
+- id: S29
+  url: https://x.com/mckaywrigley/status/2127491674112971209
+  author: Mckay Wrigley
+  published: '2026-11-30'
+  researched: '2026-12-01'
+  type: x_post
+  description: He says SpaceX is explicitly out of the frontier-model game, so the "new lab" vision never panned out, and he would prefer Cursor still independent. His reading. A SpaceX statement was not fetched.
+  excerpt: spacex is pretty explicitly out on the frontier model game now
+  original: true
+  confidence: high
+- id: S30
+  url: https://x.com/mckaywrigley/status/2127497758303297931
+  author: Mckay Wrigley
+  published: '2026-11-30'
+  researched: '2026-12-01'
+  type: x_post
+  description: He says they are selling compute to competitors, and that Elon has said the Grok bot will use the best model regardless of provider and that it is not Grok itself. His report. The reply does not name the company, and Elon's remarks were not checked.
+  excerpt: "they’re selling compute to competitors"
+  original: true
+  confidence: high
+- id: S31
+  url: https://x.com/mckaywrigley/status/2127487390357045713
+  author: Mckay Wrigley
+  published: '2026-11-30'
+  researched: '2026-12-01'
+  type: x_post
+  description: He says he is not criticizing the SpaceX acquisition, that it was a swing worth taking, and that as a consumer he still wanted Cursor independent. His preference.
+  excerpt: "i’m not criticizing spacex’s acquisition."
+  original: true
+  confidence: high
+- id: S32
+  url: https://x.com/mckaywrigley/status/2127500450266329515
+  author: Mckay Wrigley
+  published: '2026-11-30'
+  researched: '2026-12-01'
+  type: x_post
+  description: He says they are barred from using OpenAI models specifically because of the SpaceX affiliation. His claim. This repo did not verify a bar.
+  excerpt: barred from using openai models
+  original: true
+  confidence: high
+- id: S33
+  url: https://x.com/mckaywrigley/status/2127484512229839114
+  author: Mckay Wrigley
+  published: '2026-11-30'
+  researched: '2026-12-01'
+  type: x_post
+  description: He says people at Cursor are some of the most earnest people he has encountered in tech, and that he thinks highly of them as people and as builders. His judgment.
+  excerpt: "most earnest people i've encountered in tech."
+  original: true
+  confidence: high

@@ -168,3 +168,13 @@
   excerpt: "Blame your finalizers!! "
   original: true
   confidence: medium
+- id: S18
+  url: "https://x.com/itsmesumanc/status/2127452298813337751"
+  author: "Suman Chakraborty"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "One reply. He says there is no need for an ambulance and that Yamraj himself is waiting outside. No technical claim. Not a promotion."
+  excerpt: "No need for 🚑.. Yamraj himself waiting outside"
+  original: true
+  confidence: low

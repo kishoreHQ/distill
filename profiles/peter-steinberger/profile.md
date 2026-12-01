@@ -8,7 +8,7 @@ other_identities: [https://github.com/steipete, https://steipete.me, https://git
 website: https://steipete.me
 organization: OpenAI; OpenClaw (open-source project, moving to a foundation)
 role: Works at OpenAI on agents (per his Feb 2026 post); creator of OpenClaw; previously founder of PSPDFKit
-research_date: 2026-11-29
+research_date: 2026-12-01
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -36,6 +36,7 @@ status: verified
 - Communities: iOS/macOS dev community (historic), AI-coding/agent builders, OpenClaw open-source community.
 
 ## C. Core philosophy
+- **2026-12-01.** Before, a restricted, rate-limited MCP was the problem he named [S27], and Google's MCP terms cut against CLIs like gog [S23]. After, he says that was 2025, and that with code mode and tool search MCP is now the better move because it standardizes auth [S30] (https://x.com/steipete/status/2127518999961559512). The parent of that reply was not fetched. He says to highlight bad actors that limit MCP by client, and labs that want everyone to create MCPs but do not expose their own services, and he names Claude Whiteboard as a place he doubts you can get data out of [S31] (https://x.com/steipete/status/2127519424739774929). He calls the Cursor to Grok Build rename puzzling and says the Grok brand is not a serious enterprise product to him [S32] (https://x.com/steipete/status/2127518604203864384). He says that is purely brand perception [S33] (https://x.com/steipete/status/2127525347046645916), and later that everyone makes things up, thus the word imagine [S34] (https://x.com/steipete/status/2127532984257695868). The CLI-first line [S5] is not in these posts. [observed statement]
 - **2026-11-29.** One reply. He asks to leave the browser tab open and his viewport, because switching apps drops state [S29] (https://x.com/steipete/status/2126799076167680084). It does not restate the CLI-first line or the four-check gate. [observed statement]
 - **2026-11-27.** Three replies. He calls the subject a spiritual fork of OpenClaw that contains a fork of Pi. The parent was not fetched, so the subject is unnamed [S26] (https://x.com/steipete/status/2126054806276161967). He says an option is feature-restricted MCP access and rate limited [S27] (https://x.com/steipete/status/2126034492737589310). He says an agent can use peekaboo to work around alerts [S28] (https://x.com/steipete/status/2125816651639910578). No steps. [observed statement]
 - **2026-11-26.** He says Google finally built an MCP and is forbidding CLIs like gog unless you pay them more [S23] (https://x.com/steipete/status/2125654555262431248). He says he built gog so agents call the API, so a human-only reading would still leave him in breach [S24] (https://x.com/steipete/status/2125718925325529177). A year note says OC is in a great place in prosumer and enterprise, and that shipping reliable free open source is hard [S25] (https://x.com/steipete/status/2125422797304549672). OC is not spelled out in that post. [observed statement]
@@ -47,6 +48,7 @@ status: verified
 - Monetization: No evidence of him selling courses; his public work is open source. Commercial incentive is employment at OpenAI [S4].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-01.** He names code mode and tool search as the reason MCP is now the better move for auth [S30]. No new CLI of his.
 - **Tools, 2026-11-29.** No new tool. The reply is about viewport state [S29].
 - **Tools, 2026-11-27.** peekaboo, named as an alert workaround [S28]. OpenClaw and Pi, named as the contents of a fork [S26]. Restricted MCP access [S27] continues the platform-terms theme [S23].
 - **Tools, 2026-11-26.** gog, his CLI, which he says is more efficient on calls than the MCP [reply in `posts.jsonl`, not a separate source]. Google's MCP, as the thing he says is now the paid path [S23]. The linked terms page was not fetched.
@@ -93,6 +95,7 @@ status: verified
 - Risks: Missed regressions; complexity medium. Success metric: CI minutes and wait time down, escaped-bug count flat.
 
 ## F. Evidence summary
+- **2026-12-01 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 123 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The MCP-auth line is his. The parent posts were not fetched.
 - **2026-11-29 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 114 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
 - **2026-11-27 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 113 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-26 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 110 rows. Window 2026-11-24T22:19:55Z → 2026-11-26T00:20Z.
@@ -109,6 +112,7 @@ status: verified
 - Many posts are reactive one-liners/politics/link shares - low signal for the knowledge base.
 
 ## H. Practical applications for Kishore
+- **2026-12-01.** The MCP-auth line [S30] does not replace the CLI-first gate for a Linux/DevOps operator, and the Grok brand lines [S32][S34] are not a runbook and not a forecast.
 1. AI agents & automation: Adopt CLI-first + AGENTS.md + docs/ structure for every DISTILL script so any agent can run and verify them (direct fit for the DISTILL repo itself) [S5][S6].
 2. DevOps: Apply the 4-gate autotriage and agent-selected-test CI to his own repos to cut maintenance time [S8][S11].
 3. Software products: Small "developer usage/cost" utilities (CodexBar-like) show demand for agent-cost visibility tools - possible micro-product, but validate (stars ≠ revenue) [S2].
@@ -116,6 +120,7 @@ status: verified
 - Board eligibility: ai-engineering (core agentic-engineering practitioner), automation (agent loops, CI automation), master (strong perspective on build-vs-company, ownership of tooling). Not creator/startup: no monetization or audience-growth playbooks in evidence.
 
 ## I. Profile evolution
+- **2026-12-01.** Before, MCP showed up as a restricted or paid path [S23][S27]. After, he says MCP is now the better move because it standardizes auth [S30]. The CLI-first line [S5] is not withdrawn. The rename comments are brand perception he also calls made up [S32][S34].
 - 2026-11-24 baseline.
 - Late 2024 (sample): Apple-platform commentary, gaming, politics; light AI interest ("Cursor really pushes the industry forward") [S19].
 - 2025: "came back from retirement"; heavy Claude Code usage, then shift to codex after GPT-5 ("un-slops older crimes of Opus") [S5].
@@ -127,4 +132,5 @@ status: verified
 - **2026-11-29.** Before, the standing lines were start with the model and a CLI [S5] and a platform that can restrict the CLI [S23]. After, this window does not change them. The new sentence is a viewport complaint [S29].
 
 ## Changelog
+- **2026-12-01.** MCP is now the better move for auth, in his words, because of code mode and tool search [S30]. Cursor to Grok Build is a brand objection he also marks as made up [S32][S34].
 - **2026-11-29.** Viewport reply [S29]. CLI gate [S5] unchanged.

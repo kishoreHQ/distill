@@ -1,15 +1,14 @@
 id: narrow-workflow-saas
 title: One narrow workflow tool, kept beside a day job
-as_of: "2026-11-30"
+as_of: '2026-12-01'
 status: hypothesis
-disclaimer: "Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore."
-hypothesis: >
-  A single workflow tool with an official platform API, a small paid tier, and public metrics,
-  built beside employment rather than instead of it. Piyush Sachdeva's ReelDrop posts are the
-  evidence for the shape: he states 56 paid users and $694 MRR on day 104, and he also states
-  that a platform-dependent tool needs the platform's approval. The opportunity is the shape.
-  It is not "build another Instagram DM product", and his numbers are not a target to promise.
-domains: [indie-hacking, careers-cloud-devops]
+disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
+hypothesis: 'A single workflow tool with an official platform API, a small paid tier, and public metrics, built beside employment rather than instead of it. Piyush Sachdeva''s ReelDrop posts are the evidence for the shape: he states 56 paid users and $694 MRR on day 104, and he also states that a platform-dependent tool needs the platform''s approval. The opportunity is the shape. It is not "build another Instagram DM product", and his numbers are not a target to promise.
+
+  '
+domains:
+- indie-hacking
+- careers-cloud-devops
 dimensions:
   market_pull:
     score: 6
@@ -33,56 +32,57 @@ dimensions:
     score: 5
     note: Platform approval, rate limits, and a lab shipping the same workflow are all in his posts. On 2026-11-26 he says the ChatGPT plugin was approved. The store page was not fetched, so the score moves only from 4 to 5. The structural risk remains.
 evidence:
-  - profile: piyush-sachdeva
-    source: S1
-    url: https://x.com/techie_piyush/status/2122927926895370692
-    note: "Day 104 post. Excerpt includes 56 paid users, net revenue $3793 CAD, MRR $694. Self-reported and truncated."
-  - profile: piyush-sachdeva
-    source: S4
-    url: https://x.com/techie_piyush/status/2122147206358798626
-    note: Platform-dependent tools need the platform's approval. He says you cannot just ship a wrapper.
-  - profile: piyush-sachdeva
-    source: S8
-    url: https://x.com/techie_piyush/status/2121323534370865285
-    note: He says Claude shipped a similar Instagram scheduler and that indie hackers are exposed.
-  - profile: piyush-sachdeva
-    source: S21
-    url: https://x.com/techie_piyush/status/2125461374914666805
-    note: 25% off until 27 Nov. No new user count or MRR. His price.
-  - profile: pieter-levels
-    source: S24
-    url: https://x.com/levelsio/status/2125515439770104282
-    note: He says labs will try to take over the OS. Same platform-risk direction as his earlier checkmate essay. Truncated.
-  - profile: piyush-sachdeva
-    source: S22
-    url: https://x.com/techie_piyush/status/2126010092134994273
-    note: He says the ChatGPT plugin was approved for ReelDrop. His announcement. The listing was not fetched. No new MRR.
-  - profile: piyush-sachdeva
-    source: S23
-    url: https://x.com/techie_piyush/status/2126264529386631526
-    note: He says the pricing model stays the same with the ChatGPT integration. No new MRR. Score unchanged.
-  - profile: piyush-sachdeva
-    source: S25
-    url: https://x.com/techie_piyush/status/2127052770570359057
-    note: Close to $10k ARR in just above 3 months. Product not named. Self-reported. Not tied to the $694 line in the text.
-  - profile: piyush-sachdeva
-    source: S26
-    url: https://x.com/techie_piyush/status/2127005226779783168
-    note: Claude Opus drafts stuck-user emails and he sends them himself. A human gate. No new MRR.
-  - profile: piyush-sachdeva
-    source: S27
-    url: https://x.com/techie_piyush/status/2127085429010907362
-    note: Free lunch is ending. No price in the text. Score unchanged.
-  - profile: piyush-sachdeva
-    source: S28
-    url: https://x.com/techie_piyush/status/2127027773244158247
-    note: He says agents are not needed to reply to every tweet.
+- profile: piyush-sachdeva
+  source: S1
+  url: https://x.com/techie_piyush/status/2122927926895370692
+  note: Day 104 post. Excerpt includes 56 paid users, net revenue $3793 CAD, MRR $694. Self-reported and truncated.
+- profile: piyush-sachdeva
+  source: S4
+  url: https://x.com/techie_piyush/status/2122147206358798626
+  note: Platform-dependent tools need the platform's approval. He says you cannot just ship a wrapper.
+- profile: piyush-sachdeva
+  source: S8
+  url: https://x.com/techie_piyush/status/2121323534370865285
+  note: He says Claude shipped a similar Instagram scheduler and that indie hackers are exposed.
+- profile: piyush-sachdeva
+  source: S21
+  url: https://x.com/techie_piyush/status/2125461374914666805
+  note: 25% off until 27 Nov. No new user count or MRR. His price.
+- profile: pieter-levels
+  source: S24
+  url: https://x.com/levelsio/status/2125515439770104282
+  note: He says labs will try to take over the OS. Same platform-risk direction as his earlier checkmate essay. Truncated.
+- profile: piyush-sachdeva
+  source: S22
+  url: https://x.com/techie_piyush/status/2126010092134994273
+  note: He says the ChatGPT plugin was approved for ReelDrop. His announcement. The listing was not fetched. No new MRR.
+- profile: piyush-sachdeva
+  source: S23
+  url: https://x.com/techie_piyush/status/2126264529386631526
+  note: He says the pricing model stays the same with the ChatGPT integration. No new MRR. Score unchanged.
+- profile: piyush-sachdeva
+  source: S25
+  url: https://x.com/techie_piyush/status/2127052770570359057
+  note: Close to $10k ARR in just above 3 months. Product not named. Self-reported. Not tied to the $694 line in the text.
+- profile: piyush-sachdeva
+  source: S26
+  url: https://x.com/techie_piyush/status/2127005226779783168
+  note: Claude Opus drafts stuck-user emails and he sends them himself. A human gate. No new MRR.
+- profile: piyush-sachdeva
+  source: S27
+  url: https://x.com/techie_piyush/status/2127085429010907362
+  note: Free lunch is ending. No price in the text. Score unchanged.
+- profile: piyush-sachdeva
+  source: S28
+  url: https://x.com/techie_piyush/status/2127027773244158247
+  note: He says agents are not needed to reply to every tweet.
 risks:
-  - Using his MRR as a personal goal would turn one self-report into a promise. The score does not do that.
-  - A tool that depends on another company's API can be cloned by that company or by a lab.
+- Using his MRR as a personal goal would turn one self-report into a promise. The score does not do that.
+- A tool that depends on another company's API can be cloned by that company or by a lab.
 non_claims:
-  - Not a recommendation to build an Instagram DM product.
-  - Not a claim that $694 MRR is typical, transferable, or desirable as a forecast.
-  - Not a claim that an approval announcement is a store listing this repo opened, or a revenue event.
-  - Piyush's 2026-11-29 sale extension states no new MRR. Levels' 0.01% line is about the blocklist, not about this tool's price. Neither changes this score.
-  - The 2026-11-30 close-to-$10k ARR line does not name the product and is not a forecast. The human-send line is a gate, not a revenue event. Neither changes this score.
+- Not a recommendation to build an Instagram DM product.
+- Not a claim that $694 MRR is typical, transferable, or desirable as a forecast.
+- Not a claim that an approval announcement is a store listing this repo opened, or a revenue event.
+- Piyush's 2026-11-29 sale extension states no new MRR. Levels' 0.01% line is about the blocklist, not about this tool's price. Neither changes this score.
+- The 2026-11-30 close-to-$10k ARR line does not name the product and is not a forecast. The human-send line is a gate, not a revenue event. Neither changes this score.
+- Piyush's 2026-12-01 caption does not restate the close-to-$10k line and does not withdraw the send-it-yourself gate. The images were not read. Finn's Grok Build line is not a revenue target. This does not change the score.

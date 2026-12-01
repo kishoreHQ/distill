@@ -361,3 +361,90 @@
   excerpt: "存储太贵了，看 Mole 给我赚的“钱” https://t.co/6qiQK0q8r2"
   original: true
   confidence: low
+- id: S37
+  url: "https://x.com/HiTw93/status/2127292354856124901"
+  author: "Tw93"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says another Claude account was banned after two months, that he does not conserve a 250 刀 Claude subscription when the IP is clean, and that he subscribed to Google AI at 99 刀 a month. He says the harness is a bit behind Claude and that he thinks Gemini 4 Carbon is level with Opus 5.5. He says he moved funds he had planned to add to Anthropic into Google. The stock and CEO sentences in the same post were not checked and are not used here. His prices. Not a Mole price."
+  excerpt: "订阅了一个 99 刀一个月的谷歌 AI"
+  original: true
+  confidence: medium
+
+- id: S38
+  url: "https://x.com/HiTw93/status/2127314116855693637"
+  author: "Tw93"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says Google AI went from 99 to 199 within half a day. No currency word is in the post. Not a restatement of the $15.20 sale price, and not treated as the same number as the 99 刀 line."
+  excerpt: "谷歌 AI  99 半天升级到了 199"
+  original: true
+  confidence: medium
+
+- id: S39
+  url: "https://x.com/HiTw93/status/2127298471443218489"
+  author: "Tw93"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "A reply. He says a yearly Pro is not durable, so he bought 99 元 a month and would go to 199 元 if that is not enough. The product is not named in the stored text. The parent was not fetched. Not the same price as the 刀 line."
+  excerpt: "我直接买的是 99 元一个月的这种。假如不够用，我就升到 199 元。"
+  original: true
+  confidence: medium
+
+- id: S40
+  url: "https://x.com/HiTw93/status/2127395340068524287"
+  author: "Tw93"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says the MOLEAGAIN code has a floor of 10 刀, so it does not stack. His. Not a new list price. The $15.20 sale price is not in this post."
+  excerpt: "最多减到10刀，所以就叠加不了啦"
+  original: true
+  confidence: high
+
+- id: S41
+  url: "https://x.com/HiTw93/status/2127326294820213213"
+  author: "Tw93"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says it is the last day. No dollar amount is in the stored text. The image was not read. Not a new Mole price."
+  excerpt: "最后一天 有需要的小伙伴可以冲！"
+  original: true
+  confidence: high
+
+- id: S42
+  url: "https://x.com/HiTw93/status/2127294725652971971"
+  author: "Tw93"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says he may start looking at multi-agent coding tools for other people. A plan. Not a product he says he has shipped."
+  excerpt: "我可能打算最近也开始看怎么做一些多 Agent 的 Coding 工具来给大伙使用。"
+  original: true
+  confidence: medium
+
+- id: S43
+  url: "https://x.com/HiTw93/status/2127201496794337336"
+  author: "Tw93"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says one license covers two machines of the same system, two Macs or two Windows machines. His support reply."
+  excerpt: "一份授权可以支持两台，比如你买了 mac 就两台 mac，Windows 就两台 Windows"
+  original: true
+  confidence: high
+
+- id: S44
+  url: "https://x.com/HiTw93/status/2127209294580035762"
+  author: "Tw93"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says basic cleanup and uninstall match on the CLI and the GUI, the GUI adds small tools, AI cleanup, and a status view, and you can install and use it before buying. He does not restate $15.20. This reply does not withdraw the free Mac build."
+  excerpt: "你可以直接下载安装使用，先不购买，好用再来哈哈"
+  original: true
+  confidence: high

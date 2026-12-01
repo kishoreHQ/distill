@@ -110,3 +110,13 @@ Account bans are the overlapping argument. Theo says a viral ban was fixed and w
 Srinivas's mix line is about 70% Computer and Teammates and about 30% Ask [aravind-srinivas S48]. The sentence cuts off. The code-audit Teammate is his employer's product [aravind-srinivas S49]. The 9 figure API run rate is his [aravind-srinivas S52].
 
 Piyush's new ARR line does not name the product [piyush-sachdeva S25]. He still sends the drafted emails himself [piyush-sachdeva S26]. Goldie's study summary was not checked against the paper [julian-goldie S39]. Suman's 50 older posts add one short opinion and do not promote him [suman-chakraborty S15]. Swanand's deepen pass returned nothing.
+
+## 2026-12-01 refresh
+
+The window is 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z. 431 new rows across 28 profiles. No handle failed. julian-goldie and tw93 were capped at 75 fetched posts. Deepen passes for vatsal-sanghvi and x-wojakcodes returned no older posts. Neither is promoted.
+
+The harness notes pick up product labels and an auth argument. Theo says you can call T3 Code a harness and that he is pro MCP [theo-browne S30] [theo-browne S31]. Steinberger says MCP is now the better move because it standardizes auth [peter-steinberger S30]. The CLI-first line is not withdrawn. Srinivas does not restate the 70/30 mix. The new employer figures are about $1,240, a website-to-app Teammate, and 141 agent hours [aravind-srinivas S55] [aravind-srinivas S56] [aravind-srinivas S58]. Those are his.
+
+Levels says automated replies are not allowed on X [pieter-levels S39]. There is still no handoff receipt and no new MRR. Piyush's autopilot caption does not withdraw sending the mail himself [piyush-sachdeva S29]. Finn says Cursor is dead and Grok Build takes its place [alex-finn S20]. Wrigley says that pairing seems like a mistake and that he wanted Cursor independent [mckay-wrigley S28]. Both sentences are theirs.
+
+Goldie repeats a millionaire line without the no-guarantee line, which is not withdrawn [julian-goldie S43]. A later stage still requires a human yes before send, spend, or delete [julian-goldie S47]. Those prompts are not opportunities. Arnav says the Gemini ban was reverted [arnav-gupta R-32] and stays partial. Vatsal, Kushal, Ojasvika, Suman, Swanand, and Wojak stay partial.

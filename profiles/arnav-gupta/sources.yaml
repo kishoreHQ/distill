@@ -1752,3 +1752,43 @@
   excerpt: "70-80% less cost at API rates."
   original: true
   confidence: medium
+- id: R-32
+  url: "https://x.com/championswimmer/status/2127371074891555276"
+  author: "Arnav Gupta"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says it was a ban on Gemini and it was reverted. He says GoDaddy 5xed a domain renewal cost after 5 years, and that he does not think buying a domain is a safer thing than a Google account. The 5x is his. This does not retract the Meta timeline."
+  excerpt: "It was a ban on Gemini. And it was reverted."
+  original: true
+  confidence: high
+- id: R-33
+  url: "https://x.com/championswimmer/status/2127255187542667733"
+  author: "Arnav Gupta"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says a Google appeal is a better chance than missing a domain renewal, and that a password diary in a safe is better than a local password manager on a single device that can be bricked. His ranking. It extends the earlier paper-diary line."
+  excerpt: "writing passwords in a diary in a safe is better than local password manager"
+  original: true
+  confidence: high
+- id: R-34
+  url: "https://x.com/championswimmer/status/2127426316987461701"
+  author: "Arnav Gupta"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He asks why people have Claude guess the sentence behind a hash when the subject is a known paper, and he guesses the model can keep throwing words until it hits. His speculation. The linked post was not fetched."
+  excerpt: "guess the sentence behind a hash"
+  original: true
+  confidence: medium
+- id: R-35
+  url: "https://x.com/championswimmer/status/2127409048588779664"
+  author: "Arnav Gupta"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "He says he trusts a GitHub password instead of Google login, and that a shop with its own password probably does not hash it. His ranking. The stored reply is cut off."
+  excerpt: "I trust Github"
+  original: true
+  confidence: medium

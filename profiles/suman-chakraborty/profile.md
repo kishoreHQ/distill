@@ -8,7 +8,7 @@ other_identities: [https://www.linkedin.com/in/schakraborty007, http://topmate.i
 website:
 organization: Platform9 Systems
 role: Solutions Architect (per X bio and KubeCon India 2026 speaker bio)
-research_date: 2026-11-30
+research_date: 2026-12-01
 confidence: high
 account_type: person
 primary_domain: automation
@@ -31,12 +31,14 @@ status: partial
 - Communities: CNCF India (KubeCon India, KCD Delhi, Cloud Native Kolkata), conference speaker.
 
 ## C. Core philosophy
+- **2026-12-01.** One reply. He says there is no need for an ambulance, and that Yamraj himself is waiting outside [S18] (https://x.com/itsmesumanc/status/2127452298813337751). No technical claim. Not promoted. Research status stays partial. [observed statement]
 - **2026-11-30.** No new daily rows. The deepen pass added 50 older posts, from 2025-02-05 through 2025-03-14. They are still mostly tool links, news shares, and personal posts. One reply is a principle. He says Kubernetes is primarily for stateless applications, and a VM can be ideal for stateful ones unless containerising is truly required [S15] (https://x.com/itsmesumanc/status/1896248155639107981). A February 2025 post says he is starting as Solutions Architect at Platform9 [S16] (https://x.com/itsmesumanc/status/1891565299096236047). That confirms the role already in section A. It is not a new identity. He also shares a kubectl patch that clears finalizers on a stuck pod [S17] (https://x.com/itsmesumanc/status/1889531318431604868). The post does not say what the patch skips, so it is not a playbook. A cost line about $130 versus $180 does not say the bill is his, so it is not used. Research status stays partial. [observed statement]
 - **2026-11-26.** The daily row is a share of a lightweight self-hosted secrets manager he calls an easy Vault replacement [S11] (https://x.com/itsmesumanc/status/2125455065578348631). The post does not say he built it. The deepen sample (older than the window) is mostly tool links, events, and short replies. The substantive technical shares are user namespaces to GA in Kubernetes 1.33 [S12] (https://x.com/itsmesumanc/status/1916099341225255310) and a description of ingress-nginx CVE-2025-1974 [S13] (https://x.com/itsmesumanc/status/1904738629215543774). One reply says he is developing an LLM because agentic AI on a cloud-native platform matters [S14] (https://x.com/itsmesumanc/status/1915293876002189630). That is one sentence. [observed statement]
 - **2026-11-25.** One substantive post. He says Claude Ship lets an agent write, review, and click Approve, and asks whether Claude or he is paged at 3 AM [S10] (https://x.com/itsmesumanc/status/2125179626670711003). That is a human-on-call objection, not a tutorial. The other new row is a reply about bottled water and is not used. [observed statement]
 - Little opinion content on X; mostly event announcements, certifications, news shares, and some personal/national commentary. Operational philosophy inferred from talk abstracts: move beyond defaults, measure (audit logs, latency metrics) before tuning [S2]. Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **2026-12-01.** No new tool. The reply [S18] is not a method. The stateless-versus-VM line [S15] is unchanged.
 - **2026-11-30.** One opinion was added [S15]. The finalizer patch [S17] is not adopted as a method. Tool names in the rest of the deepen sample stay shares, not reviews.
 - **2026-11-26.** Tool names in the deepen sample, as shares rather than reviews: Pluto for deprecated API versions, kustomize-dot, Kor for unused resources, KubeFleet, Caretta, and a chaos-engineering game. Images and linked repos were not read. They do not become a stack recommendation.
 - Technical method: Diagnose K8s API server bottlenecks with audit logs + apiserver_request_duration_seconds; use Priority & Fairness instead of max-requests-inflight; fix LIST storms via WatchList streaming and client caching [observed statement, talk abstract] [S2].
@@ -57,6 +59,7 @@ status: partial
 - Steps: enable audit logs -> dashboard apiserver latency by verb/user agent -> identify noisy controllers -> configure APF FlowSchemas -> fix heavy LIST clients. Complexity: high; for large clusters only.
 
 ## F. Evidence summary
+- **2026-12-01 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 147 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Not promoted. Research status stays partial.
 - **2026-11-30 refresh.** Appended 50 posts (0 daily, 50 deepen). 0 collected ids were already stored. `posts.jsonl` now has 146 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Research status stays partial. The deepen sample is mostly tool links. Oldest stored post is now 2025-02-05.
 - **2026-11-27 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 94 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 96 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z. Research status stays partial.
@@ -71,12 +74,14 @@ status: partial
 - No monetization/startup evidence.
 
 ## H. Practical applications for Kishore
+- **2026-12-01.** The reply [S18] is not an operations note, and one post does not promote him.
 - **2026-11-30.** The stateless-versus-VM line [S15] is one constraint. It does not promote him, and the finalizer patch [S17] is not a step to copy.
 - DevOps: Reference for advanced K8s operations and AI-infra governance; MCPA certificate is a cheap credential signal for an "AI agents + DevOps" positioning [S5].
 - Community: KCD/KubeCon India speaking as a distribution channel for an Indian DevOps engineer.
 - Board eligibility: automation (infra/platform ops). Not creator/startup/master (insufficient evidence).
 
 ## I. Profile evolution
+- **2026-12-01.** Before, the new opinion was stateless Kubernetes versus a VM for stateful work [S15], and he stayed partial. After, one reply is a joke [S18]. Not promoted. Research status stays partial.
 - **2026-11-30.** Before, 25 older posts were mostly links and principles stayed thin [S14][S10]. After, 50 more older posts reach 2025-02-05. The new opinion is stateless Kubernetes versus a VM for stateful work [S15]. The Platform9 start date is 2025-02-17 [S16], which matches the role already recorded. Research status stays partial. Talk recordings are still unreviewed. LinkedIn is still behind a login wall.
 - 2026-11-24 baseline. 2025: VMware-migration and K8s production content, KubeCon India 2025 checkpointing talk [S3][S8]. 2026: multi-cluster add-ons, API server performance, MCP certification and AI-cost governance - moving toward AI platform infrastructure [S2][S4][S5][S7].
 - **2026-11-25.** X is still thin. This post is the first incident-pager objection in the file. Research status stays partial. Talk listings remain the stronger sources [S2][S3].
@@ -85,4 +90,5 @@ status: partial
 - **2026-11-28.** Two short replies, a health note to a community member (https://x.com/itsmesumanc/status/2126363594455671170) and a congratulations. No section A–H change. Research status stays partial.
 
 ## Changelog
+- **2026-12-01.** Not promoted. One joke [S18]. No new principle.
 - **2026-11-30.** Not promoted. 50 older posts, mostly links. One opinion: Kubernetes for stateless, VM for stateful [S15]. Platform9 start confirmed [S16].

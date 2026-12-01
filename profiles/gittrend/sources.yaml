@@ -88,3 +88,13 @@
   excerpt: "earendil-works/pi"
   original: true
   confidence: low
+- id: S10
+  url: "https://x.com/GitTrend0x/status/2127198444146082194"
+  author: "gittrend"
+  published: "2026-11-30"
+  researched: "2026-12-01"
+  type: "x_post"
+  description: "Aggregator star-surge list. The first named repo is hieunc229/mailflare, followed by a self-hosted Google Workspace line. The sentence cuts off. The repo was not fetched. Not a recommendation."
+  excerpt: "hieunc229/mailflare"
+  original: true
+  confidence: low

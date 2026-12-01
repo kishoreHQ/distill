@@ -7,7 +7,7 @@
       "id": "infra-cost-audit",
       "title": "Agent-assisted infra and vendor cost audit for a small SaaS",
       "file": "opportunities/infra-cost-audit.yaml",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -73,7 +73,8 @@
         "His 2026-11-29 line of 5 false positives and a 0.01% error rate is the same blocklist, and it does not restate a denominator. It does not change this score.",
         "His 2026-11-30 suspension-scope sentence is about Google accounts, not a vendor bill. The window adds no new savings figure. The fetch was capped at 75. This does not change the score.",
         "Not a claim that Kishore can save a client $34k a month.",
-        "Not a claim that Levels endorsed this offer."
+        "Not a claim that Levels endorsed this offer.",
+        "His 2026-12-01 GDPR and automated-reply lines are about the blocklist, not a vendor bill. No new savings figure. This does not change the score."
       ],
       "rank": 1
     },
@@ -81,7 +82,7 @@
       "id": "agentic-devops-pipeline",
       "title": "Issue-to-PR pipeline with a human gate and owner-attributable identity",
       "file": "opportunities/agentic-devops-pipeline.yaml",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -217,7 +218,8 @@
         "Not a claim of a signed pipeline customer.",
         "Not a claim that these four people agreed with each other or with this offer.",
         "Pavan's 2026-11-29 six Markdown files are not named in the stored text. Arnav's line that computers must be always right is his standard. Neither changes these dimension scores.",
-        "The 2026-11-30 review-bottleneck line, the AWS-versus-GCP tradeoff, Suman's one sentence, and fc-guard do not add a signed pilot. The scores stay."
+        "The 2026-11-30 review-bottleneck line, the AWS-versus-GCP tradeoff, Suman's one sentence, and fc-guard do not add a signed pilot. The scores stay.",
+        "Steinberger's 2026-12-01 line says MCP is now the better move for auth. It does not replace the four-check gate. Mukul's fc-guard update stays outside the guest and does not replace the bearer-token rule. Pavan's Virtual MCP sentence cuts off. None of these change the score."
       ],
       "rank": 2
     },
@@ -225,7 +227,7 @@
       "id": "open-core-cli",
       "title": "Free DevOps CLI with a paid desktop app, shipped slowly",
       "file": "opportunities/open-core-cli.yaml",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "status": "hypothesis",
       "domains": [
         "developer-tools-oss",
@@ -349,7 +351,8 @@
         "Not a claim that a DevOps CLI will reach Mole's star count or refund rate.",
         "Not a claim that Tw93 advised Kishore.",
         "His 2026-11-29 Mac Mini sentence is an operating note. It is not a new dollar price. The $15.20 line and the free Mac build are not revised. This does not change the score.",
-        "The 2026-11-30 sale post repeats $15.20. The Mole boundary on Windows AI removal is not a second price. A reply states no revenue amount. This does not change the score."
+        "The 2026-11-30 sale post repeats $15.20. The Mole boundary on Windows AI removal is not a second price. A reply states no revenue amount. This does not change the score.",
+        "Tw93's 2026-12-01 window does not restate the $15.20 price. The 250-刀 and 99-刀 lines are his subscription notes, not a new list price. The fetch was capped at 75. This does not change the score."
       ],
       "rank": 3
     },
@@ -357,7 +360,7 @@
       "id": "cited-runbook-answers",
       "title": "Cited answers over a team's own Linux and incident notes",
       "file": "opportunities/cited-runbook-answers.yaml",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "status": "hypothesis",
       "domains": [
         "ai-engineering-agents",
@@ -427,7 +430,8 @@
         "Not a plan to reproduce Perplexity's traffic, valuation, or $1B ARR line.",
         "Not an endorsement by Aravind Srinivas.",
         "His 2026-11-29 figures, 27x automations, about $1,160, and 170% month-over-month OpenRouter share, are employer metrics. They are not a runbook corpus. They do not change this score.",
-        "His 2026-11-30 70/30 mix, the Neon code-audit Teammate, and the 9 figure API run rate are also employer metrics. They do not change this score."
+        "His 2026-11-30 70/30 mix, the Neon code-audit Teammate, and the 9 figure API run rate are also employer metrics. They do not change this score.",
+        "Srinivas's 2026-12-01 figures, about $1,240 and 141 agent hours, are employer metrics. They are not a cited runbook. Lenny relays a guest line that prompt injection may have been solved. The episode was not transcribed. This does not change the score."
       ],
       "rank": 4
     },
@@ -435,7 +439,7 @@
       "id": "narrow-workflow-saas",
       "title": "One narrow workflow tool, kept beside a day job",
       "file": "opportunities/narrow-workflow-saas.yaml",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "status": "hypothesis",
       "domains": [
         "indie-hacking",
@@ -554,7 +558,8 @@
         "Not a claim that $694 MRR is typical, transferable, or desirable as a forecast.",
         "Not a claim that an approval announcement is a store listing this repo opened, or a revenue event.",
         "Piyush's 2026-11-29 sale extension states no new MRR. Levels' 0.01% line is about the blocklist, not about this tool's price. Neither changes this score.",
-        "The 2026-11-30 close-to-$10k ARR line does not name the product and is not a forecast. The human-send line is a gate, not a revenue event. Neither changes this score."
+        "The 2026-11-30 close-to-$10k ARR line does not name the product and is not a forecast. The human-send line is a gate, not a revenue event. Neither changes this score.",
+        "Piyush's 2026-12-01 caption does not restate the close-to-$10k line and does not withdraw the send-it-yourself gate. The images were not read. Finn's Grok Build line is not a revenue target. This does not change the score."
       ],
       "rank": 5
     }

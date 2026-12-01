@@ -1,70 +1,73 @@
 {
-  "id": "x-wojakcodes",
-  "x_url": "https://x.com/wojakcodes",
-  "x_user_id": "1621489864540852224",
-  "display_name": "Wojak Codes (pseudonymous)",
-  "research_status": "partial",
-  "posts_read": 75,
-  "posts_by_band": {
-    "recent": 25,
-    "mid": 25,
-    "old": 25,
-    "refresh_2026_11_28_daily": 0,
-    "refresh_2026_11_28_deepen": 0
+ "id": "x-wojakcodes",
+ "x_url": "https://x.com/wojakcodes",
+ "x_user_id": "1621489864540852224",
+ "display_name": "Wojak Codes (pseudonymous)",
+ "research_status": "partial",
+ "posts_read": 75,
+ "posts_by_band": {
+  "recent": 25,
+  "mid": 25,
+  "old": 25,
+  "refresh_2026_11_28_daily": 0,
+  "refresh_2026_11_28_deepen": 0,
+  "refresh_2026_12_01_daily": 0,
+  "refresh_2026_12_01_deepen": 0
+ },
+ "posts_date_range": [
+  "2024-08-28",
+  "2026-11-23"
+ ],
+ "longform_fetched": 0,
+ "sources_count": 7,
+ "last_post_id": "2124838628736340200",
+ "researched_at": "2026-11-24T14:45:00+05:30",
+ "limitations": [
+  "Pseudonymous; identity unverifiable",
+  "No public code or website (blog empty, 0 repos)",
+  "Majority of posts non-technical",
+  "Some post text truncated by API",
+  "2026-11-28 deepen pass returned no posts older than the oldest stored row (until_id 1828755619710718418). Not promoted.",
+  "2026-12-01 deepen pass returned no posts older than the oldest stored row (until_id 1828755619710718418). Not promoted. No new daily rows in this window."
+ ],
+ "completeness": {
+  "identity": {
+   "score": 0,
+   "reason": "pseudonymous"
   },
-  "posts_date_range": [
-    "2024-08-28",
-    "2026-11-23"
-  ],
-  "longform_fetched": 0,
-  "sources_count": 7,
-  "last_post_id": "2124838628736340200",
-  "researched_at": "2026-11-24T14:45:00+05:30",
-  "limitations": [
-    "Pseudonymous; identity unverifiable",
-    "No public code or website (blog empty, 0 repos)",
-    "Majority of posts non-technical",
-    "Some post text truncated by API",
-    "2026-11-28 deepen pass returned no posts older than the oldest stored row (until_id 1828755619710718418). Not promoted."
-  ],
-  "completeness": {
-    "identity": {
-      "score": 0,
-      "reason": "pseudonymous"
-    },
-    "source_coverage": {
-      "score": 1,
-      "reason": "75 posts, no long-form"
-    },
-    "expertise": {
-      "score": 0,
-      "reason": "unproven"
-    },
-    "principles": {
-      "score": 1,
-      "reason": "a few"
-    },
-    "frameworks": {
-      "score": 0,
-      "reason": "none"
-    },
-    "playbooks": {
-      "score": 1,
-      "reason": "1 generic"
-    },
-    "evidence": {
-      "score": 1,
-      "reason": "7 sources"
-    },
-    "limitations": {
-      "score": 2,
-      "reason": "stated"
-    },
-    "applications": {
-      "score": 0,
-      "reason": "minimal"
-    }
+  "source_coverage": {
+   "score": 1,
+   "reason": "75 posts, no long-form"
   },
-  "last_refresh": "2026-11-28T00:17:25.371Z",
-  "last_refresh_note": "Official public X read supplied for 2026-11-28. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z. This environment did not call the X API. Impression counts are API fields, not audited reach. Text is stored up to 280 characters. No handles failed. julian-goldie was capped at 75 fetched posts, so older posts in his window are missing. Deepen passes for x-wojakcodes and arnav-gupta returned no posts older than the repo's oldest rows. They are not promoted on that basis."
+  "expertise": {
+   "score": 0,
+   "reason": "unproven"
+  },
+  "principles": {
+   "score": 1,
+   "reason": "a few"
+  },
+  "frameworks": {
+   "score": 0,
+   "reason": "none"
+  },
+  "playbooks": {
+   "score": 1,
+   "reason": "1 generic"
+  },
+  "evidence": {
+   "score": 1,
+   "reason": "7 sources"
+  },
+  "limitations": {
+   "score": 2,
+   "reason": "stated"
+  },
+  "applications": {
+   "score": 0,
+   "reason": "minimal"
+  }
+ },
+ "last_refresh": "2026-12-01T00:12:30.525Z",
+ "last_refresh_note": "Official public X read supplied for 2026-12-01. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 431 new rows across 28 profiles before dedupe. No handles failed. julian-goldie and tw93 were capped at 75 fetched posts, so older posts in their windows are missing. Deepen passes for vatsal-sanghvi and x-wojakcodes returned no older posts. Neither is promoted."
 }
