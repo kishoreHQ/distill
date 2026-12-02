@@ -8,7 +8,7 @@ other_identities: [https://projectminimi.com]
 website: https://projectminimi.com
 organization: minimi (@minimi_ai / @project_minimi)
 role: Founder (self-described)
-research_date: 2026-12-01
+research_date: 2026-12-02
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -31,6 +31,7 @@ status: partial
 - **Community:** Bangalore founder scene (hosts in-person sessions) [S5].
 
 ## C. Core philosophy
+- **2026-12-02.** Four rows. One reply says she does not think beauty is that subjective [S17] (https://x.com/Ozacle23/status/2127652697331704257). The parent was not fetched. The other rows are a photo caption and short replies. No product principle. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-01.** She says people rated the website under 3 out of 5 two weeks ago and gave a 4+ on Saturday, and that what changed was a conversation about minimi [S16] (https://x.com/Ozacle23/status/2127375110478979413). She says they hosted 6 people at the villa for minimi labs, round 2. Those ratings are hers. The sentence calls it the most interesting session. A home post and three short thanks are not used. Not promoted. Research status stays partial. [observed statement]
 - **2026-11-30.** Three replies. One says she has yet to make one, and that it has been 1.5 years [S15] (https://x.com/ojasvika/status/2126960030532706492). The parent was not fetched, so what one is is uncertain. The other two are a city line and a laugh. No product description. Research status stays partial. [observed statement]
 - **2026-11-29.** She again asks founders, PMs, and operators in Bangalore who have a Mac and have never tried minimi to come to Indiranagar for feedback [S14] (https://x.com/Ozacle23/status/2126571216194634057). A later post says X helped fill about 8 seats within an hour. She also says offering to work for free does not make you more hireable, because good founders are short on people they trust with their time, not on money for an intern [S13] (https://x.com/Ozacle23/status/2126628419026702610). The longer context was not fetched. [observed statement]
@@ -40,6 +41,7 @@ status: partial
 - **Startups:** viral fundraising stories aren't copyable playbooks [S11].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-02.** No new named tool.
 - **Voice, 2026-12-01.** A session score, under 3 then 4+, and 6 people [S16]. Her report. Not a retention figure.
 - **Voice, 2026-11-30.** The 1.5 year line [S15] does not name the thing. Uncertain.
 - **Voice, 2026-11-29.** Direct and specific about a room in Indiranagar [S14], then a hiring PSA [S13].
@@ -62,6 +64,7 @@ status: partial
 - **Success metric:** onboarding completion rate; % "very disappointed" answers.
 
 ## F. Evidence summary
+- **2026-12-02 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 113 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z. Not promoted. Research status stays partial.
 - **2026-12-01 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 109 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Not promoted. Research status stays partial.
 - **2026-11-30 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 104 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Research status stays partial. The parent of the 1.5 year reply was not fetched.
 - **2026-11-29 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 101 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z. Deepen pass until_id 1983392670157549588 returned no older posts. Research status stays partial.
@@ -78,6 +81,7 @@ status: partial
 - **Conflict:** promotes her own product.
 
 ## H. Practical applications for Kishore
+- **2026-12-02.** Do not infer a product from [S17]. She stays partial.
 - **2026-12-01.** The 4+ rating [S16] is her report of one session, not a market result, and she stays partial.
 - **2026-11-30.** Do not infer a product from [S15]. She stays partial.
 - **2026-11-29.** The free-work line [S13] is a reason not to lead with unpaid labour. It does not fill the identity gap.
@@ -86,6 +90,7 @@ status: partial
 - **Board eligibility:** startup (early-stage, Indian consumer-AI founder perspective) — low weight. Not others.
 
 ## I. Profile evolution
+- **2026-12-02.** Before, she reported a session score and 6 people [S16] and stayed partial. After, the new rows do not add a product line [S17]. The surname is still absent. Not promoted.
 - **2026-12-01.** Before, the in-person session was already the method [S14][S5], and a deepen pass had returned nothing. After, she reports ratings moving from under 3 out of 5 to 4+ after a conversation, with 6 people at round 2 [S16]. Those numbers are hers. Not promoted. The surname is still absent. Research status stays partial.
 - **2026-11-30.** Before, the official older read looked exhausted and status stayed partial. After, a reply says something has not been made for 1.5 years [S15], without a name. Not a promotion.
 - **2026-11-24 baseline.**
@@ -99,6 +104,7 @@ status: partial
 - **2026-11-29.** Before, the in-person session was already the method [S5][S12]. After, she repeats it [S14] and adds a hiring line against free work [S13]. A deepen pass with until_id 1983392670157549588 returned no older posts. She is not promoted. The surname is still not in the sources. Research status stays partial.
 
 ## Changelog
+- **2026-12-02.** Not promoted. Four rows, no product principle [S17].
 - **2026-12-01.** Not promoted. Website rating under 3 then 4+, her numbers [S16]. Six people at minimi labs round 2.
 - **2026-11-30.** Not promoted. "Yet to make one" does not name the thing [S15].
 - **2026-11-29.** Hiring PSA [S13] and another minimi session [S14]. Deepen returned nothing. Not promoted.

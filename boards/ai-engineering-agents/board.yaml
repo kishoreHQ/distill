@@ -1,7 +1,7 @@
 id: ai-engineering-agents
 title: Simulated board — AI engineering & agents
 domain: ai-engineering-agents
-as_of: '2026-12-01'
+as_of: '2026-12-02'
 disclaimer: SIMULATED ADVISORY BOARD. The real people named here have not joined this board, have not been contacted, and have not endorsed DISTILL, Kishore, or any recommendation in this file. Positions below are paraphrases of their public posts and pages, with citations. They are not quotes of private advice.
 charter: 'This simulated board reads public material from people whose imported profiles sit in AI engineering. It answers one question for the operator context in config/operator.yaml. It does not speak for those people. Employer posts (Google, OpenAI, Perplexity) are treated as carrying that conflict of interest.
 
@@ -14,7 +14,7 @@ members:
   reason: High-confidence profile, board_eligibility includes ai-engineering, and the transcript states a grounding rule.
   position: Say only what you retrieved [aravind-srinivas S7]. Score a fetched page before an agent trusts it [aravind-srinivas S16]. For a high-stakes answer, let several models work and have a chair model synthesize [aravind-srinivas S17]. On 2026-11-24 he says the harness will be tuned for Gemini 4 Neon and states a 120B token figure that is his own [aravind-srinivas S26]. On 2026-11-25 he announced Time Machine, a date-locked web for post-training, and stated API prices [aravind-srinivas S29] [aravind-srinivas S30]. On 2026-11-26 he says Neon doubled day over day and did 100B+ tokens in one day, with formatting harness fixes merged [aravind-srinivas S33], and that Teammates doubles every ten days among external Max users at a $200/mo tier he names [aravind-srinivas S34]. Those counts are his. A reply says Neon hardly hallucinates [aravind-srinivas S36]. That is not a measurement. On 2026-11-28 he does not repeat a token count. He says a chief-of-staff teammate can orchestrate others
     [aravind-srinivas S37], that simulations close the loop without waiting for real-world feedback [aravind-srinivas S38], and that Perplexity is becoming a workspace for brand and marketing [aravind-srinivas S39]. Those are his product claims. They do not mention the grounding rule. On 2026-11-29 he says Teammates automations grew 27x in three weeks [aravind-srinivas S41], that a multi-agent game cost about $1,160 [aravind-srinivas S43], and that game-making requests grew 158% [aravind-srinivas S44]. Those figures are his. They do not mention the grounding rule. On 2026-11-30 he says about 70% of external tokens were Computer and Teammates and about 30% were Ask [aravind-srinivas S48]. The sentence cuts off. He says a Teammate uses Neon to audit Claude-generated code [aravind-srinivas S49], and he states a 9 figure API run rate [aravind-srinivas S52]. Those figures are his. Employer product. On 2026-12-01 he does not restate the 70/30 mix. He says a video skill ships during the week [aravind-srinivas
-    S54], that a game cost about $1,240 [aravind-srinivas S55], that a Teammate turns a website into an app [aravind-srinivas S56], and that the 90th percentile employee uses 141 agent hours weekly [aravind-srinivas S58]. Those figures are his.
+    S54], that a game cost about $1,240 [aravind-srinivas S55], that a Teammate turns a website into an app [aravind-srinivas S56], and that the 90th percentile employee uses 141 agent hours weekly [aravind-srinivas S58]. Those figures are his. On 2026-12-02 he does not restate those figures. He says Teammates place parts orders [aravind-srinivas S59], that Perplexity called hundreds of suppliers [aravind-srinivas S60], and that today's skill is Archify [aravind-srinivas S61]. Those are his.
   evidence:
   - source: S7
     url: https://lexfridman.com/aravind-srinivas-transcript/
@@ -60,9 +60,15 @@ members:
     url: https://x.com/AravSrinivas/status/2127500549990002950
   - source: S58
     url: https://x.com/AravSrinivas/status/2127537949768372703
+  - source: S59
+    url: https://x.com/AravSrinivas/status/2127578853849903555
+  - source: S60
+    url: https://x.com/AravSrinivas/status/2127816628037648830
+  - source: S61
+    url: https://x.com/AravSrinivas/status/2127818500609863721
 - profile_id: peter-steinberger
   reason: First-party posts on CLI-first agent work and a four-check gate before autonomous edits.
-  position: Start with the model and a CLI [peter-steinberger S5]. Let an agent work an issue only when it fits the repo's stated vision, is inferable, has a clear fix, and can be tested live [peter-steinberger S8]. He also calls "vibe coding" a slur [peter-steinberger S15]. On 2026-11-25 he says Google's new MCP is forbidding CLIs like gog unless you pay more [peter-steinberger S23]. On 2026-11-26 a reply says an option is feature-restricted MCP access and rate limited [peter-steinberger S27]. The parent post was not fetched. He is an OpenAI employee in this snapshot. On 2026-11-29 a reply asks to keep the browser tab and viewport [peter-steinberger S29]. It does not change the four-check gate. On 2026-12-01 he says MCP is now the better move for auth because of code mode and tool search [peter-steinberger S30]. The four-check gate and the CLI-first line are not withdrawn.
+  position: Start with the model and a CLI [peter-steinberger S5]. Let an agent work an issue only when it fits the repo's stated vision, is inferable, has a clear fix, and can be tested live [peter-steinberger S8]. He also calls "vibe coding" a slur [peter-steinberger S15]. On 2026-11-25 he says Google's new MCP is forbidding CLIs like gog unless you pay more [peter-steinberger S23]. On 2026-11-26 a reply says an option is feature-restricted MCP access and rate limited [peter-steinberger S27]. The parent post was not fetched. He is an OpenAI employee in this snapshot. On 2026-11-29 a reply asks to keep the browser tab and viewport [peter-steinberger S29]. It does not change the four-check gate. On 2026-12-01 he says MCP is now the better move for auth because of code mode and tool search [peter-steinberger S30]. The four-check gate and the CLI-first line are not withdrawn. On 2026-12-02 he says any subagent or automation violates the current contract [peter-steinberger S35], and that OpenClaw will wait until the terms are clear [peter-steinberger S38]. He is building fewer things [peter-steinberger S37]. The CLI-first line is not withdrawn.
   evidence:
   - source: S5
     url: https://steipete.me/posts/2025/shipping-at-inference-speed
@@ -78,10 +84,16 @@ members:
     url: https://x.com/steipete/status/2126799076167680084
   - source: S30
     url: https://x.com/steipete/status/2127518999961559512
+  - source: S35
+    url: https://x.com/steipete/status/2127589984588935421
+  - source: S37
+    url: https://x.com/steipete/status/2127610580353835137
+  - source: S38
+    url: https://x.com/steipete/status/2127602411359658145
 - profile_id: theo-browne
   reason: Writes about harnesses versus chat apps, and ships a multi-model review skill.
   position: The harness is the tools, the call syntax, and the return path, and some products bake it into the app [theo-browne S4]. His tstack skill asks three models from different providers and loops until they agree [theo-browne S5]. On 2026-11-24 he threatened to close T3 Code's source and walked it back the same hour [theo-browne S20] [theo-browne S21]. On 2026-11-25 he posts a never-uploaded list [theo-browne S24], says a few telemetry-promise lapses should be fixed [theo-browne S25], and also says they removed zero telemetry [theo-browne S26]. Those three do not line up. The stored posts are truncated. On 2026-11-29 a reply says a post should get someone a job [theo-browne S27]. The parent was not fetched. It does not settle the telemetry posts. On 2026-11-30 he says a viral account ban was fixed and was not because of Antigravity or Gemini, and that it still needs a permanent fix [theo-browne S28]. That does not settle the telemetry posts. On 2026-12-01 he says you can call T3 Code
-    a harness [theo-browne S30] and that he is pro MCP [theo-browne S31]. T3 Connect is free, with GitHub auth and lan promotion [theo-browne S33]. That does not settle the telemetry posts.
+    a harness [theo-browne S30] and that he is pro MCP [theo-browne S31]. T3 Connect is free, with GitHub auth and lan promotion [theo-browne S33]. That does not settle the telemetry posts. On 2026-12-02 he says the terms bless T3 Code's multi-harness [theo-browne S36] and that Google account bans affect T3 Code [theo-browne S37]. The terms page and the thread were not fetched. That does not settle telemetry.
   evidence:
   - source: S4
     url: https://t3.gg/blog/post/what-is-a-harness
@@ -105,10 +117,14 @@ members:
     url: https://x.com/theo/status/2127508733538521496
   - source: S33
     url: https://x.com/theo/status/2127280273775858004
+  - source: S36
+    url: https://x.com/theo/status/2127607375725224359
+  - source: S37
+    url: https://x.com/theo/status/2127889004981096866
 - profile_id: shubham-saboo
   reason: Publishes open-source agent examples and describes a cron-driven agent group. He is also a Google Cloud AI PM in this snapshot.
   position: He describes a one-person setup as folders, markdown job descriptions, and cron jobs [shubham-saboo S6], operated from Telegram on OpenClaw and later Hermes [shubham-saboo S7]. The pinned post in the ledger promotes his employer's agent features [shubham-saboo S10]. He later says Workspace MCP is generally available and includes a human-in-the-loop control [shubham-saboo S14]. On 2026-11-25 he credits caching and harness work, not a new base model, for a near-75% Neon usage jump he states [shubham-saboo S15]. That percent is his. On 2026-11-26 he announces a Gemini quota reset for Antigravity users [shubham-saboo S17]. No new percentage. On 2026-11-28 he says two prompts nearly solved video editing [shubham-saboo S18] and that a GitHub pull-request view is live in Antigravity chat [shubham-saboo S20]. Employer demos. No new usage percentage. On 2026-11-29 he names Scarlet, someone else's open-source editor, driven from Antigravity [shubham-saboo S21]. He does not say he built
-    it. No new usage percentage. On 2026-11-30 he says an MCP app runs inside Antigravity, Claude Code, and Codex [shubham-saboo S23]. The adjacent star count does not name the repo [shubham-saboo S24]. He still drives Scarlet and reviews the first pass [shubham-saboo S26]. He does not say he built Scarlet. On 2026-12-01 he says Neon is 98% of his work and Carbon is for very hard tasks, and he names Orchestrator with Neon and Hydrogen in Antigravity [shubham-saboo S27]. The 98% is his. The Scarlet line and the MCP app are not withdrawn.
+    it. No new usage percentage. On 2026-11-30 he says an MCP app runs inside Antigravity, Claude Code, and Codex [shubham-saboo S23]. The adjacent star count does not name the repo [shubham-saboo S24]. He still drives Scarlet and reviews the first pass [shubham-saboo S26]. He does not say he built Scarlet. On 2026-12-01 he says Neon is 98% of his work and Carbon is for very hard tasks, and he names Orchestrator with Neon and Hydrogen in Antigravity [shubham-saboo S27]. The 98% is his. The Scarlet line and the MCP app are not withdrawn. On 2026-12-02 he says the terms allow other harnesses to call AGY [shubham-saboo S29] and that calling the official agy CLI from Claude Code is permitted [shubham-saboo S31]. The page was not fetched. He says Neon is his daily driver [shubham-saboo S33]. The 98% line is not restated.
   evidence:
   - source: S6
     url: https://x.com/Saboo_Shubham_/status/2071639897669267922
@@ -134,6 +150,12 @@ members:
     url: https://x.com/Saboo_Shubham_/status/2127147374388838630
   - source: S27
     url: https://x.com/Saboo_Shubham_/status/2127479470835855467
+  - source: S29
+    url: https://x.com/Saboo_Shubham_/status/2127599434167210274
+  - source: S31
+    url: https://x.com/Saboo_Shubham_/status/2127641596376273330
+  - source: S33
+    url: https://x.com/Saboo_Shubham_/status/2127813185168380383
 - profile_id: mckay-wrigley
   reason: Public posts warn against competing head-on with labs, and one post jokes about approving agent diffs unread.
   position: He says competing with the labs means competing with people who have earlier models and unlimited use [mckay-wrigley S9]. A separate post jokes about approving Claude Code changes without reading the diff [mckay-wrigley S17]. The joke is his words. It is not a practice this board adopts. On 2026-11-29 he calls Neon google-flavored Claude and fast [mckay-wrigley S25], and a reply says many find it good but slow [mckay-wrigley S26]. That taste note does not withdraw the warning about competing with the labs. On 2026-12-01 he says the Cursor and Grok pairing seems like a mistake and that he wanted Cursor to stay an independent model-agnostic company [mckay-wrigley S28]. He also says the acquisition was a swing worth taking [mckay-wrigley S31]. The warning about competing with the labs is not withdrawn.
@@ -154,10 +176,11 @@ disagreements:
 - 'Saboo''s public setup is seven agents, ten cron jobs, and zero employees [shubham-saboo S6]. Steinberger''s gate is narrower: vision, inferable, clear fix, live test [peter-steinberger S8]. The snapshot does not show these as the same operating rule.'
 - Wrigley's unread-approve joke [mckay-wrigley S17] cuts against Theo's multi-model review loop [theo-browne S5] and against Steinberger's test requirement [peter-steinberger S8].
 - Srinivas's grounding rule [aravind-srinivas S7] limits what an agent may say. A cron job that posts or emails without that limit, which is closer to the Saboo and Levels patterns elsewhere in the corpus, does not satisfy it.
+- "On 2026-12-02 Saboo says the terms allow another harness to call AGY [shubham-saboo S29] [shubham-saboo S31]. Theo says T3 Code's multi-harness is blessed [theo-browne S36]. Steinberger says any subagent or automation violates the current contract [peter-steinberger S35]. The terms page was not fetched."
 synthesis: The overlapping public advice is to keep the harness explicit, ground claims in retrieved notes, and put a test or a second model in front of an autonomous edit. It is not to staff a company with unattended agents, and it is not to compete with a lab on a general assistant. For this operator, the smallest build that uses the overlap is a cited runbook helper with a human gate on any change to a repo. A date-locked web [aravind-srinivas S29] is a lab product, not that helper. A 100B-token day [aravind-srinivas S33] and Teammates [aravind-srinivas S34] are the same employer's volume claims, not that helper. Theo's telemetry posts on 2026-11-25 do not agree with each other [theo-browne S24] [theo-browne S26]. His 2026-11-27 row is an emoji and does not settle them. Do not treat a denial list, or a "hardly hallucinates" reply [aravind-srinivas S36], as an audit. On 2026-11-28 the volume line is absent. Simulations [aravind-srinivas S38], a chief-of-staff teammate [aravind-srinivas
   S37], and a brand workspace [aravind-srinivas S39] are the same employer's product claims, not the runbook helper. Saboo's video line [shubham-saboo S18] and pull-request view [shubham-saboo S20] are demos. Theo's new row is a salute emoji and does not settle the telemetry posts. On 2026-11-29 the new employer figures are 27x automations [aravind-srinivas S41], about $1,160 [aravind-srinivas S43], and game-making up 158% [aravind-srinivas S44]. Those are his. They are not the runbook helper. Saboo's Scarlet line [shubham-saboo S21] is someone else's open-source editor. Wrigley's Neon praise [mckay-wrigley S25] does not withdraw the warning about competing with the labs. Steinberger's viewport reply [peter-steinberger S29] and Theo's job reply [theo-browne S27] do not settle the gate or the telemetry posts. On 2026-11-30 the new employer figures are a 70/30 mix [aravind-srinivas S48], a Neon code-audit Teammate [aravind-srinivas S49], and a 9 figure API run rate [aravind-srinivas S52].
   Those are his. They are not the runbook helper. Saboo's MCP app [shubham-saboo S23] does not name the repository. Theo's ban sentence [theo-browne S28] does not settle the telemetry posts. Arnav's disagreement [arnav-gupta R-26] is his argument, not a Google statement. On 2026-12-01 the 70/30 mix is not restated. The new employer figures are a video skill during the week [aravind-srinivas S54], about $1,240 [aravind-srinivas S55], a website-to-app Teammate [aravind-srinivas S56], and 141 agent hours [aravind-srinivas S58]. Those are his. They are not the runbook helper. Saboo's 98% Neon line [shubham-saboo S27] is his usage. Theo allows the harness label [theo-browne S30] and says he is pro MCP [theo-browne S31]. That does not settle telemetry. Steinberger says MCP is now the better move for auth [peter-steinberger S30]. The CLI gate stands. Wrigley says the Cursor and Grok pairing seems like a mistake [mckay-wrigley S28] and that the acquisition was a swing worth taking [mckay-wrigley
-  S31].
+  S31]. On 2026-12-02 Saboo says the terms allow other harnesses to call AGY [shubham-saboo S29] and Theo says the multi-harness is blessed [theo-browne S36]. Steinberger says a subagent would violate the current contract [peter-steinberger S35]. The terms page was not fetched. Srinivas's parts orders [aravind-srinivas S59] and supplier calls [aravind-srinivas S60] are employer demos, not the runbook helper. The CLI gate stands. Telemetry is not settled.
 recommended_next_action: 'Write a one-page spec for a helper that answers only from a folder of runbooks and refuses when the folder does not contain the answer. Add a checklist that treats fetched pages as untrusted. Do not start a general chatbot, and do not quote Perplexity''s revenue.
 
   '

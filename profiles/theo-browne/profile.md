@@ -8,7 +8,7 @@ other_identities: [https://t3.gg, https://github.com/t3dotgg, https://github.com
 website: https://t3.gg
 organization: T3 (t3.codes / t3.chat), Ping.gg
 role: CEO (self-described "Full time CEO @t3dotcodes & @t3dotchat")
-research_date: 2026-12-01
+research_date: 2026-12-02
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -32,6 +32,7 @@ status: verified
 - **Projects:** T3 Code [S3], T3 Chat [S1], create-t3-app (linked on t3.gg), UploadThing (named in [S6]), tstack [S5].
 
 ## C. Core philosophy
+- **2026-12-02.** He says T3 Code's multi-harness capabilities are now blessed in the Antigravity terms [S36] (https://x.com/theo/status/2127607375725224359). He also says they need to talk about the Google account bans with Antigravity and how that affects T3 Code [S37] (https://x.com/theo/status/2127889004981096866). The terms page and the linked thread were not fetched. Neither post settles the telemetry lines [S24][S26]. [observed statement]
 - **2026-12-01.** Before, he separated interface from harness [S4]. After, he says you can call T3 Code a harness [S30] (https://x.com/theo/status/2127339634900578580). Before, this file had him as an MCP skeptic who had softened. After, he says he is pro MCP now [S31] (https://x.com/theo/status/2127508733538521496). He says an unnamed flow is garbage and high priority to improve, and that T3 Connect is simpler and auto promotes to lan [S32] (https://x.com/theo/status/2127278850904392191). He says T3 Connect is free and sets up a tunnel with auth so you sign in with GitHub [S33] (https://x.com/theo/status/2127280273775858004). He says they will always support bringing your own connection methods [S34] (https://x.com/theo/status/2127509055652642920). He sketches achievements as feature discovery, including a connected phone, delegation from one harness to another, a second environment, the iOS/Android simulator, and a scheduled task [S35] (https://x.com/theo/status/2127394609605333133). That sketch is not a shipped method. These posts do not settle the telemetry disagreement [S24][S26]. [observed statement]
 - **2026-11-30.** He says the viral account ban has been fixed and was not because of Antigravity or Gemini, and that it is still horrible and needs a more permanent fix [S28] (https://x.com/theo/status/2127166757223928261). That does not settle the telemetry posts [S24][S26]. A reply says mobile regressions are being met with more profiling and automated testing [S29] (https://x.com/theo/status/2127169881552593386). The sentence cuts off. [observed statement]
 - **2026-11-29.** One reply. He says a post is the type that should get someone a job [S27] (https://x.com/theo/status/2126820632117825893). The parent was not fetched. The reply does not mention telemetry. [observed statement]
@@ -43,6 +44,7 @@ status: verified
 - **Careers:** provocative claim that stack-defined engineers are at risk [S9].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-02.** T3 Code's multi-harness, as he says the terms now allow it [S36]. Not a new telemetry disclosure.
 - **Tools, 2026-12-01.** T3 Connect, which he says is free, sets up an authenticated tunnel, signs in with GitHub, and auto promotes to lan [S32][S33]. He also says he is pro MCP [S31]. The achievement list [S35] is a sketch. Not a published setup guide.
 - **Tools, 2026-11-30.** More profiling and automated testing, in his words, for mobile regressions [S29]. Not a published suite.
 - **Tools, 2026-11-29.** No new tool.
@@ -92,6 +94,7 @@ status: verified
 - **Cost/Time:** minutes per issue once set up. **Complexity:** low. **Risk:** merging unreviewed agent code. **Metric:** median time-to-fix.
 
 ## F. Evidence summary
+- **2026-12-02 refresh.** Appended 26 posts (26 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 452 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 30 posts (30 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 426 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The harness label and the MCP line do not settle telemetry.
 - **2026-11-30 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 396 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. The ban sentence does not settle telemetry.
 - **2026-11-29 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 386 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
@@ -112,6 +115,7 @@ status: verified
 - **Differs from others:** says open weights are falling behind [S17], opposite of Alex Finn's 2026 open-weights enthusiasm (this batch).
 
 ## H. Practical applications for Kishore
+- **2026-12-02.** Do not read the blessed line [S36] as an audit of the terms or of telemetry. The ban thread [S37] was not fetched.
 - **2026-12-01.** Calling T3 Code a harness [S30] and describing a free T3 Connect tunnel [S33] does not change the human-review advice for a Linux/DevOps operator. Neither line is a runbook or a forecast.
 - **2026-11-30.** The ban sentence [S28] is his account of a platform incident. It is not a reason to drop the human gate, and it does not audit telemetry.
 1. **AI agents/automation:** adopt council review + PR babysitting (Playbook 1) for any side project to multiply output with little attention.
@@ -120,6 +124,7 @@ status: verified
 - **Board eligibility:** ai-engineering (core), creator (proven developer-content distribution), master (product + distribution combo). Not automation-specialist nor startup (no disclosed business metrics).
 
 ## I. Profile evolution
+- **2026-12-02.** Before, he said you can call T3 Code a harness and that he is pro MCP [S30][S31]. After, he says the terms bless the multi-harness [S36] and that bans affect T3 Code [S37]. Telemetry is still not settled.
 - **2026-12-01.** Before, interface and harness were separate [S4], and the stored MCP note was a skeptic line that had softened. After, he allows the harness label for T3 Code [S30] and says he is pro MCP [S31]. T3 Connect is a free authenticated tunnel that auto promotes to lan [S32][S33]. Telemetry [S24][S26] is untouched.
 - **2026-11-30.** Before, the telemetry posts did not agree with each other [S24][S26], and the later rows did not settle them. After, he says a viral account ban was not caused by Antigravity or Gemini and still needs a permanent fix [S28]. The telemetry disagreement is untouched.
 - **2026-11-24 baseline.**
@@ -134,6 +139,7 @@ status: verified
 - **2026-11-29.** Before, the telemetry posts do not agree [S24][S26]. After, this reply [S27] does not settle them.
 
 ## Changelog
+- **2026-12-02.** Multi-harness blessed, in his reading [S36]. Ban thread not fetched [S37]. Telemetry not settled.
 - **2026-12-01.** He will let people call T3 Code a harness [S30]. He says he is pro MCP [S31]. T3 Connect is free, with GitHub auth and lan promotion [S32][S33]. Telemetry remains unsettled.
 - **2026-11-30.** Ban fixed, and he says it was not Antigravity or Gemini [S28]. Telemetry posts remain unsettled.
 - **2026-11-29.** A job-post reply [S27]. Telemetry disagreement [S24][S26] stands.

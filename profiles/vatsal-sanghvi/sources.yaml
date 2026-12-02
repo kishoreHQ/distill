@@ -168,3 +168,23 @@
   excerpt: "there's a massive whitespace for an AI assistant x companion"
   original: true
   confidence: medium
+- id: S18
+  url: "https://x.com/vatsal_sanghvi/status/2127746212128518596"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He describes wanting something apparently used by the best, hard to access, and useful for a brag. The link was not fetched. Not a product rule. He stays partial. This window was not a deepen pass."
+  excerpt: "not easy to get access to and allows you to somehow brag about it"
+  original: true
+  confidence: high
+- id: S19
+  url: "https://x.com/vatsal_sanghvi/status/2127618490643476849"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "A reply says partly yes, but with the ability to act and with ambient activity. The parent was not fetched, so what he is agreeing with is uncertain. It continues the ambient-assistant note. He stays partial."
+  excerpt: "partly yes but with the ability to act and has ambient activity"
+  original: true
+  confidence: high

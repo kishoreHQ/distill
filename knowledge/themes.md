@@ -120,3 +120,12 @@ The harness notes pick up product labels and an auth argument. Theo says you can
 Levels says automated replies are not allowed on X [pieter-levels S39]. There is still no handoff receipt and no new MRR. Piyush's autopilot caption does not withdraw sending the mail himself [piyush-sachdeva S29]. Finn says Cursor is dead and Grok Build takes its place [alex-finn S20]. Wrigley says that pairing seems like a mistake and that he wanted Cursor independent [mckay-wrigley S28]. Both sentences are theirs.
 
 Goldie repeats a millionaire line without the no-guarantee line, which is not withdrawn [julian-goldie S43]. A later stage still requires a human yes before send, spend, or delete [julian-goldie S47]. Those prompts are not opportunities. Arnav says the Gemini ban was reverted [arnav-gupta R-32] and stays partial. Vatsal, Kushal, Ojasvika, Suman, Swanand, and Wojak stay partial.
+
+## 2026-12-02 refresh
+
+The window is 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z. 472 new rows across 25 profiles. No handle failed. julian-goldie and pieter-levels were capped at 75 fetched posts. Deepen passes added 25 older posts for arnav-gupta, back to 2018-12-14, and 25 for kushal-gangil, back to 2025-08-25. Those are history. Neither is promoted. Ojasvika, Vatsal, and Wojak received daily rows and are not promoted. Suman and Swanand were not in the window.
+
+The harness argument is now a terms argument. Saboo says other harnesses may call AGY [shubham-saboo S29]. Theo says T3 Code's multi-harness is blessed [theo-browne S36]. Steinberger says a subagent would violate the current contract and that OpenClaw will wait [peter-steinberger S35] [peter-steinberger S38]. The terms page was not fetched.
+
+Srinivas's new employer lines are parts orders and hundreds of supplier calls [aravind-srinivas S59] [aravind-srinivas S60]. Those are his. They are not a runbook. Levels does not restate an MRR. He says agents will find monitoring SaaS overpriced [pieter-levels S42]. That is a prediction. Piyush states $750 MRR without naming the product in that post [piyush-sachdeva S31]. Goldie repeats the no-guarantee line [julian-goldie S50]. Those prompts are not opportunities.
+

@@ -189,3 +189,23 @@
   excerpt: "soon i am going to open source"
   original: true
   confidence: high
+- id: S20
+  url: "https://x.com/ironfisto/status/2127702416359621097"
+  author: "Mukul Lohar"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He describes a host-side IDS/IPS for Firecracker microVMs with zero agents inside the guest, 30 rules, and catches he says happen in under 10ms. Those counts are his. The repo was not fetched. Not a guide. The bearer-token rule is not in this post."
+  excerpt: "0 agents inside the guest"
+  original: true
+  confidence: high
+- id: S21
+  url: "https://x.com/ironfisto/status/2127814610699063647"
+  author: "Mukul Lohar"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He describes BUMB, a local harness on a small Qwen3 model in WSL, framed as a social feed with a heartbeat. An experiment he says he tried. The repo was not fetched. Not a control to copy."
+  excerpt: "Meet BUMB a living AI harness running locally in WSL on a small Qwen3 model."
+  original: true
+  confidence: high

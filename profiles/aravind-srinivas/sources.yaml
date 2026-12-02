@@ -580,3 +580,43 @@
   excerpt: "The 90th percentile Perplexity employee uses 141 agent hours weekly"
   original: true
   confidence: high
+- id: S59
+  url: "https://x.com/AravSrinivas/status/2127578853849903555"
+  author: "Aravind Srinivas"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says Perplexity Teammates can build design hardware, place orders for parts, debug firmware, and set up telemetry logging. His employer's product claim. Not a runbook."
+  excerpt: "Perplexity Teammates can build design hardware, place orders for parts"
+  original: true
+  confidence: high
+- id: S60
+  url: "https://x.com/AravSrinivas/status/2127816628037648830"
+  author: "Aravind Srinivas"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says Perplexity called hundreds of industrial suppliers in parallel to check SEC filings about data-center power and cooling. His claim. The calls were not independently checked."
+  excerpt: "Perplexity called hundreds of industrial suppliers in parallel"
+  original: true
+  confidence: high
+- id: S61
+  url: "https://x.com/AravSrinivas/status/2127818500609863721"
+  author: "Aravind Srinivas"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says they will add one new plugin or skill to the agent harness every day for the next month, and that today's is Archify, an animated architecture diagram of a GitHub repository. His cadence. The repo was not fetched."
+  excerpt: "one new plugin / skill to our agent harness every single day"
+  original: true
+  confidence: high
+- id: S62
+  url: "https://x.com/AravSrinivas/status/2127824990779408592"
+  author: "Aravind Srinivas"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says web apps built on Perplexity can now be turned into standalone desktop apps. Employer product. Continues the website-to-app line. No new dollar figure."
+  excerpt: "turned into their own standalone desktop apps"
+  original: true
+  confidence: high

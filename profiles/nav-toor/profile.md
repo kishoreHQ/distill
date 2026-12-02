@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/navtoor]
 website: https://linktr.ee/navtoor
 organization:
 role: AI content creator (self-described; sponsorships)
-research_date: 2026-12-01
+research_date: 2026-12-02
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -30,6 +30,7 @@ status: verified
 - No evidence of building products or technical systems.
 
 ## C. Core philosophy
+- **2026-12-02.** He says agents offer access to everything and that there was no yes-but-only-this [S23] (https://x.com/heynavtoor/status/2127832961915765116). He also says an insurer is underwriting fully autonomous code with a $1M policy and names Obvious [S24] (https://x.com/heynavtoor/status/2127802205428457756). The pages were not fetched. He does not say he built Obvious. Whether these posts are ads is uncertain. [observed statement]
 - **2026-12-01.** Two more founder retellings, with his figures. He says Microsoft agreed to invest $150 million in Apple in 1997, and that Apple is worth more than $5 trillion now [S19] (https://x.com/heynavtoor/status/2127424983584641121). He says Yahoo put $1 billion and its China business into Alibaba for about 40%, and that the shares Yahoo still held were worth about $51.8 billion [S20] (https://x.com/heynavtoor/status/2127406961184608616). Those amounts are his. This repo did not check them. A reply says privacy should not be a premium feature [S21] (https://x.com/heynavtoor/status/2127449214817083491). Another reply asks what the 71% used AI for and does not answer it [S22] (https://x.com/heynavtoor/status/2127405996524048459). The parent was not fetched. [observed statement]
 - **2026-11-30.** The substantive original post in his own words, rather than a truncated founder anecdote, is a relative-risk example. A one-third cut in hip-fracture risk was about 1 woman out of 100 in the trial, and a reader turns that into a 1% drop per year [S16] (https://x.com/heynavtoor/status/2127030504126128491). The sentence cuts off. He also says Ling Sante 3.1 Flash is open-weight and points at a model card [S17] (https://x.com/heynavtoor/status/2127030528771830205). He does not say he trained it. A founder anecdote says Facebook agreed to pay about $1 billion for Instagram when it had no revenue [S18] (https://x.com/heynavtoor/status/2127055241682268179). That is his retelling, the sentence cuts off, and this repo did not check it. [observed statement]
 - **2026-11-29.** He says open-source medical models are rare and points at Ling Sante 3.1 Flash [S14] (https://x.com/heynavtoor/status/2126650683554488765). The 20-question test was not fetched. He also posts missed-acquisition stories with his own figures, including a 1998 Bezos offer for Netflix at about $15 million and a present value of about $250 billion [S15] (https://x.com/heynavtoor/status/2126651077965803548). Those amounts are his retelling. A Dreamina post uses campaign hashtags. Whether it was paid is uncertain. The partnership field was not in the archive. [observed statement]
@@ -39,6 +40,7 @@ status: verified
 - Only content strategy can be inferred (our interpretation): storytelling + practical free tools + consistency. One early prompting opinion: don't have AI write its own prompts [S7].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-02.** Obvious and the $1M policy, as he names them [S24]. Not fetched. Not his product in the text.
 - **Voice, 2026-12-01.** The new first-party line is the privacy reply [S21]. The dollar figures [S19][S20] are retellings.
 - **Voice, 2026-11-30.** The risk example [S16] is the clearest new line. The billion figure [S18] is a retelling.
 - **Tools, 2026-11-29.** Ling Sante 3.1 Flash, named as an open-weight medical model [S14]. The model card was not fetched. Not a recommendation to use it for clinical decisions.
@@ -64,6 +66,7 @@ status: verified
 - **Success metric:** median impressions/post, follower growth/week.
 
 ## F. Evidence summary
+- **2026-12-02 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 146 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 138 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The acquisition figures are his retellings and were not checked.
 - **2026-11-30 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 134 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Founder anecdotes are his retellings and are cut off.
 - **2026-11-29 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 126 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
@@ -80,6 +83,7 @@ status: verified
 - **Conflicts:** paid partnerships — tool recommendations may be sponsored [S2].
 
 ## H. Practical applications for Kishore
+- **2026-12-02.** The missing scoped yes [S23] is the usable sentence. The $1M policy [S24] is not a coverage this repo verified.
 - **2026-12-01.** Do not repeat the $5 trillion line [S19] or the $51.8 billion line [S20] as checked history.
 - **2026-11-30.** Do not repeat the $1 billion line [S18] as a checked fact, and do not treat Ling Sante [S17] as his model.
 1. **Content:** borrow the narrative-hook format for DevOps/AI posts (Playbook 1); avoid sponsored-tool shilling.
@@ -87,6 +91,7 @@ status: verified
 - **Board eligibility:** creator only (format case study). Not a source of technical or business advice.
 
 ## I. Profile evolution
+- **2026-12-02.** Before, a reply said privacy should not be a premium feature [S21]. After, he says the agent offer had no scoped yes [S23], and he relays a $1M autonomous-code policy [S24]. Uncertain if that post is an ad.
 - **2026-12-01.** Before, the first-party line was relative risk [S16] and founder stories were retellings [S18]. After, Apple's $150 million and Yahoo's Alibaba stake are two more retellings [S19][S20]. A reply says privacy should not be a premium feature [S21]. The 71% question does not state what the 71% did [S22].
 - **2026-11-30.** The new first-party line is relative risk versus the way a patient reads a leaflet [S16]. Founder stories in the same window are truncated retellings [S18].
 - **2026-11-24 baseline.**
@@ -100,6 +105,7 @@ status: verified
 - **2026-11-29.** No change to the audience-building lines already in the profile. The new material is a medical-model pointer [S14] and valuation stories [S15]. The dollar figures are not audited here.
 
 ## Changelog
+- **2026-12-02.** No scoped yes [S23]. $1M policy is his wording of someone else's announcement [S24]. Page not fetched.
 - **2026-12-01.** Apple and Yahoo retellings, his figures, not checked [S19][S20]. Privacy reply [S21].
 - **2026-11-30.** Relative-risk example, cut off [S16]. Ling Sante 3.1 Flash named as open-weight [S17]. Instagram anecdote not checked [S18].
 - **2026-11-29.** Ling Sante pointer [S14]. Acquisition dollars [S15] stay his retelling. Dreamina paid status is uncertain.

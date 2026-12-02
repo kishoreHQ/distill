@@ -98,3 +98,13 @@
   excerpt: "hieunc229/mailflare"
   original: true
   confidence: low
+- id: S11
+  url: "https://x.com/GitTrend0x/status/2127560832082927950"
+  author: "GitTrend"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "Aggregator day list. The first named repo is Fission-AI/OpenSpec, described as a spec-driven framework for an AI coding assistant. The sentence continues into other repos. The repos were not fetched. A feed item, not a recommendation."
+  excerpt: "1. Fission-AI/OpenSpec"
+  original: true
+  confidence: high

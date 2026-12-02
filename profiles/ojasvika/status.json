@@ -4,7 +4,7 @@
  "x_user_id": "1460656460103258122",
  "display_name": "Ojasvika (Oz)",
  "research_status": "partial",
- "posts_read": 109,
+ "posts_read": 113,
  "posts_by_band": {
   "0-6mo": 51,
   "6-24mo": 25,
@@ -21,11 +21,13 @@
   "refresh_2026_11_30_daily": 3,
   "refresh_2026_11_30_deepen": 0,
   "refresh_2026_12_01_daily": 5,
-  "refresh_2026_12_01_deepen": 0
+  "refresh_2026_12_01_deepen": 0,
+  "refresh_2026_12_02_daily": 4,
+  "refresh_2026_12_02_deepen": 0
  },
  "longform_fetched": 1,
- "sources_count": 16,
- "last_post_id": "2127406937176490421",
+ "sources_count": 17,
+ "last_post_id": "2127654808207454476",
  "researched_at": "2026-11-24T14:25:00+05:30",
  "x_calls_used_note": "batch A shared budget; see batch-A-summary.md",
  "limitations": [
@@ -40,7 +42,8 @@
   "2026-11-28 append is a date window, not a full timeline. Added 4; 0 collected ids were already in the file.",
   "2026-11-29 append is a date window, not a full timeline. Added 12; 0 collected ids were already in the file. Deepen pass was not a promotion.",
   "2026-11-30 append is a date window, not a full timeline. Added 3; 0 collected ids were already in the file.",
-  "2026-12-01 append is a date window, not a full timeline. Added 5; 0 collected ids were already in the file."
+  "2026-12-01 append is a date window, not a full timeline. Added 5; 0 collected ids were already in the file.",
+  "2026-12-02 append is a date window, not a full timeline. Added 4 (4 daily, 0 deepen); 0 collected ids were already in the file."
  ],
  "completeness": {
   "identity": {
@@ -82,6 +85,6 @@
  },
  "completeness_total": 10,
  "completeness_max": 18,
- "last_refresh": "2026-12-01T00:12:30.525Z",
- "last_refresh_note": "Official public X read supplied for 2026-12-01. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 431 new rows across 28 profiles before dedupe. No handles failed. julian-goldie and tw93 were capped at 75 fetched posts, so older posts in their windows are missing. Deepen passes for vatsal-sanghvi and x-wojakcodes returned no older posts. Neither is promoted."
+ "last_refresh": "2026-12-02T00:13:54.144Z",
+ "last_refresh_note": "Official public X read supplied for 2026-12-02. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 472 new rows across 25 profiles. No duplicate ids. No handles failed. julian-goldie and pieter-levels were capped at 75 fetched posts, so older posts in their windows are missing. Deepen passes added 25 older posts for arnav-gupta (until_id 1077678842360332289, back to 2018-12-14) and 25 for kushal-gangil (until_id 1961450944572608780, back to 2025-08-25). Those older rows are history. Neither is promoted. ojasvika, vatsal-sanghvi, and x-wojakcodes received daily rows and are not promoted. suman-chakraborty and swanand were not in this window."
 }

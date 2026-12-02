@@ -214,3 +214,33 @@
   excerpt: "The other builds the infrastructure that makes them work at scale."
   original: true
   confidence: medium
+- id: S22
+  url: "https://x.com/techyoutbe/status/2127713959566553150"
+  author: "Kushal Gangil"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He lists skills that limit salary growth and contrasts 10LPA with 50LPA. The follow-up cuts off at Your. His list. Not a labour-market study. Not a promotion."
+  excerpt: "Learning tools without fundamentals"
+  original: true
+  confidence: high
+- id: S23
+  url: "https://x.com/techyoutbe/status/2127741251332251850"
+  author: "Kushal Gangil"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says he created a 10-page visual guide to Kubernetes fundamentals, following an online-store example. The PDF was not fetched. A teaching post. He stays partial."
+  excerpt: "I created this quick visual guide to simplify Kubernetes fundamentals"
+  original: true
+  confidence: high
+- id: S24
+  url: "https://x.com/techyoutbe/status/1960400639097495966"
+  author: "Kushal Gangil"
+  published: "2025-08-26"
+  researched: "2026-12-02"
+  type: x_post
+  description: "2025-08-26 deepen. An SRE learning path from Linux through cloud. History and a syllabus, not a biography. The other older rows in this pass are cheat-sheet links and a Gaga AI promo. Not promoted."
+  excerpt: "SRE Learning Path"
+  original: true
+  confidence: high

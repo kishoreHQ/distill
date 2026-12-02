@@ -340,3 +340,53 @@
   excerpt: "We all make shit up. Thus the 'imagine'"
   original: true
   confidence: high
+- id: S35
+  url: "https://x.com/steipete/status/2127589984588935421"
+  author: "Peter Steinberger"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He asks Antigravity to fix the terms. He says OpenClaw cannot implement the integration without breaking the current contract, and that any subagent or automation is a violation. His reading. The terms page was not fetched."
+  excerpt: "any subagent or automation is a violation of your current contract."
+  original: true
+  confidence: high
+- id: S36
+  url: "https://x.com/steipete/status/2127601591977164996"
+  author: "Peter Steinberger"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says he did this for 18 months and realized almost everyone is building the same thing, and that what is hard now will be easy in n+1 time. His reflection. The linked post was not fetched. Not a revenue figure."
+  excerpt: "whatever’s hard/slow now will be easy/fast in n+1 time."
+  original: true
+  confidence: high
+- id: S37
+  url: "https://x.com/steipete/status/2127610580353835137"
+  author: "Peter Steinberger"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "A reply says the work now is deciding what to build, building fewer things with more care, and storytelling. His shift in emphasis. The CLI-first line is not in this reply."
+  excerpt: "Building fewer things with more care and thinking."
+  original: true
+  confidence: high
+- id: S38
+  url: "https://x.com/steipete/status/2127602411359658145"
+  author: "Peter Steinberger"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says people got their Google accounts blocked when OpenClaw first tried to integrate Gemini, and that they will not touch this until what is allowed is crystal clear. His constraint. Not a Google statement."
+  excerpt: "we’re not touching this until what is allowed is crystal clear."
+  original: true
+  confidence: high
+- id: S39
+  url: "https://x.com/steipete/status/2127610027452387778"
+  author: "Peter Steinberger"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says he is still talking to agents, but down to about 7 hours a day instead of 16. Those hours are his. Not a schedule to copy."
+  excerpt: "down to ~7h a day instead of 16."
+  original: true
+  confidence: high

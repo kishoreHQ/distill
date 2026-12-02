@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/techfusionist, http://t3pacademy.gumroad.co
 website: https://linktr.ee/techfusionist
 organization:            # "Tech Fusionist" brand; no company verified
 role:                    # not verified
-research_date: 2026-12-01
+research_date: 2026-12-02
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -30,6 +30,7 @@ status: partial
 - Technical depth: not established from evidence; content is mostly summaries/visuals. 47 of 75 sampled posts have <80 characters of text (image/link posts).
 
 ## C. Core philosophy
+- **2026-12-02.** He lists skills that limit salary growth and contrasts 10LPA with 50LPA [S22] (https://x.com/techyoutbe/status/2127713959566553150). The follow-up cuts off. He says he created a 10-page Kubernetes visual guide [S23] (https://x.com/techyoutbe/status/2127741251332251850). The PDF was not fetched. A deepen pass added 25 older posts back to 2025-08-25. They are cheat sheets, a Gaga AI promo, and an SRE path from Linux to cloud [S24] (https://x.com/techyoutbe/status/1960400639097495966). Weighed as history and as syllabus posts, not as a biography. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-01.** He posts a weak-versus-strong AI engineer list. The weak side starts with GPT, LangChain, and vector databases, uses RAG for every problem, and adds agents when a workflow would do [S19] (https://x.com/techyoutbe/status/2127385677029585077). The next post says start from the business problem, use RAG only when external knowledge is needed, and keep human approval where needed [S20] (https://x.com/techyoutbe/status/2127385679667806221). A separate post splits an AI engineer, who builds applications, from an AI infrastructure engineer, who builds the systems that run them [S21] (https://x.com/techyoutbe/status/2127401624511664217). No employer is named. Other rows are image links whose images were not read. The checklist does not close the thin-principles gap. Research status stays partial. [observed statement]
 - **2026-11-30.** Most rows are guide links and a 60% off sale for 24 hours [S18] (https://x.com/techyoutbe/status/2127100738463777096). That sale is not an opportunity. One post summarizes a 1Password breach via an employee's corporate GitHub account and says customer passwords and vault contents stayed secure [S17] (https://x.com/techyoutbe/status/2126912129760694334). His summary. The incident page was not fetched. A Google layoff post states about 30 cuts and denies a mass layoff. That is his summary of a company statement, and the statement was not fetched. He stays partial. [observed statement]
 - **2026-11-29.** Seven rows. The original post is a three-subscription giveaway [S16] (https://x.com/techyoutbe/status/2126579049913061738). The images were not read. Other rows are thanks and cricket. No new principle and no employer. The sale is not an opportunity. [observed statement]
@@ -42,6 +43,7 @@ status: partial
 - Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-02.** The Kubernetes guide he says he wrote [S23]. The SRE path names Linux, Git, Go, Python, Docker, Prometheus, and a cloud [S24]. Links, not a lab this repo ran.
 - **Tools, 2026-12-01.** The lists name RAG, agents, GPUs, and cost per token [S19][S21]. They do not say he runs that stack, and they do not name an employer.
 - **Tools, 2026-11-30.** No new stack. The security post is a news summary [S17].
 - **Tools, 2026-11-29.** No new stack. The giveaway [S16] does not name a product in the stored text.
@@ -66,6 +68,7 @@ status: partial
 - Steps: Bundle existing guides/cheat sheets -> Gumroad -> discount events -> pin + reply links. Cost: platform fees. Risk: low price = needs volume. Metric: sales/week.
 
 ## F. Evidence summary
+- **2026-12-02 refresh.** Appended 49 posts (24 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 229 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z. Not promoted. Deepen rows are cheat sheets and a syllabus. Identity stays thin.
 - **2026-12-01 refresh.** Appended 18 posts (18 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 180 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Research status stays partial. Employer still unverified.
 - **2026-11-30 refresh.** Appended 21 posts (21 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 162 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Research status stays partial. Mostly guide promos.
 - **2026-11-29 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 141 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z. Deepen pass until_id 1961450944572608780 returned no older posts. Research status stays partial.
@@ -82,6 +85,7 @@ status: partial
 - Popularity ≠ expertise.
 
 ## H. Practical applications for Kishore
+- **2026-12-02.** The 10LPA versus 50LPA contrast [S22] is his and is not a market rate. He stays partial.
 - **2026-12-01.** Do not treat the interview list [S19] as a hiring system he has run, because his employer is still unverified and he stays partial.
 - **2026-11-30.** Do not treat the 60% sale [S18] as a plan, and do not treat the breach summary [S17] as an audit. He stays partial.
 - Content: Validates that DevOps/AI cheat-sheet visuals + roadmaps attract an Indian/global learner audience; Kishore could automate an accurate, original version with DISTILL-sourced insights [S4][S7][S8].
@@ -89,6 +93,7 @@ status: partial
 - Board eligibility: creator (format and distribution evidence only). Not advisor-grade for engineering.
 
 ## I. Profile evolution
+- **2026-12-02.** Before, a deepen pass had returned no older posts and he stayed partial. After, 25 older posts are cheat sheets and one SRE list [S24], plus a current salary list that cuts off [S22]. Not promoted. Identity is still thin.
 - **2026-12-01.** The gaps named for this profile stay open. No post names an employer, so the unverified-employer limit stands. The new lines are interview checklists [S19][S20] and a role split [S21], the same thin-principles pattern as the earlier slogans [S9][S10]. Images in the other rows were not read. Research status stays partial. Not promoted.
 - **2026-11-30.** The deepen pass on 2026-11-29 returned nothing and he stayed partial. This window is daily rows, mostly promos, plus a breach summary [S17]. Not a promotion.
 - 2026-11-24 baseline. Aug 2025: DevOps roadmaps, free certs, cheat sheets. Apr 2026: more AI tools, app-building experiments, guide bundle sales, sponsored AI tool promos. Nov 2026: AI engineering roadmaps, MCP, AI FDE, RAG debugging visuals - shift toward AI topics.
@@ -99,6 +104,7 @@ status: partial
 - **2026-11-29.** No stance change from the credit line [S14] or the Kubernetes slogans [S9][S10]. A deepen pass with until_id 1961450944572608780 returned no older posts. He is not promoted on that basis. Research status stays partial.
 
 ## Changelog
+- **2026-12-02.** Not promoted. Deepen is cheat sheets and an SRE path [S24]. Salary list cuts off [S22].
 - **2026-12-01.** Not promoted. Employer still unverified. Interview contrast [S19][S20]. Role split [S21].
 - **2026-11-30.** Not promoted. 60% off guides [S18]. 1Password breach is his summary [S17].
 - **2026-11-29.** Giveaway and cricket [S16]. Deepen returned nothing. Not promoted.

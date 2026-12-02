@@ -102,3 +102,12 @@ Steinberger on 2026-11-25 said a platform was forbidding CLIs like gog unless yo
 Arnav on 2026-11-30 said he would argue the bans were because of Antigravity [arnav-gupta R-26]. On 2026-12-01 he says the Gemini ban was reverted [arnav-gupta R-32]. He does not restate the cause. Theo's earlier sentence that a ban was not because of Antigravity or Gemini [theo-browne S28] is not withdrawn.
 
 Lenny relays a guest line that prompt injection may have been solved [lenny-rachitsky S18]. The episode was not transcribed. The grounding and human-gate notes elsewhere in the corpus are not withdrawn by that sentence.
+
+## 2026-12-02 additions
+
+Saboo says the Antigravity terms now allow another harness to call AGY, including the official CLI from Claude Code [shubham-saboo S29] [shubham-saboo S31]. Theo says T3 Code's multi-harness is blessed in those terms [theo-browne S36]. Steinberger, the same day, says any subagent or automation is a violation of the current contract, and that OpenClaw will not touch it until the terms are clear [peter-steinberger S35] [peter-steinberger S38]. The terms page was not fetched. All three sentences are theirs.
+
+Finn says open-source models are the future and names Amazon's Ergo at 1.1 trillion parameters [alex-finn S26]. The announcement was not fetched. Theo's earlier line that open-weight models have never been so far behind [theo-browne S17] is not in this window and is not withdrawn. The video was still not watched.
+
+Goldie repeats that no income is guaranteed [julian-goldie S50] in the same window as a recurring-income hook [julian-goldie S51]. Those prompts are not opportunities.
+

@@ -292,3 +292,13 @@
   excerpt: "Docker best practices that you must use in productions"
   original: true
   confidence: high
+- id: S30
+  url: "https://x.com/livingdevops/status/2127790325855125823"
+  author: "Akhilesh Mishra"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says a 4-line Dockerfile on python:3.12 was over 1GB for 20MB of code, and the stored text cuts off while he switches to a slim base. The linked article was not fetched. Not a rate."
+  excerpt: "Over 1GB for 20MB of code."
+  original: true
+  confidence: high

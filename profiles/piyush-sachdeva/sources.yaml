@@ -299,3 +299,33 @@
   excerpt: "yes they do stick around if they see the email and act upon it"
   original: true
   confidence: medium
+- id: S31
+  url: "https://x.com/techie_piyush/status/2127724137720238445"
+  author: "Piyush Sachdeva"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He states Dec 1 at $750 MRR, with 15 days left on a $1k target. The product is not named in this post. Self-reported. Not a forecast for anyone else."
+  excerpt: "Dec1 : $750 MRR - 15 more day to go to complete the $1k target"
+  original: true
+  confidence: high
+- id: S32
+  url: "https://x.com/techie_piyush/status/2127742761419866193"
+  author: "Piyush Sachdeva"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says ReelDrop's free plan now caps DMs, posts, and automations, because 6 free accounts sent 75% of free-plan DMs and one sent 8,655 without paying. Those counts are his. He says the notice was too short. Not an income claim."
+  excerpt: "6 free accounts sent 75% of all the DMs on the free plan."
+  original: true
+  confidence: high
+- id: S33
+  url: "https://x.com/techie_piyush/status/2127621269076287622"
+  author: "Piyush Sachdeva"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says ReelDrop sent almost half a million Instagram auto DMs in the past 2 months. That count is his. Not audited."
+  excerpt: "Almost half a million instagram auto DMs sent by reeldrop in past 2 months"
+  original: true
+  confidence: high

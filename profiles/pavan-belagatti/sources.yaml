@@ -269,3 +269,23 @@
   excerpt: "have you explored Virtual MCP Servers?"
   original: true
   confidence: medium
+- id: S28
+  url: "https://x.com/Pavan_Belagatti/status/2127642570629226709"
+  author: "Pavan Belagatti"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says spec-driven development puts human intent at the center while AI does the execution: write what you want, review that agreement, then evaluate the result. The linked page was not fetched. A human stays on the check."
+  excerpt: "Spec-driven development puts human intent at the center while AI does the execution."
+  original: true
+  confidence: high
+- id: S29
+  url: "https://x.com/Pavan_Belagatti/status/2127758201739481163"
+  author: "Pavan Belagatti"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He recommends a talk by Nathan Phelps of Ellucian on building an AI-driven software factory. The talk was not fetched. A pointer, not a method."
+  excerpt: "building an AI-driven software factory"
+  original: true
+  confidence: high

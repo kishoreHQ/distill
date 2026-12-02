@@ -279,3 +279,63 @@
   excerpt: "Shrink Gemma 4 for 16 GB laptops by driving Colab GPUs headless via CLI"
   original: true
   confidence: high
+- id: S29
+  url: "https://x.com/Saboo_Shubham_/status/2127599434167210274"
+  author: "Shubham Saboo"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He quotes an Antigravity terms update that allows developers to call the AGY harness from other harnesses. His reading of the terms. The terms page was not fetched. He works on the product."
+  excerpt: "allowing developers to call the AGY harness from other harnesses"
+  original: true
+  confidence: high
+- id: S30
+  url: "https://x.com/Saboo_Shubham_/status/2127639946177704261"
+  author: "Shubham Saboo"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "A reply says Antigravity can be used with Hermes only if Hermes invokes the unmodified Antigravity harness and not as a raw model backend. His condition. Not a setup guide."
+  excerpt: "Hermes invokes the unmodified Antigravity harness rather than using it as a raw model backend."
+  original: true
+  confidence: high
+- id: S31
+  url: "https://x.com/Saboo_Shubham_/status/2127641596376273330"
+  author: "Shubham Saboo"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "A reply says the terms update explicitly permits calling the official agy CLI from Claude Code as a tool or subagent. His reading. The terms page was not fetched."
+  excerpt: "calling the official agy CLI from Claude Code as a tool or subagent is explicitly permitted."
+  original: true
+  confidence: high
+- id: S32
+  url: "https://x.com/Saboo_Shubham_/status/2127652658064621961"
+  author: "Shubham Saboo"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He announces another Gemini quota reset for Antigravity users. No new usage percentage. Employer post."
+  excerpt: "New Gemini Quota reset just landed for Antigravity users."
+  original: true
+  confidence: high
+- id: S33
+  url: "https://x.com/Saboo_Shubham_/status/2127813185168380383"
+  author: "Shubham Saboo"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He quotes a line that Gemini for Neon is primarily used for coding, and says Neon has been his daily driver in Antigravity. The 98% line is not in this post."
+  excerpt: "I've been using Neon as my daily driver in Antigravity and never looked back."
+  original: true
+  confidence: high
+- id: S34
+  url: "https://x.com/Saboo_Shubham_/status/2127832924926202166"
+  author: "Shubham Saboo"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says CellGemma is a new open model that predicts how human cells react to medicines, built on Gemma 4. Employer science post. Not a coding method and not a runbook."
+  excerpt: "CellGemma is a new OPEN model that predicts how human cells react to medicines."
+  original: true
+  confidence: high

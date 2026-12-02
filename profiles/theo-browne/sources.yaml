@@ -348,3 +348,23 @@
   excerpt: "delegated from one harness to another"
   original: true
   confidence: high
+- id: S36
+  url: "https://x.com/theo/status/2127607375725224359"
+  author: "Theo Browne"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says T3 Code's multi-harness capabilities are now blessed in the Antigravity terms. His reading. The terms page was not fetched. This does not settle the telemetry posts."
+  excerpt: "T3 Code’s multi-harness capabilities are now blessed in the Antigravity TOS"
+  original: true
+  confidence: high
+- id: S37
+  url: "https://x.com/theo/status/2127889004981096866"
+  author: "Theo Browne"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says they need to talk about the Google account bans with Antigravity and how that affects T3 Code. The linked thread was not fetched. This does not settle the telemetry posts."
+  excerpt: "the Google account bans with Antigravity (and how it affects T3 Code)"
+  original: true
+  confidence: high

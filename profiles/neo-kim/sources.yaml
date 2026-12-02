@@ -323,3 +323,23 @@
   excerpt: "Try Viktor Today:"
   original: true
   confidence: low
+- id: S33
+  url: "https://x.com/systemdesignone/status/2127793540021223428"
+  author: "Neo Kim"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says SEO is entering its extinction era, and that coding agents such as Claude Code and Codex are increasingly choosing the tools. His claim. The launch he names was not fetched."
+  excerpt: "SEO is entering its extinction era."
+  original: true
+  confidence: high
+- id: S34
+  url: "https://x.com/systemdesignone/status/2127763529142849937"
+  author: "Neo Kim"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "Item 11 of a numbered list. He restates the CAP theorem as a partition forcing a choice between strong consistency and availability. A teaching line. The list is not a new framework name."
+  excerpt: "system cannot guarantee both strong consistency"
+  original: true
+  confidence: high

@@ -222,3 +222,23 @@
   excerpt: "what did the 71% use ai for"
   original: true
   confidence: medium
+- id: S23
+  url: "https://x.com/heynavtoor/status/2127832961915765116"
+  author: "Nav Toor"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says every AI agent offers access to everything, most people said yes, and there was no yes-but-only-this. His framing. The linked page was not fetched. Whether this post is an ad is uncertain."
+  excerpt: "There was no \"yes, but only this.\""
+  original: true
+  confidence: high
+- id: S24
+  url: "https://x.com/heynavtoor/status/2127802205428457756"
+  author: "Nav Toor"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says an insurance company is underwriting fully autonomous code with a $1M policy, and names Obvious, which came out of stealth. The announcement was not fetched. He does not say he built it. The dollar figure is in his post."
+  excerpt: "an insurance company is underwriting fully autonomous code. $1M policy."
+  original: true
+  confidence: high

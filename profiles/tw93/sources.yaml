@@ -448,3 +448,33 @@
   excerpt: "你可以直接下载安装使用，先不购买，好用再来哈哈"
   original: true
   confidence: high
+- id: S45
+  url: "https://x.com/HiTw93/status/2127693419715952814"
+  author: "Tw93"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says the last 3 hours of Mole Black Friday are 20% off for Mac and Windows, $15.20 instead of $19, ending at 12:00 UTC. Those prices are his. The free Mac CLI is not restated in this post."
+  excerpt: "$15.20 instead of $19"
+  original: true
+  confidence: high
+- id: S46
+  url: "https://x.com/HiTw93/status/2127790304573174038"
+  author: "Tw93"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "A support reply says versions are now sold separately, MOLE90 is 10% off the Mac version, and MOLEAGAIN is the Windows version for $10. His prices. Not a revenue total."
+  excerpt: "purchase the Windows version for just $10."
+  original: true
+  confidence: high
+- id: S47
+  url: "https://x.com/HiTw93/status/2127790465227641198"
+  author: "Tw93"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says a Duo version for three devices, Mac plus Windows, is coming and may not be available until mid-to-late December, and that it should be the cheapest at this stage. His plan. Not shipped in this post."
+  excerpt: "I will soon add a Duo version that supports three devices."
+  original: true
+  confidence: high

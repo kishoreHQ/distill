@@ -99,3 +99,15 @@ Polar Rank is the close of Goldie's study summary [julian-goldie S39]. The paper
 - **Mole price.** Not restated. Tw93's 250-刀 and 99-刀 lines are subscription notes [tw93 S37], not a new $15.20. The fetch was capped at 75.
 
 Saboo's 98% Neon line names Carbon, Hydrogen, and Orchestrator inside Antigravity [shubham-saboo S27]. That mix is his. Polar Rank stays a funnel. The no-guarantee line is not in Goldie's capped window and is not withdrawn [julian-goldie S34].
+
+## 2026-12-02 names
+
+- **Archify.** Srinivas says it is today's harness skill, an animated architecture diagram of a GitHub repository, and that a new skill ships daily for a month [aravind-srinivas S61]. Employer product. The repo was not fetched.
+- **Antigravity CLI.** Levels calls it Google's Claude Code and says it is free with lower limits [pieter-levels S43]. Saboo says the terms allow other harnesses to call the AGY harness [shubham-saboo S29]. Steinberger says OpenClaw still cannot [peter-steinberger S35]. The terms page was not fetched.
+- **Mole list price.** Tw93 states $15.20 instead of $19, and a Windows copy at $10 with a code [tw93 S45] [tw93 S46]. His prices. The free Mac CLI is not withdrawn in these posts.
+- **Folkbench.** An aggregator post describes a one-click switch among Claude Code, Codex, and Gemini CLI [x-githubprojects S21]. A feed item. The repo was not fetched.
+- **OpenSpec.** An aggregator day list leads with Fission-AI/OpenSpec [gittrend S11]. A feed item. The repo was not fetched.
+- **BUMB.** Lohar describes a local Qwen3 harness he frames as a social feed [mukul-lohar S21]. An experiment. The repo was not fetched.
+
+CellGemma is Saboo's employer science post [shubham-saboo S34]. It is not a coding tool. Goldie's no-guarantee line is in this window [julian-goldie S50].
+

@@ -403,3 +403,43 @@
   excerpt: "I'm not super against AI posts if it actually adds something interesting to my timeline"
   original: true
   confidence: high
+- id: S41
+  url: "https://x.com/levelsio/status/2127736646946914662"
+  author: "Pieter Levels"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says the top per-capita spammers in X's about-this-account origin data are Singapore and Hong Kong, and that region blocking will not help. His reading of that data. Not a new false-positive count."
+  excerpt: "So region blocking won't help here"
+  original: true
+  confidence: high
+- id: S42
+  url: "https://x.com/levelsio/status/2127744658990408059"
+  author: "Pieter Levels"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says AI agents will find most platform, analytics, and monitoring SaaS overpriced and underused, and will suggest cheaper options or a self-build. His prediction. Not a bill he published and not an MRR."
+  excerpt: "most platforms-as-a-service, analytics and monitoring SaaS are very very overpriced"
+  original: true
+  confidence: high
+- id: S43
+  url: "https://x.com/levelsio/status/2127780455626014983"
+  author: "Pieter Levels"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says Google's Antigravity CLI is essentially their Claude Code, free on any Google account with lower limits. His trial note. The product page was not fetched."
+  excerpt: "it's called Antigravity CLI"
+  original: true
+  confidence: high
+- id: S44
+  url: "https://x.com/levelsio/status/2127793229303288304"
+  author: "Pieter Levels"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says the next step is labs removing the human who prompts, because an AGI could invent and build without feedback. His forecast. The sentence after it was not needed for this claim. No handoff receipt."
+  excerpt: "the AI labs remove the human element from the equation (which is us prompting)"
+  original: true
+  confidence: high

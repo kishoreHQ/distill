@@ -8,7 +8,7 @@ other_identities: ["https://github.com/ironfisto", "https://lohar.me", "https://
 website: "https://lohar.me"
 organization: "closed (founder); LiveShortly (building); ex-ServiceNow"
 role: "Product security engineer / indie builder"
-research_date: 2026-12-01
+research_date: 2026-12-02
 confidence: "medium"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -31,6 +31,7 @@ status: "verified"
 - **Evidence:** CVE-2025-66021 (high severity) credited to ironfisto [S8].
 
 ## C. Core philosophy (inferred from products and long post)
+- **2026-12-02.** He describes a host-side IDS for Firecracker microVMs with zero agents inside the guest, 30 rules, and catches he says happen in under 10ms [S20] (https://x.com/ironfisto/status/2127702416359621097). Those counts are his. The repo was not fetched. He also describes BUMB, a local Qwen3 harness in WSL that he frames as a social feed [S21] (https://x.com/ironfisto/status/2127814610699063647). The bearer-token rule is not in these posts and is not withdrawn. [observed statement]
 - **2026-12-01.** He says he shipped a major update to fc-guard, an agentless host-side microVM monitor in Rust and C eBPF that runs outside the KVM boundary with zero bytes inside the guest [S18] (https://x.com/ironfisto/status/2127454047309570240). He states a live 0-100 risk score: egress capped at 40 and above, the VM frozen and a snapshot written at 70 and above, and the process killed at 90 and above. He states a cargo build --release at 0/100 risk and zero false positives. Those figures are his. He says the frontend was rebuilt in Next.js and wired to the Rust daemon. The screenshot was not read. The repo was not fetched. Not a guide. A reply says he is going to open source it [S19] (https://x.com/ironfisto/status/2127491383321878777). The bearer-token rule [S2] is not restated. [observed statement]
 - **2026-11-30.** He says he built fc-guard in Rust to monitor Firecracker VMs because host eBPF cannot see guest syscalls and in-guest agents get killed or bypassed [S16] (https://x.com/ironfisto/status/2126997459864084710). The sentence cuts off. The repo was not fetched. Not a guide. He also says Google's direct bans are why he only buys subscriptions from another account [S17] (https://x.com/ironfisto/status/2126945349168492583). [observed statement]
 - **2026-11-29.** He says the pre-AI interview bar was DSA and the post-AI bar is being able to code, plus DSA [S14] (https://x.com/ironfisto/status/2126583307555246560). He also says a screenshot is what it takes to boot his own OS in Firecracker [S15] (https://x.com/ironfisto/status/2126701217657332014). The image was not read. The bearer-token identity line is not in this window. [observed statement]
@@ -41,6 +42,7 @@ status: "verified"
 - **Observability of agents:** make agent sessions watchable/replayable [S9]. [our interpretation]
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-02.** The host-side Firecracker monitor [S20] and BUMB on Qwen3 [S21]. Neither repo was fetched.
 - **Tools, 2026-12-01.** fc-guard, his update [S18], with Next.js named as the rebuilt frontend. He says it will be open source [S19]. The repo was not fetched. The bearer-token rule [S2] is not revised.
 - **Tools, 2026-11-30.** fc-guard, his announcement [S16]. The repo was not fetched. The bearer-token rule [S2] is not revised.
 - **Tools, 2026-11-29.** Firecracker, named as the way he boots his own OS [S15]. Not a guide. A separate reply calls Google Neon cool. That is taste, not a stack change.
@@ -64,6 +66,7 @@ status: "verified"
 - **Steps:** stream/record coding-agent sessions for team review and client demos; add notifications for permission prompts. **Cost:** free tier. **Risk:** leaking secrets in streamed terminals.
 
 ## F. Evidence summary
+- **2026-12-02 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 100 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 93 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The fc-guard repo was not fetched. Two rows are a bare link and the letters LPA.
 - **2026-11-30 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 89 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. The fc-guard sentence is cut off. The repo was not fetched.
 - **2026-11-29 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 77 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
@@ -78,6 +81,7 @@ status: "verified"
 - **Conflicts:** promotes own products [S3].
 
 ## H. Practical applications for Kishore
+- **2026-12-02.** The zero-agent-inside-the-guest line [S20] continues the earlier fc-guard note. It does not replace the bearer-token rule. BUMB [S21] is an experiment, not a control.
 - **2026-12-01.** The fc-guard update [S18] is his description of a host-side monitor, not a deployment guide, and it does not replace the bearer-token rule [S2].
 - **2026-11-30.** fc-guard [S16] is not a how-to. The separate-account line [S17] does not replace the bearer-token rule.
 1. **E2** directly upgrades Kishore's DevOps practice: agent credentials as a security service offering.
@@ -86,6 +90,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (security-minded agent design). Not creator/startup — products unproven, audience small.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-02.** Before, fc-guard stayed outside the guest and he said he would open source it [S18][S19]. After, he states 30 rules and a sub-10ms catch [S20], and he describes BUMB [S21]. The bearer-token rule stands. The repo was still not fetched.
 - **2026-12-01.** Before, fc-guard was a cut-off announcement [S16] and subscriptions stayed off the main account [S17]. After, he describes an agentless update with zero bytes in the guest [S18] and says he is going to open source it [S19]. The bearer-token stance [S2] is not withdrawn. The repo was not fetched.
 - **2026-11-30.** Before, a screenshot was what it took to boot his own OS in Firecracker [S15], and the image was not read. After, he names fc-guard as abuse detection around those VMs [S16] and says he keeps subscriptions off his main account [S17]. The bearer-token stance is not withdrawn.
 - **2022:** security-engineer chatter (Burp, bug bounty) and casual posts.
@@ -97,6 +102,7 @@ status: "verified"
 - **2026-11-29.** Before, the identity line was that an agent should not identify with a bearer token [S2]. After, this window does not mention tokens. The new line is code plus DSA [S14], and a Firecracker boot [S15]. [S2] is not withdrawn.
 
 ## Changelog
+- **2026-12-02.** Host-side monitor, 0 guest agents, 30 rules, his counts [S20]. BUMB is an experiment [S21].
 - **2026-12-01.** fc-guard update, his thresholds [S18]. Open source is a plan, not a fetched repo [S19]. Bearer-token rule [S2] stands.
 - **2026-11-30.** Announces fc-guard [S16]. Buys subscriptions from another account [S17]. Repo not fetched.
 - **2026-11-29.** Interview bar is code plus DSA [S14]. Firecracker boot [S15] is a screenshot, not a procedure.

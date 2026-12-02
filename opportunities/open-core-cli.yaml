@@ -1,6 +1,6 @@
 id: open-core-cli
 title: Free DevOps CLI with a paid desktop app, shipped slowly
-as_of: '2026-12-01'
+as_of: '2026-12-02'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'Keep a small DevOps or agent utility as a free open-source CLI, and charge once for a desktop app for people who do not live in the terminal. Tw93 describes that split for Mole and for Pake. He also says he answered support by hand and automated a reply only after the question repeated. That is a slow path. It fits low capital. It does not fit a wish for fast revenue.
@@ -80,6 +80,14 @@ evidence:
   source: S36
   url: https://x.com/HiTw93/status/2127021775146123728
   note: A reply puts the word for money in quotes and states no amount. Not a sales total.
+- profile: tw93
+  source: S45
+  url: https://x.com/HiTw93/status/2127693419715952814
+  note: Last three hours at $15.20 instead of $19. His prices. Not a new forecast. The free Mac CLI is not withdrawn.
+- profile: tw93
+  source: S46
+  url: https://x.com/HiTw93/status/2127790304573174038
+  note: A Windows copy at $10 with a code. His price. Not a sales total.
 risks:
 - Star counts are not revenue. The ledger does not disclose his sales total.
 - Copying the shape without a painful workflow of one's own is how this becomes a wrapper.
@@ -89,3 +97,4 @@ non_claims:
 - His 2026-11-29 Mac Mini sentence is an operating note. It is not a new dollar price. The $15.20 line and the free Mac build are not revised. This does not change the score.
 - The 2026-11-30 sale post repeats $15.20. The Mole boundary on Windows AI removal is not a second price. A reply states no revenue amount. This does not change the score.
 - Tw93's 2026-12-01 window does not restate the $15.20 price. The 250-刀 and 99-刀 lines are his subscription notes, not a new list price. The fetch was capped at 75. This does not change the score.
+- On 2026-12-02 he states $15.20 instead of $19, and $10 for Windows with a code. Those are his prices. The free Mac CLI is not withdrawn. This does not change the score.

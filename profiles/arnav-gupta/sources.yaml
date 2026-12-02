@@ -1792,3 +1792,73 @@
   excerpt: "I trust Github"
   original: true
   confidence: medium
+- id: R-36
+  url: "https://x.com/championswimmer/status/2127595283609526693"
+  author: "Arnav Gupta"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says he still uses Opus 5.5 for single-agent tasks, and that when he uses subagents he is barely using Anthropic models. His current mix. The 5M Railway line is not in this post."
+  excerpt: "when doing single-agent tasks, I am still using Opus 5.5"
+  original: true
+  confidence: high
+- id: R-37
+  url: "https://x.com/championswimmer/status/2127794309395055064"
+  author: "Arnav Gupta"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "A reply says his harness nests up to 4 levels, and that an architect can use researchers as a sub-subagent. His description. Not a setup guide."
+  excerpt: "My harness has nesting upto 4 levels."
+  original: true
+  confidence: high
+- id: R-38
+  url: "https://x.com/championswimmer/status/2127593834859184373"
+  author: "Arnav Gupta"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "A reply says Claude Code is worst at this for most people because memory turned on in the website or desktop app also applies to the CLI, and most people do not realise that. His account. Continues the disable-memory line. Not a procedure."
+  excerpt: "that applies to the CLI tool as well"
+  original: true
+  confidence: high
+- id: R-39
+  url: "https://x.com/championswimmer/status/2127794104079639001"
+  author: "Arnav Gupta"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says having the best model is the only winning, and that people wrote Meta off until Muse launched. That Meta is the lab in the sentence, not a job title. It does not close the employer gap."
+  excerpt: "Having the best model is the only \"winning\""
+  original: true
+  confidence: high
+- id: R-40
+  url: "https://x.com/championswimmer/status/2127877342970491307"
+  author: "Arnav Gupta"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "A reply says that, apart from benchmarks, not being in the native harness stops the model, and that some models avoid code mode and write their own Python. He names GPT. His observation. Not a benchmark table."
+  excerpt: "not being in native harness ever stops the model"
+  original: true
+  confidence: high
+- id: R-41
+  url: "https://x.com/championswimmer/status/1074393594545483777"
+  author: "Arnav Gupta"
+  published: "2018-12-16"
+  researched: "2026-12-02"
+  type: x_post
+  description: "2018-12-16. He presents vuex-module-decorators and says to treat a Vuex module like an object. History. Not current focus. The repo was not fetched."
+  excerpt: "Presenting you with \"vuex-module-decorators\""
+  original: true
+  confidence: high
+- id: R-42
+  url: "https://x.com/championswimmer/status/1077593526962085888"
+  author: "Arnav Gupta"
+  published: "2018-12-25"
+  researched: "2026-12-02"
+  type: x_post
+  description: "2018-12-25. A Coding Blocks Christmas post. It corroborates the bundle timeline's Coding Blocks period. It does not mention Railway or Meta. History, not current affiliation."
+  excerpt: "CB Family on Christmas = total chaos"
+  original: true
+  confidence: high

@@ -199,3 +199,23 @@
   excerpt: "Bring your Claude Code, Codex, or Cursor agents into Slack, Teams, Discord, Telegram, or Mattermost."
   original: true
   confidence: low
+- id: S21
+  url: "https://x.com/GithubProjects/status/2127707785479737693"
+  author: "GitHub Projects Community"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "Aggregator post. It describes Folkbench as switching Claude Code, Codex, and Gemini CLI between relay providers with one click, and as monitoring silent model downgrades. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "Switch Claude Code, Codex and Gemini CLI between relay providers with one click."
+  original: true
+  confidence: high
+- id: S22
+  url: "https://x.com/GithubProjects/status/2127602354061267124"
+  author: "GitHub Projects Community"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "Aggregator post. It describes a self-hosted open-source web file manager. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "An open-source web file manager you host yourself"
+  original: true
+  confidence: high

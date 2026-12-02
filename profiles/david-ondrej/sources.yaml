@@ -299,3 +299,23 @@
   excerpt: "agree with everything you said."
   original: true
   confidence: high
+- id: S31
+  url: "https://x.com/DavidOndrej1/status/2127703682045108389"
+  author: "David Ondrej"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says he started 7,599 unique agents in November alone, with Opus 5.5 the top model. That count is his. The chart was not read. The never-says-no ad is not in this post."
+  excerpt: "I started 7,599 unique agents in November alone"
+  original: true
+  confidence: high
+- id: S32
+  url: "https://x.com/DavidOndrej1/status/2127885845919154452"
+  author: "David Ondrej"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says in-office companies are greatly out-performing remote-first companies, from public S&P stocks over the last 6 years. The chart was not fetched. His reading, not a study this repo checked."
+  excerpt: "in-office companies are greatly out-performing remote-first companies"
+  original: true
+  confidence: high

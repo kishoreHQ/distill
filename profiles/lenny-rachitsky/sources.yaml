@@ -188,3 +188,23 @@
   excerpt: "The 42 most recommended books from Lenny’s Podcast guests"
   original: true
   confidence: medium
+- id: S20
+  url: "https://x.com/lennysan/status/2127848770507555060"
+  author: "Lenny Rachitsky"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He quotes Simon Willison on a bout of AI mania from Fable 5.2, six releases on Sunday, and poor sleep. Those sentences are the guest's, as Lenny posts them. The episode was not transcribed. The prompt-injection line is not in this post."
+  excerpt: "Any moment that my agent isn’t building something for me is wasted time."
+  original: true
+  confidence: high
+- id: S21
+  url: "https://x.com/lennysan/status/2127823603051986994"
+  author: "Lenny Rachitsky"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He posts a framework for talking to executives: be brief, be brilliant, be gone, plus three AI prompts. The essay was not fetched. His packaging of the line."
+  excerpt: "Be brief. Be brilliant. Be gone."
+  original: true
+  confidence: high

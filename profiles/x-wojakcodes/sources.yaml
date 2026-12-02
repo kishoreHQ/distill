@@ -68,3 +68,23 @@
   excerpt: "the world looks like this and mfers want you to spend your life in a cubicle??"
   original: true
   confidence: high
+- id: S8
+  url: "https://x.com/wojakcodes/status/2127804756391530575"
+  author: "Wojak Codes"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He jokes that nobody reads prompts before pasting them into Claude, and asks what if a prompt hid instructions only the model would follow. A joke, not a procedure, and not a prompt this file copies. He stays partial."
+  excerpt: "nobody seems to read these prompts before copying them into Claude."
+  original: true
+  confidence: high
+- id: S9
+  url: "https://x.com/wojakcodes/status/2127823638036709604"
+  author: "Wojak Codes"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says the future is giving agents a backlog, and he names Obvious and a $1M liability policy for autonomous pull-request approvals from UseCorgi. He does not say he built either. The pages were not fetched. Not promoted."
+  excerpt: "$1M liability coverage for autonomous PR approvals"
+  original: true
+  confidence: high

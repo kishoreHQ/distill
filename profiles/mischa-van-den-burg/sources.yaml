@@ -231,3 +231,13 @@
   excerpt: "It worked for me too. If you have back pain, do deadlifts"
   original: true
   confidence: high
+- id: S24
+  url: "https://x.com/mischavdburg/status/2127795239523877283"
+  author: "Mischa van den Burg"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "The whole post says the CNCF landscape is not a syllabus. A constraint on using that map as a curriculum. No job-placement figure."
+  excerpt: "The CNCF landscape is not a syllabus."
+  original: true
+  confidence: high

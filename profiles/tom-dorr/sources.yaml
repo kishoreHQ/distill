@@ -290,3 +290,13 @@
   excerpt: "HYPEREXTRACT transforms unstructured documents into structured knowledge outputs such as lists, sets, graphs, hypergraphs, and timelines through a command line interface."
   original: true
   confidence: high
+- id: S30
+  url: "https://x.com/tom_doerr/status/2127735261442257100"
+  author: "Tom Dörr"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He links a project that rebuilds objects from reference images as code-only procedural Three.js models. He does not say he built it. The repo was not fetched. A link is not a procedure."
+  excerpt: "Rebuilds objects from reference images as code-only, procedural Three.js models."
+  original: true
+  confidence: high

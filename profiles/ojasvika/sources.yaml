@@ -159,3 +159,13 @@
   excerpt: "people rated our website under 3 out of 5."
   original: true
   confidence: medium
+- id: S17
+  url: "https://x.com/Ozacle23/status/2127652697331704257"
+  author: "Ojasvika"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "A reply says she does not think beauty is that subjective. The parent was not fetched. Not a product description. The other three rows that day are a photo caption and two short replies. Not promoted."
+  excerpt: "i don’t think beauty is THAT subjective."
+  original: true
+  confidence: high

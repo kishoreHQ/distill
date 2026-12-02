@@ -8,7 +8,7 @@ other_identities: ["https://github.com/pavanbelagatti", "https://www.youtube.com
 website: "https://www.youtube.com/@pavanbelagatti"
 organization: "Port (port.io)"
 role: "Agentic Engineering Advocate / Developer Advocate"
-research_date: 2026-12-01
+research_date: 2026-12-02
 confidence: "high"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -31,6 +31,7 @@ status: "verified"
 - **Communities:** Bengaluru AI meetups ("Build with AI"), DevRel/DevOps audiences.
 
 ## C. Core philosophy
+- **2026-12-02.** He says spec-driven development puts human intent at the center while AI does the execution, and that you review the written agreement before you evaluate the result [S28] (https://x.com/Pavan_Belagatti/status/2127642570629226709). The page was not fetched. He also points at a talk on an AI-driven software factory [S29] (https://x.com/Pavan_Belagatti/status/2127758201739481163). The talk was not fetched. [observed statement]
 - **2026-12-01.** He points at a skills readiness checklist for the AI software factory [S26] (https://x.com/Pavan_Belagatti/status/2127301567066132571). The page was not fetched. He asks whether developers have explored Virtual MCP Servers, and says they can help reduce token consumption and improve tool selection [S27] (https://x.com/Pavan_Belagatti/status/2127420667348009171). The sentence cuts off at exposing. The review-bottleneck line [S25] is not withdrawn. [observed statement]
 - **2026-11-30.** He says the bottleneck is shifting from writing code to reviewing and validating it, because teams rely on AI coding assistants [S25] (https://x.com/Pavan_Belagatti/status/2127086317515497528). The article was not fetched. The sentence cuts off. This continues the review-and-guardrails line [S22]. [observed statement]
 - **2026-11-29.** He says a developer who wants to stay ahead in 2027 needs to understand how agentic engineering is reshaping the SDLC, and he points at six essential Markdown files [S24] (https://x.com/Pavan_Belagatti/status/2126717755449901426). The names of the files are not in the stored text. [observed statement]
@@ -44,6 +45,7 @@ status: "verified"
 - **Careers:** devs should move to building agents/workflows, FDE-type roles [S9].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-02.** No new installable name. Spec-driven development is the practice he describes [S28].
 - **Tools, 2026-12-01.** A skills checklist [S26], page not fetched, and Virtual MCP Servers [S27], sentence cut off. Not a stack list.
 - **Tools, 2026-11-30.** No new named tool. The claim is that review is now the bottleneck [S25].
 - **Tools, 2026-11-29.** Six Markdown files for an agentic SDLC [S24]. Unnamed in the text. Not a stack list.
@@ -72,6 +74,7 @@ status: "verified"
 - **Cost:** low. **Complexity:** medium. **Metric:** change-failure rate.
 
 ## F. Evidence summary
+- **2026-12-02 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 113 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 109 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The checklist page was not fetched.
 - **2026-11-30 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 107 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. One row. The link was not fetched.
 - **2026-11-29 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 106 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
@@ -89,6 +92,7 @@ status: "verified"
 - **Provocative framings** ("DevOps is dead") [S6] are marketing hooks; his substantive position is "agentic DevOps augments DevOps" [S6][S7].
 
 ## H. Practical applications for Kishore
+- **2026-12-02.** The human stays on the written agreement [S28]. The software-factory pointer [S29] is not a curriculum.
 - **2026-12-01.** The checklist [S26] is not a readiness audit, and the Virtual MCP sentence [S27] is not a token budget.
 - **2026-11-30.** The review bottleneck [S25] is the same gate as before. The article was not opened.
 1. **Directly relevant skill bridge (DevOps → agentic engineering):** build E1 on Kishore's own repos (including DISTILL), then publish the build as content/portfolio — the FDE/agentic-platform niche he describes [S9].
@@ -97,6 +101,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (harness/factory/RAG), automation (SDLC automation with human gates). Not creator (low engagement) or startup (no venture evidence).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-02.** Before, a checklist and a Virtual MCP question kept a human on readiness [S26][S27]. After, spec-driven development is the same gate in different words [S28].
 - **2026-12-01.** Before, he said review and validation are becoming the bottleneck [S25]. After, he points at a skills checklist for the factory [S26] and asks about Virtual MCP Servers [S27]. The review line is not withdrawn. The checklist page was not fetched.
 - **2026-11-30.** Before, six Markdown files were unnamed [S24] and the curve ended at guardrails and evaluations [S22]. After, he says review and validation are becoming the bottleneck [S25]. The article is still unfetched.
 - **2024:** RAG, vector DBs, LLM frameworks; SingleStore-centric [S13][S14].
@@ -109,6 +114,7 @@ status: "verified"
 - **2026-11-29.** Before, the curve ended at guardrails and evaluations [S22], and a hiring line was truncated [S23]. After, the new sentence is agentic engineering reshaping the SDLC [S24]. The file names are missing, so this does not replace [S22].
 
 ## Changelog
+- **2026-12-02.** Spec-driven development keeps a human on the agreement [S28]. Talk not fetched [S29].
 - **2026-12-01.** Skills checklist for the factory [S26]. Virtual MCP Servers, sentence cut off [S27]. Review line [S25] not withdrawn.
 - **2026-11-30.** Bottleneck shifts from writing to review, in his words [S25]. Article not fetched.
 - **2026-11-29.** SDLC sentence [S24]. The six file names are not stored.

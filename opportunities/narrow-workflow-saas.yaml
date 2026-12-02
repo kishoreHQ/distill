@@ -1,6 +1,6 @@
 id: narrow-workflow-saas
 title: One narrow workflow tool, kept beside a day job
-as_of: '2026-12-01'
+as_of: '2026-12-02'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'A single workflow tool with an official platform API, a small paid tier, and public metrics, built beside employment rather than instead of it. Piyush Sachdeva''s ReelDrop posts are the evidence for the shape: he states 56 paid users and $694 MRR on day 104, and he also states that a platform-dependent tool needs the platform''s approval. The opportunity is the shape. It is not "build another Instagram DM product", and his numbers are not a target to promise.
@@ -15,7 +15,7 @@ dimensions:
     note: One founder reports paying users for one tool. That is a data point, not a category study.
   evidence_strength:
     score: 6
-    note: The day-104 numbers are in his own post and are self-reported. The post text in the ledger is truncated. The 2026-11-30 ARR line is also self-reported and does not name the product, so the score stays 6.
+    note: The day-104 numbers are in his own post and are self-reported. The post text in the ledger is truncated. The 2026-11-30 ARR line is also self-reported and does not name the product, so the score stays 6. On 2026-12-02 the $750 MRR line also omits the product name, and the ReelDrop free-plan counts are still his. The score stays 6.
   fit_with_kishore_skills:
     score: 7
     note: Shipping a small service fits the spec. ReelDrop's Instagram domain does not. Fit is for the operating shape, not for that market.
@@ -76,6 +76,14 @@ evidence:
   source: S28
   url: https://x.com/techie_piyush/status/2127027773244158247
   note: He says agents are not needed to reply to every tweet.
+- profile: piyush-sachdeva
+  source: S31
+  url: https://x.com/techie_piyush/status/2127724137720238445
+  note: Dec 1 at $750 MRR toward a $1k target. The product is not named in this post. Self-reported. Score unchanged.
+- profile: piyush-sachdeva
+  source: S32
+  url: https://x.com/techie_piyush/status/2127742761419866193
+  note: ReelDrop free-plan ceiling. Six accounts sent 75 percent of free DMs. His counts. Not a revenue target.
 risks:
 - Using his MRR as a personal goal would turn one self-report into a promise. The score does not do that.
 - A tool that depends on another company's API can be cloned by that company or by a lab.
@@ -86,3 +94,4 @@ non_claims:
 - Piyush's 2026-11-29 sale extension states no new MRR. Levels' 0.01% line is about the blocklist, not about this tool's price. Neither changes this score.
 - The 2026-11-30 close-to-$10k ARR line does not name the product and is not a forecast. The human-send line is a gate, not a revenue event. Neither changes this score.
 - Piyush's 2026-12-01 caption does not restate the close-to-$10k line and does not withdraw the send-it-yourself gate. The images were not read. Finn's Grok Build line is not a revenue target. This does not change the score.
+- On 2026-12-02 the $750 line does not name the product, and the ReelDrop free-plan counts are his. The send-it-yourself gate is not withdrawn. This does not change the score.

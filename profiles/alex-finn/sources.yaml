@@ -248,3 +248,13 @@
   excerpt: "Have the creator use the product inside and out and have them share their legit, unfiltered thoughts in video form."
   original: true
   confidence: high
+- id: S26
+  url: "https://x.com/AlexFinn/status/2127911616348028998"
+  author: "Alex Finn"
+  published: "2026-12-01"
+  researched: "2026-12-02"
+  type: x_post
+  description: "He says Amazon released Ergo, a 1.1 trillion parameter open-source model made on Amazon's own chips, and that open-source models are the future. The announcement was not fetched. No new ARR. The Cursor line is not in this post."
+  excerpt: "Amazon just released Ergo, a 1.1 trillion parameter open source AMERICAN made model"
+  original: true
+  confidence: high

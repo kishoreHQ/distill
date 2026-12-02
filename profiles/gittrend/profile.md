@@ -8,7 +8,7 @@ other_identities: [https://github.com/kingskuan]
 website: https://github.com/kingskuan/Claudebot-vibe
 organization:
 role: Aggregator account (operated by @0xKingsKuan per bio)
-research_date: 2026-12-01
+research_date: 2026-12-02
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -30,6 +30,7 @@ status: verified
 - No evidence of original expertise, products with traction, or first-party methods. Linked bot repo is small (~178★) [S5].
 
 ## C. Core philosophy
+- **2026-12-02.** The day list leads with Fission-AI/OpenSpec and calls it a spec-driven framework for an AI coding assistant [S11] (https://x.com/GitTrend0x/status/2127560832082927950). Aggregator feed. The repo was not fetched. Not a person's philosophy. [observed statement]
 - **2026-12-01.** Seven aggregator posts. The star-surge list names hieunc229/mailflare first, then a self-hosted Google Workspace line, and the sentence cuts off [S10] (https://x.com/GitTrend0x/status/2127198444146082194). Other posts name Pi packs including my-pi and pi-tools, Hermes plugins, a Jev roundup, agent-skill packs, and Grok Bot examples. Those are feed items. The sentences cut off. The repos were not fetched. This account is not a person to imitate. [observed statement]
 - **2026-11-30.** Seven aggregator posts. The day-list lead he names is earendil-works/pi, a minimal agent base, and the sentence cuts off [S9] (https://x.com/GitTrend0x/status/2126836118096097514). Other posts name Pi plugins, Hermes desktop plugins, Grok Bot setups, and agent-skill packs. Those are feed items. The repos were not fetched. This account is not a person to imitate. [observed statement]
 - **2026-11-29.** The feed names an agent drawing skill, diagram-design [S7] (https://x.com/GitTrend0x/status/2126473697674322144), and an agent-skill roundup that includes a Trail of Bits security-audit skill market [S8] (https://x.com/GitTrend0x/status/2126639867463442511). Other rows name Hermes plugins, Pi extensions, and Grok Bot examples. Repos were not fetched. A feed is not a biography and not a recommendation. [observed statement]
@@ -38,6 +39,7 @@ status: verified
 - Not applicable — aggregator. No stable first-party beliefs extracted (posts are templated summaries).
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-02.** OpenSpec, as the feed names it [S11]. A mention is not a recommendation.
 - **Tools, 2026-12-01.** hieunc229/mailflare is a feed name [S10]. The repo was not fetched. Not a recommendation.
 - **Tools, 2026-11-30.** earendil-works/pi is a feed name [S9]. Not a recommendation.
 - **Tools, 2026-11-29.** Names only, from the feed: diagram-design [S7], Hermes plugins, Pi extensions, and a security-audit skill market [S8]. Not installed and not endorsed here.
@@ -57,6 +59,7 @@ status: verified
 - **Success metric:** # tools adopted/month from digest; time saved scanning.
 
 ## F. Evidence summary
+- **2026-12-02 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 104 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 96 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Aggregator. Repos not fetched.
 - **2026-11-30 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 89 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Aggregator. Repos not fetched.
 - **2026-11-29 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 82 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
@@ -71,12 +74,14 @@ status: verified
 - **Do not** treat as an advisor.
 
 ## H. Practical applications for Kishore
+- **2026-12-02.** Do not treat the OpenSpec blurb [S11] as a build instruction. The repo was not fetched.
 - **2026-12-01.** Do not install hieunc229/mailflare from [S10] on the strength of the post.
 - **2026-11-30.** Do not seat this feed, and do not install from [S9] on the strength of the post.
 1. Follow as a raw signal input for the daily intelligence scan; or replicate it with Playbook 1 under his own control (better).
 - **Board eligibility:** none (aggregator). Use only as an input feed for the intelligence pipeline.
 
 ## I. Profile evolution
+- **2026-12-02.** Another day list. OpenSpec is the first name [S11]. Still an aggregator.
 - **2026-12-01.** Still an aggregator. The new lead name is hieunc229/mailflare [S10]. The repo was not fetched.
 - **2026-11-30.** Still an aggregator. The new lead name is earendil-works/pi [S9].
 - **2026-11-24 baseline.** 2023–24 crypto commentary → 2026 AI/GitHub trend aggregator [S4][S2].
@@ -86,6 +91,7 @@ status: verified
 - **2026-11-29.** Still an aggregator operated by @0xKingsKuan per the bio [S1]. No new first-person stance. The security-audit mention [S8] is not build instructions.
 
 ## Changelog
+- **2026-12-02.** OpenSpec leads the day list [S11]. Feed item. Repo not fetched.
 - **2026-12-01.** Feed. Star-surge list leads with hieunc229/mailflare [S10]. Repo not fetched. Not a person.
 - **2026-11-30.** Feed. Day list leads with earendil-works/pi [S9]. Not a person.
 - **2026-11-29.** Feed only. diagram-design [S7] and a Trail of Bits skill-market mention [S8]. Not a person to imitate.
