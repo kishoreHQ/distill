@@ -302,3 +302,13 @@
   excerpt: "Over 1GB for 20MB of code."
   original: true
   confidence: high
+- id: S31
+  url: "https://x.com/livingdevops/status/2128137133164789868"
+  author: "Akhilesh Mishra"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says companies can run Anthropic's Claude models inside their own data centers, with AWS managing the setup, announced at AWS re:Invent. The announcement page was not fetched. Not a rate and not a bootcamp price."
+  excerpt: "inside their own data centers, with AWS managing the setup"
+  original: true
+  confidence: high

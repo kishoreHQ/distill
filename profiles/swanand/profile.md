@@ -8,7 +8,7 @@ other_identities: [https://superlinear.tech]
 website: https://superlinear.tech
 organization: Superlinear (enterprise AI services) — linked from X bio and site names him
 role: CTO (self-described in X bio; exact title at Superlinear not stated on site)
-research_date: 2026-12-01
+research_date: 2026-12-03
 confidence: medium
 account_type: person
 primary_domain: automation
@@ -31,6 +31,7 @@ status: partial
 - **Case studies listed (company claims):** VC-firm AI OS, LegalTech inside MS Word, six-language emergency voice agent for Bangalore police, text-to-SQL for a family office [S2].
 
 ## C. Core philosophy
+- **2026-12-03.** Eleven daily rows. No deepen pass. He describes a cold DM whose AI-generated lines he ignored, and says he answered because of a specific company and a specific detail [S17] (https://x.com/_swanand/status/2128063200482799809). The other rows are a race, a joke, and a game code. Not a product principle. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-01.** He says Gemini Neon's deep research artefacts are 10x better than Opus 5.5, and that Neon generates a readable report with tables, charts, colour-coding, and interactive elements [S13] (https://x.com/_swanand/status/2127440287048028596). The 10x is his. A reply says deep research is a synonym for digging through a pile of information in a systematic manner [S14] (https://x.com/_swanand/status/2127456998975541685). He says Google looks at more links, or at least says it does, and that the most important stuff is usually near the top [S15] (https://x.com/_swanand/status/2127483607505846599). He says not to waste the first report on formatting, because later chats can do that [S16] (https://x.com/_swanand/status/2127483787529581025). The other rows are a bus-factor joke and a timeline question. Not promoted. Research status stays partial. [observed statement]
 - **2026-11-30.** The deepen pass returned no post older than the repo's oldest row. No new daily rows. No new principle. Research status stays partial. [observed statement]
 - **2026-11-29.** Two replies. One is about shade. The other says something worn in a photo is easy to wear and has not been set up to its full utility [S12] (https://x.com/_swanand/status/2126671935761498480). The object is not named. No new principle. [observed statement]
@@ -42,6 +43,7 @@ status: partial
 - **Careers:** three paths (job ladder, free agent, equity owner); BATNA mindset [S5][S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-03.** No new stack. The DM note is a filter on inbound copy [S17].
 - **Tools, 2026-12-01.** Gemini Neon and Opus 5.5, named in a comparison [S13]. The 10x is his. Not a benchmark this repo ran.
 - **Tools, 2026-11-29.** No new stack. [S12] does not name a product.
 - **Tools, 2026-11-28.** No new tool. The note is how to phrase an instruction [S10][S11].
@@ -63,6 +65,7 @@ status: partial
 - **Success metric:** cycle time before/after; pilot→production rate.
 
 ## F. Evidence summary
+- **2026-12-03 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 123 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z. Not promoted.
 - **2026-12-01 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 112 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Not promoted. Research status stays partial.
 - **2026-11-30 refresh.** Appended 0 posts (0 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 104 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Deepen pass returned no older posts. Research status stays partial. No new rows.
 - **2026-11-29 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 104 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z. Research status stays partial. This window was not a deepen pass.
@@ -79,6 +82,7 @@ status: partial
 - **Conflict of interest:** runs/works at an AI services firm — recommendations favour bespoke enterprise builds.
 
 ## H. Practical applications for Kishore
+- **2026-12-03.** The DM filter [S17] is one anecdote. It does not promote him.
 - **2026-12-01.** The 10x comparison [S13] is his comparison, and he stays partial.
 - **2026-11-30.** Nothing in this pass promotes him. The direct-speech lines already in the file stay the sample.
 1. **AI income (services):** Superlinear's model shows a services path: India-based enterprise AI integration (Word/email/CRM add-ins, text-to-SQL) — leverages DevOps/backend skills, needs sales effort.
@@ -86,6 +90,7 @@ status: partial
 - **Board eligibility:** automation (enterprise workflow automation perspective). Not others yet — too little first-party evidence; revisit after finding talks/blog.
 
 ## I. Profile evolution
+- **2026-12-03.** Before, Neon deep-research artefacts were 10x better than Opus 5.5, in his words [S13], and he stayed partial. After, eleven daily rows add a cold-DM filter [S17] and no older posts. Not promoted.
 - **2026-12-01.** Before, two replies did not add a principle [S12] and the direct-speech lines stood [S10]. After, he ranks Gemini Neon deep-research artefacts 10x above Opus 5.5 [S13] and says the important material is usually near the top [S15]. The 10x is his. The direct-speech lines are not withdrawn. Not promoted. Research status stays partial.
 - **2026-11-30.** Before, two replies did not add a principle and he stayed partial. After, a deepen pass returned no older posts. Still partial.
 - **2026-11-24 baseline.**
@@ -99,6 +104,7 @@ status: partial
 - **2026-11-29.** Before, the new lines were about direct speech to a model [S10]. After, these two replies do not add a principle. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-03.** Not promoted. 11 daily rows. Cold DM: he ignored the generated lines [S17].
 - **2026-12-01.** Not promoted. Gemini Neon 10x, his comparison [S13]. Deep research as systematic digging [S14].
 - **2026-11-30.** Not promoted. Deepen pass returned no older posts.
 - **2026-11-29.** Two replies [S12]. No stance change. Not promoted.

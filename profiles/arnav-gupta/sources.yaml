@@ -1862,3 +1862,23 @@
   excerpt: "CB Family on Christmas = total chaos"
   original: true
   confidence: high
+- id: R-43
+  url: "https://x.com/championswimmer/status/2128123399696216326"
+  author: "Arnav Gupta"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says people who think non-AI or non-pureplay software companies should not build their own software factories are deluded, and he names Zomato as a place he worked. His argument. The Meta-versus-Railway gap is not in this post."
+  excerpt: "should not build their own factories are delusioned"
+  original: true
+  confidence: high
+- id: R-44
+  url: "https://x.com/championswimmer/status/2128126407226081746"
+  author: "Arnav Gupta"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says software is solved and bugs are not, because the harness and the model are far from perfect, and that no popular off-the-shelf install runs an independent review by default. His list of workarounds. Not a benchmark."
+  excerpt: "software is solved, bugs are not."
+  original: true
+  confidence: high

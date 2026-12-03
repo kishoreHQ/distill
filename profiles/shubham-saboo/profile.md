@@ -8,7 +8,7 @@ other_identities: [https://github.com/Shubhamsaboo, https://www.theunwindai.com]
 website: https://www.theunwindai.com
 organization: Google Cloud
 role: Senior AI Product Manager (self-described on X and GitHub)
-research_date: 2026-12-02
+research_date: 2026-12-03
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -32,6 +32,7 @@ status: verified
 - **Projects:** awesome-llm-apps, Unwind AI, Kaggle agents course (Google) [S2][S4][S12].
 
 ## C. Core philosophy
+- **2026-12-03.** He does not restate the terms reading or the 98% Neon line. He asks what agent swarms are [S35] (https://x.com/Saboo_Shubham_/status/2128028126617968737). He says Gemini 4 Live is here and that they are cooking at Google [S36] (https://x.com/Saboo_Shubham_/status/2128184747918774456). A reply says that post is just models [S37] (https://x.com/Saboo_Shubham_/status/2128185835334021449). Employer product. [observed statement]
 - **2026-12-02.** He says an Antigravity terms update allows calling the AGY harness from other harnesses [S29] (https://x.com/Saboo_Shubham_/status/2127599434167210274). A reply says Hermes must invoke the unmodified harness, not use it as a raw model backend [S30] (https://x.com/Saboo_Shubham_/status/2127639946177704261). Another says calling the official agy CLI from Claude Code as a tool or subagent is explicitly permitted [S31] (https://x.com/Saboo_Shubham_/status/2127641596376273330). The terms page was not fetched. He announces another Gemini quota reset [S32] (https://x.com/Saboo_Shubham_/status/2127652658064621961). He says Neon is his daily driver in Antigravity [S33] (https://x.com/Saboo_Shubham_/status/2127813185168380383). The 98% line is not restated. He also posts CellGemma, an open model for how cells react to medicines [S34] (https://x.com/Saboo_Shubham_/status/2127832924926202166). That is an employer science post, not a coding method. [observed statement]
 - **2026-12-01.** Most of the window is short replies. The line that matters is his mix. Before, he let Gemini in Antigravity drive Scarlet and reviewed the first pass [S26]. After, he says he is using Neon for 98% of the stuff, sometimes Carbon for very hard tasks, and he recommends experimenting with Orchestrator with Neon and Hydrogen in Antigravity [S27] (https://x.com/Saboo_Shubham_/status/2127479470835855467). The 98% is his. That mix does not say he stopped the Scarlet review. A separate post says to be delusional with prompts, and asks Gemini 4 Neon with an Antigravity agent swarm to shrink Gemma 4 for 16 GB laptops by driving Colab GPUs headless via CLI [S28] (https://x.com/Saboo_Shubham_/status/2127295116964745352). That is a prompt, not a playbook. The MCP app [S23] is not restated. [observed statement]
 - **2026-11-30.** He says this is now an MCP app that runs inside Antigravity, Claude Code, and Codex, with the diagram drawn in the chat, and that it is open source [S23] (https://x.com/Saboo_Shubham_/status/2127146950957167067). The adjacent post says a repo has 146,000+ stars [S24] (https://x.com/Saboo_Shubham_/status/2127147374388838630). The repository is not named in either text, so the star count is not tied to the MCP app here. Uncertain. He says Google AI Ultra includes $100 of Gemini API credits and 2000 Colab units a month [S25] (https://x.com/Saboo_Shubham_/status/2126898569819087178). Those figures are his description of his employer's plan. He still lets Gemini in Antigravity drive Scarlet and reviews after the first pass [S26] (https://x.com/Saboo_Shubham_/status/2127124480237711606). He does not say he built Scarlet. [observed statement]
@@ -45,6 +46,7 @@ status: verified
 - **Product:** good AI PMs pick the right problem, ship demos, explain failure modes [S11].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-03.** Gemini 4 Live, which he says is models [S36][S37]. The swarm post is a question [S35], not a design.
 - **Tools, 2026-12-02.** AGY harness called from Hermes or Claude Code, on his reading of the terms [S29][S30][S31]. Neon as the daily driver [S33]. CellGemma is not a coding tool [S34].
 - **Tools, 2026-12-01.** Neon for most of his work, Carbon for hard tasks, and Orchestrator with Neon and Hydrogen in Antigravity [S27]. Gemma 4, an Antigravity agent swarm, and a headless Colab CLI prompt [S28] are a demo, not a recipe.
 - **Tools, 2026-11-30.** An MCP app across three harnesses [S23]. The 146k star line [S24] does not name the repo. Scarlet remains someone else's editor [S26].
@@ -79,6 +81,7 @@ status: verified
 - **Cost:** time only. **Time:** ongoing (weekly template). **Complexity:** medium. **Risks:** maintenance burden, model churn breaks templates. **Metric:** stars, newsletter subscribers, sponsor inquiries.
 
 ## F. Evidence summary
+- **2026-12-03 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 226 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 20 posts (20 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 216 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 18 posts (18 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 196 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The 98% mix is his. The repo behind the earlier star count is still unnamed.
 - **2026-11-30 refresh.** Appended 15 posts (15 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 178 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. He works on Antigravity. The repo behind the star count is not named.
@@ -97,6 +100,7 @@ status: verified
 - **Note:** some posts repeat others' claims (e.g. star counts of third-party repos) — don't treat as verified.
 
 ## H. Practical applications for Kishore
+- **2026-12-03.** Gemini 4 Live [S36] is his employer's model line. It is not a runbook and not a terms reading.
 - **2026-12-02.** The terms lines [S29][S31] are his and the page was not fetched. Do not treat them as permission this repo verified. The 98% line is not restated.
 - **2026-12-01.** The 98% Neon mix [S27] is his usage. It is not a runbook and not a forecast, and it does not change the agent-company helper for a Linux/DevOps operator.
 - **2026-11-30.** The MCP app [S23] and the Ultra plan credits [S25] are employer-side demos and prices. They are not a runbook helper.
@@ -107,6 +111,7 @@ status: verified
 - **Board eligibility:** ai-engineering (agent patterns), automation (agent company), creator (OSS + newsletter distribution). Not startup (no disclosed revenue business).
 
 ## I. Profile evolution
+- **2026-12-03.** Before, he said the terms allow other harnesses to call AGY [S29] and that Neon is his daily driver [S33]. After, those lines are not restated. The new lines are a swarm question [S35] and Gemini 4 Live as models [S36][S37].
 - **2026-12-02.** Before, he said Neon was 98% of his work [S27]. After, he does not restate 98%. He says the terms now allow other harnesses to call AGY [S29], with the unmodified-harness condition [S30], and that Neon is the daily driver [S33].
 - **2026-12-01.** Before, he reviewed Scarlet after Antigravity's first pass [S26], and an MCP app ran in Antigravity, Claude Code, and Codex [S23]. After, he states a personal mix of Neon at 98% and Carbon for hard tasks, and names Orchestrator with Hydrogen [S27]. [S26] and [S23] are not withdrawn.
 - **2026-11-30.** Before, Scarlet was someone else's editor driven from Antigravity [S21]. After, he still drives it and reviews the first pass himself [S26], and he adds an MCP app that runs in Antigravity, Claude Code, and Codex [S23]. The star count [S24] is not attached to a name in the text.
@@ -121,6 +126,7 @@ status: verified
 - **2026-11-29.** Before, he said two prompts in Antigravity nearly solved video editing [S18]. After, he points at Scarlet, an open-source editor he did not claim to build, driven from Antigravity [S21]. [S18] is not withdrawn. No new usage percentage.
 
 ## Changelog
+- **2026-12-03.** Gemini 4 Live [S36]. He says it is just models [S37]. Terms and the 98% line are not restated.
 - **2026-12-02.** Terms allow calling the AGY harness, in his reading [S29][S31]. Page not fetched. Neon daily driver [S33]. 98% not restated.
 - **2026-12-01.** Personal mix is Neon 98% and Carbon for hard tasks [S27]. Gemma 4 shrink prompt is a demo [S28]. MCP app and Scarlet review stand.
 - **2026-11-30.** MCP app in Antigravity, Claude Code, and Codex [S23]. Star count not tied to a named repo [S24]. Ultra plan credits are his employer's [S25].

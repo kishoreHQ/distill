@@ -8,7 +8,7 @@ other_identities: ["https://github.com/pavanbelagatti", "https://www.youtube.com
 website: "https://www.youtube.com/@pavanbelagatti"
 organization: "Port (port.io)"
 role: "Agentic Engineering Advocate / Developer Advocate"
-research_date: 2026-12-02
+research_date: 2026-12-03
 confidence: "high"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -31,6 +31,7 @@ status: "verified"
 - **Communities:** Bengaluru AI meetups ("Build with AI"), DevRel/DevOps audiences.
 
 ## C. Core philosophy
+- **2026-12-03.** The hook says CI/CD is dead and welcomes an AI software factory [S30] (https://x.com/Pavan_Belagatti/status/2127986042179571930). The same post says CI/CD is still in the factory, is not dead, and that humans still approve changes. A reply repeats that CI/CD is not dead yet [S31] (https://x.com/Pavan_Belagatti/status/2128113729644675540). He says context comes before the model [S32] (https://x.com/Pavan_Belagatti/status/2128012187306516727). He says there is no hard rule for how many human gates [S33] (https://x.com/Pavan_Belagatti/status/2128112832512487850). The guide was not fetched. He names Port. [observed statement]
 - **2026-12-02.** He says spec-driven development puts human intent at the center while AI does the execution, and that you review the written agreement before you evaluate the result [S28] (https://x.com/Pavan_Belagatti/status/2127642570629226709). The page was not fetched. He also points at a talk on an AI-driven software factory [S29] (https://x.com/Pavan_Belagatti/status/2127758201739481163). The talk was not fetched. [observed statement]
 - **2026-12-01.** He points at a skills readiness checklist for the AI software factory [S26] (https://x.com/Pavan_Belagatti/status/2127301567066132571). The page was not fetched. He asks whether developers have explored Virtual MCP Servers, and says they can help reduce token consumption and improve tool selection [S27] (https://x.com/Pavan_Belagatti/status/2127420667348009171). The sentence cuts off at exposing. The review-bottleneck line [S25] is not withdrawn. [observed statement]
 - **2026-11-30.** He says the bottleneck is shifting from writing code to reviewing and validating it, because teams rely on AI coding assistants [S25] (https://x.com/Pavan_Belagatti/status/2127086317515497528). The article was not fetched. The sentence cuts off. This continues the review-and-guardrails line [S22]. [observed statement]
@@ -45,6 +46,7 @@ status: "verified"
 - **Careers:** devs should move to building agents/workflows, FDE-type roles [S9].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-03.** AI software factory, with CI/CD still inside it [S30], and context before the model [S32]. Port is the platform he names.
 - **Tools, 2026-12-02.** No new installable name. Spec-driven development is the practice he describes [S28].
 - **Tools, 2026-12-01.** A skills checklist [S26], page not fetched, and Virtual MCP Servers [S27], sentence cut off. Not a stack list.
 - **Tools, 2026-11-30.** No new named tool. The claim is that review is now the bottleneck [S25].
@@ -74,6 +76,7 @@ status: "verified"
 - **Cost:** low. **Complexity:** medium. **Metric:** change-failure rate.
 
 ## F. Evidence summary
+- **2026-12-03 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 123 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 113 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 109 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The checklist page was not fetched.
 - **2026-11-30 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 107 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. One row. The link was not fetched.
@@ -92,6 +95,7 @@ status: "verified"
 - **Provocative framings** ("DevOps is dead") [S6] are marketing hooks; his substantive position is "agentic DevOps augments DevOps" [S6][S7].
 
 ## H. Practical applications for Kishore
+- **2026-12-03.** The hook and the walk-back are both his [S30][S31]. The usable sentence is still a human on the approval [S30][S33]. Not a rate.
 - **2026-12-02.** The human stays on the written agreement [S28]. The software-factory pointer [S29] is not a curriculum.
 - **2026-12-01.** The checklist [S26] is not a readiness audit, and the Virtual MCP sentence [S27] is not a token budget.
 - **2026-11-30.** The review bottleneck [S25] is the same gate as before. The article was not opened.
@@ -101,6 +105,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (harness/factory/RAG), automation (SDLC automation with human gates). Not creator (low engagement) or startup (no venture evidence).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-03.** Before, spec-driven development kept human intent at the center [S28]. After, the hook says CI/CD is dead and the same post says it is not [S30][S31]. The human gate stays, without a fixed count [S33].
 - **2026-12-02.** Before, a checklist and a Virtual MCP question kept a human on readiness [S26][S27]. After, spec-driven development is the same gate in different words [S28].
 - **2026-12-01.** Before, he said review and validation are becoming the bottleneck [S25]. After, he points at a skills checklist for the factory [S26] and asks about Virtual MCP Servers [S27]. The review line is not withdrawn. The checklist page was not fetched.
 - **2026-11-30.** Before, six Markdown files were unnamed [S24] and the curve ended at guardrails and evaluations [S22]. After, he says review and validation are becoming the bottleneck [S25]. The article is still unfetched.
@@ -114,6 +119,7 @@ status: "verified"
 - **2026-11-29.** Before, the curve ended at guardrails and evaluations [S22], and a hiring line was truncated [S23]. After, the new sentence is agentic engineering reshaping the SDLC [S24]. The file names are missing, so this does not replace [S22].
 
 ## Changelog
+- **2026-12-03.** Hook says CI/CD is dead. Same post and a reply say it is not [S30][S31]. Context before the model [S32]. No fixed number of human gates [S33].
 - **2026-12-02.** Spec-driven development keeps a human on the agreement [S28]. Talk not fetched [S29].
 - **2026-12-01.** Skills checklist for the factory [S26]. Virtual MCP Servers, sentence cut off [S27]. Review line [S25] not withdrawn.
 - **2026-11-30.** Bottleneck shifts from writing to review, in his words [S25]. Article not fetched.

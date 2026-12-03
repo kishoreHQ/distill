@@ -242,3 +242,23 @@
   excerpt: "an insurance company is underwriting fully autonomous code. $1M policy."
   original: true
   confidence: high
+- id: S25
+  url: "https://x.com/heynavtoor/status/2128141962184446368"
+  author: "Nav Toor"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He describes Anna as an AI that reads school email, a class chat, and both parents' calendars. A product mention. Not verified and not an opportunity."
+  excerpt: "THIS AI REMEMBERS YOUR WHOLE FAMILY"
+  original: true
+  confidence: high
+- id: S26
+  url: "https://x.com/heynavtoor/status/2128161801997275645"
+  author: "Nav Toor"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He states Eon at a $4B valuation a year ago and $7B now, with ARR up 10x. Those figures are his summary. The filing was not fetched. Not an opportunity."
+  excerpt: "$4B valuation a year ago. $7B today."
+  original: true
+  confidence: high

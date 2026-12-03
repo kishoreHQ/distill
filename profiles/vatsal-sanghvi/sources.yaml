@@ -188,3 +188,23 @@
   excerpt: "partly yes but with the ability to act and has ambient activity"
   original: true
   confidence: high
+- id: S20
+  url: "https://x.com/vatsal_sanghvi/status/2128060281175838783"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He asks Railway for an update on drained key claims. A question. Not a finding and not a product principle. Not promoted."
+  excerpt: "drained key claims"
+  original: true
+  confidence: high
+- id: S21
+  url: "https://x.com/vatsal_sanghvi/status/2128220531925356830"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says a friend called a two-year personal-wealth target impossible, and that the point is whether you believe it is possible. The sentence cuts off. Not a revenue result. Not promoted."
+  excerpt: "if you don’t even believe it’s"
+  original: true
+  confidence: high

@@ -443,3 +443,33 @@
   excerpt: "the AI labs remove the human element from the equation (which is us prompting)"
   original: true
   confidence: high
+- id: S45
+  url: "https://x.com/levelsio/status/2128007946017910801"
+  author: "Pieter Levels"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says a lot of software spending will concentrate at AI labs and later show up as cost savings, and that money that used to go to software engineers is shifting. The sentence cuts off. His theory. Not a savings audit."
+  excerpt: "a lot of software spending will instead concentrate to AI"
+  original: true
+  confidence: high
+- id: S46
+  url: "https://x.com/levelsio/status/2128022747674796256"
+  author: "Pieter Levels"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says people are playthings for AI labs because anything done with AI can be replicated, and that the moat is doing what someone else with AI cannot. His theory. No new MRR."
+  excerpt: "The moat here then is doing stuff someone else with AI cannot"
+  original: true
+  confidence: high
+- id: S47
+  url: "https://x.com/levelsio/status/2128001861395571028"
+  author: "Pieter Levels"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says authentic human content and influencers will matter more as the internet turns into AI slop. His reply. No handoff receipt."
+  excerpt: "authentic human content and influencers will only get more important"
+  original: true
+  confidence: high

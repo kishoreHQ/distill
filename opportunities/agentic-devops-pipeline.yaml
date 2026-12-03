@@ -1,6 +1,6 @@
 id: agentic-devops-pipeline
 title: Issue-to-PR pipeline with a human gate and owner-attributable identity
-as_of: '2026-12-02'
+as_of: '2026-12-03'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'Help a team that already has GitHub issues wire a coding agent that opens a pull request only when a written rule passes, and that does not authenticate as a shared bearer token. Pavan Belagatti published an issue-to-PR factory. Mukul Lohar argued for owner-attributable agent identity. Peter Steinberger published a four-check autotriage rule. Theo''s tstack README describes multi-model review. Together they describe a service shape. They do not describe a signed customer.
@@ -100,6 +100,18 @@ evidence:
   source: S20
   url: https://x.com/ironfisto/status/2127702416359621097
   note: Host-side monitor, zero agents inside the guest. His counts. The repo was not fetched. The bearer-token rule stands.
+- profile: pavan-belagatti
+  source: S30
+  url: https://x.com/Pavan_Belagatti/status/2127986042179571930
+  note: The hook says CI/CD is dead. The same post says it is not, and that humans still approve. Score unchanged.
+- profile: pavan-belagatti
+  source: S33
+  url: https://x.com/Pavan_Belagatti/status/2128112832512487850
+  note: No hard rule for how many human gates. The human check stays. Score unchanged.
+- profile: arnav-gupta
+  source: R-44
+  url: https://x.com/championswimmer/status/2128126407226081746
+  note: He says independent review is not the default in off-the-shelf tools. His argument. He stays partial. Score unchanged.
 risks:
 - Pavan's article is also his public advocacy. Treat it as a design note, not as demand.
 - Steinberger is an OpenAI employee in this snapshot. His model comparisons carry that conflict of interest, as his own profile records.
@@ -110,3 +122,4 @@ non_claims:
 - The 2026-11-30 review-bottleneck line, the AWS-versus-GCP tradeoff, Suman's one sentence, and fc-guard do not add a signed pilot. The scores stay.
 - Steinberger's 2026-12-01 line says MCP is now the better move for auth. It does not replace the four-check gate. Mukul's fc-guard update stays outside the guest and does not replace the bearer-token rule. Pavan's Virtual MCP sentence cuts off. None of these change the score.
 - On 2026-12-02 Pavan's spec-driven line, Steinberger's contract reading, and Mukul's 30-rule monitor do not add a signed pilot. The scores stay.
+- On 2026-12-03 Pavan's CI/CD hook and walk-back, and Arnav's review gap, do not add a signed pilot. The scores stay.

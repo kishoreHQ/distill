@@ -352,3 +352,34 @@
     source: S21
   - profile: mukul-lohar
     source: S20
+- name: Perplexity explainer skill
+  note: "Srinivas says the explainer skill is built into Perplexity Computer and free until the end of the year [aravind-srinivas S64]. The same window he says an autonomous agent did not steal Bedrock credentials [aravind-srinivas S67] and that harnesses make probing cheap [aravind-srinivas S68]. Those are his. Employer product. The blog was not fetched."
+  evidence:
+  - profile: aravind-srinivas
+    source: S64
+  - profile: aravind-srinivas
+    source: S67
+  - profile: aravind-srinivas
+    source: S68
+- name: Gemini 4 Live
+  note: "Saboo says Gemini 4 Live is available and a reply says the post is just models [shubham-saboo S36] [shubham-saboo S37]. He works on the product. The 98% Neon line is not restated."
+  evidence:
+  - profile: shubham-saboo
+    source: S36
+  - profile: shubham-saboo
+    source: S37
+- name: Decision-model cookbook
+  note: "Srinivas links a cookbook that routes across LLMs by model capability rather than by task description [aravind-srinivas S63]. The page was not fetched. Employer product."
+  evidence:
+  - profile: aravind-srinivas
+    source: S63
+- name: zeroshot
+  note: "An aggregator post says zeroshot makes Claude Code and Codex pass an independent review and tests before merge [x-githubprojects S23]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: x-githubprojects
+    source: S23
+- name: build-your-own-x
+  note: "An aggregator day list leads with codecrafters-io/build-your-own-x [gittrend S12]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: gittrend
+    source: S12

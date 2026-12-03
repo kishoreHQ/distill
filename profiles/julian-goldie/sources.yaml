@@ -537,3 +537,33 @@
   excerpt: "from zero traffic to first customers in 90 days."
   original: true
   confidence: high
+- id: S54
+  url: "https://x.com/JulianGoldieSEO/status/2128081761544605870"
+  author: "Julian Goldie"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says his AI content system makes $600 a day and labels it his result, not a promise. A marketing hook next to a free seat. Not an opportunity. The collection was capped at 75 fetched posts."
+  excerpt: "My result, not a promise."
+  original: true
+  confidence: high
+- id: S55
+  url: "https://x.com/JulianGoldieSEO/status/2128072936363823273"
+  author: "Julian Goldie"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "One of six offers says an AI drafts review replies and the owner approves, for a small monthly fee. A prompt funnel. Not an opportunity."
+  excerpt: "AI drafts, owner approves"
+  original: true
+  confidence: high
+- id: S56
+  url: "https://x.com/JulianGoldieSEO/status/2128118234436034903"
+  author: "Julian Goldie"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says AI is the fastest way out of a job you hate and lists six income ideas that need zero followers. Marketing. Not an opportunity."
+  excerpt: "6 income ideas that need zero followers"
+  original: true
+  confidence: high

@@ -158,3 +158,13 @@
   excerpt: "Don't waste time getting the first report the way you want."
   original: true
   confidence: high
+- id: S17
+  url: "https://x.com/_swanand/status/2128063200482799809"
+  author: "Swanand"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He pastes a cold DM and says he ignored the AI-generated parts and answered because of a company he cares about and a specific detail. A filter on inbound messages. Not a product principle. Not a promotion."
+  excerpt: "I ignored everything else"
+  original: true
+  confidence: high

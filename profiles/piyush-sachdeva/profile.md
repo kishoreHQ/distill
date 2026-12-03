@@ -8,7 +8,7 @@ other_identities: ["https://github.com/piyushsachdeva", "https://youtube.com/tec
 website: "https://www.reeldrop.io"
 organization: "Google (technical solutions, per X bio/GitHub); founder of ReelDrop"
 role: "Technical solutions at Google; founder ReelDrop + CannerAI (self-described)"
-research_date: 2026-12-02
+research_date: 2026-12-03
 confidence: "high"
 account_type: "person"
 primary_domain: "startup-building"
@@ -30,6 +30,7 @@ status: "verified"
 - **Products:** ReelDrop (IG scheduler, comment→DM automation, AI captions/carousels, MCP server) [S18]; CannerAI (earlier micro-SaaS, $219 MRR in May 2026) [S9]; free LinkedIn post generator (lead tool) [S10].
 
 ## C. Core philosophy
+- **2026-12-03.** Before, he stated Dec 1 at $750 MRR and did not name the product [S31]. After, he writes $1k MRR or $10k ARR without naming the product [S34] (https://x.com/techie_piyush/status/2128011476871041114), says a playbook has 69 customers over 119 days including steps that brought zero [S35] (https://x.com/techie_piyush/status/2128106414405276093), and says he crossed $800 MRR with 4 paying customers since yesterday [S36] (https://x.com/techie_piyush/status/2128166119706149008). Those figures are his. The images were not read. The send-it-yourself gate is not restated and is not withdrawn. [observed statement]
 - **2026-12-02.** He states Dec 1 at $750 MRR, with 15 days left on a $1k target [S31] (https://x.com/techie_piyush/status/2127724137720238445). That post does not name the product. The same day he says ReelDrop's free plan now caps DMs, posts, and automations, because 6 free accounts sent 75% of free-plan DMs and one sent 8,655 without paying [S32] (https://x.com/techie_piyush/status/2127742761419866193). He also says ReelDrop sent almost half a million Instagram auto DMs in two months [S33] (https://x.com/techie_piyush/status/2127621269076287622). Those figures are his. The send-it-yourself gate is not restated in these posts and is not withdrawn. [observed statement]
 - **2026-12-01.** He does not restate close to $10k ARR [S25], the human send [S26], or the free-lunch change [S27]. The window does not move those lines and does not withdraw them. The fullest product line is the caption "Give this to claude and get customers on autopilot" [S29] (https://x.com/techie_piyush/status/2127403386824016100). The images were not read, so what is handed to Claude is not in the text. That caption does not say he stopped sending the mail himself. A reply says they stick around if they see the email and act upon it [S30] (https://x.com/techie_piyush/status/2127489697689784646). Who "they" are is uncertain because the parent was not fetched. No new ARR and no price. The other rows are image captions and short replies. The images were not read. [observed statement]
 - **2026-11-30.** He says close to $10k ARR in just above 3 months of launch [S25] (https://x.com/techie_piyush/status/2127052770570359057). The product is not named. The image was not read. He does not tie it to the $694 MRR line [S1]. Self-reported. He says Claude Opus drafts stuck-user emails each morning and he sends them himself [S26] (https://x.com/techie_piyush/status/2127005226779783168). He says he cannot afford more free lunch, that some free usage will follow marketing standards, and that the change rolls out in a couple of days [S27] (https://x.com/techie_piyush/status/2127085429010907362). No price is in that reply. He also says agents are not needed to reply to every tweet [S28] (https://x.com/techie_piyush/status/2127027773244158247). [observed statement]
@@ -43,6 +44,7 @@ status: "verified"
 - **Distribution:** SEO as moat [S17]; transparent build-in-public numbers [S1][S18].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-03.** No new tool. The new numbers are $800 MRR [S36] and 69 customers in 119 days [S35]. The product is unnamed in the text.
 - **Tools, 2026-12-02.** ReelDrop, named on the free-plan post [S32] and the volume post [S33]. The $750 line does not name it [S31].
 - **Tools, 2026-12-01.** The caption names Claude and customers on autopilot [S29]. The images were not read, so the prompt is not in this file. The email reply [S30] does not name a new tool.
 - **Tools, 2026-11-30.** A morning Opus draft with a human send [S26]. Not an unattended reply bot [S28].
@@ -71,6 +73,7 @@ status: "verified"
 - **Steps:** use existing teaching audience (YouTube/GitHub repos) to seed first users; dogfood product on own content. **Metric:** % of first 50 customers from own audience.
 
 ## F. Evidence summary
+- **2026-12-03 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 168 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 156 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 146 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. No new ARR. The images were not read.
 - **2026-11-30 refresh.** Appended 18 posts (18 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 138 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. The ARR line does not name the product.
@@ -88,6 +91,7 @@ status: "verified"
 - **Conflicts of interest:** promotes ReelDrop/CannerAI and his courses (Udemy with Hitesh) [S16].
 
 ## H. Practical applications for Kishore
+- **2026-12-03.** The $800 MRR line [S36] does not name the product. It is not a planning number and it does not withdraw sending the mail himself.
 - **2026-12-02.** The $750 [S31] and the 8,655 [S32] stay attached to him. They are not a target. The free-plan ceiling is his operating note, not a pricing template.
 - **2026-12-01.** Do not run customers on autopilot [S29] from an unread image on a low-capital setup, and do not adopt the unnamed close-to-$10k ARR [S25] as a target.
 - **2026-11-30.** Do not adopt close to $10k ARR [S25] as a target. The product is unnamed. The send-it-yourself line [S26] is the usable gate.
@@ -98,6 +102,7 @@ status: "verified"
 - **Board eligibility:** startup (live micro-SaaS metrics), creator (YouTube/teaching + IG growth tooling), automation (DM automation product).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-03.** Before, the public traction line was $750 MRR without a product name [S31]. After, the same kind of line is $800 MRR [S36], with a 69-customer, 119-day count [S35]. Still unnamed in the text.
 - **2026-12-02.** Before, close to $10k ARR did not name the product [S25], and a caption said to give the work to Claude [S29]. After, he states $750 MRR without a product name [S31], and a ReelDrop post explains a free-plan ceiling [S32]. The send-it-yourself gate is not withdrawn.
 - **2026-12-01.** Before, he stated close to $10k ARR without naming the product [S25] and said he sends the Opus drafts himself [S26]. After, this window does not move those lines and does not withdraw them. The new caption says give this to Claude and get customers on autopilot [S29]. The images were not read. A reply says they stick around if they see the email and act upon it [S30]. No new ARR and no price.
 - **2026-11-30.** Before, the evidenced money line was $694 MRR at day 104 [S1], the price stayed the same with ChatGPT [S23], and a sale was extended one day [S24]. After, he states close to $10k ARR without naming the product [S25], says free lunch is ending without a new price [S27], and says he still sends the agent-drafted emails himself [S26]. No reconciliation with $694 is in the text.
@@ -111,6 +116,7 @@ status: "verified"
 - **2026-11-29.** Before, he said the pricing model stays the same with the ChatGPT integration [S23]. After, the sale is extended one day [S24]. No new MRR. The day-104 figure [S1] is not updated.
 
 ## Changelog
+- **2026-12-03.** $800 MRR, product unnamed [S36]. 69 customers, 119 days [S35]. $1k MRR or $10k ARR is a question he poses [S34]. Not a forecast.
 - **2026-12-02.** $750 MRR, product unnamed in that post [S31]. ReelDrop free-plan ceiling, his counts [S32]. Not a forecast.
 - **2026-12-01.** No new ARR. The window does not move the unnamed close-to-$10k line [S25] or withdraw the send-it-yourself line [S26]. Autopilot caption, images unread [S29]. Email reply does not name a price [S30].
 - **2026-11-30.** Close to $10k ARR, product unnamed, self-reported [S25]. Human sends the Opus drafts [S26]. Free-lunch change has no price [S27].

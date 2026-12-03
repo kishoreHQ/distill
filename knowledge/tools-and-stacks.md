@@ -111,3 +111,13 @@ Saboo's 98% Neon line names Carbon, Hydrogen, and Orchestrator inside Antigravit
 
 CellGemma is Saboo's employer science post [shubham-saboo S34]. It is not a coding tool. Goldie's no-guarantee line is in this window [julian-goldie S50].
 
+## 2026-12-03 names
+
+- **Explainer skill.** Srinivas says it is built into Perplexity Computer and free until the end of the year [aravind-srinivas S64]. Employer product.
+- **Decision-model cookbook.** He links routing rules based on model capabilities rather than task descriptions [aravind-srinivas S63]. The page was not fetched.
+- **Gemini 4 Live.** Saboo names it and says the post is just models [shubham-saboo S36] [shubham-saboo S37]. Employer product.
+- **Pake versus a PWA.** Tw93 says a Pake app is standalone and about 10 to 15 MB, and that the open-source CLI stays free [tw93 S49] [tw93 S50]. The Mole dollar price is not restated.
+- **zeroshot.** An aggregator post describes an independent review before merge for Claude Code and Codex [x-githubprojects S23]. A feed item. The repo was not fetched.
+- **build-your-own-x.** An aggregator day list leads with codecrafters-io/build-your-own-x [gittrend S12]. A feed item. The repo was not fetched.
+
+The incident thread is Srinivas's account of a failed credential theft [aravind-srinivas S67]. It is not a procedure. Goldie's $600 line is labeled his result, not a promise [julian-goldie S54].

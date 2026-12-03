@@ -258,3 +258,23 @@
   excerpt: "Amazon just released Ergo, a 1.1 trillion parameter open source AMERICAN made model"
   original: true
   confidence: high
+- id: S27
+  url: "https://x.com/AlexFinn/status/2127951066813899114"
+  author: "Alex Finn"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says a Grok Bot update includes event-based routines, automatic purchases, and deleting info from data brokers. A product video. No new ARR."
+  excerpt: "Automatic purchases"
+  original: true
+  confidence: high
+- id: S28
+  url: "https://x.com/AlexFinn/status/2128256123291746481"
+  author: "Alex Finn"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says Google Antigravity is the most important AI tool to be using right now, and the best harness for Gemini Neon. His ranking. No new ARR. The Cursor-is-dead line is not restated."
+  excerpt: "the best harness for the best model on planet Earth, Google Gemini Neon"
+  original: true
+  confidence: high

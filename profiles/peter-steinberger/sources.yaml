@@ -390,3 +390,23 @@
   excerpt: "down to ~7h a day instead of 16."
   original: true
   confidence: high
+- id: S40
+  url: "https://x.com/steipete/status/2127976238937784585"
+  author: "Peter Steinberger"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says he loves that Codex still talks about handwritten code. A joke. The CLI-first line is not in this post."
+  excerpt: "codex still talks about \"handwritten code\""
+  original: true
+  confidence: high
+- id: S41
+  url: "https://x.com/steipete/status/2128160434431938796"
+  author: "Peter Steinberger"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says OpenClaw empowered many people and moved AI from fringe to practical, for frontier and open models, and that this is not the same as pushing frontier model development. His distinction. The terms-violation line is not restated."
+  excerpt: "not quite the same as pushing frontier"
+  original: true
+  confidence: high

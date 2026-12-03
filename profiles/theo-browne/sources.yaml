@@ -368,3 +368,33 @@
   excerpt: "the Google account bans with Antigravity (and how it affects T3 Code)"
   original: true
   confidence: high
+- id: S38
+  url: "https://x.com/theo/status/2127929385542164900"
+  author: "Theo Browne"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says Synara stole T3 code and violated the OSS license, and that the same project collects telemetry. His accusation. The license and the repo were not fetched. This does not settle his own telemetry posts."
+  excerpt: "stole our code and violated our OSS license"
+  original: true
+  confidence: high
+- id: S39
+  url: "https://x.com/theo/status/2128221372392571220"
+  author: "Theo Browne"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He defines fleet as the ships, meaning machines or environments, and swarm as the sailors, meaning the agents, which can be on one machine or many. His labels."
+  excerpt: "Fleet = the ships"
+  original: true
+  confidence: high
+- id: S40
+  url: "https://x.com/theo/status/2128227347086373020"
+  author: "Theo Browne"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says T3 Code will get Antigravity usage limits back by the end of the day. A plan. It does not settle the telemetry posts."
+  excerpt: "usage limits for Antigravity back in T3 Code by end of day"
+  original: true
+  confidence: high

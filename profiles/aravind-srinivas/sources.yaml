@@ -620,3 +620,73 @@
   excerpt: "turned into their own standalone desktop apps"
   original: true
   confidence: high
+- id: S63
+  url: "https://x.com/AravSrinivas/status/2127993628396335137"
+  author: "Aravind Srinivas"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He links a cookbook for routing across LLMs with rules based on model capabilities rather than task descriptions. His employer's product surface. The cookbook page was not fetched."
+  excerpt: "rules based on model capabilities (rather than task descriptions)"
+  original: true
+  confidence: high
+- id: S64
+  url: "https://x.com/AravSrinivas/status/2128168787803619548"
+  author: "Aravind Srinivas"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says the explainer skill in Perplexity Computer is built in and free to use until the end of the year. His price window. Employer product."
+  excerpt: "free to use until end of the year"
+  original: true
+  confidence: high
+- id: S65
+  url: "https://x.com/AravSrinivas/status/2128175211971502504"
+  author: "Aravind Srinivas"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says multiagent mode on Perplexity Computer is growing fast in usage-based revenue, and that it uses Neon, Opus, and Fable for high-stakes tasks. The revenue figure is not a number. The sentence cuts off. His claim."
+  excerpt: "growing really fast in usage based revenue for us"
+  original: true
+  confidence: high
+- id: S66
+  url: "https://x.com/AravSrinivas/status/2128185898470908147"
+  author: "Aravind Srinivas"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says an attacker ran an autonomous AI agent against Perplexity for two weeks trying to steal Amazon Bedrock credentials, peaking at roughly 48,000 requests in 13 minutes. His account of an incident. The blog was not fetched. Not a procedure."
+  excerpt: "roughly 48,000 requests in 13 minutes"
+  original: true
+  confidence: high
+- id: S67
+  url: "https://x.com/AravSrinivas/status/2128185917315973325"
+  author: "Aravind Srinivas"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says the operator prompt's goal was to steal AWS keys or bearer tokens for two frontier models on Bedrock, and that none of the campaigns reached that goal. The sentence about the other two companies cuts off. His account."
+  excerpt: "None of the campaigns reached that goal."
+  original: true
+  confidence: high
+- id: S68
+  url: "https://x.com/AravSrinivas/status/2128185919564079420"
+  author: "Aravind Srinivas"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "His first takeaway says agent harnesses make probing cheap, tireless, and adaptive. The second point cuts off. Not a control design."
+  excerpt: "Agent harnesses make probing cheap, tireless, and adaptive."
+  original: true
+  confidence: high
+- id: S69
+  url: "https://x.com/AravSrinivas/status/2128234534420484258"
+  author: "Aravind Srinivas"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says DeepSeek v4.1 Flash and GLM 5.3 Flash are free on the Perplexity Orchestrator API for two weeks starting that day. His offer. Employer product."
+  excerpt: "DeepSeek v4.1 Flash and GLM 5.3 Flash for free"
+  original: true
+  confidence: high

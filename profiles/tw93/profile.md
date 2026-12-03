@@ -8,7 +8,7 @@ other_identities: [https://github.com/tw93, https://tw93.fun, https://weekly.tw9
 website: https://tw93.fun
 organization: Independent developer (Mole, Pake, Kami, MiaoYan, Waza, Kaku)
 role: Indie open-source developer / product maker (legal name not stated in sources read)
-research_date: 2026-12-02
+research_date: 2026-12-03
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -32,6 +32,7 @@ status: verified
 - **Communities:** Chinese dev community on X/blog; global OSS users (multi-language READMEs) [S5][S6].
 
 ## C. Core philosophy
+- **2026-12-03.** He does not restate Mole at $15.20 or $19. He states Gemini 4 prices: Carbon at $4 in and $20 out, Neon at $3 and $15, Hydrogen at $1.50 and $7.50, and a 199-dao Ultra month [S48] (https://x.com/HiTw93/status/2127962388964209023). Those prices are his comparison, not a new Mole price. He says a Pake app is a standalone download of about 10 to 15 MB, unlike a PWA [S49] (https://x.com/HiTw93/status/2128135623005630646). He says the open-source CLI stays free and updates more often than the app [S50] (https://x.com/HiTw93/status/2128141660932702407). The free CLI is restated. [observed statement]
 - **2026-12-02.** He says the last 3 hours of Mole Black Friday are 20% off, $15.20 instead of $19, for Mac and Windows [S45] (https://x.com/HiTw93/status/2127693419715952814). A reply says MOLE90 is 10% off Mac and MOLEAGAIN is Windows for $10 [S46] (https://x.com/HiTw93/status/2127790304573174038). He says a Duo version for three devices is coming mid-to-late December [S47] (https://x.com/HiTw93/status/2127790465227641198). Those prices are his. The free Mac CLI is not restated in these posts and is not withdrawn. This window was not capped at 75. [observed statement]
 - **2026-12-01.** The Mole sale price does not move. This window does not restate $15.20 [S34]. A last-day post names no dollar amount in the text [S41] (https://x.com/HiTw93/status/2127326294820213213). The image was not read. A reply says the MOLEAGAIN code stops at 10 刀 and does not stack [S40] (https://x.com/HiTw93/status/2127395340068524287). That floor is his. It is not a new list price. He says another Claude account was banned, that he does not conserve a 250 刀 Claude subscription, and that he subscribed to Google AI at 99 刀 a month [S37] (https://x.com/HiTw93/status/2127292354856124901). He says Google AI went from 99 to 199 within half a day, with no currency word in that post [S38] (https://x.com/HiTw93/status/2127314116855693637). A reply says 99 元 a month, and 199 元 if that is not enough, and does not name the product [S39] (https://x.com/HiTw93/status/2127298471443218489). The 刀 and 元 lines are his, and this file does not treat them as the same price. He says he thinks Gemini 4 Carbon is level with Opus 5.5 [S37]. He says he may look at multi-agent coding tools for other people [S42] (https://x.com/HiTw93/status/2127294725652971971). One license covers two machines of the same system [S43] (https://x.com/HiTw93/status/2127201496794337336). A reply says you can install the GUI and use it before buying [S44] (https://x.com/HiTw93/status/2127209294580035762). The free Mac build [S23] is not withdrawn. [observed statement]
 - **2026-11-30.** The dollar price does not move. He says less than a day is left on the only sale he runs all year, and that the Mac and Windows apps are 20% off at $15.20, one-time, no subscription [S34] (https://x.com/HiTw93/status/2127176026304475429). That is the same $15.20. This post does not withdraw the free Mac build [S23]. He also says AI-component removal and Copilot-key changes are not going into Mole for now, and he points at PowerToys for the key [S35] (https://x.com/HiTw93/status/2126882002297356482). A reply puts the word for money in quotes and states no amount [S36] (https://x.com/HiTw93/status/2127021775146123728). Not a revenue figure. [observed statement]
@@ -47,6 +48,7 @@ status: verified
 - **Trust:** protect account reputation; avoid grey-market AI accounts [S11].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-03.** Pake versus a PWA [S49]. Carbon, Neon, and Hydrogen at the prices he states [S48]. Mole's free CLI is restated [S50]. No new Mole dollar price.
 - **Tools, 2026-12-02.** Mole at the prices he states [S45][S46]. Duo is not shipped in the post [S47].
 - **Tools, 2026-12-01.** Gemini 4 Carbon, in his comparison with Opus 5.5 [S37]. A multi-agent coding tool is a plan, not a product he says shipped [S42]. Mole's $15.20 is not restated. The 10 刀 code floor [S40] is not a new list price. One license covers two machines of the same system [S43].
 - **Tools, 2026-11-30.** Mole's boundary, in his words, stops short of Windows AI-component removal and the Copilot key for now [S35]. The price stays $15.20 [S34].
@@ -97,6 +99,7 @@ status: verified
 - Problem: testing across OSs/devices. Steps: wipe old laptops/phones, install target OSs, connect via SSH/remote, let agents run builds/tests there. Cost: ~$0. Complexity: low–medium. Metric: platforms covered per release.
 
 ## F. Evidence summary
+- **2026-12-03 refresh.** Appended 37 posts (37 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 524 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 28 posts (28 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 487 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 75 posts (75 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 459 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Collection was capped at 75 fetched posts, so older posts in the window are missing. The $15.20 sale price is not restated. The 刀 and 元 subscription lines are his and are not the same price.
 - **2026-11-30 refresh.** Appended 51 posts (51 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 384 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Price unchanged. A reply states no dollar amount.
@@ -116,6 +119,7 @@ status: verified
 - Many X posts are lifestyle (concerts, gadgets) — low signal.
 
 ## H. Practical applications for Kishore
+- **2026-12-03.** The model prices [S48] are his comparison. They are not a Mole forecast. The free CLI line [S50] is restated.
 - **2026-12-02.** The $19 and the $10 [S45][S46] are his prices, not a forecast and not a new claim that the Mac CLI stopped being free.
 - **2026-12-01.** Do not turn the 99 刀 line [S37], the unitless 199 line [S38], or the 10 刀 code floor [S40] into a forecast.
 - **2026-11-30.** Do not turn $15.20 [S34] into a forecast, and do not read the quoted money word [S36] as a sales total.
@@ -126,6 +130,7 @@ status: verified
 - **Board eligibility:** ai-engineering (agent practice depth), startup (OSS→paid demonstrated), automation (support automation threshold, agent rigs). Not creator (Chinese-language audience growth not analysed).
 
 ## I. Profile evolution
+- **2026-12-03.** Before, Mole was $15.20 instead of $19 and a Windows copy was $10 [S45][S46], and the free Mac CLI was not restated. After, he does not restate those dollar prices. He restates that the open-source CLI stays free [S50] and distinguishes Pake from a PWA [S49].
 - **2026-12-02.** Before, he did not restate $15.20 and the 刀 prices were not a Mole list price [S37]. After, he states $15.20 instead of $19 [S45] and a $10 Windows code [S46]. The free Mac build is not withdrawn.
 - **2026-12-01.** Before, the Mac and Windows sale price was $15.20 [S34], the free Mac build was not withdrawn [S23], and he had moved toward a Google plan whose 200 was undefined [S30]. After, this window does not restate $15.20. He states a 250 刀 Claude subscription and a 99 刀 Google AI month [S37], then 99 to 199 with no currency word [S38], and a reply in 元 that does not name the product [S39]. A code floor of 10 刀 is not a new list price [S40]. He says another Claude account was banned and that Gemini 4 Carbon matches Opus 5.5, in his view [S37]. Collection was capped at 75 fetched posts, so older posts in the window are missing.
 - **2026-11-30.** Before, the Mac and Windows apps were $15.20 and the Mac build stayed free [S20][S23], and an 8折 was a burden rather than a new dollar price [S25]. After, the last day of the sale repeats $15.20 [S34]. He adds a boundary: those Windows AI changes are not entering Mole yet [S35]. No new dollar price.
@@ -140,6 +145,7 @@ status: verified
 - **2026-11-29.** Before, he disliked marketing Mole and called an 8折 a burden [S25], and the dollar price stayed $15.20 with the Mac CLI free [S20][S23]. After, this window does not restate the dollar price. The new model is the one-person company whose employee is a Mac Mini [S26][S27]. The free Mac build is not withdrawn.
 
 ## Changelog
+- **2026-12-03.** Model prices are his, not a new Mole price [S48]. Pake is a standalone app of about 10 to 15 MB [S49]. Open-source CLI stays free [S50].
 - **2026-12-02.** $15.20 instead of $19 [S45]. Windows at $10 with a code [S46]. Duo not shipped yet [S47].
 - **2026-12-01.** $15.20 not restated. New lines are 250 刀, 99 刀, 99-to-199 with no unit, 99 元, and a 10 刀 code floor [S37][S38][S39][S40]. Not the same price. Capped at 75.
 - **2026-11-30.** Same $15.20 on the last day of the only sale [S34]. Mole will not absorb Windows AI removal for now [S35]. No revenue figure [S36].

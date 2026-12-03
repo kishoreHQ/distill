@@ -209,3 +209,23 @@
   excerpt: "Meet BUMB a living AI harness running locally in WSL on a small Qwen3 model."
   original: true
   confidence: high
+- id: S22
+  url: "https://x.com/ironfisto/status/2128000923175973229"
+  author: "Mukul Lohar"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says he mapped all 448 attention heads of Qwen3-0.6B onto a thermodynamic analogy. The sentence cuts off. An experiment note, not a method to copy. The bearer-token rule is not in this post."
+  excerpt: "448 attention heads of Qwen3-0.6B"
+  original: true
+  confidence: high
+- id: S23
+  url: "https://x.com/ironfisto/status/2128188918722142596"
+  author: "Mukul Lohar"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says every security engineer should be a developer now, and that this is the new average. His line. The image was not read. The bearer-token rule is not withdrawn."
+  excerpt: "every sec engineer should be devs now"
+  original: true
+  confidence: high

@@ -478,3 +478,33 @@
   excerpt: "I will soon add a Duo version that supports three devices."
   original: true
   confidence: high
+- id: S48
+  url: "https://x.com/HiTw93/status/2127962388964209023"
+  author: "Tw93"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He compares Gemini 4 prices he states: Carbon input $4 and output $20, Neon $3 and $15, Hydrogen $1.50 and $7.50, and he mentions a 199-dao Ultra subscription. His comparison, not a new Mole list price. The post continues into model character notes."
+  excerpt: "价格上输入 $4 / 输出 $20"
+  original: true
+  confidence: high
+- id: S49
+  url: "https://x.com/HiTw93/status/2128135623005630646"
+  author: "Tw93"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says a PWA still runs inside the browser, and a Pake app is standalone, with a download around 10 to 15 MB. His product distinction."
+  excerpt: "its download is around 10 to 15 MB"
+  original: true
+  confidence: high
+- id: S50
+  url: "https://x.com/HiTw93/status/2128141660932702407"
+  author: "Tw93"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says the open-source CLI stays free and keeps updating, and that it iterates more often than the app, which is for people who do not want to install an environment. The free CLI line is restated. Not a new dollar price."
+  excerpt: "开源版本的 CLI 一直是免费持续开源更新的"
+  original: true
+  confidence: high

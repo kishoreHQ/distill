@@ -241,3 +241,23 @@
   excerpt: "The CNCF landscape is not a syllabus."
   original: true
   confidence: high
+- id: S25
+  url: "https://x.com/mischavdburg/status/2128073248483266883"
+  author: "Mischa van den Burg"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says the editing stack is now cat, vim, and Claude Code. His line. Not a new isolation claim."
+  excerpt: "cat, vim and Claude code"
+  original: true
+  confidence: high
+- id: S26
+  url: "https://x.com/mischavdburg/status/2128157286740713677"
+  author: "Mischa van den Burg"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says all CI tools are the same tool, and that learning one properly leaves the rest as syntax. His line."
+  excerpt: "All CI tools are the same tool."
+  original: true
+  confidence: high

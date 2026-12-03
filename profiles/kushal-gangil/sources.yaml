@@ -244,3 +244,23 @@
   excerpt: "SRE Learning Path"
   original: true
   confidence: high
+- id: S25
+  url: "https://x.com/techyoutbe/status/2128144674355613952"
+  author: "Kushal Gangil"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He lists SRE interview lines: SLIs and SLOs, error budgets, actionable alerts, automating repetitive work, prioritizing by customer impact, and systems that recover. A teaching list. Not a promotion."
+  excerpt: "A good SRE doesn't just fight incidents."
+  original: true
+  confidence: high
+- id: S26
+  url: "https://x.com/techyoutbe/status/2128145500922872025"
+  author: "Kushal Gangil"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says Amazon released an open-weight model at 1.1 trillion parameters, 55 billion active per token, and 1 million tokens of context. He does not name the model in the text. The announcement was not fetched. Not promoted."
+  excerpt: "1.1 trillion parameters"
+  original: true
+  confidence: high

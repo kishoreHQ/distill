@@ -8,7 +8,7 @@ other_identities: ["https://github.com/tom-doerr", "https://tom-doerr.github.io/
 website: "https://tom-doerr.github.io/repo_posts/"
 organization: ""
 role: ""
-research_date: 2026-12-02
+research_date: 2026-12-03
 confidence: "high"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -34,6 +34,7 @@ status: "verified"
 - **Communities:** AI developer X, DSPy users, self-hosters.
 
 ## C. Core philosophy (only where supported)
+- **2026-12-03.** He links a project that turns a GitHub URL into an interactive architecture map [S31] (https://x.com/tom_doerr/status/2128278853046940103). He does not say he built it. The repo was not fetched. A link is not a procedure. [observed statement]
 - **2026-12-02.** He links a project that rebuilds objects from reference images as procedural Three.js code [S30] (https://x.com/tom_doerr/status/2127735261442257100). He does not say he built it. The repo was not fetched. A link is not a procedure. [observed statement]
 - **2026-12-01.** One link. HYPEREXTRACT turns unstructured documents into lists, sets, graphs, hypergraphs, and timelines from the command line [S29] (https://x.com/tom_doerr/status/2127372796854493215). He does not say he built it. The repo was not fetched. The link is not a procedure. [observed statement]
 - **2026-11-30.** Two links. MegaMemory is a persistent knowledge graph of concepts, architecture, and decisions for coding agents [S27] (https://x.com/tom_doerr/status/2127100947058905422). The other converts natural language and real system sources into editable draw.io diagrams [S28] (https://x.com/tom_doerr/status/2126883479224742083). He does not say he built either. The repos were not fetched. The links are not procedures. [observed statement]
@@ -45,6 +46,7 @@ status: "verified"
 - **Monetization:** X subscriptions ("Subscribe for top posts") and priority DMs for subscribers (bio). Earlier asked publicly how to monetize a service with hundreds of daily requests [S12].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-03.** The architecture map, as a link only [S31].
 - **Tools, 2026-12-02.** The Three.js rebuild, as a link only [S30].
 - **Tools, 2026-12-01.** HYPEREXTRACT [S29] is a name in the feed. Not a stack he says he runs.
 - **Tools, 2026-11-30.** MegaMemory [S27] and a draw.io converter [S28] are names in the feed. Not a stack he says he runs.
@@ -74,6 +76,7 @@ status: "verified"
 - **Cost:** ~0. **Risk:** survivorship/hype bias; dual-use tools. **Metric:** trials that become part of Kishore's stack.
 
 ## F. Evidence summary
+- **2026-12-03 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 135 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 134 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 133 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. One link. The repo was not fetched.
 - **2026-11-30 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 132 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Two links. Repos not fetched.
@@ -90,6 +93,7 @@ status: "verified"
 - **Incentives:** paid X subscriptions and DM prioritization for subscribers (bio); repo authors pitch him to get featured.
 
 ## H. Practical applications for Kishore
+- **2026-12-03.** Do not turn [S31] into build steps. He does not say he built it.
 - **2026-12-02.** Do not turn [S30] into build steps. He does not say he built it.
 - **2026-12-01.** Do not treat the HYPEREXTRACT link [S29] as build instructions or as a product he says he built.
 - **2026-11-30.** Do not treat the two links [S27][S28] as build instructions.
@@ -99,6 +103,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (tool scouting, DSPy, agent orchestration observations), automation (demonstrated automated publishing pipeline). Not master/startup/creator-advisor: insufficient first-party reasoning.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-03.** Before, the Three.js rebuild was a link and not a procedure [S30]. After, the new row is another link [S31]. Same pattern.
 - **2026-12-02.** Before, HYPEREXTRACT was a link and not a procedure [S29]. After, the new row is another link [S30]. Same pattern.
 - **2026-12-01.** Before, MegaMemory and a diagram converter were links he did not claim to have built [S27][S28]. After, HYPEREXTRACT is one more link of the same kind [S29].
 - **2026-11-30.** Before, the SMS gateway and the OSINT catalog were links he did not claim to have built [S24][S26]. After, MegaMemory and a diagram converter are two more links of the same kind [S27][S28].
@@ -111,6 +116,7 @@ status: "verified"
 - **2026-11-29.** Before, he linked Ix [S21] and Council of High Intelligence [S22] without saying he built them. After, two more links [S24][S26] and a note that reasoning text is useful to read [S25]. Same pattern.
 
 ## Changelog
+- **2026-12-03.** Architecture-map link [S31]. He does not say he built it. Not a procedure.
 - **2026-12-02.** Procedural Three.js link [S30]. He does not say he built it. Not a procedure.
 - **2026-12-01.** Links HYPEREXTRACT [S29]. He does not say he built it.
 - **2026-11-30.** Links MegaMemory [S27] and a draw.io converter [S28]. He does not say he built them.

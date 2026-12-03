@@ -230,3 +230,13 @@
   excerpt: "I forgot I needed actual people to pay me for them."
   original: true
   confidence: high
+- id: S24
+  url: "https://x.com/thedankoe/status/2128164363651502519"
+  author: "Dan Koe"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says a pattern in successful people is that they move on after a loss or a failure. His observation. It does not withdraw the 99.9% line."
+  excerpt: "they simply move on"
+  original: true
+  confidence: high

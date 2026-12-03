@@ -343,3 +343,13 @@
   excerpt: "system cannot guarantee both strong consistency"
   original: true
   confidence: high
+- id: S35
+  url: "https://x.com/systemdesignone/status/2128199965877141670"
+  author: "Neo Kim"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says being anti-AI in 2026 is like being anti-internet in 2000, and that voice will matter. He names Inworld as building the voice models. The post reads as a sponsor-shaped mention. The relationship was not checked."
+  excerpt: "Being anti-AI in 2026 is like being anti-internet in 2000."
+  original: true
+  confidence: high

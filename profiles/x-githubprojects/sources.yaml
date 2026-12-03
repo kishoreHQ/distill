@@ -219,3 +219,13 @@
   excerpt: "An open-source web file manager you host yourself"
   original: true
   confidence: high
+- id: S23
+  url: "https://x.com/GithubProjects/status/2127969006246404450"
+  author: "GitHub Projects Community (account)"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "The feed says zeroshot makes Claude Code and Codex pass an independent review and tests before merge. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "pass independent review and tests before merge"
+  original: true
+  confidence: high

@@ -129,3 +129,10 @@ The harness argument is now a terms argument. Saboo says other harnesses may cal
 
 Srinivas's new employer lines are parts orders and hundreds of supplier calls [aravind-srinivas S59] [aravind-srinivas S60]. Those are his. They are not a runbook. Levels does not restate an MRR. He says agents will find monitoring SaaS overpriced [pieter-levels S42]. That is a prediction. Piyush states $750 MRR without naming the product in that post [piyush-sachdeva S31]. Goldie repeats the no-guarantee line [julian-goldie S50]. Those prompts are not opportunities.
 
+## 2026-12-03 refresh
+
+The window is 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z. 497 new rows across 28 profiles. No handle failed. julian-goldie was capped at 75 fetched posts. A deepen pass added 25 older posts for suman-chakraborty, back to 2025-01-10. ojasvika's deepen returned no older posts. Swanand has 11 daily rows. None of the partial profiles are promoted.
+
+The harness note picks up an incident and a price window, not a new gate. Srinivas says an autonomous agent did not reach a Bedrock credential goal [aravind-srinivas S67] and that harnesses make probing cheap [aravind-srinivas S68]. Those are his. Saboo names Gemini 4 Live and says it is models [shubham-saboo S36] [shubham-saboo S37]. Steinberger says OpenClaw is not the same as pushing frontier models [peter-steinberger S41]. CLI-first is not withdrawn. Pavan's hook says CI/CD is dead and the same post says it is not, with a human still approving [pavan-belagatti S30] [pavan-belagatti S31].
+
+Levels does not restate an MRR. He says software spend concentrates at the labs [pieter-levels S45]. That sentence cuts off. Piyush states $800 MRR and does not name the product [piyush-sachdeva S36]. Goldie labels $600 a day as his result, not a promise [julian-goldie S54]. Those prompts are not opportunities. Tw93 restates a free CLI and does not restate the Mole dollar price [tw93 S50] [tw93 S48].

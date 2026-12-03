@@ -208,3 +208,33 @@
   excerpt: "Be brief. Be brilliant. Be gone."
   original: true
   confidence: high
+- id: S22
+  url: "https://x.com/lennysan/status/2127922368240894372"
+  author: "Lenny Rachitsky"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He quotes a line that engineers now need a marketing or business co-founder. The speaker is not named in the stored text. The clip was not transcribed."
+  excerpt: "I need a marketing co-founder"
+  original: true
+  confidence: high
+- id: S23
+  url: "https://x.com/lennysan/status/2128176713356169676"
+  author: "Lenny Rachitsky"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He relays Simon Willison on benchmark authors saying it is hard to find things the models cannot do. The quote in the post is truncated at 'can't something'. The episode was not transcribed."
+  excerpt: "It's really hard to find things the models can't something."
+  original: true
+  confidence: high
+- id: S24
+  url: "https://x.com/lennysan/status/2128250527721144721"
+  author: "Lenny Rachitsky"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says Hutchins advised him to become one person's favorite podcast, and only then grow. His operating note for his own show."
+  excerpt: "just become one person's favorite podcast"
+  original: true
+  confidence: high

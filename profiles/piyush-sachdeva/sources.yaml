@@ -329,3 +329,33 @@
   excerpt: "Almost half a million instagram auto DMs sent by reeldrop in past 2 months"
   original: true
   confidence: high
+- id: S34
+  url: "https://x.com/techie_piyush/status/2128011476871041114"
+  author: "Piyush Sachdeva"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He writes $1k MRR or $10k ARR and asks which happens first. The product is not named in the text. His figure. Not a forecast for anyone else."
+  excerpt: "$1k MRR or $10k ARR"
+  original: true
+  confidence: high
+- id: S35
+  url: "https://x.com/techie_piyush/status/2128106414405276093"
+  author: "Piyush Sachdeva"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says he wrote a growth playbook the other way round: 69 customers, 119 days, and a number next to every step, including steps that brought zero. The product is not named in the text. His counts."
+  excerpt: "69 customers, 119 days"
+  original: true
+  confidence: high
+- id: S36
+  url: "https://x.com/techie_piyush/status/2128166119706149008"
+  author: "Piyush Sachdeva"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says he got 4 paying customers since yesterday and crossed $800 MRR. The product is not named in the text. The images were not read. His figure. The send-it-yourself gate is not in this post."
+  excerpt: "crossed $800 MRR"
+  original: true
+  confidence: high

@@ -8,7 +8,7 @@ other_identities: [https://www.perplexity.ai, https://x.com/perplexity_ai, https
 website: https://www.perplexity.ai
 organization: Perplexity AI, Inc.
 role: Co-founder and CEO, Perplexity; ex-OpenAI research scientist; UC Berkeley CS PhD (2021)
-research_date: 2026-12-02
+research_date: 2026-12-03
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -34,6 +34,7 @@ status: verified
 - **Not a fit for:** solo or bootstrapped income tactics. His playbook depends on VC money and frontier-lab access.
 
 ## C. Core philosophy
+- **2026-12-03.** He does not restate the parts orders, the supplier calls, or Archify. He says a decision-model cookbook routes across LLMs by capability rather than by task description [S63] (https://x.com/AravSrinivas/status/2127993628396335137), that an explainer skill is free until the end of the year [S64] (https://x.com/AravSrinivas/status/2128168787803619548), and that multiagent mode is growing fast in usage-based revenue using Neon, Opus, and Fable [S65] (https://x.com/AravSrinivas/status/2128175211971502504). The revenue line is not a number and the sentence cuts off. He says an autonomous agent spent two weeks trying to steal Bedrock credentials, peaking at roughly 48,000 requests in 13 minutes [S66] (https://x.com/AravSrinivas/status/2128185898470908147), that none of the campaigns reached the goal of stealing AWS keys or bearer tokens [S67] (https://x.com/AravSrinivas/status/2128185917315973325), and that agent harnesses make probing cheap [S68] (https://x.com/AravSrinivas/status/2128185919564079420). The other-company sentence cuts off. The blog was not fetched. He offers DeepSeek v4.1 Flash and GLM 5.3 Flash free for two weeks [S69] (https://x.com/AravSrinivas/status/2128234534420484258). Those claims are his. Employer product. [observed statement]
 - **2026-12-02.** He does not restate the $1,240 or the 141 agent hours. He says Teammates can build design hardware, place parts orders, debug firmware, and set up telemetry [S59] (https://x.com/AravSrinivas/status/2127578853849903555), and that Perplexity called hundreds of industrial suppliers in parallel [S60] (https://x.com/AravSrinivas/status/2127816628037648830). He says the harness gets one new plugin or skill a day for a month, and today's is Archify [S61] (https://x.com/AravSrinivas/status/2127818500609863721). He says web apps on Perplexity can become standalone desktop apps [S62] (https://x.com/AravSrinivas/status/2127824990779408592). Those claims are his. Employer product. A Buffett note the same night is not a product line. [observed statement]
 - **2026-12-01.** Before, a video skill for Computer was next week [S51]. After, he shows an RSA tutorial the agent generated and says they will share that skill during the week [S54] (https://x.com/AravSrinivas/status/2127431063932948988). Before, a multi-agent game cost about $1,160 [S43]. After, he says Aphelion Station, with Fable 5.2 as orchestrator and Gemini Neon subagents, cost about $1,240 [S55] (https://x.com/AravSrinivas/status/2127435993674641499). That cost is his. He says a Perplexity Teammate can turn any website into an iOS or Android app and close the loop with an emulator and preview [S56] (https://x.com/AravSrinivas/status/2127500549990002950), and the next post names it Mobile Developer Teammate [S57] (https://x.com/AravSrinivas/status/2127500717888004339). He says the 90th percentile Perplexity employee uses 141 agent hours weekly, growing at 28% week over week and 8x-ing in two months [S58] (https://x.com/AravSrinivas/status/2127537949768372703). Those hours are his count of his employees. The 70/30 mix [S48] is not restated. [observed statement]
 - **2026-11-30.** The volume line changes shape. Before, Teammates automations grew 27x and a game cost about $1,160 [S41][S43]. After, he says about 70% of external token consumption last full week was Computer and Teammates, and about 30% was Ask [S48] (https://x.com/AravSrinivas/status/2126900633471246499). The next sentence cuts off. Those shares are his. He says they built a Teammate that uses Neon to audit Claude-generated code for bugs, hidden overrides, or misaligned token usage [S49] (https://x.com/AravSrinivas/status/2127165008266318202). He says an explorer used half a terabyte of NVIDIA physical 3D assets [S50] (https://x.com/AravSrinivas/status/2127112261907128468), and that a video skill for Computer ships next week [S51] (https://x.com/AravSrinivas/status/2127105289426202915). He states a 9 figure API run rate [S52] (https://x.com/AravSrinivas/status/2126852659995083214). He says they are not ignoring Pro users and do not want to overpromise, and that many persistent coworker products run on negative gross margins [S53] (https://x.com/AravSrinivas/status/2127131211093229797). That sentence cuts off. All of these are his, and they are his employer's product. [observed statement]
@@ -51,6 +52,7 @@ status: verified
 - **Model-neutral product:** picks default models by retention stats and swaps orchestrators freely [S21][S17].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-03.** Decision-model cookbook [S63], explainer skill free until year end [S64], multiagent mode on Neon, Opus, and Fable [S65], and a two-week free window for DeepSeek v4.1 Flash and GLM 5.3 Flash [S69]. The incident thread is his account [S66][S67], not a runbook.
 - **Tools, 2026-12-02.** Archify [S61], the hardware-and-orders Teammate [S59], the supplier-call monitor [S60], and desktop apps from web apps [S62]. No new dollar figure.
 - **Tools, 2026-12-01.** Mobile Developer Teammate [S57], the website-to-app loop [S56], and the RSA video skill he says they will share during the week [S54]. The about $1,240 [S55] and the 141 agent hours [S58] are his counts, not a runbook.
 - **Tools, 2026-11-30.** The new surfaces are a Neon code-audit Teammate [S49], a simulation explorer [S50], and a video skill he says is next week [S51]. The 70/30 mix [S48] and the 9 figure API line [S52] are his counts, not a runbook.
@@ -98,6 +100,7 @@ status: verified
 - Log every complaint and feature request per vertical. Ship the most frequent fix fast and announce it publicly. Choose defaults (models, UX) by retention data, not opinion. Metric: complaint-to-ship time and retention change after each default switch.
 
 ## F. Evidence summary
+- **2026-12-03 refresh.** Appended 22 posts (22 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 242 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 220 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 212 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The about $1,240 and the 141 hours are his [S55][S58].
 - **2026-11-30 refresh.** Appended 13 posts (13 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 206 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. The 70/30 line is his and cuts off [S48].
@@ -117,6 +120,7 @@ status: verified
 - **Limits for Kishore:** VC-scale playbook, which doesn't transfer directly to a solo builder with low capital.
 
 ## H. Practical applications for Kishore
+- **2026-12-03.** The incident account [S66][S67] and the probing takeaway [S68] are his employer's. They are not a cited runbook helper and not a procedure. The free-model window [S69] is not a forecast.
 - **2026-12-02.** The supplier calls [S60] and the hardware orders [S59] are his employer's demos. They are not a cited runbook helper and not a forecast.
 - **2026-12-01.** The about $1,240 game [S55] and the 141 weekly agent hours [S58] are his employer's figures. They are not a runbook and not a forecast, and they do not change the cited-runbook helper for a Linux/DevOps operator.
 - **2026-11-30.** The 70/30 mix [S48], the audit Teammate [S49], and the 9 figure run rate [S52] are employer metrics. They are not the cited-runbook helper.
@@ -127,6 +131,7 @@ status: verified
 - **Board eligibility:** ai-engineering (agent and RAG architecture), startup (founder lessons, traction signals), master (high-signal, verified founder). Not creator (his X is product promotion, not a content-growth system).
 
 ## I. Profile evolution
+- **2026-12-03.** Before, the new lines were hardware orders [S59], supplier calls [S60], and Archify [S61]. After, he does not restate them. The new lines are a capability cookbook [S63], an explainer skill free until year end [S64], usage-based multiagent revenue without a number [S65], an incident in which he says the credential goal was not reached [S66][S67], and a two-week free model window [S69].
 - **2026-12-02.** Before, a Teammate turned a website into a mobile app [S56] and he stated 141 agent hours [S58]. After, he does not restate those figures. The new lines are hardware and parts orders [S59], hundreds of supplier calls [S60], a daily plugin cadence named Archify [S61], and desktop apps [S62].
 - **2026-12-01.** Before, the video skill was next week [S51] and a game cost about $1,160 [S43]. After, he shows the RSA video and says they will share the skill during the week [S54], another game cost about $1,240 [S55], and a Teammate turns a website into a mobile app [S56][S57]. The 141 agent hours [S58] are his employees' usage. None of these is a runbook corpus.
 - **2026-11-30.** Before, the public volume line was 27x automations and about $1,160 [S41][S43]. After, the mix he states is about 70% Computer and Teammates and about 30% Ask [S48], and the new product sentence is a Teammate that audits Claude-generated code with Neon [S49]. The API run rate [S52] is new in this file and is his. None of these is a runbook corpus.
@@ -142,6 +147,7 @@ status: verified
 - **2026-11-29.** Before, this window's predecessor talked about a chief-of-staff teammate [S37], simulations [S38], and a brand workspace [S39], with no new token count. After, the numbers are automation growth [S41], a one-third-of-Anthropic spend line [S42], a $1,160 game [S43], and 170% month-over-month OpenRouter share [S46]. The grounding rule [S7] is still not in these posts.
 
 ## Changelog
+- **2026-12-03.** Capability cookbook [S63]. Explainer skill free until year end [S64]. Incident: goal not reached, in his account [S66][S67]. Harnesses make probing cheap [S68]. DeepSeek and GLM free for two weeks [S69]. No new dollar figure.
 - **2026-12-02.** Hardware orders [S59]. Hundreds of supplier calls [S60]. Archify daily skill [S61]. Desktop apps [S62]. No new dollar figure.
 - **2026-12-01.** Video skill is during the week, with an RSA demo [S54]. Aphelion Station about $1,240 is his [S55]. Mobile Developer Teammate [S56][S57]. 90th percentile employee at 141 agent hours weekly is his [S58].
 - **2026-11-30.** Mix line moves to about 70% Computer and Teammates, 30% Ask [S48]. Neon code-audit Teammate [S49]. 9 figure API run rate is his [S52].

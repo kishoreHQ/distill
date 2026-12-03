@@ -300,3 +300,13 @@
   excerpt: "Rebuilds objects from reference images as code-only, procedural Three.js models."
   original: true
   confidence: high
+- id: S31
+  url: "https://x.com/tom_doerr/status/2128278853046940103"
+  author: "Tom Dörr"
+  published: "2026-12-03"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He links a project that visualizes codebase architecture into an interactive map by pasting a GitHub URL. He does not say he built it. The repo was not fetched. A link is not a procedure."
+  excerpt: "Visualizes codebase architecture into an interactive map"
+  original: true
+  confidence: high

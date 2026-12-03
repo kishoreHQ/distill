@@ -339,3 +339,33 @@
   excerpt: "CellGemma is a new OPEN model that predicts how human cells react to medicines."
   original: true
   confidence: high
+- id: S35
+  url: "https://x.com/Saboo_Shubham_/status/2128028126617968737"
+  author: "Shubham Saboo"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He posts 'wtf are Agent Swarms' next to images that were not read. Not a definition."
+  excerpt: "wtf are Agent Swarms"
+  original: true
+  confidence: high
+- id: S36
+  url: "https://x.com/Saboo_Shubham_/status/2128184747918774456"
+  author: "Shubham Saboo"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says Gemini 4 Live is available and that they are cooking at Google. Employer product. The 98% Neon line is not restated."
+  excerpt: "Now we have Gemini 4 Live"
+  original: true
+  confidence: high
+- id: S37
+  url: "https://x.com/Saboo_Shubham_/status/2128185835334021449"
+  author: "Shubham Saboo"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "A reply says the previous post is just models. His clarification. Not a terms reading."
+  excerpt: "no just models"
+  original: true
+  confidence: high

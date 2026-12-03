@@ -111,3 +111,12 @@ Finn says open-source models are the future and names Amazon's Ergo at 1.1 trill
 
 Goldie repeats that no income is guaranteed [julian-goldie S50] in the same window as a recurring-income hook [julian-goldie S51]. Those prompts are not opportunities.
 
+## 2026-12-03 additions
+
+Pavan's hook says CI/CD is dead [pavan-belagatti S30]. The same post, and a reply, say CI/CD is not dead [pavan-belagatti S31]. Both sentences are his. The human-approval line in the long post is the one that matches the gate already in this file.
+
+Finn on 2026-12-02 said Cursor is dead and Grok Build takes its place [alex-finn S20]. On 2026-12-03 he says Antigravity is the most important tool and the best harness for Gemini Neon [alex-finn S28]. Both rankings are his. Neither was audited. No new ARR.
+
+Levels says the moat is doing what someone else with AI cannot [pieter-levels S46]. His earlier public line is that big labs have checkmated niche SaaS [pieter-levels S6]. Both are his. The new sentence is not a savings figure.
+
+Arnav says no popular off-the-shelf tool runs an independent review by default [arnav-gupta R-44]. That agrees with the human-gate notes. It does not make his software-factory argument [arnav-gupta R-43] a requirement, and it does not close the Meta gap.

@@ -289,3 +289,43 @@
   excerpt: "building an AI-driven software factory"
   original: true
   confidence: high
+- id: S30
+  url: "https://x.com/Pavan_Belagatti/status/2127986042179571930"
+  author: "Pavan Belagatti"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "The hook says CI/CD is dead and welcomes an AI software factory. Later in the same post he says CI/CD is still part of that factory and is not dead, and that humans still approve changes. He names Port. The guide was not fetched. The hook and the walk-back are both his."
+  excerpt: "CI/CD is dead. Welcome to AI Software Factory!"
+  original: true
+  confidence: high
+- id: S31
+  url: "https://x.com/Pavan_Belagatti/status/2128113729644675540"
+  author: "Pavan Belagatti"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "A reply says he said the same thing: CI/CD is not dead yet. Confirms the walk-back in S30."
+  excerpt: "CI/CD isn't dead yet"
+  original: true
+  confidence: high
+- id: S32
+  url: "https://x.com/Pavan_Belagatti/status/2128012187306516727"
+  author: "Pavan Belagatti"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says context should come first and the model later, or token spend is wasted. His order for a token-cost task. The guide was not fetched."
+  excerpt: "context should come first, and the model should come later."
+  original: true
+  confidence: high
+- id: S33
+  url: "https://x.com/Pavan_Belagatti/status/2128112832512487850"
+  author: "Pavan Belagatti"
+  published: "2026-12-02"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says review is needed by humans in some cases, and that there is no hard rule for how many human gates. His reply."
+  excerpt: "no hard rules on how many human gates"
+  original: true
+  confidence: high

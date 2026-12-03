@@ -1,6 +1,6 @@
 id: open-core-cli
 title: Free DevOps CLI with a paid desktop app, shipped slowly
-as_of: '2026-12-02'
+as_of: '2026-12-03'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'Keep a small DevOps or agent utility as a free open-source CLI, and charge once for a desktop app for people who do not live in the terminal. Tw93 describes that split for Mole and for Pake. He also says he answered support by hand and automated a reply only after the question repeated. That is a slow path. It fits low capital. It does not fit a wish for fast revenue.
@@ -88,6 +88,14 @@ evidence:
   source: S46
   url: https://x.com/HiTw93/status/2127790304573174038
   note: A Windows copy at $10 with a code. His price. Not a sales total.
+- profile: tw93
+  source: S49
+  url: https://x.com/HiTw93/status/2128135623005630646
+  note: A Pake app is standalone and about 10 to 15 MB, unlike a PWA. His product distinction. Not a new dollar price.
+- profile: tw93
+  source: S50
+  url: https://x.com/HiTw93/status/2128141660932702407
+  note: The open-source CLI stays free and updates more often than the app. The free CLI is restated. Not a new list price. Score unchanged.
 risks:
 - Star counts are not revenue. The ledger does not disclose his sales total.
 - Copying the shape without a painful workflow of one's own is how this becomes a wrapper.
@@ -98,3 +106,4 @@ non_claims:
 - The 2026-11-30 sale post repeats $15.20. The Mole boundary on Windows AI removal is not a second price. A reply states no revenue amount. This does not change the score.
 - Tw93's 2026-12-01 window does not restate the $15.20 price. The 250-刀 and 99-刀 lines are his subscription notes, not a new list price. The fetch was capped at 75. This does not change the score.
 - On 2026-12-02 he states $15.20 instead of $19, and $10 for Windows with a code. Those are his prices. The free Mac CLI is not withdrawn. This does not change the score.
+- On 2026-12-03 he does not restate those dollar prices. The Gemini price comparison is not a Mole price. He restates that the open-source CLI stays free. This does not change the score.

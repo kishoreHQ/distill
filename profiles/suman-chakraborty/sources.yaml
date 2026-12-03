@@ -178,3 +178,23 @@
   excerpt: "No need for 🚑.. Yamraj himself waiting outside"
   original: true
   confidence: low
+- id: S19
+  url: "https://x.com/itsmesumanc/status/1882717700335829027"
+  author: "Suman Chakraborty"
+  published: "2025-01-24"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He says he is bidding farewell to VMware, now part of Broadcom, and taking a break before the next adventure. This matches the ex-VMware line already in section A. It is not a new identity. Not a promotion."
+  excerpt: "I bid farewell to @VMware now part of @Broadcom"
+  original: true
+  confidence: high
+- id: S20
+  url: "https://x.com/itsmesumanc/status/1884493092293628057"
+  author: "Suman Chakraborty"
+  published: "2025-01-29"
+  researched: "2026-12-03"
+  type: x_post
+  description: "He shares a post on pod priority and preemption and says, in his opinion, it is one of the best Kubernetes features. A share plus a one-line opinion. Not a playbook. Not a promotion."
+  excerpt: "one of the best features in #k8s"
+  original: true
+  confidence: high
