@@ -398,3 +398,123 @@
   excerpt: "usage limits for Antigravity back in T3 Code by end of day"
   original: true
   confidence: high
+- id: S41
+  url: "https://x.com/theo/status/2128330380684218480"
+  author: "Theo Browne"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says T3 Code is built for utilizing frontier models for code work, and that they are not prioritizing work that primarily benefits models dumber than Sonnet 5.5. His product priority. This does not settle the telemetry posts."
+  excerpt: "we are not prioritizing any work that primarily benefits models that are dumber than Sonnet 5.5."
+  original: true
+  confidence: high
+- id: S42
+  url: "https://x.com/theo/status/2128332517518512168"
+  author: "Theo Browne"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A reply. He says the Sonnet 5.5 cutoff is scores on code benchmarks plus vibes. His standard. This does not settle the telemetry posts."
+  excerpt: "Scores on code benchmarks + vibes"
+  original: true
+  confidence: high
+- id: S43
+  url: "https://x.com/theo/status/2128333873507655833"
+  author: "Theo Browne"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says a thread settles on merge by default, that a prompt to keep the thread open usually works, and that he is considering tools so the model decides. His product note."
+  excerpt: "It settles on merge by default."
+  original: true
+  confidence: high
+- id: S44
+  url: "https://x.com/theo/status/2128338238796612062"
+  author: "Theo Browne"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says this should not be the case for T3 Connect, that auth used in the last 5 days should not expire, and that he uses Connect exclusively. His product note. He does not restate that T3 Connect is free. The other path was not fetched."
+  excerpt: "we shouldn’t expire auth that’s been used in last 5 days"
+  original: true
+  confidence: high
+- id: S45
+  url: "https://x.com/theo/status/2128344768203927826"
+  author: "Theo Browne"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says he wanted T3 Code mobile apps to open threads 50% faster. Opus tapped out at 8%. Fable got to ~20%, then tapped out at 30% after he told it to be bolder, and said more improvement is not feasible. Gemini 4 Neon ran for 12 hours and came back with an 86% improvement. Those numbers are his. This does not settle the telemetry posts."
+  excerpt: "I asked Gemini 4 Neon to do it. Ran for 12 hours. Came back with an 86% improvement."
+  original: true
+  confidence: high
+- id: S46
+  url: "https://x.com/theo/status/2128349280465482053"
+  author: "Theo Browne"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says this is on a bench that Fable wrote, and that he is using the build and it is way faster. His caveat. The parent was not fetched, so the sentence does not name the 86% figure."
+  excerpt: "This is on a bench that Fable wrote."
+  original: true
+  confidence: high
+- id: S47
+  url: "https://x.com/theo/status/2128347200749195361"
+  author: "Theo Browne"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He defines settled as no reason to look right now, and archived as deletion but less scary. He says they aggressively auto-settle threads, and that calling it archive would confuse people because archive works differently in other apps. His labels."
+  excerpt: "“Settled” = “no reason to look at this right now”"
+  original: true
+  confidence: high
+- id: S48
+  url: "https://x.com/theo/status/2128347339140329477"
+  author: "Theo Browne"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He thinks the solution is letting the agent decide whether to settle. His design note."
+  excerpt: "letting the agent decide if it should settle or not"
+  original: true
+  confidence: high
+- id: S49
+  url: "https://x.com/theo/status/2128349923913740682"
+  author: "Theo Browne"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He asks what they can improve on their side to prevent erroneous bans. His. He does not name a cause. The parent was not fetched. This does not settle the telemetry posts."
+  excerpt: "prevent erroneous bans"
+  original: true
+  confidence: high
+- id: S50
+  url: "https://x.com/theo/status/2128352691416179199"
+  author: "Theo Browne"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says being able to switch to the best available models is important, and to use tools that let you switch and combine models. His stance. He does not restate the harness label. The linked page was not fetched."
+  excerpt: "Being able to switch to the best available models is important! Make sure you use tools that let you switch (and combine) models easily"
+  original: true
+  confidence: high
+- id: S51
+  url: "https://x.com/theo/status/2128611414537543947"
+  author: "Theo Browne"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says he wanted threads to disappear on send but was scared it would be jarring, and that he is using the reply as permission to go harder on an inbox-zero style. His product direction."
+  excerpt: "go even harder on \"inbox zero\" style."
+  original: true
+  confidence: high
+- id: S52
+  url: "https://x.com/theo/status/2128449616471523590"
+  author: "Theo Browne"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says the Google Gemini app now officially supports Gemini 4 Carbon. His announcement. The page was not fetched. This does not settle the telemetry posts."
+  excerpt: "The Google Gemini app now officially supports Gemini 4 Carbon!"
+  original: true
+  confidence: high

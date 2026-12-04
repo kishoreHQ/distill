@@ -508,3 +508,63 @@
   excerpt: "开源版本的 CLI 一直是免费持续开源更新的"
   original: true
   confidence: high
+- id: S51
+  url: "https://x.com/HiTw93/status/2128312081778917790"
+  author: "Tw93"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says the CLI has kept iterating for 4 years, that the CLI can be used by your AI, and that you use the app. His split. This post does not say the CLI is free. It does not restate $15.20, $19, or the $10 Windows price."
+  excerpt: "cli 持续迭代 4 年啦 cli 可以给你的 ai 用 你来用 app"
+  original: true
+  confidence: high
+- id: S52
+  url: "https://x.com/HiTw93/status/2128364571685691641"
+  author: "Tw93"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says to try the code PAKELOVE and that it can stack a discount. His. No dollar amount is in the post. Not a new Mole list price and not a forecast. It does not restate 0.72."
+  excerpt: "试试 PAKELOVE 可以折上折"
+  original: true
+  confidence: high
+- id: S53
+  url: "https://x.com/HiTw93/status/2128490247545594238"
+  author: "Tw93"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says Mole for Mac and Windows cleans residue from Claude Code, Codex, and Cursor. A scan sorts by how much removal could hurt. Caches and old CLI builds are ticked by default. Chats are unticked, with a retention window per tool. Leftovers of removed tools are included. Nothing used in the last 24 hours is listed. Everything goes to the Trash or the Recycle Bin. On the Mac he also names worktrees, CLIs unused for 30 days, and broken hook and MCP entries. A worktree shows up only when git proves it holds nothing unique. His product note. No dollar price is in the post. The page was not fetched."
+  excerpt: "Nothing used in the last 24 hours is listed, and everything goes to the Trash or the Recycle Bin."
+  original: true
+  confidence: high
+- id: S54
+  url: "https://x.com/HiTw93/status/2128491640411374070"
+  author: "Tw93"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says Linux is not currently supported, that Mole already supports Windows and Mac, and that there is a Mole CLI on Linux. His support reply. He does not state a price and he does not say that CLI is free. The linked page was not fetched."
+  excerpt: "Linux is not currently supported. mole already supports Windows and Mac versions, but there is a mole CLI on Linux."
+  original: true
+  confidence: high
+- id: S55
+  url: "https://x.com/HiTw93/status/2128496532924342675"
+  author: "Tw93"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says the completed ones can be deleted, in his view, that a smart agent should do this after finishing, and that you can expand to look if you are unsure. His. The parent was not fetched. Not a price."
+  excerpt: "我认为是可以删除的"
+  original: true
+  confidence: high
+- id: S56
+  url: "https://x.com/HiTw93/status/2128510079314043285"
+  author: "Tw93"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says he supports cleaning this up as well. The parent was not fetched, so this is not named. He has not dealt with the keys yet because of security concerns, and he still leans toward being more secure. His boundary. Not a price."
+  excerpt: "I haven't dealt with them yet because there are indeed security concerns."
+  original: true
+  confidence: high
