@@ -261,3 +261,13 @@
   excerpt: "All CI tools are the same tool."
   original: true
   confidence: high
+- id: S27
+  url: "https://x.com/mischavdburg/status/2128519736241607152"
+  author: "Mischa van den Burg"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says the first time you postpone your CKA it is a decision, and after that it is a habit. Continues his cert line. The other two rows in the window were not used."
+  excerpt: "The first time you postpone your CKA, it's a decision."
+  original: true
+  confidence: high

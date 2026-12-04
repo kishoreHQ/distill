@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/techfusionist, http://t3pacademy.gumroad.co
 website: https://linktr.ee/techfusionist
 organization:            # "Tech Fusionist" brand; no company verified
 role:                    # not verified
-research_date: 2026-12-03
+research_date: 2026-12-04
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -30,6 +30,7 @@ status: partial
 - Technical depth: not established from evidence; content is mostly summaries/visuals. 47 of 75 sampled posts have <80 characters of text (image/link posts).
 
 ## C. Core philosophy
+- **2026-12-04.** Thirty-one daily rows. He says how to configure is one aspect, but the real engineer know what to check and fix when it breaks [S27] (https://x.com/techyoutbe/status/2128401228044640760). A paired list says an AI-powered software engineer defines architecture before generating code and reviews AI output, and the stored text ends at "AI can generate code" [S28] (https://x.com/techyoutbe/status/2128573212112089195). He says AWS is giving AI agents their own identities, with separate permissions, short-lived credentials, and CloudTrail auditability [S29] (https://x.com/techyoutbe/status/2128572309527253424). That summary is his. The announcement was not fetched. The other rows are titled lists, link posts, and short replies. Images and PDFs were not fetched. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-03.** Thirty-five daily rows. He posts an SRE interview list that ends at systems which need less firefighting [S25] (https://x.com/techyoutbe/status/2128144674355613952). He says Amazon released an open-weight model at 1.1 trillion parameters, 55 billion active, and 1 million tokens of context, and he does not name it [S26] (https://x.com/techyoutbe/status/2128145500922872025). The announcement was not fetched. An Xmind line is marked affiliate. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-02.** He lists skills that limit salary growth and contrasts 10LPA with 50LPA [S22] (https://x.com/techyoutbe/status/2127713959566553150). The follow-up cuts off. He says he created a 10-page Kubernetes visual guide [S23] (https://x.com/techyoutbe/status/2127741251332251850). The PDF was not fetched. A deepen pass added 25 older posts back to 2025-08-25. They are cheat sheets, a Gaga AI promo, and an SRE path from Linux to cloud [S24] (https://x.com/techyoutbe/status/1960400639097495966). Weighed as history and as syllabus posts, not as a biography. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-01.** He posts a weak-versus-strong AI engineer list. The weak side starts with GPT, LangChain, and vector databases, uses RAG for every problem, and adds agents when a workflow would do [S19] (https://x.com/techyoutbe/status/2127385677029585077). The next post says start from the business problem, use RAG only when external knowledge is needed, and keep human approval where needed [S20] (https://x.com/techyoutbe/status/2127385679667806221). A separate post splits an AI engineer, who builds applications, from an AI infrastructure engineer, who builds the systems that run them [S21] (https://x.com/techyoutbe/status/2127401624511664217). No employer is named. Other rows are image links whose images were not read. The checklist does not close the thin-principles gap. Research status stays partial. [observed statement]
@@ -44,6 +45,7 @@ status: partial
 - Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-04.** The check-and-fix line [S27] and the architecture-before-generation list [S28]. The AWS identity line is his summary [S29]. The rest of the window is list posts. Not a promotion.
 - **Tools, 2026-12-03.** The SRE list [S25] and an unnamed open-weight model [S26]. Cheat-sheet pattern continues. Not a promotion.
 - **Tools, 2026-12-02.** The Kubernetes guide he says he wrote [S23]. The SRE path names Linux, Git, Go, Python, Docker, Prometheus, and a cloud [S24]. Links, not a lab this repo ran.
 - **Tools, 2026-12-01.** The lists name RAG, agents, GPUs, and cost per token [S19][S21]. They do not say he runs that stack, and they do not name an employer.
@@ -70,6 +72,7 @@ status: partial
 - Steps: Bundle existing guides/cheat sheets -> Gumroad -> discount events -> pin + reply links. Cost: platform fees. Risk: low price = needs volume. Metric: sales/week.
 
 ## F. Evidence summary
+- **2026-12-04 refresh.** Appended 31 posts (31 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 295 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. Not promoted.
 - **2026-12-03 refresh.** Appended 35 posts (35 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 264 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z. Not promoted.
 - **2026-12-02 refresh.** Appended 49 posts (24 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 229 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z. Not promoted. Deepen rows are cheat sheets and a syllabus. Identity stays thin.
 - **2026-12-01 refresh.** Appended 18 posts (18 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 180 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Research status stays partial. Employer still unverified.
@@ -88,6 +91,7 @@ status: partial
 - Popularity ≠ expertise.
 
 ## H. Practical applications for Kishore
+- **2026-12-04.** The engineer line [S27] and the AI-coder list [S28] are teaching copy. The AWS identity summary [S29] is not a control he says he runs. He stays partial.
 - **2026-12-03.** The SRE list [S25] is interview copy. It does not promote him and it is not a rate.
 - **2026-12-02.** The 10LPA versus 50LPA contrast [S22] is his and is not a market rate. He stays partial.
 - **2026-12-01.** Do not treat the interview list [S19] as a hiring system he has run, because his employer is still unverified and he stays partial.
@@ -97,6 +101,7 @@ status: partial
 - Board eligibility: creator (format and distribution evidence only). Not advisor-grade for engineering.
 
 ## I. Profile evolution
+- **2026-12-04.** Before, an SRE list and an unnamed 1.1T model [S25][S26], and he stayed partial. After, thirty-one daily rows add a check-and-fix sentence [S27] and another interview contrast [S28]. The rest are list posts. Not promoted. Research status stays partial.
 - **2026-12-03.** Before, the deepen rows were cheat sheets and an SRE path [S24]. After, another SRE list [S25] and an unnamed 1.1T model [S26]. Still partial.
 - **2026-12-02.** Before, a deepen pass had returned no older posts and he stayed partial. After, 25 older posts are cheat sheets and one SRE list [S24], plus a current salary list that cuts off [S22]. Not promoted. Identity is still thin.
 - **2026-12-01.** The gaps named for this profile stay open. No post names an employer, so the unverified-employer limit stands. The new lines are interview checklists [S19][S20] and a role split [S21], the same thin-principles pattern as the earlier slogans [S9][S10]. Images in the other rows were not read. Research status stays partial. Not promoted.
@@ -109,6 +114,7 @@ status: partial
 - **2026-11-29.** No stance change from the credit line [S14] or the Kubernetes slogans [S9][S10]. A deepen pass with until_id 1961450944572608780 returned no older posts. He is not promoted on that basis. Research status stays partial.
 
 ## Changelog
+- **2026-12-04.** Not promoted. Check-and-fix sentence [S27]. Architecture before generating code [S28]. AWS agent identities are his summary [S29]. The other rows are list posts.
 - **2026-12-03.** Not promoted. SRE list [S25]. Unnamed 1.1T open-weight model [S26].
 - **2026-12-02.** Not promoted. Deepen is cheat sheets and an SRE path [S24]. Salary list cuts off [S22].
 - **2026-12-01.** Not promoted. Employer still unverified. Interview contrast [S19][S20]. Role split [S21].

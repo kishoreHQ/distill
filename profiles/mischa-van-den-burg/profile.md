@@ -8,7 +8,7 @@ other_identities: [https://kubecraft.dev, https://roadmap.kubecraft.dev/]
 website: https://kubecraft.dev
 organization: KubeCraft (founder)
 role: Founder, KubeCraft; DevOps/Kubernetes YouTuber (self-described 120K subs)
-research_date: 2026-12-03
+research_date: 2026-12-04
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -31,6 +31,7 @@ status: verified
 - Communities: career-switchers into DevOps, homelab community.
 
 ## C. Core philosophy
+- **2026-12-04.** He says the first time you postpone your CKA it is a decision, and after that it is a habit [S27] (https://x.com/mischavdburg/status/2128519736241607152). That continues the cert line. The other two rows are a link that was not fetched and a one-word reply. They are not used. [observed statement]
 - **2026-12-03.** He says the editing stack is cat, vim, and Claude Code [S25] (https://x.com/mischavdburg/status/2128073248483266883). He says all CI tools are the same tool and the rest is syntax [S26] (https://x.com/mischavdburg/status/2128157286740713677). [observed statement]
 - **2026-12-02.** He says the CNCF landscape is not a syllabus [S24] (https://x.com/mischavdburg/status/2127795239523877283). That is the whole post. A van-tour post the same day is a day-in-the-life link, not a method. [observed statement]
 - **2026-12-01.** He says if your app goes down when a node reboots, you do not have a patching strategy, you have a reason not to patch [S21] (https://x.com/mischavdburg/status/2127432553783021574). He also links a page for help landing a Kubernetes job [S22] (https://x.com/mischavdburg/status/2127420393954709735). The page was not fetched. No placement rate is in the post. A separate post says deadlifts worked for his back pain [S23] (https://x.com/mischavdburg/status/2127388584315367522). That is personal and is not a method. [observed statement]
@@ -45,6 +46,7 @@ status: verified
 - Infra: Self-host on cheap dedicated servers rather than cloud for his own business [S8].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-04.** The CKA postponement line [S27]. No new named tool.
 - **Tools, 2026-12-03.** cat, vim, and Claude Code [S25]. CI tools treated as one tool [S26].
 - **Tools, 2026-12-02.** No new named tool. The CNCF map is what he says not to use as a syllabus [S24].
 - **Voice, 2026-12-01.** The reboot line [S21] is an operations test. The job link [S22] states no placement number.
@@ -78,6 +80,7 @@ status: verified
 - Risks: You own ops/on-call; backups essential. Metric: monthly infra cost, uptime.
 
 ## F. Evidence summary
+- **2026-12-04 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 165 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. One row is the CKA line. The link in another row was not fetched.
 - **2026-12-03 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 162 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 152 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 15 posts (15 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 142 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The deadlift line is not a playbook.
@@ -96,6 +99,7 @@ status: verified
 - Risks: high-ticket coaching requires calls/coaching time - not low-maintenance.
 
 ## H. Practical applications for Kishore
+- **2026-12-04.** The CKA line [S27] is his warning about postponing the exam. It states no placement rate.
 - **2026-12-03.** The CI line [S26] is his compression. It is not a pipeline design.
 - **2026-12-02.** Do not turn the CNCF landscape into a curriculum [S24]. No placement rate is in the post.
 - **2026-12-01.** The reboot line [S21] is a patching test, the job link [S22] states no placement rate, and the deadlift line [S23] is not advice this file repeats.
@@ -106,6 +110,7 @@ status: verified
 - Board eligibility: creator (YouTube + funnel), startup (productized education business). Not ai-engineering.
 
 ## I. Profile evolution
+- **2026-12-04.** Before, he compressed the editor to cat, vim, and Claude Code and CI tools to syntax [S25][S26]. After, he says postponing the CKA becomes a habit [S27]. The build-over-certs line is not withdrawn.
 - **2026-12-03.** Before, the isolation notes stood. After, he compresses the editor to cat, vim, and Claude Code [S25] and CI tools to syntax [S26].
 - **2026-12-02.** Before, he linked a Kubernetes-job page and stated no placement rate [S22]. After, the new principle is that the CNCF landscape is not a syllabus [S24].
 - **2026-12-01.** Before, the gap was an unbuilt cluster [S20]. After, he adds that an app which dies on reboot is a reason not to patch [S21]. That does not replace the cluster line. The job link states no placement rate [S22].
@@ -118,6 +123,7 @@ status: verified
 - **2026-11-29.** Before, the isolation note was a rootless per-project container [S16]. After, the new line is that a homelab is the most relevant experience [S19]. That is a hiring slogan, not a measured placement result. The container line is not withdrawn.
 
 ## Changelog
+- **2026-12-04.** Postponing the CKA becomes a habit, his line [S27]. The other two rows were not used.
 - **2026-12-03.** Editor stack is cat, vim, and Claude Code [S25]. All CI tools are the same tool [S26].
 - **2026-12-02.** CNCF landscape is not a syllabus [S24].
 - **2026-12-01.** Reboot means no patching strategy [S21]. Job link has no placement rate [S22]. Deadlift line not used as advice.

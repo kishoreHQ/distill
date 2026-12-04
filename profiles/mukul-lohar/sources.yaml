@@ -229,3 +229,13 @@
   excerpt: "every sec engineer should be devs now"
   original: true
   confidence: high
+- id: S24
+  url: "https://x.com/ironfisto/status/2128386575331704928"
+  author: "Mukul Lohar"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A reply says to make it public and does not say what. It does not mention bearer tokens or fc-guard. The bearer-token identity rule is not withdrawn. The other row in the window has no text beyond mentions. fc-guard remains his project. The repo was not fetched. These posts are not a link to that repo."
+  excerpt: "Make it public"
+  original: true
+  confidence: high
