@@ -278,3 +278,33 @@
   excerpt: "the best harness for the best model on planet Earth, Google Gemini Neon"
   original: true
   confidence: high
+- id: S29
+  url: "https://x.com/AlexFinn/status/2128343998368755909"
+  author: "Alex Finn"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He names Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle as teaming up, and writes that they are working with the US government to push organization to post quantum standards. He thinks one or more broke modern cryptography internally and showed proof. He wishes they would open-source their safety research to each other. His theory. The announcement was not fetched. No new ARR."
+  excerpt: "One/multiple of these companies broke modern cryptography internally"
+  original: true
+  confidence: medium
+- id: S30
+  url: "https://x.com/AlexFinn/status/2128372452837490740"
+  author: "Alex Finn"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He tells Matthew to think about what he is posting, and that the vague posting on his timeline is wildly irresponsible and does no good. His reply. Not an ARR."
+  excerpt: "This vague posting of yours that keeps popping up on my timeline is wildly irresponsible"
+  original: true
+  confidence: high
+- id: S31
+  url: "https://x.com/AlexFinn/status/2128544025829621953"
+  author: "Alex Finn"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says now is the time to use Gemini Neon to build something that changes the world, and that the real money is made when blood is on the street. Those are his hooks. No ARR figure is in the post. Antigravity is not named."
+  excerpt: "Now is the time to use Gemini Neon to build something that changes the world."
+  original: true
+  confidence: high

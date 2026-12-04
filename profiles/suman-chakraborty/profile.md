@@ -8,7 +8,7 @@ other_identities: [https://www.linkedin.com/in/schakraborty007, http://topmate.i
 website:
 organization: Platform9 Systems
 role: Solutions Architect (per X bio and KubeCon India 2026 speaker bio)
-research_date: 2026-12-03
+research_date: 2026-12-04
 confidence: high
 account_type: person
 primary_domain: automation
@@ -31,6 +31,7 @@ status: partial
 - Communities: CNCF India (KubeCon India, KCD Delhi, Cloud Native Kolkata), conference speaker.
 
 ## C. Core philosophy
+- **2026-12-04.** One daily row. He congratulates another account [S21] (https://x.com/itsmesumanc/status/2128403921861566679). It does not add a principle. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-03.** No daily rows. A deepen pass added 25 older posts, from 2025-01-10 through 2025-02-05. They are still mostly tool links, travel, and personal posts. He says he is leaving VMware, now part of Broadcom [S19] (https://x.com/itsmesumanc/status/1882717700335829027). That matches the ex-VMware line already in section A. He calls pod priority and preemption one of the best Kubernetes features [S20] (https://x.com/itsmesumanc/status/1884493092293628057). A share plus an opinion, not a playbook. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-01.** One reply. He says there is no need for an ambulance, and that Yamraj himself is waiting outside [S18] (https://x.com/itsmesumanc/status/2127452298813337751). No technical claim. Not promoted. Research status stays partial. [observed statement]
 - **2026-11-30.** No new daily rows. The deepen pass added 50 older posts, from 2025-02-05 through 2025-03-14. They are still mostly tool links, news shares, and personal posts. One reply is a principle. He says Kubernetes is primarily for stateless applications, and a VM can be ideal for stateful ones unless containerising is truly required [S15] (https://x.com/itsmesumanc/status/1896248155639107981). A February 2025 post says he is starting as Solutions Architect at Platform9 [S16] (https://x.com/itsmesumanc/status/1891565299096236047). That confirms the role already in section A. It is not a new identity. He also shares a kubectl patch that clears finalizers on a stuck pod [S17] (https://x.com/itsmesumanc/status/1889531318431604868). The post does not say what the patch skips, so it is not a playbook. A cost line about $130 versus $180 does not say the bill is his, so it is not used. Research status stays partial. [observed statement]
@@ -39,6 +40,7 @@ status: partial
 - Little opinion content on X; mostly event announcements, certifications, news shares, and some personal/national commentary. Operational philosophy inferred from talk abstracts: move beyond defaults, measure (audit logs, latency metrics) before tuning [S2]. Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **2026-12-04.** No new tool and no new principle [S21]. The stateless-versus-VM line [S15] is unchanged.
 - **Tools, 2026-12-03.** Pod priority, as a feature he praises [S20]. The rest of the deepen sample stays shares. Not adopted as a method.
 - **2026-12-01.** No new tool. The reply [S18] is not a method. The stateless-versus-VM line [S15] is unchanged.
 - **2026-11-30.** One opinion was added [S15]. The finalizer patch [S17] is not adopted as a method. Tool names in the rest of the deepen sample stay shares, not reviews.
@@ -61,6 +63,7 @@ status: partial
 - Steps: enable audit logs -> dashboard apiserver latency by verb/user agent -> identify noisy controllers -> configure APF FlowSchemas -> fix heavy LIST clients. Complexity: high; for large clusters only.
 
 ## F. Evidence summary
+- **2026-12-04 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 173 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. Not promoted. The row does not add a principle.
 - **2026-12-03 refresh.** Appended 25 posts (0 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 172 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z. Not promoted. Oldest new post is 2025-01-10.
 - **2026-12-01 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 147 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Not promoted. Research status stays partial.
 - **2026-11-30 refresh.** Appended 50 posts (0 daily, 50 deepen). 0 collected ids were already stored. `posts.jsonl` now has 146 rows. Window 2026-11-28T22:20:19Z to 2026-11-30T00:20:19.017Z, collected 2026-11-30T00:20:19.017Z. Research status stays partial. The deepen sample is mostly tool links. Oldest stored post is now 2025-02-05.
@@ -77,6 +80,7 @@ status: partial
 - No monetization/startup evidence.
 
 ## H. Practical applications for Kishore
+- **2026-12-04.** The congratulations [S21] does not promote him.
 - **2026-12-03.** The farewell [S19] confirms a role already recorded. The priority line [S20] does not promote him.
 - **2026-12-01.** The reply [S18] is not an operations note, and one post does not promote him.
 - **2026-11-30.** The stateless-versus-VM line [S15] is one constraint. It does not promote him, and the finalizer patch [S17] is not a step to copy.
@@ -85,6 +89,7 @@ status: partial
 - Board eligibility: automation (infra/platform ops). Not creator/startup/master (insufficient evidence).
 
 ## I. Profile evolution
+- **2026-12-04.** Before, older posts reached 2025-01-10 and principles stayed thin [S19][S20]. After, one congratulations [S21]. It does not add a principle. Not promoted. Research status stays partial.
 - **2026-12-03.** Before, the oldest stored post was 2025-02-05 and he stayed partial [S16]. After, 25 older posts reach 2025-01-10. The farewell is 2025-01-24 [S19]. Principles stay thin. Research status stays partial.
 - **2026-12-01.** Before, the new opinion was stateless Kubernetes versus a VM for stateful work [S15], and he stayed partial. After, one reply is a joke [S18]. Not promoted. Research status stays partial.
 - **2026-11-30.** Before, 25 older posts were mostly links and principles stayed thin [S14][S10]. After, 50 more older posts reach 2025-02-05. The new opinion is stateless Kubernetes versus a VM for stateful work [S15]. The Platform9 start date is 2025-02-17 [S16], which matches the role already recorded. Research status stays partial. Talk recordings are still unreviewed. LinkedIn is still behind a login wall.
@@ -95,6 +100,7 @@ status: partial
 - **2026-11-28.** Two short replies, a health note to a community member (https://x.com/itsmesumanc/status/2126363594455671170) and a congratulations. No section A–H change. Research status stays partial.
 
 ## Changelog
+- **2026-12-04.** Not promoted. One congratulations [S21]. It does not add a principle.
 - **2026-12-03.** Not promoted. 25 older posts back to 2025-01-10. VMware farewell matches section A [S19]. Pod priority is a one-line opinion [S20].
 - **2026-12-01.** Not promoted. One joke [S18]. No new principle.
 - **2026-11-30.** Not promoted. 50 older posts, mostly links. One opinion: Kubernetes for stateless, VM for stateful [S15]. Platform9 start confirmed [S16].

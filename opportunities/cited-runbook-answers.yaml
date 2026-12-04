@@ -1,6 +1,6 @@
 id: cited-runbook-answers
 title: Cited answers over a team's own Linux and incident notes
-as_of: '2026-12-03'
+as_of: '2026-12-04'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'A small tool that answers only from a team''s own runbooks and refuses when the notes do not contain the answer. The grounding rule is Aravind Srinivas''s public description of Perplexity. The safe-fetch note in his later post is a reminder that pages an agent reads are untrusted. This is not a plan to rebuild Perplexity, and it is not a plan to crawl sites that forbid crawling.
@@ -59,3 +59,4 @@ non_claims:
 - Srinivas's 2026-12-01 figures, about $1,240 and 141 agent hours, are employer metrics. They are not a cited runbook. Lenny relays a guest line that prompt injection may have been solved. The episode was not transcribed. This does not change the score.
 - On 2026-12-02 he says Teammates place parts orders and that Perplexity called hundreds of suppliers. Those are employer demos, not a runbook corpus. Lenny's Fable quote is a guest's. This does not change the score.
 - On 2026-12-03 he says a credential-theft goal was not reached and that harnesses make probing cheap. Those are his. The blog was not fetched. They are not a runbook corpus. This does not change the score.
+- On 2026-12-04 Code Mode, the 1M context line, and the about-$1610 game are employer product claims. They are not a runbook corpus. Lenny's injection line names no guest. This does not change the score.

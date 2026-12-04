@@ -383,3 +383,48 @@
   evidence:
   - profile: gittrend
     source: S12
+- name: Perplexity Code Mode
+  note: "Srinivas says Code Mode on the Agent API writes a short JavaScript script instead of one JSON tool call at a time, and that this version runs JavaScript in embedded QuickJS with no container [aravind-srinivas S72] [aravind-srinivas S75]. Employer product. The same window he ranks Ergo at a 1M context [aravind-srinivas S70] and states about $1610 for a game [aravind-srinivas S71]. Those figures are his."
+  evidence:
+  - profile: aravind-srinivas
+    source: S72
+  - profile: aravind-srinivas
+    source: S75
+  - profile: aravind-srinivas
+    source: S70
+  - profile: aravind-srinivas
+    source: S71
+- name: Gemini for Business
+  note: "Saboo says Gemini for Business is an agent for work across every model, with governance for team agents [shubham-saboo S38]. A reply says this is not for a team of one [shubham-saboo S39]. The parent was not fetched. He works on the product. The page was not fetched."
+  evidence:
+  - profile: shubham-saboo
+    source: S38
+  - profile: shubham-saboo
+    source: S39
+- name: Mole cleanup
+  note: "Tw93 says Mole for Mac and Windows cleans Claude Code, Codex, and Cursor residue, skips the last 24 hours, and uses the Trash or the Recycle Bin [tw93 S53]. Linux is not currently supported [tw93 S54]. No new dollar price. The free CLI is not restated and is not withdrawn."
+  evidence:
+  - profile: tw93
+    source: S53
+  - profile: tw93
+    source: S54
+- name: n8n-io/nod
+  note: "An aggregator day list leads with n8n-io/nod [gittrend S13]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: gittrend
+    source: S13
+- name: Nightshift
+  note: "An aggregator post calls Nightshift an open-source plugin for Claude Code, Codex, and Cursor [x-githubprojects S25]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: x-githubprojects
+    source: S25
+- name: Cyber Detective OSINT collection
+  note: "An aggregator post names Cyber Detective's OSINT tools collection [x-githubprojects S24]. The repo was not fetched. A link is not a procedure."
+  evidence:
+  - profile: x-githubprojects
+    source: S24
+- name: OhMyGame
+  note: "An aggregator post names OhMyGame [x-githubprojects S26]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: x-githubprojects
+    source: S26

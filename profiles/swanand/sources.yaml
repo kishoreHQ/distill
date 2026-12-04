@@ -168,3 +168,23 @@
   excerpt: "I ignored everything else"
   original: true
   confidence: high
+- id: S18
+  url: "https://x.com/_swanand/status/2128528647543804322"
+  author: "Swanand"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says Baseten is unmatched and will most likely be acquired by Microsoft for $10B+. The $10B+ is his prediction, not a reported deal. Not a promotion."
+  excerpt: "most likely get acquired by Microsoft for $10B+"
+  original: true
+  confidence: high
+- id: S19
+  url: "https://x.com/_swanand/status/2128373496069947873"
+  author: "Swanand"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He asks whether something means ed25519 and calls it a mess. The link was not fetched. His reaction, not a finding that a system uses ed25519. Not a promotion."
+  excerpt: "That means ed25519? What a mess"
+  original: true
+  confidence: high

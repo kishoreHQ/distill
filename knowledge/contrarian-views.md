@@ -120,3 +120,15 @@ Finn on 2026-12-02 said Cursor is dead and Grok Build takes its place [alex-finn
 Levels says the moat is doing what someone else with AI cannot [pieter-levels S46]. His earlier public line is that big labs have checkmated niche SaaS [pieter-levels S6]. Both are his. The new sentence is not a savings figure.
 
 Arnav says no popular off-the-shelf tool runs an independent review by default [arnav-gupta R-44]. That agrees with the human-gate notes. It does not make his software-factory argument [arnav-gupta R-43] a requirement, and it does not close the Meta gap.
+
+## 2026-12-04 additions
+
+Srinivas calls Ergo America's best open-weights model, with a 1M context, on the Perplexity Orchestrator API [aravind-srinivas S70]. Arnav says Ergo is pretty dumb compared with the current top and can take Haiku quotas, not Sonnet or Opus [arnav-gupta R-51]. Both sentences are theirs. Neither was audited. Theo's older line that open-weight models have never been so far behind [theo-browne S17] is not in this window and is not withdrawn.
+
+Pavan says an AI software factory does not replace CI/CD, and that humans stay in the SDLC [pavan-belagatti S36] [pavan-belagatti S34]. Arnav does not restate the factory argument from 2026-12-03 [arnav-gupta R-43]. The human-approval line is the one that matches the gate already in this file.
+
+Theo says a thread settles on merge by default, and that the agent should decide whether to settle [theo-browne S43] [theo-browne S48]. Pavan, the same window, says he would keep deterministic validation and independent quality gates [pavan-belagatti S35]. Both are theirs. The quality-gate line is the one this corpus already treats as the control.
+
+Goldie says no income is guaranteed [julian-goldie S57] in the same capped window as a hook that takes an account from 0 followers to 1,000 [julian-goldie S60]. Those prompts are not opportunities.
+
+Lenny posts that prompt injection might be solved and does not name the guest [lenny-rachitsky S25]. The episode was not transcribed. The grounding and human-gate notes elsewhere in the corpus are not withdrawn by that sentence.

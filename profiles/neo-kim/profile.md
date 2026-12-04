@@ -8,7 +8,7 @@ other_identities: ["https://newsletter.systemdesign.one", "https://linkedin.com/
 website: "https://newsletter.systemdesign.one"
 organization: "System Design One"
 role: "Founder / newsletter author"
-research_date: 2026-12-03
+research_date: 2026-12-04
 confidence: "medium"
 account_type: "person"
 primary_domain: "content-creation"
@@ -30,6 +30,7 @@ status: "verified"
 - **Products:** The System Design Newsletter (#205 issues by Nov 2026, guest co-authors) [S17]; free playbooks as lead magnets [S9].
 
 ## C. Core philosophy (supported)
+- **2026-12-04.** He posts a two-minute explainer of IaaS, PaaS, and FaaS [S36] (https://x.com/systemdesignone/status/2128484103846539608). The IaaS line says you do not have to maintain physical hardware [S37] (https://x.com/systemdesignone/status/2128484110196744290). The PaaS line says you do not have to manage infrastructure, the OS, or the runtime [S38] (https://x.com/systemdesignone/status/2128484113120149837). The FaaS line says you do not have to manage servers [S39] (https://x.com/systemdesignone/status/2128484116131655881). Those are teaching lines. A PS offers a free month of Synteq [S40] (https://x.com/systemdesignone/status/2128484119055106475). The page was not fetched. Not a recommendation from this repo. He says he wrote a FaaS case study some years ago and still needs to find it [S41] (https://x.com/systemdesignone/status/2128489004089917497). The study was not fetched. He asks for a favorite tech stack for vibe coding and does not name one [S42] (https://x.com/systemdesignone/status/2128541417123291321). A link is titled Debugging Prompts in 7 pages [S43] (https://x.com/systemdesignone/status/2128559808458482028). The pages were not fetched. A reply says agents need to systematically debug [S44] (https://x.com/systemdesignone/status/2128561588416467010). A reply calls something one of the best languages to invest in and does not name the language [S45] (https://x.com/systemdesignone/status/2128562893407027351). He says you will never have to type another AI prompt, and that Sabi is building a cap that picks up brain signals [S46] (https://x.com/systemdesignone/status/2128578633409151276). The post is cut off. That is his claim. The other rows are short replies. [observed statement]
 - **2026-12-03.** He says being anti-AI in 2026 is like being anti-internet in 2000, and he names Inworld for voice models [S35] (https://x.com/systemdesignone/status/2128199965877141670). The relationship was not checked. A system-design thread is mostly images. A Buffett quotation is not a new framework. [observed statement]
 - **2026-12-02.** He says SEO is entering its extinction era because people ask an AI, and coding agents are choosing the tools [S33] (https://x.com/systemdesignone/status/2127793540021223428). A numbered thread restates the CAP theorem as a teaching line [S34] (https://x.com/systemdesignone/status/2127763529142849937). The launch he names was not fetched. [observed statement]
 - **2026-12-01.** A reply says a system is only as reliable as its observability [S29] (https://x.com/systemdesignone/status/2127405538350600300). The parent was not fetched. He says a later Optimus demo had humans remotely controlling the interactions, and the question that follows is cut off [S30] (https://x.com/systemdesignone/status/2127453059089351012). A reply says a robot that works without remote control would matter at home [S31] (https://x.com/systemdesignone/status/2127450381147898337). A forgotten-subscription post is followed by a line that says to try Viktor [S32] (https://x.com/systemdesignone/status/2127432745341039024). The page was not fetched. Not advice to buy it. Other rows are a case-study list cut off at Slack and a newsletter signup. [observed statement]
@@ -42,6 +43,7 @@ status: "verified"
 - **AI engineering:** AI-written code still needs systematic review/debugging; prompts as checklists [S3]; agents orchestrated around existing dev tooling (Sentry → agent → PR) [S15].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-04.** IaaS, PaaS, and FaaS, as a teaching thread [S36][S37][S38][S39]. Synteq is a free-month offer [S40]. Sabi is a brain-signal cap in his words, and the post is cut off [S46]. Not checked.
 - **Tools, 2026-12-03.** Inworld, as he names it for voice [S35]. Not checked as a sponsorship.
 - **Tools, 2026-12-02.** Claude Code and Codex, named as the agents that pick tools [S33]. No new product of his.
 - **Tools, 2026-12-01.** Viktor is a name in a follow-up [S32]. Not a stack he says he runs. The observability line [S29] is a reply.
@@ -68,6 +70,7 @@ status: "verified"
 - **Steps:** paid tier with deep-dives; publish a "send this to your manager" template; target engineers at companies with L&D budgets. **Metric:** paid conversion %.
 
 ## F. Evidence summary
+- **2026-12-04 refresh.** Appended 23 posts (23 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 302 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. The Synteq page and the seven prompt pages were not fetched. The Sabi post is cut off.
 - **2026-12-03 refresh.** Appended 27 posts (27 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 279 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 28 posts (28 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 252 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 18 posts (18 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 224 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The Optimus sentence is cut off. The Viktor page was not fetched.
@@ -87,6 +90,7 @@ status: "verified"
 - **Engagement tactics:** engagement-gated freebies [S9] and "SOFTWARE ENGINEERS ONLY" question posts.
 
 ## H. Practical applications for Kishore
+- **2026-12-04.** The cloud-model thread [S36] is a reminder, not a new architecture. The Synteq month [S40] is not a stack to adopt from this repo. The Sabi line [S46] is his claim about someone else's cap. The vibe-coding question [S42] does not name a stack.
 - **2026-12-03.** The anti-AI line [S35] is his analogy. The Inworld sentence is not a recommendation from this repo.
 - **2026-12-02.** The SEO line [S33] is his forecast, not a distribution plan. The CAP line [S34] is a reminder, not a new architecture.
 - **2026-12-01.** The observability line [S29] is a reply whose parent was not fetched, and the Viktor line [S32] is not a product to buy.
@@ -97,6 +101,7 @@ status: "verified"
 - **Board eligibility:** creator only (distribution + newsletter business). Not ai-engineering advisor: mostly curated/explanatory content.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-04.** Before, the new stance was that opposing AI in 2026 is like opposing the internet in 2000 [S35]. After, this window is a teaching thread on IaaS, PaaS, and FaaS [S36] plus a Synteq offer [S40]. He asks for a vibe-coding stack and does not name one [S42]. A reply says agents should systematically debug [S44]. The Sabi sentence is a product claim and is cut off [S46].
 - **2026-12-03.** Before, the CAP line was a teaching restatement [S34]. After, the new stance is that opposing AI in 2026 is like opposing the internet in 2000 [S35].
 - **2026-12-02.** Before, the newest lines were a home-robot reply and a Viktor pointer [S31][S32]. After, the new stance is that SEO is ending because agents pick the tools [S33].
 - **2026-12-01.** Before, the explicit lines were fundamentals before vibe coding [S27] and cheapest model, then switch [S28]. After, a reply ties reliability to observability [S29], and the Optimus post says the interactions were remotely controlled [S30]. The case-study format is unchanged. Viktor is a name, not a method [S32].
@@ -111,6 +116,7 @@ status: "verified"
 - **2026-11-29.** The checklist format was already his teaching shape. This window adds an explicit job-replacement question [S25] and a latency-to-shard list [S26]. Neither is a new claim that AI has replaced no jobs.
 
 ## Changelog
+- **2026-12-04.** IaaS, PaaS, FaaS teaching thread [S36]. Synteq free month, page not fetched [S40]. Debugging prompts link, pages not fetched [S43]. Sabi brain-cap claim, cut off [S46].
 - **2026-12-03.** Anti-AI analogy [S35]. Inworld named. Relationship not checked.
 - **2026-12-02.** SEO extinction, in his words [S33]. CAP line is teaching [S34].
 - **2026-12-01.** Observability reply [S29]. Optimus interactions were remote, and the sentence is cut off [S30]. Viktor named, page not fetched [S32].

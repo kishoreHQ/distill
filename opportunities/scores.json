@@ -7,7 +7,7 @@
       "id": "infra-cost-audit",
       "title": "Agent-assisted infra and vendor cost audit for a small SaaS",
       "file": "opportunities/infra-cost-audit.yaml",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -88,7 +88,8 @@
         "Not a claim that Levels endorsed this offer.",
         "His 2026-12-01 GDPR and automated-reply lines are about the blocklist, not a vendor bill. No new savings figure. This does not change the score.",
         "His 2026-12-02 line that agents will find monitoring SaaS overpriced is a prediction. It is not a new savings figure. The fetch was capped at 75. This does not change the score.",
-        "His 2026-12-03 line that software spend concentrates at AI labs cuts off and states no savings figure. This window was not capped. This does not change the score."
+        "His 2026-12-03 line that software spend concentrates at AI labs cuts off and states no savings figure. This window was not capped. This does not change the score.",
+        "His 2026-12-04 lines are about language, the blocklist, and post-quantum SSH. No new savings figure and no new MRR. This does not change the score."
       ],
       "rank": 1
     },
@@ -96,7 +97,7 @@
       "id": "agentic-devops-pipeline",
       "title": "Issue-to-PR pipeline with a human gate and owner-attributable identity",
       "file": "opportunities/agentic-devops-pipeline.yaml",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -262,6 +263,18 @@
           "source": "R-44",
           "url": "https://x.com/championswimmer/status/2128126407226081746",
           "note": "He says independent review is not the default in off-the-shelf tools. His argument. He stays partial. Score unchanged."
+        },
+        {
+          "profile": "pavan-belagatti",
+          "source": "S34",
+          "url": "https://x.com/Pavan_Belagatti/status/2128344835509866848",
+          "note": "Humans stay in the SDLC, with approvals in the governance layer. His post. No signed pilot. Score unchanged."
+        },
+        {
+          "profile": "pavan-belagatti",
+          "source": "S36",
+          "url": "https://x.com/Pavan_Belagatti/status/2128350146773848274",
+          "note": "An AI software factory does not replace CI/CD. His reply. Score unchanged."
         }
       ],
       "non_claims": [
@@ -271,7 +284,8 @@
         "The 2026-11-30 review-bottleneck line, the AWS-versus-GCP tradeoff, Suman's one sentence, and fc-guard do not add a signed pilot. The scores stay.",
         "Steinberger's 2026-12-01 line says MCP is now the better move for auth. It does not replace the four-check gate. Mukul's fc-guard update stays outside the guest and does not replace the bearer-token rule. Pavan's Virtual MCP sentence cuts off. None of these change the score.",
         "On 2026-12-02 Pavan's spec-driven line, Steinberger's contract reading, and Mukul's 30-rule monitor do not add a signed pilot. The scores stay.",
-        "On 2026-12-03 Pavan's CI/CD hook and walk-back, and Arnav's review gap, do not add a signed pilot. The scores stay."
+        "On 2026-12-03 Pavan's CI/CD hook and walk-back, and Arnav's review gap, do not add a signed pilot. The scores stay.",
+        "On 2026-12-04 Pavan keeps humans in the SDLC and keeps CI/CD. Mukul's public reply names no object and does not withdraw the bearer-token rule. No signed pilot. The scores stay."
       ],
       "rank": 2
     },
@@ -279,7 +293,7 @@
       "id": "open-core-cli",
       "title": "Free DevOps CLI with a paid desktop app, shipped slowly",
       "file": "opportunities/open-core-cli.yaml",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "status": "hypothesis",
       "domains": [
         "developer-tools-oss",
@@ -421,6 +435,18 @@
           "source": "S50",
           "url": "https://x.com/HiTw93/status/2128141660932702407",
           "note": "The open-source CLI stays free and updates more often than the app. The free CLI is restated. Not a new list price. Score unchanged."
+        },
+        {
+          "profile": "tw93",
+          "source": "S51",
+          "url": "https://x.com/HiTw93/status/2128312081778917790",
+          "note": "The CLI has iterated for 4 years and is for your AI, while you use the app. This post does not say free. The prior free-CLI line is not withdrawn. Not a new list price. Score unchanged."
+        },
+        {
+          "profile": "tw93",
+          "source": "S53",
+          "url": "https://x.com/HiTw93/status/2128490247545594238",
+          "note": "Mole cleanup for Mac and Windows, with a 24-hour exclusion and the Trash or Recycle Bin. No dollar amount. Score unchanged."
         }
       ],
       "non_claims": [
@@ -430,7 +456,8 @@
         "The 2026-11-30 sale post repeats $15.20. The Mole boundary on Windows AI removal is not a second price. A reply states no revenue amount. This does not change the score.",
         "Tw93's 2026-12-01 window does not restate the $15.20 price. The 250-刀 and 99-刀 lines are his subscription notes, not a new list price. The fetch was capped at 75. This does not change the score.",
         "On 2026-12-02 he states $15.20 instead of $19, and $10 for Windows with a code. Those are his prices. The free Mac CLI is not withdrawn. This does not change the score.",
-        "On 2026-12-03 he does not restate those dollar prices. The Gemini price comparison is not a Mole price. He restates that the open-source CLI stays free. This does not change the score."
+        "On 2026-12-03 he does not restate those dollar prices. The Gemini price comparison is not a Mole price. He restates that the open-source CLI stays free. This does not change the score.",
+        "On 2026-12-04 he does not restate $15.20, $19, or $10. The new CLI post does not say free. The free CLI is not withdrawn. This does not change the score."
       ],
       "rank": 3
     },
@@ -438,7 +465,7 @@
       "id": "cited-runbook-answers",
       "title": "Cited answers over a team's own Linux and incident notes",
       "file": "opportunities/cited-runbook-answers.yaml",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "status": "hypothesis",
       "domains": [
         "ai-engineering-agents",
@@ -517,7 +544,8 @@
         "His 2026-11-30 70/30 mix, the Neon code-audit Teammate, and the 9 figure API run rate are also employer metrics. They do not change this score.",
         "Srinivas's 2026-12-01 figures, about $1,240 and 141 agent hours, are employer metrics. They are not a cited runbook. Lenny relays a guest line that prompt injection may have been solved. The episode was not transcribed. This does not change the score.",
         "On 2026-12-02 he says Teammates place parts orders and that Perplexity called hundreds of suppliers. Those are employer demos, not a runbook corpus. Lenny's Fable quote is a guest's. This does not change the score.",
-        "On 2026-12-03 he says a credential-theft goal was not reached and that harnesses make probing cheap. Those are his. The blog was not fetched. They are not a runbook corpus. This does not change the score."
+        "On 2026-12-03 he says a credential-theft goal was not reached and that harnesses make probing cheap. Those are his. The blog was not fetched. They are not a runbook corpus. This does not change the score.",
+        "On 2026-12-04 Code Mode, the 1M context line, and the about-$1610 game are employer product claims. They are not a runbook corpus. Lenny's injection line names no guest. This does not change the score."
       ],
       "rank": 4
     },
@@ -525,7 +553,7 @@
       "id": "narrow-workflow-saas",
       "title": "One narrow workflow tool, kept beside a day job",
       "file": "opportunities/narrow-workflow-saas.yaml",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "status": "hypothesis",
       "domains": [
         "indie-hacking",
@@ -655,6 +683,18 @@
           "source": "S36",
           "url": "https://x.com/techie_piyush/status/2128166119706149008",
           "note": "He says he crossed $800 MRR. The product is not named in the text. Self-reported. Not a forecast. Score unchanged."
+        },
+        {
+          "profile": "piyush-sachdeva",
+          "source": "S37",
+          "url": "https://x.com/techie_piyush/status/2128360647524307079",
+          "note": "He writes $10k ARR done. The product is not named. Self-reported. Not a forecast. Score unchanged."
+        },
+        {
+          "profile": "piyush-sachdeva",
+          "source": "S38",
+          "url": "https://x.com/techie_piyush/status/2128479745042190353",
+          "note": "A reply says around $850 MRR and that $10k MRR has to wait. The product is not named. Self-reported. Score unchanged."
         }
       ],
       "non_claims": [
@@ -665,7 +705,8 @@
         "The 2026-11-30 close-to-$10k ARR line does not name the product and is not a forecast. The human-send line is a gate, not a revenue event. Neither changes this score.",
         "Piyush's 2026-12-01 caption does not restate the close-to-$10k line and does not withdraw the send-it-yourself gate. The images were not read. Finn's Grok Build line is not a revenue target. This does not change the score.",
         "On 2026-12-02 the $750 line does not name the product, and the ReelDrop free-plan counts are his. The send-it-yourself gate is not withdrawn. This does not change the score.",
-        "On 2026-12-03 the $800 MRR line and the 69-customer count do not name the product. They are his. This does not change the score."
+        "On 2026-12-03 the $800 MRR line and the 69-customer count do not name the product. They are his. This does not change the score.",
+        "On 2026-12-04 the $10k ARR line and the about-$850 MRR reply do not name the product. They are his. The send-it-yourself gate is not withdrawn. This does not change the score."
       ],
       "rank": 5
     }

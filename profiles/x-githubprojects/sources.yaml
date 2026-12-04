@@ -229,3 +229,33 @@
   excerpt: "pass independent review and tests before merge"
   original: true
   confidence: high
+- id: S24
+  url: "https://x.com/GithubProjects/status/2128370401961205840"
+  author: "GitHub Projects Community (account)"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "Aggregator post. It names Cyber Detective's OSINT tools collection and says it helps find a service for a job, with dead links marked. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "Cyber Detective's OSINT tools collection helps you find the right service for a job, with dead links marked."
+  original: true
+  confidence: high
+- id: S25
+  url: "https://x.com/GithubProjects/status/2128399344902733951"
+  author: "GitHub Projects Community (account)"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "Aggregator post. It names Nightshift as an open-source plugin for Claude Code, Codex, and Cursor that runs the shift and resumes interrupted work. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "Nightshift is an open-source plugin for Claude Code, Codex, and Cursor that runs the shift and resumes interrupted work."
+  original: true
+  confidence: high
+- id: S26
+  url: "https://x.com/GithubProjects/status/2128460254413533492"
+  author: "GitHub Projects Community (account)"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "Aggregator post. It names OhMyGame as an open-source app where an AI agent writes, playtests and publishes a browser game. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "OhMyGame is an open-source app where an AI agent writes, playtests and publishes your browser game, no code needed."
+  original: true
+  confidence: high

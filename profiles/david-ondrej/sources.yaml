@@ -329,3 +329,43 @@
   excerpt: "HALF of all power users use AI coding agents 7 days"
   original: true
   confidence: high
+- id: S34
+  url: "https://x.com/DavidOndrej1/status/2128430017667551410"
+  author: "David Ondrej"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He replies that Cloudroom fixes this. The parent was not fetched, so the problem is not stored. No new architecture sentence."
+  excerpt: "yes, Cloudroom fixes this"
+  original: true
+  confidence: high
+- id: S35
+  url: "https://x.com/DavidOndrej1/status/2128445253929537709"
+  author: "David Ondrej"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He replies that someone should tell the parent about Cloudroom. The parent was not fetched. No new product sentence."
+  excerpt: "someone tell him about cloudroom"
+  original: true
+  confidence: high
+- id: S36
+  url: "https://x.com/DavidOndrej1/status/2128479613227782449"
+  author: "David Ondrej"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says he strongly agrees and links a post. That post is not in this digest, so the agreement is not stored as a new claim."
+  excerpt: "strongly agree"
+  original: true
+  confidence: high
+- id: S37
+  url: "https://x.com/DavidOndrej1/status/2128494094502568278"
+  author: "David Ondrej"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says the government is lying about the numbers. The numbers are not in this post. The parent was not fetched. Not a count. No chart was fetched."
+  excerpt: "the government is lying about the numbers"
+  original: true
+  confidence: high

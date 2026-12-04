@@ -8,7 +8,7 @@ other_identities: [https://ko-fi.com/githubprojects]
 website: https://ko-fi.com/githubprojects
 organization:            # unofficial; operator not identified
 role:
-research_date: 2026-12-03
+research_date: 2026-12-04
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: verified
 - No first-party expertise, philosophy or products evidenced.
 
 ## C. Core philosophy
+- **2026-12-04.** The feed names Cyber Detective's OSINT tools collection [S24] (https://x.com/GithubProjects/status/2128370401961205840), Nightshift as an open-source plugin for Claude Code, Codex, and Cursor [S25] (https://x.com/GithubProjects/status/2128399344902733951), and OhMyGame [S26] (https://x.com/GithubProjects/status/2128460254413533492). Other rows name Profiles4limbo, SurfSense, DeepInfer, Memanto, and Happier. One row is only an explore link. One post names no repository. The repos were not fetched. Feed items, not recommendations. [observed statement]
 - **2026-12-03.** The feed says zeroshot makes Claude Code and Codex pass an independent review and tests before merge [S23] (https://x.com/GithubProjects/status/2127969006246404450). The repo was not fetched. A feed item, not a recommendation. [observed statement]
 - **2026-12-02.** The feed describes Folkbench as a one-click switch of Claude Code, Codex, and Gemini CLI across relay providers [S21] (https://x.com/GithubProjects/status/2127707785479737693), and a self-hosted web file manager [S22] (https://x.com/GithubProjects/status/2127602354061267124). Aggregator. Repos were not fetched. Not a recommendation. [observed statement]
 - **2026-12-01.** Twelve aggregator posts. Doory is a self-hosted design app the post says runs on your server and exports PNG, PDF, or MP4 with no account [S18] (https://x.com/GithubProjects/status/2127312934368104465). Trilium Notes is a self-hosted notes app the post says scales past 100,000 notes [S19] (https://x.com/GithubProjects/status/2127234164923785403). Switch is described as bringing Claude Code, Codex, or Cursor agents into Slack, Teams, Discord, Telegram, or Mattermost [S20] (https://x.com/GithubProjects/status/2127432522204357089). Others name ShieldFont, Clipy, WebBrain, and Hacker Laws. One post does not name a repo. Three rows are only an explore link. The repos were not fetched. Feed items, not recommendations. Not a person. [observed statement]
@@ -42,6 +43,7 @@ status: verified
 - No evidence found (aggregator). Implicit editorial stance: "open-source alternative to paid tool" [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-04.** Cyber Detective's OSINT tools collection [S24], Nightshift [S25], and OhMyGame [S26], as the feed names them. Not recommendations.
 - **Tools, 2026-12-03.** zeroshot, as the feed describes it [S23]. Not a recommendation.
 - **Tools, 2026-12-02.** Folkbench and the file manager, as the feed describes them [S21][S22]. Not recommendations.
 - **Tools, 2026-12-01.** Doory [S18], Trilium Notes [S19], and Switch [S20] are feed names. Repos not fetched.
@@ -65,6 +67,7 @@ status: verified
 - Success metric: % of surfaced tools Kishore actually trials.
 
 ## F. Evidence summary
+- **2026-12-04 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 183 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z.
 - **2026-12-03 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 173 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 161 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 151 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Aggregator. Repos not fetched.
@@ -82,6 +85,7 @@ status: verified
 - Popularity ≠ expertise: large follower count does not imply vetted recommendations.
 
 ## H. Practical applications for Kishore
+- **2026-12-04.** Do not treat the blurbs [S24][S25][S26] as controls to install from this file. The repos were not fetched.
 - **2026-12-03.** Do not treat the zeroshot blurb [S23] as a control to install from this file. The repo was not fetched.
 - **2026-12-02.** Do not install from the blurbs [S21][S22]. The repos were not fetched.
 - **2026-12-01.** Do not install Doory [S18], Trilium Notes [S19], or Switch [S20] from the post, because the repos were not fetched.
@@ -90,6 +94,7 @@ status: verified
 - Board eligibility: none (aggregator; not an expert). Signal-feed only.
 
 ## I. Profile evolution
+- **2026-12-04.** Before, zeroshot was a feed item [S23]. After, the feed names an OSINT tools collection [S24], Nightshift [S25], and OhMyGame [S26]. Still an aggregator.
 - **2026-12-03.** Before, Folkbench was a feed item [S21]. After, zeroshot is the review-before-merge item [S23]. Still an aggregator.
 - **2026-12-02.** More feed items. Folkbench is the one that names three harnesses [S21]. Still an aggregator.
 - **2026-12-01.** Still an aggregator. New names are Doory [S18], Trilium Notes [S19], and Switch [S20]. No person.
@@ -102,6 +107,7 @@ status: verified
 - **2026-11-29.** Still an aggregator. No person to put on a board. The new names do not change that.
 
 ## Changelog
+- **2026-12-04.** Cyber Detective's OSINT tools collection [S24], Nightshift [S25], and OhMyGame [S26]. Feed items. Repos not fetched.
 - **2026-12-03.** zeroshot, independent review before merge [S23]. Feed item. Repo not fetched.
 - **2026-12-02.** Folkbench [S21] and a self-hosted file manager [S22]. Feed items. Repos not fetched.
 - **2026-12-01.** Feed. Doory [S18]. Trilium Notes [S19]. Switch [S20]. Repos not fetched. Not a person.

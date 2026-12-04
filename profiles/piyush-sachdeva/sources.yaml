@@ -359,3 +359,53 @@
   excerpt: "crossed $800 MRR"
   original: true
   confidence: high
+- id: S37
+  url: "https://x.com/techie_piyush/status/2128360647524307079"
+  author: "Piyush Sachdeva"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He writes $10k ARR done. The product is not named in the text. The images were not read. His figure. Not a forecast for anyone else."
+  excerpt: "$10k ARR - done bro"
+  original: true
+  confidence: high
+- id: S38
+  url: "https://x.com/techie_piyush/status/2128479745042190353"
+  author: "Piyush Sachdeva"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A reply says GTA has to wait until $10k MRR and that he is currently at around $850 mrr. The product is not named. His figures. Not a planning number for anyone else."
+  excerpt: "GTA has to wait until $10k MRR currently at around $850 mrr"
+  original: true
+  confidence: high
+- id: S39
+  url: "https://x.com/techie_piyush/status/2128448409942245448"
+  author: "Piyush Sachdeva"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "The caption says the only playbook needed is customers on auto-pilot, and that you do not need to spend $1000s on tools and subscription. The page was not fetched. It does not say he stopped sending the mail himself. The send-it-yourself gate is not withdrawn."
+  excerpt: "get customers on auto-pilot, no you don't need to spend $1000s on tools and subscription"
+  original: true
+  confidence: medium
+- id: S40
+  url: "https://x.com/techie_piyush/status/2128489159954452674"
+  author: "Piyush Sachdeva"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says Reeldrop drop just dropped, and that you can post it to a story or as a carousel directly to Instagram. A named feature. Not the unnamed ARR post."
+  excerpt: "Reeldrop drop just dropped."
+  original: true
+  confidence: high
+- id: S41
+  url: "https://x.com/techie_piyush/status/2128510821273600070"
+  author: "Piyush Sachdeva"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He writes that Reeldrop keep tracks of everything so that you dont have to, and points at reeldrop drop in the account. His product line. Not an MRR."
+  excerpt: "Reeldrop keep tracks of everything so that you dont have to"
+  original: true
+  confidence: high

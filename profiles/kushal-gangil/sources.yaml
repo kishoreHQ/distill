@@ -264,3 +264,33 @@
   excerpt: "1.1 trillion parameters"
   original: true
   confidence: high
+- id: S27
+  url: "https://x.com/techyoutbe/status/2128401228044640760"
+  author: "Kushal Gangil"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says how to configure is one aspect, but the real engineer know what to check and fix when it breaks. His sentence, including the verb. A teaching reply. Not a promotion."
+  excerpt: "the real engineer know what to check"
+  original: true
+  confidence: high
+- id: S28
+  url: "https://x.com/techyoutbe/status/2128573212112089195"
+  author: "Kushal Gangil"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "The strong side of a paired list: define architecture before generating code, review and validate AI output, understand the implementation, test edge cases, and evaluate security and performance. The stored text ends at AI can generate code. His contrast. He does not say he holds the job. Not a promotion."
+  excerpt: "Defines architecture before generating code"
+  original: true
+  confidence: high
+- id: S29
+  url: "https://x.com/techyoutbe/status/2128572309527253424"
+  author: "Kushal Gangil"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says AWS is giving AI agents their own identities, with separate permissions, short-lived credentials, and CloudTrail auditability. His summary. The announcement was not fetched. Not a control he says he runs. Not a promotion."
+  excerpt: "Separate permissions. Short-lived credentials. CloudTrail auditability."
+  original: true
+  confidence: high

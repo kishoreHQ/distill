@@ -121,3 +121,15 @@ CellGemma is Saboo's employer science post [shubham-saboo S34]. It is not a codi
 - **build-your-own-x.** An aggregator day list leads with codecrafters-io/build-your-own-x [gittrend S12]. A feed item. The repo was not fetched.
 
 The incident thread is Srinivas's account of a failed credential theft [aravind-srinivas S67]. It is not a procedure. Goldie's $600 line is labeled his result, not a promise [julian-goldie S54].
+
+## 2026-12-04 names
+
+- **Code Mode.** Srinivas says the Agent API writes a short JavaScript script instead of one JSON tool call at a time, and that this version runs in embedded QuickJS with no container to boot [aravind-srinivas S72] [aravind-srinivas S75]. Employer product. The same window he ranks Ergo as America's best open-weights model with a 1M context [aravind-srinivas S70] and states about $1610 for a spell-casting game [aravind-srinivas S71]. Those figures are his.
+- **Gemini for Business.** Saboo says it is an agent for work: every model, high-ceiling tasks, and governance for team agents [shubham-saboo S38]. A reply says this is not for a team of one [shubham-saboo S39]. The parent was not fetched. Employer product. The page was not fetched.
+- **Mole cleanup.** Tw93 says Mole for Mac and Windows cleans Claude Code, Codex, and Cursor residue, skips anything used in the last 24 hours, and sends removals to the Trash or the Recycle Bin [tw93 S53]. Linux is not currently supported [tw93 S54]. No dollar price is in these posts. The free CLI is not restated and is not withdrawn.
+- **n8n-io/nod.** An aggregator day list leads with that name [gittrend S13]. A feed item. The repo was not fetched.
+- **Nightshift.** An aggregator post calls it an open-source plugin for Claude Code, Codex, and Cursor [x-githubprojects S25]. A feed item. The repo was not fetched.
+- **Cyber Detective's OSINT tools collection.** Named in the same feed [x-githubprojects S24]. A link is not a procedure. The repo was not fetched.
+- **OhMyGame.** Named in the same feed [x-githubprojects S26]. A feed item. The repo was not fetched.
+
+Goldie's no-guarantee line is in this window [julian-goldie S57]. The fetched rows state no dollar result. The collection was capped at 50.

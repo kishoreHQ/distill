@@ -1882,3 +1882,83 @@
   excerpt: "software is solved, bugs are not."
   original: true
   confidence: high
+- id: R-45
+  url: "https://x.com/championswimmer/status/2128479086368444609"
+  author: "Arnav Gupta"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says a side project has a few paying customers and over a million shortened URLs, and that it runs entirely on less than $5/mo of Railway. Those figures are his. The page was not fetched. This post does not mention Meta."
+  excerpt: "less than $5/mo of Railway."
+  original: true
+  confidence: high
+- id: R-46
+  url: "https://x.com/championswimmer/status/2128489707658952749"
+  author: "Arnav Gupta"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says it is the end of putting a VPS on an IP, that a naked Hetzner route does not even get HTTPS, and that he is bullish on fullstack clouds like the one he recently started working for, and on Cloudflare. He does not name that employer. The Meta timeline is not in this post."
+  excerpt: "like the one I recently started working for"
+  original: true
+  confidence: high
+- id: R-47
+  url: "https://x.com/championswimmer/status/2128562998700810567"
+  author: "Arnav Gupta"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says 70-80% of things people use Opus for can move to Neon or Sol, and that both operate at 1/10th. The sentence cuts off, so 1/10th of what is not in the text. Those percents are his."
+  excerpt: "70-80% things people use Opus for can move to Neon/Sol"
+  original: true
+  confidence: medium
+- id: R-48
+  url: "https://x.com/championswimmer/status/2128563549706293460"
+  author: "Arnav Gupta"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says you can do anything within Railway ToS, and he names no crypto mining and no extensive crawling of sites that forbid crawling. He says to read our whole ToS. Employer product, in his words. This reply does not state a job title."
+  excerpt: "no crypto mining, no extensive crawling of sites that forbid crawling"
+  original: true
+  confidence: high
+- id: R-49
+  url: "https://x.com/championswimmer/status/2128586698422661252"
+  author: "Arnav Gupta"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He posts a rank of 11 among the fastest growing software companies, tags Railway, and says 96% ground still to cover. Those figures are his. The linked page was not fetched. This post does not mention Meta."
+  excerpt: "Ranked 11 among fastest growing software companies."
+  original: true
+  confidence: high
+- id: R-50
+  url: "https://x.com/championswimmer/status/2128624936373604434"
+  author: "Arnav Gupta"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says Sol is at least 40-50% cheaper than Opus for things within the reach of both, and that it is slow. The next sentence, about making it fast, cuts off. Those percents are his. The opening clause depends on a parent that was not fetched."
+  excerpt: "Sol is definitely going to be at least 40-50% cheaper."
+  original: true
+  confidence: medium
+- id: R-51
+  url: "https://x.com/championswimmer/status/2128625150723862701"
+  author: "Arnav Gupta"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says Ergo is pretty dumb compared to SOTA, and that it can snatch Haiku quotas, not Sonnet or Opus, in this generation. That comparison is his."
+  excerpt: "Ergo is pretty dumb compared to SOTA."
+  original: true
+  confidence: high
+- id: R-52
+  url: "https://x.com/championswimmer/status/2128627238564491287"
+  author: "Arnav Gupta"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says they do not have any token spend limits, that the figures are 5-day spends, and that he does not want to blow $2000/week on Opus on tasks Sol could do in $500. Those figures are his. The next sentence cuts off."
+  excerpt: "blow $2000/week on Opus those tasks that Sol could well do in $500 instead."
+  original: true
+  confidence: medium

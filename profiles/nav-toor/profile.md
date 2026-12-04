@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/navtoor]
 website: https://linktr.ee/navtoor
 organization:
 role: AI content creator (self-described; sponsorships)
-research_date: 2026-12-03
+research_date: 2026-12-04
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -30,6 +30,7 @@ status: verified
 - No evidence of building products or technical systems.
 
 ## C. Core philosophy
+- **2026-12-04.** Two more founder retellings, with his figures. He says a Cisco vice president quit in 2011 after Cisco said no, about 40 engineers followed, the app was Zoom, and the US turned down Eric Yuan's visa eight times [S30] (https://x.com/heynavtoor/status/2128460699454390680). The text stops at "He barely". He says the site after a Paul Graham rejection sold for $10 million and is worth about $18.8 billion, and that it was Reddit [S31] (https://x.com/heynavtoor/status/2128490432816685196). The stored text ends at Steve Huffman and Alexis Ohanian. Those amounts are his. This repo did not check them. Not an opportunity. Replies say the same kind of locks protect bank apps and chats [S27] (https://x.com/heynavtoor/status/2128459481352937915), that stablecoins are now the dollar's best customer [S28] (https://x.com/heynavtoor/status/2128459947956707469), and that this is the longest bear market ever [S29] (https://x.com/heynavtoor/status/2128460447611600937). The parents were not fetched. Those lines are his. [observed statement]
 - **2026-12-03.** He describes Anna as a family calendar AI [S25] (https://x.com/heynavtoor/status/2128141962184446368). He states Eon at $4B a year ago and $7B now, with ARR up 10x [S26] (https://x.com/heynavtoor/status/2128161801997275645). Those figures are his summary. The filing was not fetched. Not an opportunity. [observed statement]
 - **2026-12-02.** He says agents offer access to everything and that there was no yes-but-only-this [S23] (https://x.com/heynavtoor/status/2127832961915765116). He also says an insurer is underwriting fully autonomous code with a $1M policy and names Obvious [S24] (https://x.com/heynavtoor/status/2127802205428457756). The pages were not fetched. He does not say he built Obvious. Whether these posts are ads is uncertain. [observed statement]
 - **2026-12-01.** Two more founder retellings, with his figures. He says Microsoft agreed to invest $150 million in Apple in 1997, and that Apple is worth more than $5 trillion now [S19] (https://x.com/heynavtoor/status/2127424983584641121). He says Yahoo put $1 billion and its China business into Alibaba for about 40%, and that the shares Yahoo still held were worth about $51.8 billion [S20] (https://x.com/heynavtoor/status/2127406961184608616). Those amounts are his. This repo did not check them. A reply says privacy should not be a premium feature [S21] (https://x.com/heynavtoor/status/2127449214817083491). Another reply asks what the 71% used AI for and does not answer it [S22] (https://x.com/heynavtoor/status/2127405996524048459). The parent was not fetched. [observed statement]
@@ -41,6 +42,7 @@ status: verified
 - Only content strategy can be inferred (our interpretation): storytelling + practical free tools + consistency. One early prompting opinion: don't have AI write its own prompts [S7].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-04.** Zoom and Reddit retellings [S30][S31]. The dollar figures are his. The crypto replies [S27][S28][S29] are not a method.
 - **Tools, 2026-12-03.** Anna and Eon, as he describes them [S25][S26]. Not verified.
 - **Tools, 2026-12-02.** Obvious and the $1M policy, as he names them [S24]. Not fetched. Not his product in the text.
 - **Voice, 2026-12-01.** The new first-party line is the privacy reply [S21]. The dollar figures [S19][S20] are retellings.
@@ -68,6 +70,7 @@ status: verified
 - **Success metric:** median impressions/post, follower growth/week.
 
 ## F. Evidence summary
+- **2026-12-04 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 161 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. The acquisition figures are his retellings and were not checked. The Zoom text stops early.
 - **2026-12-03 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 156 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 146 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 138 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The acquisition figures are his retellings and were not checked.
@@ -86,6 +89,7 @@ status: verified
 - **Conflicts:** paid partnerships — tool recommendations may be sponsored [S2].
 
 ## H. Practical applications for Kishore
+- **2026-12-04.** Do not repeat the $10 million line or the $18.8 billion line [S31] as checked history. The Zoom visa count [S30] was not checked. The bear-market line [S29] is not a trade.
 - **2026-12-03.** The Eon valuation [S26] is his summary. It is not a market number and not an opportunity.
 - **2026-12-02.** The missing scoped yes [S23] is the usable sentence. The $1M policy [S24] is not a coverage this repo verified.
 - **2026-12-01.** Do not repeat the $5 trillion line [S19] or the $51.8 billion line [S20] as checked history.
@@ -95,6 +99,7 @@ status: verified
 - **Board eligibility:** creator only (format case study). Not a source of technical or business advice.
 
 ## I. Profile evolution
+- **2026-12-04.** Before, the feed was founder retellings and product mentions [S25][S26]. After, Zoom [S30] and Reddit [S31] are two more retellings. The Zoom text stops early. The new reply lines are locks on bank apps [S27], stablecoins as a dollar customer [S28], and a longest-bear-market label [S29]. No new method.
 - **2026-12-03.** Before, the profile was a story feed. After, Anna [S25] and the Eon figures [S26] are more of that feed. The figures were not checked.
 - **2026-12-02.** Before, a reply said privacy should not be a premium feature [S21]. After, he says the agent offer had no scoped yes [S23], and he relays a $1M autonomous-code policy [S24]. Uncertain if that post is an ad.
 - **2026-12-01.** Before, the first-party line was relative risk [S16] and founder stories were retellings [S18]. After, Apple's $150 million and Yahoo's Alibaba stake are two more retellings [S19][S20]. A reply says privacy should not be a premium feature [S21]. The 71% question does not state what the 71% did [S22].
@@ -110,6 +115,7 @@ status: verified
 - **2026-11-29.** No change to the audience-building lines already in the profile. The new material is a medical-model pointer [S14] and valuation stories [S15]. The dollar figures are not audited here.
 
 ## Changelog
+- **2026-12-04.** Zoom and Reddit retellings, his figures, not checked [S30][S31]. Crypto replies are his [S27][S28][S29]. Not opportunities.
 - **2026-12-03.** Anna family AI [S25]. Eon $4B to $7B is his summary [S26]. Not an opportunity.
 - **2026-12-02.** No scoped yes [S23]. $1M policy is his wording of someone else's announcement [S24]. Page not fetched.
 - **2026-12-01.** Apple and Yahoo retellings, his figures, not checked [S19][S20]. Privacy reply [S21].

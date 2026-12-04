@@ -410,3 +410,53 @@
   excerpt: "not quite the same as pushing frontier"
   original: true
   confidence: high
+- id: S42
+  url: "https://x.com/steipete/status/2128299917550756223"
+  author: "Peter Steinberger"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says he made some progress relaxing dot safety rules, that there is more to do, and that it is not a technical challenge. His status. He does not name the product in this reply."
+  excerpt: "relax dot safety rules"
+  original: true
+  confidence: high
+- id: S43
+  url: "https://x.com/steipete/status/2128527621554405851"
+  author: "Peter Steinberger"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says they had that early on, that it was much slower than SQLite and easier to corrupt when the server power cycles, and that it is not a good fit. The parent was not fetched, so the earlier store is not named here."
+  excerpt: "Much slower than SQLite, easier to corrupt when your server power cycles."
+  original: true
+  confidence: medium
+- id: S44
+  url: "https://x.com/steipete/status/2128530289760858291"
+  author: "Peter Steinberger"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says one average server can serve hundreds of peoples and sessions easily now in one gateway process. Those hundreds are his. The wording is his."
+  excerpt: "One average server can serve hundreds of peoples and sessions easily now in one gateway process."
+  original: true
+  confidence: high
+- id: S45
+  url: "https://x.com/steipete/status/2128531120396660913"
+  author: "Peter Steinberger"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says a year ago it still required skill to be more productive, and that now it is game over. His stance. The parent was not fetched."
+  excerpt: "a year ago it still required skill to be more productive."
+  original: true
+  confidence: high
+- id: S46
+  url: "https://x.com/steipete/status/2128578611901083837"
+  author: "Peter Steinberger"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says he would not call git a fast model for stuff like that, and that sqlite is hard to beat. The parent was not fetched, so the job is not named here."
+  excerpt: "sqlite is hard to beat"
+  original: true
+  confidence: medium

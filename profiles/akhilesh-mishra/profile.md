@@ -8,7 +8,7 @@ other_identities: [https://livingdevops.com, https://github.com/akhileshmishrabi
 website: https://livingdevops.com
 organization: Living Devops (founder, self-described)
 role: Founder/instructor, Living Devops; self-described AI Platform Engineer / DevOps lead (14+ yrs, self-reported)
-research_date: 2026-12-03
+research_date: 2026-12-04
 confidence: high
 account_type: person
 primary_domain: automation
@@ -33,6 +33,7 @@ status: verified
 - Products: Living Devops bootcamps, Discord community, GitHub learning repos (Devops-zero-to-hero ~404 stars), toffee-terraform-wrapper [S2][S3].
 
 ## C. Core philosophy
+- **2026-12-04.** A reply says there should be some increase and does not say of what [S32] (https://x.com/livingdevops/status/2128360508604772587). That is not a rate. The data-center line stays Claude in a customer data center with AWS managing it [S31], and that line is not a rate. Bootcamp prices on this profile are not a market rate. The other post is a Linux walkthrough: one tree from /, permissions, processes, SIGTERM versus SIGKILL, and a database should never get kill -9 first, then pipes, packages, environment variables, cron, and SSH keys [S33] (https://x.com/livingdevops/status/2128460487990153608). He calls that set 8. That count is his. [observed statement]
 - **2026-12-03.** He says Claude models can run inside a company's own data center, with AWS managing the setup, from an AWS re:Invent announcement [S31] (https://x.com/livingdevops/status/2128137133164789868). The page was not fetched. Not a rate. [observed statement]
 - **2026-12-02.** He says production-ready containers are a set of practices, and that a 4-line Dockerfile on python:3.12 was over 1GB for 20MB of code [S30] (https://x.com/livingdevops/status/2127790325855125823). The stored text cuts off at switching to a slim base. The article was not fetched. Not a rate. [observed statement]
 - **2026-12-01.** He points at Docker best practices for production [S29] (https://x.com/livingdevops/status/2127505927582761280). The linked page was not fetched. The stored text is one sentence. The AWS-versus-GCP reading [S27] is not repeated. [observed statement]
@@ -48,6 +49,7 @@ status: verified
 - Monetization: Content -> community (Discord) -> paid live cohorts [S2].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-04.** The Linux walkthrough names the filesystem tree, permissions, processes, pipes, packages, environment variables, cron, and SSH keys [S33]. The increase reply [S32] names no price.
 - **Tools, 2026-12-03.** On-premises Claude, as he summarizes the announcement [S31]. Not a guide.
 - **Tools, 2026-12-02.** The same Docker size example [S30]. No new named product. The earlier best-practices pointer [S29] is the same topic.
 - **Tools, 2026-12-01.** Docker, named only as a production-practices pointer [S29]. The page was not fetched.
@@ -85,6 +87,7 @@ status: verified
 - Success metric: enrollments per cohort, completion, referrals.
 
 ## F. Evidence summary
+- **2026-12-04 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 124 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z.
 - **2026-12-03 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 122 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 121 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 116 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The linked page was not fetched.
@@ -104,6 +107,7 @@ status: verified
 - Risks: Live-cohort model is time-heavy; X engagement concentrated on fundamentals, not monetization proof.
 
 ## H. Practical applications for Kishore
+- **2026-12-04.** The increase reply [S32] is not a rate. Bootcamp prices already on this profile are not a market rate. The Linux walkthrough [S33] is teaching copy. The data-center line [S31] stays an announcement summary.
 - **2026-12-03.** The data-center line [S31] is an announcement summary. It is not a rate and not a bootcamp price.
 - **2026-12-02.** The 1GB image line [S30] is a reason to look at the base image. It is not a price and not a bootcamp.
 - **2026-12-01.** The Docker pointer [S29] is not a production checklist, and the bootcamp prices already on this profile are not market rates.
@@ -115,6 +119,7 @@ status: verified
 - Board eligibility: automation (infra orchestration practitioner), creator (DevOps content + education funnel in India). Not ai-engineering (insufficient evidence), not master.
 
 ## I. Profile evolution
+- **2026-12-04.** Before, Claude in a customer data center with AWS managing it [S31], and that was not a rate. After, a reply that does not name a price [S32] and a Linux walkthrough [S33]. Bootcamp prices remain not a market rate.
 - **2026-12-03.** Before, a 4-line Dockerfile was over 1GB and the text cut off [S30]. After, the new line is Claude in a customer data center with AWS managing it [S31]. Still not a rate.
 - **2026-12-02.** Before, he pointed at a Docker best-practices page that this repo did not fetch [S29]. After, he gives the size example and the text still cuts off [S30]. No new rate.
 - **2026-12-01.** Before, the usable sentence was AWS as a toolbox and GCP as closer to a finished product [S27]. After, this window is a Docker best-practices pointer [S29]. The page was not fetched. The tradeoff sentence [S27] is not withdrawn.
@@ -129,6 +134,7 @@ status: verified
 - **2026-11-29.** Before, the public line was that the 12-term list is fundamentals, not an agent guide [S23][S24]. After, the new line is how to explain a switch: impact, tradeoffs, and owned work [S25]. The hike range [S26] is a reply, not a placement statistic. The Jira-to-Claude warning [S17] is not withdrawn.
 
 ## Changelog
+- **2026-12-04.** Increase reply names no price [S32]. Linux walkthrough, his set of 8 [S33]. Data-center line [S31] stays not a rate.
 - **2026-12-03.** Claude in enterprise data centers, AWS managing, page not fetched [S31]. Not a rate.
 - **2026-12-02.** Container size example, text cut off [S30]. Not a rate.
 - **2026-12-01.** Docker best-practices pointer [S29]. The page was not fetched. The AWS-versus-GCP line [S27] is not repeated.

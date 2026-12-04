@@ -8,7 +8,7 @@ other_identities: [https://levels.io, https://github.com/levelsio, https://readm
 website: https://levels.io
 organization: Solo founder (Nomads.com, Remote OK, Photo AI, Interior AI, Hoodmaps)
 role: Solo bootstrapped founder / developer
-research_date: 2026-12-03
+research_date: 2026-12-04
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -35,6 +35,7 @@ status: verified
 - **Communities:** indie hackers / build-in-public X, digital nomads.
 
 ## C. Core philosophy
+- **2026-12-04.** He does not restate the false-positive count, an MRR, a handoff receipt, the spend-concentration line [S45], or the moat line [S46]. The only 99.99% in the window is that he writes English, not Dutch [S54] (https://x.com/levelsio/status/2128566600794284432). That is not the error rate. He says language is mostly irrelevant now because AI picks whichever fits [S48] (https://x.com/levelsio/status/2128344296235704742). He says this is exactly what his list is about, and that extensions mass-nuke reported accounts [S49] (https://x.com/levelsio/status/2128355962385994050). He does not say X accepted the handoff. He says Claude has to keep Chrome open [S50] (https://x.com/levelsio/status/2128356296139374951). He says Tailscale added post-quantum cryptography [S51] (https://x.com/levelsio/status/2128485778917650939), that his servers are now post-quantum safe [S52] (https://x.com/levelsio/status/2128542436276437407), and that only OpenSSH 10.6 supports those keys while no stable Ubuntu release ships it [S53] (https://x.com/levelsio/status/2128549429385068846). He says today's session was the first global coworking, after 75+ sessions in Portugal in his home [S55] (https://x.com/levelsio/status/2128528761192853794). No new MRR. This window was not capped. [observed statement]
 - **2026-12-03.** He does not restate an MRR, the false-positive count, or a handoff receipt. He says software spending will concentrate at AI labs and show up later as savings, and the sentence cuts off [S45] (https://x.com/levelsio/status/2128007946017910801). He says the moat is doing what someone else with AI cannot [S46] (https://x.com/levelsio/status/2128022747674796256). He says authentic human content matters more as the internet becomes slop [S47] (https://x.com/levelsio/status/2128001861395571028). He does not say X accepted the handoff. This window was not capped. [observed statement]
 - **2026-12-02.** He does not restate the false-positive count, an MRR, or the GDPR sentence. He says region blocking will not help, because X's about-this-account data puts Singapore and Hong Kong first per capita [S41] (https://x.com/levelsio/status/2127736646946914662). He says agents will find most platform, analytics, and monitoring SaaS overpriced [S42] (https://x.com/levelsio/status/2127744658990408059). He calls Antigravity CLI Google's Claude Code and says it is free with lower limits [S43] (https://x.com/levelsio/status/2127780455626014983). He says labs will remove the human who prompts [S44] (https://x.com/levelsio/status/2127793229303288304). He does not say X accepted the handoff. The collection was capped at 75, so older posts in the window are missing. [observed statement]
 - **2026-12-01.** He does not restate the false-positive count or the Google suspension proposal [S37]. The new product sentence is a legal argument for the blocklist. He says there is no legal case, that GDPR allows public data (username, profile, and public replies) with a legitimate interest in blocking automated reply accounts, that freedom of expression also applies, and that someone can appeal and they review it [S39] (https://x.com/levelsio/status/2127404707245359207). He says they refuse unfounded requests, and that sentence cuts off. He says the real legal case is X suing spammers, and he writes "Automated replies are not allowed on X!" That is his argument. This repo did not check the law. A reply says he is not super against AI posts if they add something interesting, and that at least it is not AI replies [S40] (https://x.com/levelsio/status/2127462225984278565). That continues the not-against-automation line [S33]. There is still no receipt for the handoff to X [S31] and no new MRR. The other rows are a house-interior argument, an Emirates WiFi complaint, and cafe-laptop lines. [observed statement]
@@ -51,6 +52,7 @@ status: verified
 - **AI and markets (2026 view):** most SaaS cannot survive general AI from big labs; "riches in the niches" no longer a moat — and he says he is unsure even of survivors [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-04.** Tailscale, post-quantum keys, and OpenSSH 10.6 [S51][S52][S53]. Claude still has to keep Chrome open [S50]. No new revenue tool. The false-positive count is not revised.
 - **Tools, 2026-12-03.** No new tool name. He still points at Claude for approving coworking guests, in a post that is not a new method.
 - **Tools, 2026-12-02.** Antigravity CLI, in his trial note [S43]. No new revenue tool.
 - **Voice, 2026-12-01.** The blocklist post [S39] is a legal argument, and the unfounded-requests sentence cuts off. He still separates AI replies from AI posts that add something [S40]. No new error rate.
@@ -109,6 +111,7 @@ status: verified
 - **Success metric:** monthly spend delta.
 
 ## F. Evidence summary
+- **2026-12-04 refresh.** Appended 31 posts (31 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 682 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. No new MRR. No false-positive restatement.
 - **2026-12-03 refresh.** Appended 69 posts (69 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 651 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 73 posts (73 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 582 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z. Capped at 75 fetched posts. No new MRR.
 - **2026-12-01 refresh.** Appended 35 posts (35 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 509 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z.
@@ -131,6 +134,7 @@ status: verified
 - Large share of X output is non-business (politics/Europe, travel, fitness) — low signal for this project.
 
 ## H. Practical applications for Kishore
+- **2026-12-04.** The post-quantum lines [S51][S52] are his server note, not a new savings figure and not an audit. The 99.99% line [S54] is about English, not an error rate. There is still no handoff receipt and no new MRR.
 - **2026-12-03.** The spend-concentration line [S45] is a theory and cuts off. It is not a new savings figure and not an audit result.
 - **2026-12-02.** The overpriced-SaaS line [S42] is his prediction, not a bill to copy and not an income claim. There is still no handoff receipt.
 - **2026-12-01.** Do not treat the GDPR argument [S39] as legal advice for a blocklist on a low-capital Linux host, and do not treat the missing handoff receipt [S31] as closed.
@@ -143,6 +147,7 @@ status: verified
 - **Board eligibility:** master (long track record in solo leverage), startup (core expertise), automation (zero-employee ops). Not ai-engineering (uses AI tools but no AI-systems depth shown) nor creator (huge audience, but no teachable creator method was extracted here).
 
 ## I. Profile evolution
+- **2026-12-04.** Before, software spend would concentrate at the labs and the sentence cut off [S45], the moat was work someone else with AI cannot copy [S46], and there was no MRR restatement and no handoff receipt. After, he does not restate those lines. The new lines are that language is mostly irrelevant [S48], the blocklist is still in use with no new false-positive count [S49], and his servers are post-quantum safe behind an OpenSSH 10.6 gate [S52][S53]. The 99.99% in this window is English, not the error rate [S54]. Still no receipt and no new MRR.
 - **2026-12-03.** Before, agents would find monitoring SaaS overpriced [S42] and the fetch was capped at 75. After, this window is not capped. He does not restate that price line. The new theory is spend moving to the labs [S45] and a moat of work AI cannot copy [S46]. Still no receipt.
 - **2026-12-02.** Before, he said GDPR allows the blocklist and that automated replies are not allowed on X [S39]. After, he does not restate that. The new lines are region blocking will not help [S41], agents will undercut overpriced SaaS [S42], and labs will drop the human prompter [S44]. No new MRR. Capped at 75.
 - **2026-12-01.** Before, he did not restate the false-positive count and said a Google suspension should stay on one product [S37], with no receipt for the handoff [S31]. After, he argues GDPR allows the blocklist and writes "Automated replies are not allowed on X!" [S39]. The unfounded-requests sentence cuts off. He says he is not super against AI posts that add something [S40], which continues [S33]. No new false-positive count, no receipt, and no new MRR.
@@ -159,6 +164,7 @@ status: verified
 - **2026-11-29.** Before, the handoff to X had no receipt [S31], and the false-positive line was 4 on about 4000 [S26]. After, the count is 5 and the stated rate is 0.01% [S32], without a new denominator. He clarifies that he is not against automation [S33]. What "that" was in [S31] is still not defined by these posts. No receipt is in this window.
 
 ## Changelog
+- **2026-12-04.** No false-positive restatement and no new MRR. Language mostly irrelevant [S48]. Servers post-quantum safe [S52]. OpenSSH 10.6 gate [S53]. The 99.99% line is English, not the error rate [S54]. No handoff receipt. The spend-concentration line and the moat line are not restated.
 - **2026-12-03.** Spend concentrates at AI labs, sentence cuts off [S45]. Moat is what AI cannot copy [S46]. No new MRR. No handoff receipt.
 - **2026-12-02.** No new MRR and no false-positive restatement. Region blocking will not help [S41]. SaaS overpriced, his prediction [S42]. Capped at 75.
 - **2026-12-01.** He says automated replies are not allowed on X and that GDPR allows the blocklist [S39]. The unfounded-requests sentence cuts off. No new false-positive count and no new MRR.

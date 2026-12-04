@@ -690,3 +690,83 @@
   excerpt: "DeepSeek v4.1 Flash and GLM 5.3 Flash for free"
   original: true
   confidence: high
+- id: S70
+  url: "https://x.com/AravSrinivas/status/2128530392869425664"
+  author: "Aravind Srinivas"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says you can build with Ergo on Perplexity's Orchestrator API, and that Ergo is America's best open weights model with a 1M token context window and pretty good for coding. That ranking and the 1M count are his. Employer product. The link was not fetched."
+  excerpt: "best open weights model with a 1M token context window"
+  original: true
+  confidence: high
+- id: S71
+  url: "https://x.com/AravSrinivas/status/2128546562112663878"
+  author: "Aravind Srinivas"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says Perplexity Computer built Spells, a first-person spell-casting game, on Multiagent effort, and that you cast eleven spells. Total cost about $1610 is his. Employer product. The links were not fetched."
+  excerpt: "Total cost: about $1610"
+  original: true
+  confidence: high
+- id: S72
+  url: "https://x.com/AravSrinivas/status/2128582554756501684"
+  author: "Aravind Srinivas"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says they added Code Mode, programmatic tool calling, to the Perplexity Agent API. The model writes a short JavaScript script that runs tools in parallel and returns only what it needs. Employer product. The link was not fetched."
+  excerpt: "We added Code Mode (programmatic_tool_calling) to the Perplexity Agent API."
+  original: true
+  confidence: high
+- id: S73
+  url: "https://x.com/AravSrinivas/status/2128582558149697542"
+  author: "Aravind Srinivas"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says deterministic glue work happens in code outside the context window. His example fires 12 calls concurrently across 6 tickers and writes the raw JSON to disk. Those counts are his illustration. Employer product."
+  excerpt: "it fires 12 calls concurrently, writes the raw JSON to disk"
+  original: true
+  confidence: high
+- id: S74
+  url: "https://x.com/AravSrinivas/status/2128582556442669301"
+  author: "Aravind Srinivas"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says standard tool calling treats the LLM like a slow, expensive for-loop, because every call forces a full round-trip and dumps raw payloads into the context window. His description. Not a benchmark."
+  excerpt: "Standard tool calling treats the LLM like a slow, expensive for-loop."
+  original: true
+  confidence: high
+- id: S75
+  url: "https://x.com/AravSrinivas/status/2128582559739302076"
+  author: "Aravind Srinivas"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says a June version, Search as Code, ran Python inside a Linux sandbox container. The change is JavaScript inside an embedded QuickJS WebAssembly runtime, with no container to boot. Employer product."
+  excerpt: "There is no container to boot and no separate search-only library."
+  original: true
+  confidence: high
+- id: S76
+  url: "https://x.com/AravSrinivas/status/2128582567326843207"
+  author: "Aravind Srinivas"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says that as smaller models get better at short glue code, programmatic tool calling is likely to replace one-by-one tool calls as the default. His forecast. The link was not fetched."
+  excerpt: "programmatic tool calling is likely to replace one-by-one tool calls as the default."
+  original: true
+  confidence: high
+- id: S77
+  url: "https://x.com/AravSrinivas/status/2128632619307045194"
+  author: "Aravind Srinivas"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says customers use Perplexity Multiagent for supply chain research, to find suppliers who can get the same parts while saving on tariff duties. His customer claim. Employer product. The link was not fetched."
+  excerpt: "identifying suppliers who can get you the same parts while saving on tariff duties."
+  original: true
+  confidence: high

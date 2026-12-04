@@ -8,7 +8,7 @@ other_identities: [https://ugcpulse.app]
 website: https://ugcpulse.app
 organization:            # self-described agent-led consumer app studio; name not verified
 role:                    # self-described "chief distribution officer" (bio wording); not verified
-research_date: 2026-12-03
+research_date: 2026-12-04
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -31,6 +31,7 @@ status: partial
 - Communities: Bengaluru startup scene; Gujarat manufacturing contacts (offers RL-data access) (see posts.jsonl 2026-11-15).
 
 ## C. Core philosophy
+- **2026-12-04.** He says his bot went through 3,188 YC companies from 2022 to 2026, and that in 2022 the typical startup was SaaS or fintech from pretty much anywhere [S22] (https://x.com/vatsal_sanghvi/status/2128445774656921903). The next line cuts off at "By". Those counts are his. The list was not fetched. He writes that you have to go after to breadth to explore the menu, and deeper into one item to understand taste [S23] (https://x.com/vatsal_sanghvi/status/2128511982026510645). A reply says most AI companies are now SF HQed global companies, in his wording [S24] (https://x.com/vatsal_sanghvi/status/2128536451654856995). He does not restate the chart counts [S16] or the tool split [S15]. A deepen pass until_id 2034156081463890158 returned no older posts. He stays partial. Not promoted. [observed statement]
 - **2026-12-03.** He asks Railway about drained key claims [S20] (https://x.com/vatsal_sanghvi/status/2128060281175838783). A later post says belief is the point of a wealth target, and the sentence cuts off [S21] (https://x.com/vatsal_sanghvi/status/2128220531925356830). No deepen pass. Not a product principle. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-02.** He describes wanting something apparently used by the best and hard to get, because it lets you brag [S18] (https://x.com/vatsal_sanghvi/status/2127746212128518596). The link was not fetched. A reply says partly yes, but with the ability to act and with ambient activity [S19] (https://x.com/vatsal_sanghvi/status/2127618490643476849). The parent was not fetched, so the agreement is uncertain. No deepen pass this run. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-01.** He says he compared the top 100 apps in India and the US, on Android and iOS. He states 31 grossing slots for dating, matrimony, and live video chat in India versus 10 in the US, 32 short-drama apps versus 18, and 21 AI apps on India's grossing charts versus 12 in the US [S16] (https://x.com/vatsal_sanghvi/status/2127332178623394254). He says Android and iOS are almost two different markets in India, and that US Android and iOS behave much more similarly, with video and media at 44% of grossing on Android and 39% on iOS. Those counts are his. The store charts were not fetched. His takeaway is that India is a market of people, entertainment, relationships, local needs, and financial utility, and the US is a market of subscriptions, lifestyle, productivity, health, and services. A second post says he came across at least 5 people in the past few weeks, 35+, working, and single, who spend hours talking to GPT, not for work but about pretty much everything persona, in his wording, and also use Instinct or similar agents, and he writes that there is "a massive whitespace for an AI assistant x companion" [S17] (https://x.com/vatsal_sanghvi/status/2127365905646866739). That is his hypothesis. It is not a shipped product and not revenue. The tool split [S15] is not withdrawn. He stays partial. [observed statement]
@@ -46,6 +47,7 @@ status: partial
 - Large share of posts are personal/lifestyle (coffee, life reflections) - low signal.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-04.** His bot, unnamed beyond @bot, on 3,188 YC companies [S22]. The thread cuts off. Not a stack. He stays partial.
 - **Tools, 2026-12-03.** No new tool. The Railway line is a question [S20].
 - **Tools, 2026-12-02.** No new named tool. The ambient-activity reply [S19] does not name a product.
 - **Tools, 2026-12-01.** The companion note names GPT, Instinct, and Grok as the mix he has in mind [S17]. No setup steps. The chart post does not name a stack to install [S16].
@@ -74,6 +76,7 @@ status: partial
 - Cost: AI video tools + small ad spend. Complexity: medium. Risks: platform policy on AI UGC; ad fatigue. Metric: CTR, install CPA.
 
 ## F. Evidence summary
+- **2026-12-04 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 149 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. Deepen pass until_id 2034156081463890158 returned 0 older posts. Not promoted. Research status stays partial.
 - **2026-12-03 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 140 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z. Not promoted.
 - **2026-12-02 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 130 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z. Not promoted. Research status stays partial.
 - **2026-12-01 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 122 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Deepen pass returned no older posts. Not promoted.
@@ -91,6 +94,7 @@ status: partial
 - Conflicts: advice on UGC/distribution aligns with UGC Pulse product [S2].
 
 ## H. Practical applications for Kishore
+- **2026-12-04.** The 3,188 line [S22] is his bot's count and the sentence cuts off. It is not a market you have checked. He stays partial. Not promoted.
 - **2026-12-03.** The wealth sentence [S21] is cut off and is not a result. Not promoted.
 - **2026-12-02.** Do not build from [S18] or [S19]. The parent of the reply was not fetched. He stays partial.
 - **2026-12-01.** Do not build the assistant-companion idea [S17] as a low-capital business from this partial note, and do not treat the chart counts [S16] as a market you have checked.
@@ -102,6 +106,7 @@ status: partial
 - Board eligibility: startup (distribution/app-factory), creator (UGC/hook workflows). Confidence medium.
 
 ## I. Profile evolution
+- **2026-12-04.** Before, a Railway question and a cut-off wealth sentence did not promote him [S20][S21]. After, a YC count that cuts off [S22] and a breadth-then-depth note [S23] still do not. A deepen pass until_id 2034156081463890158 returned no older posts. He stays partial.
 - **2026-12-03.** Before, his lines did not promote him [S18]. After, a Railway question [S20] and a cut-off wealth sentence [S21] still do not. No deepen pass.
 - **2026-12-02.** Before, chart counts did not promote him and a deepen pass returned nothing [S16]. After, the new lines are a brag-access note [S18] and an uncertain ambient reply [S19]. No deepen pass. Still partial.
 - **2026-12-01.** Before, the newest line was a personal tool split [S15] and he stayed partial. After, he adds an India-versus-US app-chart comparison with counts he states [S16] and a consumer AI hypothesis [S17]. A deepen pass returned no older posts. Still partial. Not promoted.
@@ -114,6 +119,7 @@ status: partial
 - **2026-11-29.** Before, good consumer products improve an existing behaviour [S12], and automation cannot replace finding what works [S3]. After, this window does not revise those lines. The new sentence is to take the takeover story less seriously [S14]. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-04.** Not promoted. Deepen pass returned 0 older posts. 3,188 YC companies, sentence cuts off [S22]. He stays partial.
 - **2026-12-03.** Not promoted. Asks Railway about drained keys [S20]. Wealth sentence cuts off [S21].
 - **2026-12-02.** Not promoted. No deepen pass. Brag-access note [S18]. Ambient reply, parent not fetched [S19].
 - **2026-12-01.** Not promoted. India versus US app charts, counts are his [S16]. Assistant-companion idea is a hypothesis [S17]. Deepen pass returned no older posts.

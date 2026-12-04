@@ -329,3 +329,53 @@
   excerpt: "no hard rules on how many human gates"
   original: true
   confidence: high
+- id: S34
+  url: "https://x.com/Pavan_Belagatti/status/2128344835509866848"
+  author: "Pavan Belagatti"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He describes an agentic SDLC in layers: models, engineering context, engineering tools, SDLC agents, orchestration, and governance with policies, human approvals, and continuous evaluation. He says humans are still part of the SDLC and are not being replaced, and that the challenge is engineering the environment agents operate in. He names Port. The hands-on guide was not fetched. No gate count. The human on the approval is not withdrawn."
+  excerpt: "humans are still very much part of the SDLC"
+  original: true
+  confidence: high
+- id: S35
+  url: "https://x.com/Pavan_Belagatti/status/2128349616521490602"
+  author: "Pavan Belagatti"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says moving CI into the agent loop can make sense, and that he would still retain deterministic validation and independent quality gates rather than getting rid of pipelines. No number of gates."
+  excerpt: "independent quality gates rather than getting rid of pipelines entirely"
+  original: true
+  confidence: high
+- id: S36
+  url: "https://x.com/Pavan_Belagatti/status/2128350146773848274"
+  author: "Pavan Belagatti"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says an AI software factory does not replace CI/CD. It builds on top of CI/CD and preserves validation and quality gates. No count of gates."
+  excerpt: "An AI software factory doesn't replace CI/CD"
+  original: true
+  confidence: high
+- id: S37
+  url: "https://x.com/Pavan_Belagatti/status/2128479403307127098"
+  author: "Pavan Belagatti"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says building an AI software factory without a proper context layer means the build is going to mess up, because agent intelligence needs engineering context. His warning."
+  excerpt: "without a proper context layer, you're going to mess up"
+  original: true
+  confidence: high
+- id: S38
+  url: "https://x.com/Pavan_Belagatti/status/2128512686107623629"
+  author: "Pavan Belagatti"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He keeps human approvals at critical stages and says a software factory does not mean removing developers from the SDLC. He says the workflow image is an overview and not an actual blueprint. He says generating code with AI is the easy part. He says UBER, Google, OpenAI, and Anthropic are hiring factory engineers. That hiring line is his, and the post states no opening count. He names Port."
+  excerpt: "human approvals at critical stages"
+  original: true
+  confidence: high

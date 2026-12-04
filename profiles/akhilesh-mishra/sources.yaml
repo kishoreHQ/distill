@@ -312,3 +312,23 @@
   excerpt: "inside their own data centers, with AWS managing the setup"
   original: true
   confidence: high
+- id: S32
+  url: "https://x.com/livingdevops/status/2128360508604772587"
+  author: "Akhilesh Mishra"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A reply says there should be some increase and does not say of what. Not a rate. Not a bootcamp price. The data-center line is unchanged."
+  excerpt: "There should some increase i guess"
+  original: true
+  confidence: high
+- id: S33
+  url: "https://x.com/livingdevops/status/2128460487990153608"
+  author: "Akhilesh Mishra"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A Linux walkthrough. He says the filesystem is one tree from /, permissions are the system doing its job, SIGTERM asks a process to stop and SIGKILL does not, and a database should never get kill -9 first. He then names pipes, a package manager, environment variables, cron, and SSH keys, and he calls that set 8. That count is his. A teaching post. Not a rate."
+  excerpt: "a database should never get kill -9 first"
+  original: true
+  confidence: high

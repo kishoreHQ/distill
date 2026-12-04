@@ -473,3 +473,83 @@
   excerpt: "authentic human content and influencers will only get more important"
   original: true
   confidence: high
+- id: S48
+  url: "https://x.com/levelsio/status/2128344296235704742"
+  author: "Pieter Levels"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says a framework should be as language-ambiguous as AI, and that language is mostly irrelevant now because AI picks whichever fits. His stack note. No new MRR. The false-positive count is not in this post."
+  excerpt: "Language is mostly irrelevant now as AI will just pick whichever fits a project best"
+  original: true
+  confidence: high
+- id: S49
+  url: "https://x.com/levelsio/status/2128355962385994050"
+  author: "Pieter Levels"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says a reply is exactly what his list is about, and that extensions report accounts so his users mass-nuke them. The list is still in use. No new false-positive count and no handoff receipt."
+  excerpt: "Use any of the extensions to report them and they're mass nuked by all my users"
+  original: true
+  confidence: high
+- id: S50
+  url: "https://x.com/levelsio/status/2128356296139374951"
+  author: "Pieter Levels"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says Claude has to keep Chrome open, that Chrome on a server is dodgy with personal stuff, and that a Mac Mini is a maybe. A tool constraint. Not a new revenue figure."
+  excerpt: "She needs to have Claude controlling Chrome so it has to stay open"
+  original: true
+  confidence: high
+- id: S51
+  url: "https://x.com/levelsio/status/2128485778917650939"
+  author: "Pieter Levels"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says Tailscale just added post-quantum cryptography. His note of the product change. The Tailscale post was not fetched beyond this sentence."
+  excerpt: "Tailscale just added post-quantum cryptography to stay safe!"
+  original: true
+  confidence: high
+- id: S52
+  url: "https://x.com/levelsio/status/2128542436276437407"
+  author: "Pieter Levels"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says his servers are now post-quantum safe. His claim about his own machines. Not a savings audit and not an MRR."
+  excerpt: "My servers are now ✅ post-quantum safe"
+  original: true
+  confidence: high
+- id: S53
+  url: "https://x.com/levelsio/status/2128549429385068846"
+  author: "Pieter Levels"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says only OpenSSH 10.6 supports post-quantum keys, and that no stable Ubuntu release ships OpenSSH 10.6 yet. His constraint. Not a new false-positive count."
+  excerpt: "only OpenSSH 10.6 supports post-quantum keys and no stable release of Ubuntu ships with OpenSSH 10.6 yet"
+  original: true
+  confidence: high
+- id: S54
+  url: "https://x.com/levelsio/status/2128566600794284432"
+  author: "Pieter Levels"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says 99.99% of the time he writes English, not Dutch. That figure is about language. It is not the blocklist error rate and not a restatement of the 0.01% line."
+  excerpt: "99.99% of time I write English not Dutch!"
+  original: true
+  confidence: high
+- id: S55
+  url: "https://x.com/levelsio/status/2128528761192853794"
+  author: "Pieter Levels"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says today's first global coworking followed 75+ sessions in Portugal, in his home. That count is his. No new MRR."
+  excerpt: "after holding 75+ sessions in Portugal (in my home)"
+  original: true
+  confidence: high

@@ -8,7 +8,7 @@ other_identities: [https://github.com/davidondrej, https://www.youtube.com/@Davi
 website: https://www.cloudroom.dev
 organization: Cloudroom
 role: Founder (self-described "founder of Cloudroom" on GitHub)
-research_date: 2026-12-03
+research_date: 2026-12-04
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: verified
 - **Projects:** Cloudroom (~1.8K★), skills (~4.4K★), superbot (self-hosted assistant), autogit [S2][S3].
 
 ## C. Core philosophy
+- **2026-12-04.** The window is short replies. He does not restate the seven-day line [S33]. He says Cloudroom fixes this [S34] (https://x.com/DavidOndrej1/status/2128430017667551410). The parent was not fetched, so what it fixes is not stored. A second reply points at Cloudroom and does not say how [S35] (https://x.com/DavidOndrej1/status/2128445253929537709). He says he strongly agrees [S36] (https://x.com/DavidOndrej1/status/2128479613227782449). The linked post is not in this digest, so the agreement is not a new claim. He says the government is lying about the numbers [S37] (https://x.com/DavidOndrej1/status/2128494094502568278). Those numbers are not in this post. The parent was not fetched. That is not a count. No chart was fetched. The never-says-no ad is not in this window and is not withdrawn. [observed statement]
 - **2026-12-03.** He says half of all power users use AI coding agents seven days with no breaks [S33] (https://x.com/DavidOndrej1/status/2128179736576950646). The chart was not fetched. That share is his. The never-says-no ad is not in this window and is not withdrawn. [observed statement]
 - **2026-12-02.** He says he started 7,599 unique agents in November, with Opus 5.5 the top model [S31] (https://x.com/DavidOndrej1/status/2127703682045108389). That count is his. He says in-office companies are greatly out-performing remote-first companies on public S&P stocks over six years [S32] (https://x.com/DavidOndrej1/status/2127885845919154452). The chart was not fetched. The never-says-no ad is not in this window and is not withdrawn. [observed statement]
 - **2026-12-01.** Most of the window is short replies and media markers whose images were not read. The line that matters is his. He says he has spent 3,000 hours coding with AI and that the result is 213 commits per day [S28] (https://x.com/DavidOndrej1/status/2127503126118691098). Those counts are his. The how is a video that was not read, so no method is stored. A post in the same minute links Cloudroom and My Skills [S29] (https://x.com/DavidOndrej1/status/2127504106449207755). Those pages were not fetched. He agrees with Mckay Wrigley [S30] (https://x.com/DavidOndrej1/status/2127497959210369484). The parent text is not in this digest, so the agreement is not stored as a new Cursor claim. This does not move the benchmark accusation [S26], the account-split warning [S27], or the never-says-no ad [S16]. [observed statement]
@@ -45,6 +46,7 @@ status: verified
 - **Entrepreneurship/monetization:** distribution ≥50% of time; master one channel where your customer lives [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-04.** Cloudroom, named again as the fix [S34] and in a pointer reply [S35]. No new architecture. No chart.
 - **Tools, 2026-12-03.** No new tool name. The 7-day line is a chart reading [S33].
 - **Tools, 2026-12-02.** Opus 5.5, named as his top model that month [S31]. No new product architecture.
 - **Voice, 2026-12-01.** The 3,000 hours and 213 commits per day are his [S28]. They are not a method. Cloudroom and My Skills are linked again [S29], with no new architecture sentence.
@@ -82,6 +84,7 @@ status: verified
 - **Cost:** time. **Complexity:** low. **Risks:** slow feedback if channel is wrong; switch only after a set period. **Metric:** qualified conversations/week, paying users.
 
 ## F. Evidence summary
+- **2026-12-04 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 252 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. No chart was fetched. The seven-day share is not restated.
 - **2026-12-03 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 243 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 237 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 14 posts (14 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 228 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The hours and the commit rate are his. The video was not read.
@@ -101,6 +104,7 @@ status: verified
 - **Conflicts of interest:** sells a paid community promoted in videos [S4][S6]; discount/affiliate promos [S12]; promotes his own Cloudroom.
 
 ## H. Practical applications for Kishore
+- **2026-12-04.** The Cloudroom line [S34] does not name the problem it fixes. The government line [S37] has no figure in the post. The never-says-no ad is not withdrawn. The seven-day line is not restated and is not a cadence to copy.
 - **2026-12-03.** The seven-day line [S33] is his reading of a chart this repo did not fetch. It is not a cadence to copy. The never-says-no ad is not withdrawn.
 - **2026-12-02.** The 7,599 [S31] is his count, not a plan. The in-office line [S32] was not checked against filings. The never-says-no ad is not withdrawn.
 - **2026-12-01.** The 3,000 hours and 213 commits per day [S28] are his counts, not a runbook and not a forecast, and they do not change the decision-first helper for a Linux/DevOps operator.
@@ -112,6 +116,7 @@ status: verified
 - **Board eligibility:** ai-engineering (harness tooling), creator (large YouTube education business, self-reported). Not startup (revenue unverified), not master.
 
 ## I. Profile evolution
+- **2026-12-04.** Before, he said half of power users run coding agents seven days [S33]. After, he does not restate that share. The new lines are Cloudroom replies whose parents were not fetched [S34][S35] and an accusation that the government is lying about numbers that are not in the post [S37]. The never-says-no ad is not withdrawn.
 - **2026-12-03.** Before, he stated 7,599 unique agents in November [S31]. After, he does not restate that count. The new line is that half of power users run coding agents seven days [S33].
 - **2026-12-02.** Before, he stated 3,000 hours and 213 commits a day [S28]. After, the new count is 7,599 agents in November [S31], and an in-office performance line whose chart was not fetched [S32]. The never-says-no ad is not withdrawn.
 - **2026-12-01.** Before, the benchmark accusation [S26] and the account-split warning [S27] were his, and the never-says-no ad [S16] stood. After, he states 3,000 hours and 213 commits per day [S28]. That does not move those lines. The video method was not read.
@@ -127,6 +132,7 @@ status: verified
 - **2026-11-29.** Before, he said frontier models are refusing [S20] and that he is focused on Cloudroom [S22], and the never-says-no ad [S16] was still up. After, the new claim is a 9x multi-account line and a verdict that OpenAI is losing [S23]. The sandbox line is repeated [S24]. The never-says-no ad is not withdrawn.
 
 ## Changelog
+- **2026-12-04.** No new count. Cloudroom reply, parent not fetched [S34]. Government-numbers line is his and has no figure [S37]. Never-says-no ad not withdrawn. Seven-day line not restated.
 - **2026-12-03.** Half of power users, seven days, chart not fetched [S33]. Never-says-no ad not withdrawn.
 - **2026-12-02.** 7,599 agents in November, his count [S31]. In-office line, chart not fetched [S32].
 - **2026-12-01.** Self-reported 3,000 hours and 213 commits per day [S28]. No method in the text. The benchmark accusation and the never-says-no ad stand.

@@ -8,7 +8,7 @@ other_identities: [https://www.lennysnewsletter.com, https://linktr.ee/lennyspod
 website: https://www.lennysnewsletter.com
 organization: Lenny's Newsletter / Lenny's Podcast
 role: Author and podcast host (newsletter + podcast)
-research_date: 2026-12-03
+research_date: 2026-12-04
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -31,6 +31,7 @@ status: verified
 - Note: Much of his content transmits guests' ideas (Atlassian, Google Labs, Linear). Those are labelled as guest statements.
 
 ## C. Core philosophy
+- **2026-12-04.** He does not name Simon Willison in this window. A post says prompt injection might be solved [S25] (https://x.com/lennysan/status/2128623709594456499). The guest is not named in that post. The link was not fetched. The episode was not transcribed. The post is the whole quote. The earlier line that prompt injection may have been solved [S18] is not restated with a named guest. He says he sends an email when they add new products, about once a quarter [S26] (https://x.com/lennysan/status/2128625284928938056). That cadence is his. A reply says Linear is eating the world [S27] (https://x.com/lennysan/status/2128601334060621912). The benchmark line [S23] is not restated. [observed statement]
 - **2026-12-03.** He quotes a line that engineers now need a marketing co-founder [S22] (https://x.com/lennysan/status/2127922368240894372). The speaker is not named in the stored text. He relays Simon Willison that benchmark authors struggle to find tasks models cannot do, and the quote is truncated in the post [S23] (https://x.com/lennysan/status/2128176713356169676). He says the advice that stuck is to become one person's favorite podcast [S24] (https://x.com/lennysan/status/2128250527721144721). The episode was not transcribed. The injection line is not restated. [observed statement]
 - **2026-12-02.** He quotes Simon Willison on Fable 5.2 mania, six releases on Sunday, and not sleeping well [S20] (https://x.com/lennysan/status/2127848770507555060). Those sentences are the guest's, as Lenny posts them. The episode was not transcribed. He also posts be brief, be brilliant, be gone [S21] (https://x.com/lennysan/status/2127823603051986994). The essay was not fetched. The prompt-injection line is not restated. [observed statement]
 - **2026-12-01.** He posts his biggest takeaways from Simon Willison. They include that software engineering changed more in 12 months than in the last 20 years, that the hard part of a startup has moved from building to GTM, the line "It never gets easier. You just get faster.", that Simon is currently in the middle of AI mania, that game development is going through a major AI inflection point, that the AI cybersecurity crisis is here, that inference speed is the next big unlock, that "Prompt injection may have been solved", that the weak form of RSI is already happening, and to point AI at the hardest problem you have been putting off [S18] (https://x.com/lennysan/status/2127435920890884112). Those are his takeaways from the guest. The episode was not transcribed here. He does not define RSI in the post. The word "may" stays on the prompt-injection line. The 98% line [S17] is not restated and is not withdrawn. A separate post says the 42 most recommended books from his podcast guests [S19] (https://x.com/lennysan/status/2127506882172731486). The titles are not in the text. The page was not fetched. [observed statement]
@@ -45,6 +46,7 @@ status: verified
 - Monetization: Paid subscription + bundled perks + workshops + jobs [S2][S9].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-04.** No new tool from a named guest. The injection line does not name a speaker [S25]. Linear is a reply, not a setup [S27].
 - **Tools, 2026-12-03.** No new tool. The benchmark line is a guest's, as he frames it [S23].
 - **Tools, 2026-12-02.** Fable 5.2, named in the guest quote [S20]. Not Lenny's benchmark.
 - **Voice, 2026-12-01.** Ten takeaways, still a guest relay [S18]. The episode was not transcribed. He does not define RSI. The book list does not name the books in the text [S19].
@@ -76,6 +78,7 @@ status: verified
 - Steps: Vibe-code alpha alone -> test with 5-10 users -> only add effort/engineers when pull is measurable.
 
 ## F. Evidence summary
+- **2026-12-04 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 190 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. The injection post does not name the guest. The episode was not transcribed.
 - **2026-12-03 refresh.** Appended 21 posts (21 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 179 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 17 posts (17 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 158 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 24 posts (24 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 141 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Guest takeaways. The episode was not transcribed. Book titles are not in the text.
@@ -93,6 +96,7 @@ status: verified
 - Conflicts: sponsors, paid bundle partners (Product Pass), workshop partner Maven - promotional posts interleaved [S2][S9].
 
 ## H. Practical applications for Kishore
+- **2026-12-04.** Do not treat "prompt injection might be solved" [S25] as a reason to skip review. The guest is not named. The link was not fetched.
 - **2026-12-03.** The co-founder quote [S22] does not name the speaker. It is not a hiring plan for Kishore. The podcast line [S24] is his own show's rule.
 - **2026-12-02.** The six-releases line [S20] is a guest's. Do not treat it as a shipping rate for Kishore. The injection line is not restated.
 - **2026-12-01.** Do not treat "prompt injection may have been solved" [S18] as a reason to skip review on a low-capital Linux host, and do not treat 98% [S17] as this operator's commit share.
@@ -103,6 +107,7 @@ status: verified
 - Board eligibility: startup (frameworks), creator (proven newsletter/podcast business), master (synthesizes many operators; skeptic voice on hype).
 
 ## I. Profile evolution
+- **2026-12-04.** Before, he relayed Simon Willison that benchmarks are running out of tasks [S23], and an earlier takeaway said prompt injection may have been solved [S18]. After, he does not name Simon Willison. A new post says prompt injection might be solved and does not name the guest [S25]. The link was not fetched. The episode was not transcribed. His own cadence is an email about once a quarter when products are added [S26].
 - **2026-12-03.** Before, he quoted Simon Willison on Fable 5.2 [S20]. After, the injection line is not restated. The new guest line is that benchmarks are running out of tasks [S23], and his own note is one favorite listener [S24].
 - **2026-12-02.** Before, he relayed the guest's line that prompt injection may have been solved [S18]. After, he relays a Fable 5.2 mania note and six Sunday releases [S20]. The injection line is not restated. The episode was not transcribed.
 - **2026-12-01.** Before, the lesson he amplified was that the job became harder and more like management, as he relayed the guest [S16][S17]. After, his takeaway list says the hard part of a startup moved from building to GTM and that prompt injection may have been solved [S18]. It is still a guest. The episode was not transcribed. The 98% line is not restated and is not withdrawn.
@@ -115,6 +120,7 @@ status: verified
 - **2026-11-29.** No stance change. The reminder [S15] cannot be quoted as a lesson because the parent was not fetched.
 
 ## Changelog
+- **2026-12-04.** Prompt injection might be solved, guest not named in the post [S25]. Episode not transcribed. Email about once a quarter [S26]. Simon Willison is not named in this window.
 - **2026-12-03.** Marketing co-founder quote, speaker unnamed [S22]. Simon Willison on benchmarks, quote truncated in the post [S23]. One favorite podcast [S24].
 - **2026-12-02.** Guest quote on Fable 5.2 and six releases [S20]. Injection line not restated.
 - **2026-12-01.** Takeaways from Simon Willison, as Lenny states them. Hard part moved from building to GTM. Prompt injection may have been solved [S18]. Episode not transcribed. The 42-book list has no titles in the text [S19].

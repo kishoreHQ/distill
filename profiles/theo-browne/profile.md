@@ -8,7 +8,7 @@ other_identities: [https://t3.gg, https://github.com/t3dotgg, https://github.com
 website: https://t3.gg
 organization: T3 (t3.codes / t3.chat), Ping.gg
 role: CEO (self-described "Full time CEO @t3dotcodes & @t3dotchat")
-research_date: 2026-12-03
+research_date: 2026-12-04
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -32,6 +32,7 @@ status: verified
 - **Projects:** T3 Code [S3], T3 Chat [S1], create-t3-app (linked on t3.gg), UploadThing (named in [S6]), tstack [S5].
 
 ## C. Core philosophy
+- **2026-12-04.** He says T3 Code is built for frontier models, and that they are not prioritizing work that mainly benefits models dumber than Sonnet 5.5 [S41] (https://x.com/theo/status/2128330380684218480). A reply the same morning repeats that cutoff. It is not given its own source id. He says the cutoff is scores on code benchmarks plus vibes [S42] (https://x.com/theo/status/2128332517518512168). He wanted the mobile apps to open threads 50% faster. He says Opus tapped out at 8%, Fable got to ~20% and then tapped out at 30%, and Gemini 4 Neon ran 12 hours and came back with an 86% improvement [S45] (https://x.com/theo/status/2128344768203927826). Those numbers are his. He says Fable said that more improvement is not feasible. A reply says this is on a bench that Fable wrote, and that the build he is using is way faster [S46] (https://x.com/theo/status/2128349280465482053). The parent was not fetched. That does not settle telemetry. He says a thread settles on merge by default [S43] (https://x.com/theo/status/2128333873507655833). He defines settled as no reason to look right now, and archived as deletion but less scary, and he says they aggressively auto-settle threads [S47] (https://x.com/theo/status/2128347200749195361). He thinks the agent should decide whether to settle [S48] (https://x.com/theo/status/2128347339140329477). He says T3 Connect should not expire auth used in the last 5 days, and that he uses Connect exclusively [S44] (https://x.com/theo/status/2128338238796612062). He does not restate that T3 Connect is free. He asks what they can improve to prevent erroneous bans [S49] (https://x.com/theo/status/2128349923913740682). He does not name a cause. The parent was not fetched. He says tools should let you switch and combine models [S50] (https://x.com/theo/status/2128352691416179199). The linked page was not fetched. He does not restate the harness label. He says the Google Gemini app now officially supports Gemini 4 Carbon [S52] (https://x.com/theo/status/2128449616471523590). The page was not fetched. He says he was scared to have threads disappear on send, and he takes a reply as permission to go harder on an inbox-zero style [S51] (https://x.com/theo/status/2128611414537543947). He does not restate the Synara accusation, the fleet and swarm labels, the Antigravity limits, or the terms blessing. The other posts were read. The fetch was capped at 50. [observed statement]
 - **2026-12-03.** He says Synara stole their code and violated the OSS license, and that it also collects telemetry [S38] (https://x.com/theo/status/2127929385542164900). That is his accusation. The repo was not fetched. He defines fleet as machines and swarm as agents [S39] (https://x.com/theo/status/2128221372392571220). He says Antigravity usage limits return to T3 Code by the end of the day [S40] (https://x.com/theo/status/2128227347086373020). That does not settle the telemetry posts. [observed statement]
 - **2026-12-02.** He says T3 Code's multi-harness capabilities are now blessed in the Antigravity terms [S36] (https://x.com/theo/status/2127607375725224359). He also says they need to talk about the Google account bans with Antigravity and how that affects T3 Code [S37] (https://x.com/theo/status/2127889004981096866). The terms page and the linked thread were not fetched. Neither post settles the telemetry lines [S24][S26]. [observed statement]
 - **2026-12-01.** Before, he separated interface from harness [S4]. After, he says you can call T3 Code a harness [S30] (https://x.com/theo/status/2127339634900578580). Before, this file had him as an MCP skeptic who had softened. After, he says he is pro MCP now [S31] (https://x.com/theo/status/2127508733538521496). He says an unnamed flow is garbage and high priority to improve, and that T3 Connect is simpler and auto promotes to lan [S32] (https://x.com/theo/status/2127278850904392191). He says T3 Connect is free and sets up a tunnel with auth so you sign in with GitHub [S33] (https://x.com/theo/status/2127280273775858004). He says they will always support bringing your own connection methods [S34] (https://x.com/theo/status/2127509055652642920). He sketches achievements as feature discovery, including a connected phone, delegation from one harness to another, a second environment, the iOS/Android simulator, and a scheduled task [S35] (https://x.com/theo/status/2127394609605333133). That sketch is not a shipped method. These posts do not settle the telemetry disagreement [S24][S26]. [observed statement]
@@ -45,6 +46,7 @@ status: verified
 - **Careers:** provocative claim that stack-defined engineers are at risk [S9].
 
 ## D. Distilled knowledge
+- **2026-12-04.** A Sonnet 5.5 floor for what T3 Code will prioritize [S41][S42]. His mobile open-thread comparison [S45]. A reply says the bench was written by Fable [S46]. The parent was not fetched. Settled versus archived, and auto-settle [S43][S47][S48]. A 5-day T3 Connect auth wish [S44]. Not a telemetry disclosure.
 - **Tools, 2026-12-03.** His fleet and swarm labels [S39], and a same-day plan to put Antigravity limits back in T3 Code [S40].
 - **Tools, 2026-12-02.** T3 Code's multi-harness, as he says the terms now allow it [S36]. Not a new telemetry disclosure.
 - **Tools, 2026-12-01.** T3 Connect, which he says is free, sets up an authenticated tunnel, signs in with GitHub, and auto promotes to lan [S32][S33]. He also says he is pro MCP [S31]. The achievement list [S35] is a sketch. Not a published setup guide.
@@ -96,6 +98,7 @@ status: verified
 - **Cost/Time:** minutes per issue once set up. **Complexity:** low. **Risk:** merging unreviewed agent code. **Metric:** median time-to-fix.
 
 ## F. Evidence summary
+- **2026-12-04.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 538 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. Collection was capped at 50 fetched posts, so older posts in the window are missing. The new posts do not settle telemetry.
 - **2026-12-03 refresh.** Appended 36 posts (36 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 488 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 26 posts (26 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 452 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 30 posts (30 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 426 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The harness label and the MCP line do not settle telemetry.
@@ -118,6 +121,7 @@ status: verified
 - **Differs from others:** says open weights are falling behind [S17], opposite of Alex Finn's 2026 open-weights enthusiasm (this batch).
 
 ## H. Practical applications for Kishore
+- **2026-12-04.** The 8%, ~20%, 30%, and 86% lines [S45] are his. A reply says this is on a bench Fable wrote [S46]. The parent was not fetched. That does not settle telemetry and it is not a quality bar. The ban ask [S49] does not name a cause. The Synara accusation is not restated.
 - **2026-12-03.** The Synara accusation [S38] was not checked against the license. It does not settle telemetry and it is not a quality bar.
 - **2026-12-02.** Do not read the blessed line [S36] as an audit of the terms or of telemetry. The ban thread [S37] was not fetched.
 - **2026-12-01.** Calling T3 Code a harness [S30] and describing a free T3 Connect tunnel [S33] does not change the human-review advice for a Linux/DevOps operator. Neither line is a runbook or a forecast.
@@ -128,6 +132,7 @@ status: verified
 - **Board eligibility:** ai-engineering (core), creator (proven developer-content distribution), master (product + distribution combo). Not automation-specialist nor startup (no disclosed business metrics).
 
 ## I. Profile evolution
+- **2026-12-04.** Before, he did not restate the terms blessing. He named a license theft that was not verified here [S38], split fleet from swarm [S39], and said Antigravity limits return the same day [S40]. Telemetry was not settled. After, he does not restate the blessing, the license theft, the fleet and swarm labels, or the Antigravity limits. He sets a Sonnet 5.5 priority [S41]. He reports the mobile percentages [S45]. A reply says this is on a bench Fable wrote [S46]. The parent was not fetched. He defines settled and archived [S47]. He still asks about erroneous bans and does not name a cause [S49]. Telemetry is not settled. The fetch was capped at 50.
 - **2026-12-03.** Before, he said the terms bless the multi-harness [S36] and that bans affect T3 Code [S37]. After, he does not restate the blessing. He names a license theft he was not verified here [S38], splits fleet from swarm [S39], and says Antigravity limits return the same day [S40]. Telemetry is not settled.
 - **2026-12-02.** Before, he said you can call T3 Code a harness and that he is pro MCP [S30][S31]. After, he says the terms bless the multi-harness [S36] and that bans affect T3 Code [S37]. Telemetry is still not settled.
 - **2026-12-01.** Before, interface and harness were separate [S4], and the stored MCP note was a skeptic line that had softened. After, he allows the harness label for T3 Code [S30] and says he is pro MCP [S31]. T3 Connect is a free authenticated tunnel that auto promotes to lan [S32][S33]. Telemetry [S24][S26] is untouched.
@@ -144,6 +149,7 @@ status: verified
 - **2026-11-29.** Before, the telemetry posts do not agree [S24][S26]. After, this reply [S27] does not settle them.
 
 ## Changelog
+- **2026-12-04.** Sonnet 5.5 is the priority floor [S41]. Mobile numbers are his [S45]. A reply says the bench was written by Fable [S46]. The parent was not fetched. Settled versus archived [S47]. T3 Connect auth used in the last 5 days is his wish [S44]. Erroneous bans, no cause named [S49]. Gemini 4 Carbon in the Google app. The page was not fetched [S52]. Telemetry is not settled. Capped at 50.
 - **2026-12-03.** Synara accusation is his and unverified [S38]. Fleet versus swarm [S39]. Antigravity limits back in T3 Code the same day [S40]. Telemetry not settled.
 - **2026-12-02.** Multi-harness blessed, in his reading [S36]. Ban thread not fetched [S37]. Telemetry not settled.
 - **2026-12-01.** He will let people call T3 Code a harness [S30]. He says he is pro MCP [S31]. T3 Connect is free, with GitHub auth and lan promotion [S32][S33]. Telemetry remains unsettled.

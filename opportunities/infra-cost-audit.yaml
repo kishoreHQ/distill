@@ -1,6 +1,6 @@
 id: infra-cost-audit
 title: Agent-assisted infra and vendor cost audit for a small SaaS
-as_of: '2026-12-03'
+as_of: '2026-12-04'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'A Linux/DevOps operator could offer a short, cited audit of cloud and vendor spend for a small SaaS team: read the bills, propose routing and lifecycle changes, and show the commands. The shape comes from one public write-up by Pieter Levels, not from a market study. The first version can be a fixed-scope service before it is a product.
@@ -61,3 +61,4 @@ non_claims:
 - His 2026-12-01 GDPR and automated-reply lines are about the blocklist, not a vendor bill. No new savings figure. This does not change the score.
 - His 2026-12-02 line that agents will find monitoring SaaS overpriced is a prediction. It is not a new savings figure. The fetch was capped at 75. This does not change the score.
 - His 2026-12-03 line that software spend concentrates at AI labs cuts off and states no savings figure. This window was not capped. This does not change the score.
+- His 2026-12-04 lines are about language, the blocklist, and post-quantum SSH. No new savings figure and no new MRR. This does not change the score.

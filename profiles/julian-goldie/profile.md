@@ -8,7 +8,7 @@ other_identities: ["https://juliangoldie.com", "https://www.skool.com/ai-seo-wit
 website: "https://juliangoldie.com"
 organization: "Goldie Agency Limited (self-described)"
 role: "Founder (self-described)"
-research_date: 2026-12-03
+research_date: 2026-12-04
 confidence: "medium"
 account_type: "person"
 primary_domain: "content-creation"
@@ -32,6 +32,7 @@ status: "verified"
 - **Products:** Polar Rank (AI SEO SaaS, $99/mo after trial) [S16], Backlink Gameplan service, paid communities, book "Link Building Mastery" [S17].
 
 ## C. Core philosophy (supported)
+- **2026-12-04.** The collection was capped at 50 fetched posts, so older posts in the window are missing. The no-guarantee line is in this window. He says no income is guaranteed, and that it depends on the work you put in [S57] (https://x.com/JulianGoldieSEO/status/2128616519655686300). The fetched rows do not state a dollar result. A hook says Grok Bot can take an X account from 0 followers to its first 1,000 [S60] (https://x.com/JulianGoldieSEO/status/2128525920516407737). That number is his marketing. It is not an opportunity. He says you approve the important stuff [S58] (https://x.com/JulianGoldieSEO/status/2128480624629653714), do not post until he says yes [S59] (https://x.com/JulianGoldieSEO/status/2128480623891558463), draft the reply and wait for his approval [S65] (https://x.com/JulianGoldieSEO/status/2128480624138928292), send nothing from the drafted inbox replies [S61] (https://x.com/JulianGoldieSEO/status/2128571219645497375), and if unsure ask one question and wait [S62] (https://x.com/JulianGoldieSEO/status/2128571219192517028). A weekend thread says if he needed extra money every month and had to keep his job, this is what he would do [S63] (https://x.com/JulianGoldieSEO/status/2128616517613031602). The charge line is a setup fee, then a monthly fee, with no hourly rates and no dollar amount [S64] (https://x.com/JulianGoldieSEO/status/2128616518988751253). Those prompts are not opportunities. The other capped rows were read and repeat the funnel. [observed statement]
 - **2026-12-03.** The collection was capped at 75 fetched posts, and 74 were stored. He says his AI content system makes $600 a day and that this is his result, not a promise [S54] (https://x.com/JulianGoldieSEO/status/2128081761544605870). One offer says the AI drafts and the owner approves [S55] (https://x.com/JulianGoldieSEO/status/2128072936363823273). He lists six income ideas that need zero followers [S56] (https://x.com/JulianGoldieSEO/status/2128118234436034903). Those prompts are not opportunities. [observed statement]
 - **2026-12-02.** He repeats that no income is guaranteed [S50] (https://x.com/JulianGoldieSEO/status/2127891744889217059). The same window a hook says Grok Bot can build recurring income from zero [S51] (https://x.com/JulianGoldieSEO/status/2127755847442759891), and another says Claude can plan a site from zero traffic to first customers in 90 days [S53] (https://x.com/JulianGoldieSEO/status/2127846443381891231). A stage says the agent drafts repeat answers and you check it and press send [S52] (https://x.com/JulianGoldieSEO/status/2127801146739667006). Those prompts are not opportunities. The collection was capped at 75, so older posts in the window are missing. [observed statement]
 - **2026-12-01.** The window does not repeat the no-guarantee line [S34]. That line is not withdrawn. He again writes that he is a millionaire and lists seven AI plays to build it back [S43] (https://x.com/JulianGoldieSEO/status/2127514254643241171). The plays are his marketing math, including 9 members at $49 a month [S44] (https://x.com/JulianGoldieSEO/status/2127514256924975484), one client at $450 a month [S45] (https://x.com/JulianGoldieSEO/status/2127514254836175124), and a Polar Rank page rented at $450 a month [S46] (https://x.com/JulianGoldieSEO/status/2127514255133958167). Those figures are his. They are not opportunities, and the $49 line is not a restatement of the boardroom price [S40]. A six-stage thread says the agent cannot send, spend, or delete without your yes [S47] (https://x.com/JulianGoldieSEO/status/2127499156365222117), and stage 3 names MCP and connectors [S49] (https://x.com/JulianGoldieSEO/status/2127499155744395764). A later line says a cheaper model will beat the expensive one [S48] (https://x.com/JulianGoldieSEO/status/2127544455397875905). Those prompts are not opportunities. [observed statement]
@@ -46,6 +47,7 @@ status: "verified"
 - **AI agents:** human approval gate before agents build/publish [S9]; shared notes vault as agent context [S10].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-04.** Grok Bot, inside the same Boardroom prompts [S57][S60]. No new tool. The approval lines sit inside the funnel [S58][S59][S61][S65].
 - **Tools, 2026-12-03.** No new tool beyond the same Boardroom funnel. The owner-approves line is inside a sales list [S55].
 - **Tools, 2026-12-02.** Grok Bot and Claude, inside the income prompts [S51][S53]. Not a stack this file recommends.
 - **Voice, 2026-12-01.** The rebuild math [S44][S45][S46] is a marketing claim. The no-guarantee line is absent in this window and is not withdrawn. The approval gate is restated as no send, spend, or delete [S47]. MCP is named again as a lesson [S49], not as a new stack.
@@ -77,6 +79,7 @@ status: "verified"
 - **Risks:** thin/AI-spam content penalties; link schemes violating Google policies; unverified claims of 55x growth [S1]. **Success metric:** Search Console clicks & impressions vs a 90-day baseline.
 
 ## F. Evidence summary
+- **2026-12-04 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 917 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. julian-goldie was capped at 50 fetched posts, so older posts in the window are missing. The no-guarantee line is in this window. No dollar result is stated in the fetched rows.
 - **2026-12-03 refresh.** Appended 74 posts (74 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 867 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z. julian-goldie was capped at 75 fetched posts, so older posts in the window are missing.
 - **2026-12-02 refresh.** Appended 75 posts (75 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 793 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z. Capped at 75 fetched posts.
 - **2026-12-01 refresh.** Appended 75 posts (75 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 718 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Collection was capped at 75 fetched posts, so older posts in the window are missing. The income math is his. The no-guarantee line is not in this window.
@@ -96,6 +99,7 @@ status: "verified"
 - **Disagreement with others:** contrasts with evidence-first technical advisors (e.g., Pavan Belagatti, Neo Kim) who teach mechanisms rather than income claims.
 
 ## H. Practical applications for Kishore
+- **2026-12-04.** The no-guarantee line is in this window [S57]. The 0-to-1,000 hook [S60] and the extra-money thread [S63][S64] are marketing. No dollar result is stated. Do not score them.
 - **2026-12-03.** The $600-a-day line is labeled his result, not a promise [S54]. It is not an opportunity and not a plan.
 - **2026-12-02.** The no-guarantee line is in this window [S50]. The income hooks [S51][S53] stay marketing. Do not score them.
 - **2026-12-01.** Do not score the millionaire line [S43] or the $100-a-week plays [S44][S45][S46].
@@ -107,6 +111,7 @@ status: "verified"
 - **Board eligibility:** creator (distribution/funnel tactics), automation (agent-based SEO ops). Excluded from master/startup: business claims not independently verifiable.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-04.** Before, the $600 figure was labeled his result, not a promise [S54], and the explicit no-income-guaranteed sentence was not in that window. After, this capped window repeats that no income is guaranteed and that it depends on the work [S57]. He does not state a dollar result in the fetched rows. The new number is 0 followers to 1,000 [S60]. The human gate is restated as approve the important stuff [S58], do not post until he says yes [S59], wait for approval [S65], and send nothing [S61]. The other capped rows repeat the funnel.
 - **2026-12-03.** Before, he repeated that no income is guaranteed [S50] next to a recurring-income hook [S51]. After, this capped window says the $600 figure is his result, not a promise [S54], and still sells the Boardroom. The income lists are not opportunities.
 - **2026-12-02.** Before, the no-guarantee line was absent from the capped window and was not withdrawn [S43]. After, he repeats it [S50] next to a recurring-income hook [S51] and another 90-day claim [S53]. The check-and-send stage remains [S52]. Capped at 75.
 - **2026-12-01.** Before, the disclaimer sat next to income hooks [S34] and was absent on 2026-11-30 without being withdrawn, and AI Profit Boardroom was listed at $49 a month or $299 a year [S40]. After, this window does not repeat the disclaimer or that boardroom price. It repeats the millionaire line [S43] and prices hypothetical plays, including a community at $49 a month [S44] and Polar Rank again [S46]. The disclaimer is not withdrawn. Before, the human gate was approve everything first [S37]. After, stage 5 says the agent cannot send, spend, or delete without your yes [S47]. Collection was capped at 75 fetched posts, so older posts in the window are missing.
@@ -121,6 +126,7 @@ status: "verified"
 - **2026-11-29.** Before, he listed faceless accounts as hype [S27] and also told people to skip SaaS and client work and build a faceless page [S28]. After, a reply says SaaS is not going anywhere [S32], a thread says Google cares about the best answer rather than the faceless setup [S33], and the income list still includes a faceless channel [S35]. The disclaimer is repeated [S34]. The conflict is not resolved. The 90-day claim [S36] sits next to that disclaimer.
 
 ## Changelog
+- **2026-12-04.** Capped at 50 fetched. No-guarantee line is in this window [S57]. No dollar result in the fetched rows. 0 to 1,000 is marketing [S60]. Human gates restated [S58][S59][S61][S65]. Not opportunities.
 - **2026-12-03.** Capped at 75 fetched. $600 a day is his result, not a promise [S54]. Owner approves [S55]. Zero-follower income list is marketing [S56].
 - **2026-12-02.** No-guarantee line is back [S50]. Income hooks are not opportunities [S51][S53]. Capped at 75.
 - **2026-12-01.** Millionaire line repeated [S43]. Hypothetical $100-a-week prices [S44][S45][S46]. Not opportunities. Disclaimer not in the window and not withdrawn. Human gate restated [S47]. Capped at 75.
