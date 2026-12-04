@@ -118,3 +118,13 @@
   excerpt: "codecrafters-io/build-your-own-x"
   original: true
   confidence: high
+- id: S13
+  url: "https://x.com/GitTrend0x/status/2128285618266390929"
+  author: "GitTrend0x"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "The day list leads with n8n-io/nod and states a star count. Aggregator feed. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "1. n8n-io/nod"
+  original: true
+  confidence: high
