@@ -369,3 +369,23 @@
   excerpt: "no just models"
   original: true
   confidence: high
+- id: S38
+  url: "https://x.com/Saboo_Shubham_/status/2128526920363159854"
+  author: "Shubham Saboo"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says Gemini for Business is an agent for work, and names three things: every model (Gemini, Claude, soon OpenAI), high-ceiling tasks on an agent compute engine, and governance for team agents (runtime, a tools and skills registry, and policies). Employer product. The page was not fetched."
+  excerpt: "Every model (Gemini, Claude, soon OpenAI)"
+  original: true
+  confidence: high
+- id: S39
+  url: "https://x.com/Saboo_Shubham_/status/2128627337315185140"
+  author: "Shubham Saboo"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A reply says this is not for a team of one. The parent was not fetched, so the referent is not in this post."
+  excerpt: "This is not for a team of one."
+  original: true
+  confidence: medium

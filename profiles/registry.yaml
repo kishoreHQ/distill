@@ -6,7 +6,7 @@ counts:
   registry: 33
   active: 32
   excluded: 1
-  posts_imported: 7000
+  posts_imported: 7059
   arnav_evidence_sources: 144
   arnav_evidence_posts: 57
 profiles:
@@ -57,7 +57,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: ai-engineering
-  posts_imported: 242
+  posts_imported: 254
 - id: arnav-gupta
   path: profiles/arnav-gupta
   display_name: Arnav Gupta
@@ -69,7 +69,7 @@ profiles:
   research_status: partial
   registry_status: active
   primary_research_domain: ai-engineering
-  posts_imported: 278
+  posts_imported: 306
 - id: dan-koe
   path: profiles/dan-koe
   display_name: Dan Koe
@@ -261,7 +261,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: ai-engineering
-  posts_imported: 151
+  posts_imported: 161
 - id: pieter-levels
   path: profiles/pieter-levels
   display_name: '@levelsio (Pieter Levels)'
@@ -297,7 +297,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: ai-engineering
-  posts_imported: 226
+  posts_imported: 235
 - id: suman-chakraborty
   path: profiles/suman-chakraborty
   display_name: Suman Chakraborty

@@ -8,7 +8,7 @@ other_identities: [https://github.com/steipete, https://steipete.me, https://git
 website: https://steipete.me
 organization: OpenAI; OpenClaw (open-source project, moving to a foundation)
 role: Works at OpenAI on agents (per his Feb 2026 post); creator of OpenClaw; previously founder of PSPDFKit
-research_date: 2026-12-03
+research_date: 2026-12-04
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -36,6 +36,7 @@ status: verified
 - Communities: iOS/macOS dev community (historic), AI-coding/agent builders, OpenClaw open-source community.
 
 ## C. Core philosophy
+- **2026-12-04.** He does not restate the contract-violation line. He says he made some progress relaxing dot safety rules, that there is more to do, and that it is not a technical challenge [S42] (https://x.com/steipete/status/2128299917550756223). He says an earlier approach was much slower than SQLite and easier to corrupt when the server power-cycles, and not a good fit [S43] (https://x.com/steipete/status/2128527621554405851). The parent was not fetched. He says one average server can serve hundreds of peoples and sessions easily now in one gateway process [S44] (https://x.com/steipete/status/2128530289760858291). Those hundreds are his. He says a year ago it still required skill to be more productive, and now it is game over [S45] (https://x.com/steipete/status/2128531120396660913). He says he would not call git a fast model for stuff like that, and that sqlite is hard to beat [S46] (https://x.com/steipete/status/2128578611901083837). The parent was not fetched. CLI-first is not withdrawn. [observed statement]
 - **2026-12-03.** He does not restate the contract-violation line. He jokes that Codex still talks about handwritten code [S40] (https://x.com/steipete/status/2127976238937784585). He says OpenClaw moved AI from fringe to practical for many people, and that this is not the same as pushing frontier model development [S41] (https://x.com/steipete/status/2128160434431938796). CLI-first is not withdrawn. [observed statement]
 - **2026-12-02.** He says any subagent or automation would violate Antigravity's current contract, so OpenClaw cannot ship the integration as-is [S35] (https://x.com/steipete/status/2127589984588935421). He says accounts were blocked when they first tried Gemini, and they will not touch it until the terms are crystal clear [S38] (https://x.com/steipete/status/2127602411359658145). The terms page was not fetched. He says 18 months showed him that everyone is building the same thing and that hard things get easy in n+1 time [S36] (https://x.com/steipete/status/2127601591977164996). A reply says he is deciding what to build and building fewer things with more care [S37] (https://x.com/steipete/status/2127610580353835137). He says he is down to about 7 hours a day from 16 [S39] (https://x.com/steipete/status/2127610027452387778). Those hours are his. The CLI-first line and the four-check gate are not withdrawn. [observed statement]
 - **2026-12-01.** Before, a restricted, rate-limited MCP was the problem he named [S27], and Google's MCP terms cut against CLIs like gog [S23]. After, he says that was 2025, and that with code mode and tool search MCP is now the better move because it standardizes auth [S30] (https://x.com/steipete/status/2127518999961559512). The parent of that reply was not fetched. He says to highlight bad actors that limit MCP by client, and labs that want everyone to create MCPs but do not expose their own services, and he names Claude Whiteboard as a place he doubts you can get data out of [S31] (https://x.com/steipete/status/2127519424739774929). He calls the Cursor to Grok Build rename puzzling and says the Grok brand is not a serious enterprise product to him [S32] (https://x.com/steipete/status/2127518604203864384). He says that is purely brand perception [S33] (https://x.com/steipete/status/2127525347046645916), and later that everyone makes things up, thus the word imagine [S34] (https://x.com/steipete/status/2127532984257695868). The CLI-first line [S5] is not in these posts. [observed statement]
@@ -50,6 +51,7 @@ status: verified
 - Monetization: No evidence of him selling courses; his public work is open source. Commercial incentive is employment at OpenAI [S4].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-04.** SQLite over an earlier store he says corrupted on a power cycle [S43], and over git for stuff like that [S46]. One gateway process, hundreds of sessions, his count [S44]. The parents were not fetched. No new CLI gate.
 - **Tools, 2026-12-03.** OpenClaw, as empowerment rather than a frontier-lab push [S41]. No new CLI gate.
 - **Tools, 2026-12-02.** OpenClaw, still blocked on the terms in his reading [S35][S38]. No new CLI.
 - **Tools, 2026-12-01.** He names code mode and tool search as the reason MCP is now the better move for auth [S30]. No new CLI of his.
@@ -99,6 +101,7 @@ status: verified
 - Risks: Missed regressions; complexity medium. Success metric: CI minutes and wait time down, escaped-bug count flat.
 
 ## F. Evidence summary
+- **2026-12-04 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 161 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z.
 - **2026-12-03 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 151 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 17 posts (17 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 140 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
 - **2026-12-01 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 123 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The MCP-auth line is his. The parent posts were not fetched.
@@ -118,6 +121,7 @@ status: verified
 - Many posts are reactive one-liners/politics/link shares - low signal for the knowledge base.
 
 ## H. Practical applications for Kishore
+- **2026-12-04.** The hundreds-of-sessions line [S44] and the sqlite preference [S43][S46] do not replace the four-check gate and do not withdraw CLI-first.
 - **2026-12-03.** The OpenClaw distinction [S41] does not replace the four-check gate and does not withdraw CLI-first.
 - **2026-12-02.** Do not integrate a harness whose terms he says are unclear [S38]. The 18-month line [S36] is a reason to build fewer things, not a revenue story.
 - **2026-12-01.** The MCP-auth line [S30] does not replace the CLI-first gate for a Linux/DevOps operator, and the Grok brand lines [S32][S34] are not a runbook and not a forecast.
@@ -128,6 +132,7 @@ status: verified
 - Board eligibility: ai-engineering (core agentic-engineering practitioner), automation (agent loops, CI automation), master (strong perspective on build-vs-company, ownership of tooling). Not creator/startup: no monetization or audience-growth playbooks in evidence.
 
 ## I. Profile evolution
+- **2026-12-04.** Before, he separated OpenClaw's usefulness from pushing frontier models [S41], and the contract-violation line was not restated. After, that line is still not restated. He says dot safety rules are being relaxed and that the remaining work is not a technical challenge [S42]. He prefers SQLite to an earlier store and to git [S43][S46]. The parents were not fetched. CLI-first stands.
 - **2026-12-03.** Before, a subagent would violate the current contract and OpenClaw would wait [S35][S38]. After, that line is not restated. He separates OpenClaw's usefulness from pushing frontier models [S41]. CLI-first stands.
 - **2026-12-02.** Before, he said MCP is now the better move for auth and the CLI-first line stood [S30]. After, he says the Antigravity terms still forbid the OpenClaw integration he wants [S35][S38], and that he is building fewer things [S37]. CLI-first is not withdrawn.
 - **2026-12-01.** Before, MCP showed up as a restricted or paid path [S23][S27]. After, he says MCP is now the better move because it standardizes auth [S30]. The CLI-first line [S5] is not withdrawn. The rename comments are brand perception he also calls made up [S32][S34].
@@ -142,6 +147,7 @@ status: verified
 - **2026-11-29.** Before, the standing lines were start with the model and a CLI [S5] and a platform that can restrict the CLI [S23]. After, this window does not change them. The new sentence is a viewport complaint [S29].
 
 ## Changelog
+- **2026-12-04.** Dot safety rules, not a technical challenge [S42]. SQLite over a store that corrupts on power cycle [S43]. One gateway, hundreds of sessions, his count [S44]. Git is not the fast model, sqlite is [S46]. CLI-first is not withdrawn.
 - **2026-12-03.** OpenClaw empowered people and is not the same as pushing frontier models [S41]. CLI-first is not withdrawn.
 - **2026-12-02.** OpenClaw waits on clearer terms [S35][S38]. Fewer things [S37]. About 7 hours, his count [S39]. CLI-first stands.
 - **2026-12-01.** MCP is now the better move for auth, in his words, because of code mode and tool search [S30]. Cursor to Grok Build is a brand objection he also marks as made up [S32][S34].
