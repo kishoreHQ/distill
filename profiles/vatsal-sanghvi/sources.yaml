@@ -208,3 +208,33 @@
   excerpt: "if you don’t even believe it’s"
   original: true
   confidence: high
+- id: S22
+  url: "https://x.com/vatsal_sanghvi/status/2128445774656921903"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says his bot went through 3,188 YC companies from 2022 to 2026, and that in 2022 the typical startup was SaaS or fintech from pretty much anywhere. The next line cuts off at By. Those counts are his. The list was not fetched. Not promoted. He stays partial."
+  excerpt: "My @bot went through all 3,188 YC companies from 2022 to 2026"
+  original: true
+  confidence: high
+- id: S23
+  url: "https://x.com/vatsal_sanghvi/status/2128511982026510645"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He writes that you have to go after to breadth to explore the menu, and go deeper into one item to understand taste. His note. Not a product and not a promotion. He stays partial."
+  excerpt: "you have to go deeper into one item to really understand taste"
+  original: true
+  confidence: high
+- id: S24
+  url: "https://x.com/vatsal_sanghvi/status/2128536451654856995"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A reply says he thinks most AI companies are now SF HQed global companies. His wording. Not a chart and not a promotion. He stays partial."
+  excerpt: "i think most ai companies are now SF HQed global cos"
+  original: true
+  confidence: high

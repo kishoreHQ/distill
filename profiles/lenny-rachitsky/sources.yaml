@@ -238,3 +238,33 @@
   excerpt: "just become one person's favorite podcast"
   original: true
   confidence: high
+- id: S25
+  url: "https://x.com/lennysan/status/2128623709594456499"
+  author: "Lenny Rachitsky"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He posts that prompt injection might be solved, with links. The guest is not named in the post. The link was not fetched. The episode was not transcribed. The post is the whole quote. Not attributed to Simon Willison from this text."
+  excerpt: "Some good news: prompt injection might be solved"
+  original: true
+  confidence: medium
+- id: S26
+  url: "https://x.com/lennysan/status/2128625284928938056"
+  author: "Lenny Rachitsky"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says he sends an email when they add new products, about once a quarter. His cadence for his own list. Not a guest quote."
+  excerpt: "I send an email out when we add new products, about once a quarter."
+  original: true
+  confidence: high
+- id: S27
+  url: "https://x.com/lennysan/status/2128601334060621912"
+  author: "Lenny Rachitsky"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A reply says Linear is eating the world. His line. Not a guest transcript and not a setup guide."
+  excerpt: "Linear is eating the world"
+  original: true
+  confidence: high
