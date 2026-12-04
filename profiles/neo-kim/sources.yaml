@@ -353,3 +353,113 @@
   excerpt: "Being anti-AI in 2026 is like being anti-internet in 2000."
   original: true
   confidence: high
+- id: S36
+  url: "https://x.com/systemdesignone/status/2128484103846539608"
+  author: "Neo Kim"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He posts a two-minute explainer titled IaaS vs PaaS vs FaaS. The following posts define the three models. A teaching thread. Not a new framework."
+  excerpt: "IaaS vs PaaS vs FaaS"
+  original: true
+  confidence: high
+- id: S37
+  url: "https://x.com/systemdesignone/status/2128484110196744290"
+  author: "Neo Kim"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "Item 1 of that thread. He defines IaaS as renting servers, storage, and networking so you do not maintain physical hardware. A teaching line."
+  excerpt: "you don’t have to maintain physical hardware."
+  original: true
+  confidence: high
+- id: S38
+  url: "https://x.com/systemdesignone/status/2128484113120149837"
+  author: "Neo Kim"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "Item 2. He defines PaaS as building and running apps without managing infrastructure, the OS, or the runtime. A teaching line."
+  excerpt: "you don’t have to manage infrastructure, OS or runtime."
+  original: true
+  confidence: high
+- id: S39
+  url: "https://x.com/systemdesignone/status/2128484116131655881"
+  author: "Neo Kim"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "Item 3. He defines FaaS as running functions in response to requests so you do not manage servers, and he asks where you run your apps. A teaching line. Not a stack he says he runs."
+  excerpt: "you don’t have to manage servers."
+  original: true
+  confidence: high
+- id: S40
+  url: "https://x.com/systemdesignone/status/2128484119055106475"
+  author: "Neo Kim"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A PS on the same thread offers a free month of Synteq for a high-availability stack. The page was not fetched. Paid status is not in the text. Not a recommendation from this repo."
+  excerpt: "Get a free month of service on Synteq:"
+  original: true
+  confidence: high
+- id: S41
+  url: "https://x.com/systemdesignone/status/2128489004089917497"
+  author: "Neo Kim"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A reply. He says there was a FaaS case study he wrote some years ago and that he needs to find it. The study was not fetched."
+  excerpt: "case study about FaaS I wrote about some years"
+  original: true
+  confidence: high
+- id: S42
+  url: "https://x.com/systemdesignone/status/2128541417123291321"
+  author: "Neo Kim"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He asks for a favorite tech stack for vibe coding. He does not name one in this post."
+  excerpt: "What's your favorite tech stack for vibe coding?"
+  original: true
+  confidence: high
+- id: S43
+  url: "https://x.com/systemdesignone/status/2128559808458482028"
+  author: "Neo Kim"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A link titled Debugging Prompts in 7 pages. The pages were not fetched. No prompt text is stored."
+  excerpt: "Debugging Prompts in 7 pages"
+  original: true
+  confidence: high
+- id: S44
+  url: "https://x.com/systemdesignone/status/2128561588416467010"
+  author: "Neo Kim"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A reply. He says agents need to be able to systematically debug. The parent was not fetched. Not a method."
+  excerpt: "we need agents that can systematically debug"
+  original: true
+  confidence: high
+- id: S45
+  url: "https://x.com/systemdesignone/status/2128562893407027351"
+  author: "Neo Kim"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A reply. He says one of the best languages to invest in. The language is not named in this post. The parent was not fetched."
+  excerpt: "one of the best languages to invest in."
+  original: true
+  confidence: high
+- id: S46
+  url: "https://x.com/systemdesignone/status/2128578633409151276"
+  author: "Neo Kim"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "He says you will never have to type another AI prompt, and that Sabi is building a cap that picks up brain signals and uses AI to interpret them. The post is cut off. His claim. The page was not fetched."
+  excerpt: "Sabi is building a cap that picks up brain signals"
+  original: true
+  confidence: high

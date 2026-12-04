@@ -262,3 +262,53 @@
   excerpt: "$4B valuation a year ago. $7B today."
   original: true
   confidence: high
+- id: S27
+  url: "https://x.com/heynavtoor/status/2128459481352937915"
+  author: "Nav Toor"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A reply. He says everyone is checking their bitcoin, and that the same kind of locks protect bank apps and chats. The parent was not fetched. His line."
+  excerpt: "the same kind of locks protect our bank apps and chats too"
+  original: true
+  confidence: high
+- id: S28
+  url: "https://x.com/heynavtoor/status/2128459947956707469"
+  author: "Nav Toor"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A reply. He asks whether stablecoins were supposed to kill the dollar, and says they are now its best customer. The parent was not fetched. His framing. Not a market finding."
+  excerpt: "now they are its best customer"
+  original: true
+  confidence: high
+- id: S29
+  url: "https://x.com/heynavtoor/status/2128460447611600937"
+  author: "Nav Toor"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A reply. He calls it the longest bear market ever and says people are still saying buy the dip. That label is his. Not checked. Not an opportunity."
+  excerpt: "longest bear market ever"
+  original: true
+  confidence: high
+- id: S30
+  url: "https://x.com/heynavtoor/status/2128460699454390680"
+  author: "Nav Toor"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A founder retelling. He says a Cisco vice president quit in 2011, about 40 engineers followed, the app was Zoom, and the US turned down Eric Yuan's visa eight times. The text stops at He barely. His figures. Not checked. Not an opportunity."
+  excerpt: "The US turned down his visa eight times."
+  original: true
+  confidence: high
+- id: S31
+  url: "https://x.com/heynavtoor/status/2128490432816685196"
+  author: "Nav Toor"
+  published: "2026-12-03"
+  researched: "2026-12-04"
+  type: x_post
+  description: "A founder retelling. He says two college seniors pitched Paul Graham in 2005, the site they built next sold for $10 million, and today it is worth about $18.8 billion. He names Reddit, Steve Huffman, and Alexis Ohanian. The stored text ends at the two names. Those amounts are his. Not checked. Not an opportunity."
+  excerpt: "sold for $10 million. Today it's worth about $18.8 billion."
+  original: true
+  confidence: high
