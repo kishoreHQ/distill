@@ -294,3 +294,43 @@
   excerpt: "Separate permissions. Short-lived credentials. CloudTrail auditability."
   original: true
   confidence: high
+- id: S30
+  url: "https://x.com/techyoutbe/status/2128932329817264308"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says he enrolled for a Claude Architect cert and asks for tips to finish in three weeks. His plan. Not a placement result."
+  excerpt: "Enrolled for Claude Architect Cert. - any tips to crack in 3 weeks"
+  original: true
+  confidence: high
+- id: S31
+  url: "https://x.com/techyoutbe/status/2128739830620357037"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "An incident-response hook says a candidate claimed secrets are never stored in Git, then a production AWS key is committed. The stored text cuts off at 9:02 AM. Not a procedure. He is not promoted."
+  excerpt: "We never store secrets in Git. Our pipelines are completely secure."
+  original: true
+  confidence: high
+- id: S32
+  url: "https://x.com/techyoutbe/status/2128818347961643018"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "A 2027 cybersecurity roadmap lists Linux, Python, networking, IAM, ethical hacking, cloud security, and Kubernetes. A list. Not a promotion."
+  excerpt: "AI-Infused Cybersecurity Engineer Roadmap - 2027"
+  original: true
+  confidence: high
+- id: S33
+  url: "https://x.com/techyoutbe/status/2128893600440492384"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He posts Claude Ultra at $0 and says it is for open-source contributors. The page was not fetched. That is a claim price, not his revenue."
+  excerpt: "Claude Ultra at $0 (claim now)"
+  original: true
+  confidence: high

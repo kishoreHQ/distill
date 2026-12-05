@@ -389,3 +389,53 @@
   excerpt: "This is not for a team of one."
   original: true
   confidence: medium
+- id: S40
+  url: "https://x.com/Saboo_Shubham_/status/2128933361783918864"
+  author: "Shubham Saboo"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says Gemini 4 Neon is everywhere and quotes a Vercel CEO line that very little is something Neon plus a link cannot do, with a tip to give it a design.md. The quote is his reporting. The page was not fetched. He works on the product."
+  excerpt: "Gemini 4 Neon is everywhere."
+  original: true
+  confidence: high
+- id: S41
+  url: "https://x.com/Saboo_Shubham_/status/2128919262807114060"
+  author: "Shubham Saboo"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says Gemini for Business is one agent across surfaces, with cloud threads synced to desktop, Gmail, Drive, Chrome, and long-running agents in the cloud. The stored text cuts off. Employer product."
+  excerpt: "This is exactly the problem Gemini for business will solve for you."
+  original: true
+  confidence: high
+- id: S42
+  url: "https://x.com/Saboo_Shubham_/status/2128901300901589062"
+  author: "Shubham Saboo"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says work needs a desktop app that can see and control the computer while spinning agents and sub-agents in the cloud. His product line."
+  excerpt: "a desktop app that can see and control everything on your computer"
+  original: true
+  confidence: high
+- id: S43
+  url: "https://x.com/Saboo_Shubham_/status/2128900103784268042"
+  author: "Shubham Saboo"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He lists Gemini 4 Live, Gemini 4 Live Translate, CellGemma, MedGemma 2 as open models on Gemma 4, a scientific literature plugin in Antigravity, and Pillowfort from Google Labs. Employer list. The pages were not fetched."
+  excerpt: "CellGemma and MedGemma 2 - OPEN models built on Gemma 4"
+  original: true
+  confidence: high
+- id: S44
+  url: "https://x.com/Saboo_Shubham_/status/2128749031606431928"
+  author: "Shubham Saboo"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He posts Gemini 4 Neon on recursive self-improvement. The page was not fetched. Employer product."
+  excerpt: "Gemini 4 Neon on Recursive Self Improvement."
+  original: true
+  confidence: high

@@ -518,3 +518,63 @@
   excerpt: "The Google Gemini app now officially supports Gemini 4 Carbon!"
   original: true
   confidence: high
+- id: S53
+  url: "https://x.com/theo/status/2128958902129832313"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says to be careful using gpt-6.2-sol as a reviewer with Gemini 4 Neon, because Neon turned a 400-line hotkey change into 5,000 lines and ignored his instruction not to let reviews cause scope creep. Those counts are his. This does not settle telemetry."
+  excerpt: "Neon just took a 400 loc hotkey change and made it 5,000 lines of slop"
+  original: true
+  confidence: high
+- id: S54
+  url: "https://x.com/theo/status/2128944988834931080"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says the labs that contributed most heavily to T3 Code are DeepMind and xAI. His credit line. Not a telemetry disclosure."
+  excerpt: "the labs who contributed most heavily to T3 Code are Deepmind and xAI"
+  original: true
+  confidence: high
+- id: S55
+  url: "https://x.com/theo/status/2128946404622290950"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says he does not want to call T3 Code a Claude company too hard. His positioning."
+  excerpt: "I just don’t want to “we see ourselves as a Claude company” too hard"
+  original: true
+  confidence: high
+- id: S56
+  url: "https://x.com/theo/status/2128965603801419944"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says to move agents off the laptop. A later reply says cloud is not much better and to put computers in the apartment on T3 Code."
+  excerpt: "move your damn agents off your laptop"
+  original: true
+  confidence: high
+- id: S57
+  url: "https://x.com/theo/status/2128969328263626956"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says cloud is not much better and to set up computers in the apartment with T3 Code. His hosting note."
+  excerpt: "Cloud isn't much better. Just get some computers at your apartment set up with t3 code"
+  original: true
+  confidence: high
+- id: S58
+  url: "https://x.com/theo/status/2129007963537097014"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says someone used their source code and put more effort into a video than into building. The repo was not fetched. That accusation is not verified here. It does not settle telemetry."
+  excerpt: "It's not \"inspiration\" it's literally our code."
+  original: true
+  confidence: high

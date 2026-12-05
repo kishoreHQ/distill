@@ -239,3 +239,13 @@
   excerpt: "Make it public"
   original: true
   confidence: high
+- id: S25
+  url: "https://x.com/ironfisto/status/2128911405957181807"
+  author: "Mukul Lohar"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says journaling this year gave him clarity on what to do, when to do it, and what he is grateful for. Personal. The bearer-token rule is not restated."
+  excerpt: "One good thing about this year i started journaling."
+  original: true
+  confidence: high

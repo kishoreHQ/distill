@@ -8,7 +8,7 @@ other_identities: [https://github.com/tw93, https://tw93.fun, https://weekly.tw9
 website: https://tw93.fun
 organization: Independent developer (Mole, Pake, Kami, MiaoYan, Waza, Kaku)
 role: Indie open-source developer / product maker (legal name not stated in sources read)
-research_date: 2026-12-04
+research_date: 2026-12-05
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -32,6 +32,7 @@ status: verified
 - **Communities:** Chinese dev community on X/blog; global OSS users (multi-language READMEs) [S5][S6].
 
 ## C. Core philosophy
+- **2026-12-05.** The collection was capped at 50 fetched posts, so older posts in the window are missing. He does not restate Mole at $15.20, $19, or $10, and he does not restate the free CLI. He writes that he is doing it for fun, that he does not like product-shilling, and that he likes making the product for people to use [S57] (https://x.com/HiTw93/status/2128846691818426454). The sentence is Chinese. That English line is our reading of it. He says he likes to hand-write the posts [S58] (https://x.com/HiTw93/status/2128832326385975386), and that one post took more than two hours of typing because he checked orders one by one [S59] (https://x.com/HiTw93/status/2128810116233544051). The free CLI is not restated and is not withdrawn. [observed statement]
 - **2026-12-04.** Mole at $15.20 instead of $19, and Windows at $10, are the baseline. Those prices are his. This window does not restate them. He says the CLI has iterated for 4 years, that the CLI can be used by your AI, and that you use the app [S51] (https://x.com/HiTw93/status/2128312081778917790). That post does not say free. The free CLI line [S50] is not restated and is not withdrawn. He says try PAKELOVE, and that it can stack a discount [S52] (https://x.com/HiTw93/status/2128364571685691641). No dollar amount is in that post. It does not restate 0.72. It is not a new Mole price and not a forecast. He says Mole for Mac and Windows cleans Claude Code, Codex, and Cursor residue in one place [S53] (https://x.com/HiTw93/status/2128490247545594238). Nothing used in the last 24 hours is listed. Removals go to the Trash or the Recycle Bin. Caches and old CLI builds are ticked by default. Chats are unticked, with a retention window per tool. Leftovers of removed tools are included. On the Mac he also names worktrees, CLIs unused for 30 days, and broken hook and MCP entries. A worktree shows up only when git proves it holds nothing unique. Those rules are his. No price is in that post. The page was not fetched. He says Linux is not currently supported, that Mole already supports Windows and Mac, and that there is a Mole CLI on Linux [S54] (https://x.com/HiTw93/status/2128491640411374070). He does not call that CLI free. The linked page was not fetched. He says completed items can be deleted, in his view, that a smart agent should do that after the work, and that you can expand to look [S55] (https://x.com/HiTw93/status/2128496532924342675). The parent was not fetched. He says he has not dealt with the keys yet because of security concerns, and that he still leans toward being more secure [S56] (https://x.com/HiTw93/status/2128510079314043285). The parent was not fetched, so the other cleanup is not named. He does not restate the Gemini 4 prices [S48] or the 10 to 15 MB line [S49]. The other posts were read. They are tea, thanks, and short replies. A reply asks if 269 is two big boxes. That is tea. It is not a Mole price. A reply says he used dodopayments then. The parent was not fetched. That is not a price. [observed statement]
 - **2026-12-03.** He does not restate Mole at $15.20 or $19. He states Gemini 4 prices: Carbon at $4 in and $20 out, Neon at $3 and $15, Hydrogen at $1.50 and $7.50, and a 199-dao Ultra month [S48] (https://x.com/HiTw93/status/2127962388964209023). Those prices are his comparison, not a new Mole price. He says a Pake app is a standalone download of about 10 to 15 MB, unlike a PWA [S49] (https://x.com/HiTw93/status/2128135623005630646). He says the open-source CLI stays free and updates more often than the app [S50] (https://x.com/HiTw93/status/2128141660932702407). The free CLI is restated. [observed statement]
 - **2026-12-02.** He says the last 3 hours of Mole Black Friday are 20% off, $15.20 instead of $19, for Mac and Windows [S45] (https://x.com/HiTw93/status/2127693419715952814). A reply says MOLE90 is 10% off Mac and MOLEAGAIN is Windows for $10 [S46] (https://x.com/HiTw93/status/2127790304573174038). He says a Duo version for three devices is coming mid-to-late December [S47] (https://x.com/HiTw93/status/2127790465227641198). Those prices are his. The free Mac CLI is not restated in these posts and is not withdrawn. This window was not capped at 75. [observed statement]
@@ -49,6 +50,7 @@ status: verified
 - **Trust:** protect account reputation; avoid grey-market AI accounts [S11].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-05.** No new Mole feature and no new dollar price. The capped rows are replies. The free CLI is not restated and is not withdrawn [S57].
 - **2026-12-04.** Mole cleanup for Mac and Windows, with a 24-hour exclusion and the Trash or Recycle Bin [S53]. Linux is not supported. A CLI exists on Linux [S54]. Keys are not handled yet, for security [S56]. No new Mole dollar price. $15.20, $19, and $10 are not restated. The free CLI is not restated and is not withdrawn.
 - **Tools, 2026-12-03.** Pake versus a PWA [S49]. Carbon, Neon, and Hydrogen at the prices he states [S48]. Mole's free CLI is restated [S50]. No new Mole dollar price.
 - **Tools, 2026-12-02.** Mole at the prices he states [S45][S46]. Duo is not shipped in the post [S47].
@@ -101,6 +103,7 @@ status: verified
 - Problem: testing across OSs/devices. Steps: wipe old laptops/phones, install target OSs, connect via SSH/remote, let agents run builds/tests there. Cost: ~$0. Complexity: low–medium. Metric: platforms covered per release.
 
 ## F. Evidence summary
+- **2026-12-05 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 599 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z. tw93 was capped at 50 fetched posts, so older posts in the window are missing. No Mole dollar price is in the fetched rows.
 - **2026-12-04.** Appended 25 posts (25 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 549 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. This window was not capped. No post restates $15.20, $19, or the $10 Windows price. The free CLI line is not restated.
 - **2026-12-03 refresh.** Appended 37 posts (37 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 524 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 28 posts (28 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 487 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
@@ -122,6 +125,7 @@ status: verified
 - Many X posts are lifestyle (concerts, gadgets) — low signal.
 
 ## H. Practical applications for Kishore
+- **2026-12-05.** Do not read a new Mole price into this window. None is stated [S57]. The free CLI is not withdrawn.
 - **2026-12-04.** The $15.20, $19, and $10 lines are not restated. Do not turn that into a forecast. PAKELOVE names no amount [S52]. The cleanup rules [S53] are his product note.
 - **2026-12-03.** The model prices [S48] are his comparison. They are not a Mole forecast. The free CLI line [S50] is restated.
 - **2026-12-02.** The $19 and the $10 [S45][S46] are his prices, not a forecast and not a new claim that the Mac CLI stopped being free.
@@ -134,6 +138,7 @@ status: verified
 - **Board eligibility:** ai-engineering (agent practice depth), startup (OSS→paid demonstrated), automation (support automation threshold, agent rigs). Not creator (Chinese-language audience growth not analysed).
 
 ## I. Profile evolution
+- **2026-12-05.** Before, Mole cleanup skipped the last 24 hours and Linux was not currently supported [S53][S54], and the free CLI was not restated. After, this capped window does not restate Mole, the cleanup, or a dollar price. He says he does not like shilling and likes making the product [S57]. The free CLI is not restated and is not withdrawn.
 - **2026-12-04.** Before, he did not restate $15.20, $19, or $10. He stated Gemini 4 prices [S48], put Pake at about 10 to 15 MB [S49], and restated that the open-source CLI stays free [S50]. After, he does not restate those dollar prices, those model prices, the 10 to 15 MB line, or the word free. He says the CLI has iterated for 4 years and is for your AI, while you use the app [S51]. He describes Mole cleanup for Mac and Windows [S53]. He says Linux is not currently supported and a CLI exists on Linux [S54]. The free CLI line is not withdrawn.
 - **2026-12-03.** Before, Mole was $15.20 instead of $19 and a Windows copy was $10 [S45][S46], and the free Mac CLI was not restated. After, he does not restate those dollar prices. He restates that the open-source CLI stays free [S50] and distinguishes Pake from a PWA [S49].
 - **2026-12-02.** Before, he did not restate $15.20 and the 刀 prices were not a Mole list price [S37]. After, he states $15.20 instead of $19 [S45] and a $10 Windows code [S46]. The free Mac build is not withdrawn.
@@ -150,6 +155,7 @@ status: verified
 - **2026-11-29.** Before, he disliked marketing Mole and called an 8折 a burden [S25], and the dollar price stayed $15.20 with the Mac CLI free [S20][S23]. After, this window does not restate the dollar price. The new model is the one-person company whose employee is a Mac Mini [S26][S27]. The free Mac build is not withdrawn.
 
 ## Changelog
+- **2026-12-05.** Capped at 50. No Mole dollar price. He does not like shilling and likes making the product [S57]. Hand-written posts [S58][S59]. The free CLI is not withdrawn.
 - **2026-12-04.** $15.20, $19, and Windows $10 are not restated. The free CLI is not restated and is not withdrawn [S51]. PAKELOVE stacks, with no amount [S52]. Mole cleanup for Mac and Windows [S53]. Linux is not supported. A CLI is on Linux [S54]. Keys are still open, for security [S56].
 - **2026-12-03.** Model prices are his, not a new Mole price [S48]. Pake is a standalone app of about 10 to 15 MB [S49]. Open-source CLI stays free [S50].
 - **2026-12-02.** $15.20 instead of $19 [S45]. Windows at $10 with a code [S46]. Duo not shipped yet [S47].

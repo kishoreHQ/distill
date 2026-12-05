@@ -268,3 +268,13 @@
   excerpt: "Linear is eating the world"
   original: true
   confidence: high
+- id: S28
+  url: "https://x.com/lennysan/status/2128904252085137545"
+  author: "Lenny Rachitsky"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says everyone says AI means you do not need to hire juniors anymore, and that Atlassian is doing the opposite. The linked page was not fetched. No guest is named in the post."
+  excerpt: "Everyone says AI means you don’t need to hire juniors anymore. Atlassian is doing the opposite."
+  original: true
+  confidence: high

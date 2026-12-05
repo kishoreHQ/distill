@@ -240,3 +240,13 @@
   excerpt: "they simply move on"
   original: true
   confidence: high
+- id: S25
+  url: "https://x.com/thedankoe/status/2128911886167023722"
+  author: "Dan Koe"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says growth requires doing something new, and that a person has to take on more than they can handle and become someone who can handle it. His line. It does not withdraw the 99.9% line."
+  excerpt: "you have to do something new if you want to grow."
+  original: true
+  confidence: high

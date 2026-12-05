@@ -7,7 +7,7 @@
       "id": "infra-cost-audit",
       "title": "Agent-assisted infra and vendor cost audit for a small SaaS",
       "file": "opportunities/infra-cost-audit.yaml",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -77,6 +77,18 @@
           "source": "S45",
           "url": "https://x.com/levelsio/status/2128007946017910801",
           "note": "He says software spending will concentrate at AI labs and show up later as savings. The sentence cuts off. A theory, not a new savings figure. Score unchanged."
+        },
+        {
+          "profile": "pieter-levels",
+          "source": "S61",
+          "url": "https://x.com/levelsio/status/2128805099736801309",
+          "note": "Web hosting is a commodity at $5 a month, in his words. Not a new savings figure for the audit."
+        },
+        {
+          "profile": "pieter-levels",
+          "source": "S65",
+          "url": "https://x.com/levelsio/status/2128743828937121998",
+          "note": "Use ML-KEM. A one-line reply. Not an audit procedure."
         }
       ],
       "non_claims": [
@@ -97,7 +109,7 @@
       "id": "agentic-devops-pipeline",
       "title": "Issue-to-PR pipeline with a human gate and owner-attributable identity",
       "file": "opportunities/agentic-devops-pipeline.yaml",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -275,6 +287,24 @@
           "source": "S36",
           "url": "https://x.com/Pavan_Belagatti/status/2128350146773848274",
           "note": "An AI software factory does not replace CI/CD. His reply. Score unchanged."
+        },
+        {
+          "profile": "mischa-van-den-burg",
+          "source": "S28",
+          "url": "https://x.com/mischavdburg/status/2128882290054816069",
+          "note": "A model cannot hold the enterprise system, so somebody has to. His reason. Score unchanged."
+        },
+        {
+          "profile": "theo-browne",
+          "source": "S53",
+          "url": "https://x.com/theo/status/2128958902129832313",
+          "note": "A reviewer ignored his instruction not to let reviews cause scope creep. His counts. Not a settled telemetry post."
+        },
+        {
+          "profile": "peter-steinberger",
+          "source": "S47",
+          "url": "https://x.com/steipete/status/2128962741964869684",
+          "note": "Use a better harness because something can access the local computer. CLI-first is not withdrawn."
         }
       ],
       "non_claims": [
@@ -293,7 +323,7 @@
       "id": "open-core-cli",
       "title": "Free DevOps CLI with a paid desktop app, shipped slowly",
       "file": "opportunities/open-core-cli.yaml",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "status": "hypothesis",
       "domains": [
         "developer-tools-oss",
@@ -447,6 +477,12 @@
           "source": "S53",
           "url": "https://x.com/HiTw93/status/2128490247545594238",
           "note": "Mole cleanup for Mac and Windows, with a 24-hour exclusion and the Trash or Recycle Bin. No dollar amount. Score unchanged."
+        },
+        {
+          "profile": "tw93",
+          "source": "S57",
+          "url": "https://x.com/HiTw93/status/2128846691818426454",
+          "note": "He does not like shilling and likes making the product. No new Mole dollar price. The free CLI is not withdrawn. Score unchanged."
         }
       ],
       "non_claims": [
@@ -465,7 +501,7 @@
       "id": "cited-runbook-answers",
       "title": "Cited answers over a team's own Linux and incident notes",
       "file": "opportunities/cited-runbook-answers.yaml",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "status": "hypothesis",
       "domains": [
         "ai-engineering-agents",
@@ -553,7 +589,7 @@
       "id": "narrow-workflow-saas",
       "title": "One narrow workflow tool, kept beside a day job",
       "file": "opportunities/narrow-workflow-saas.yaml",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "status": "hypothesis",
       "domains": [
         "indie-hacking",
@@ -695,6 +731,36 @@
           "source": "S38",
           "url": "https://x.com/techie_piyush/status/2128479745042190353",
           "note": "A reply says around $850 MRR and that $10k MRR has to wait. The product is not named. Self-reported. Score unchanged."
+        },
+        {
+          "profile": "pieter-levels",
+          "source": "S56",
+          "url": "https://x.com/levelsio/status/2128798637958582422",
+          "note": "$100 a month versus $5,000 a month, which he calls 100x. $100 versus $5,000 is 50 times. His prices. Not a target."
+        },
+        {
+          "profile": "pieter-levels",
+          "source": "S57",
+          "url": "https://x.com/levelsio/status/2128873197147992172",
+          "note": "A reply says 50x cheaper. It does not match the 100x wording. Score unchanged."
+        },
+        {
+          "profile": "pieter-levels",
+          "source": "S60",
+          "url": "https://x.com/levelsio/status/2128873774561087977",
+          "note": "Most SaaS has no network effects, in his words."
+        },
+        {
+          "profile": "pieter-levels",
+          "source": "S62",
+          "url": "https://x.com/levelsio/status/2128804921227223392",
+          "note": "Cheap automation, then price competition. A prediction. Score unchanged."
+        },
+        {
+          "profile": "piyush-sachdeva",
+          "source": "S42",
+          "url": "https://x.com/techie_piyush/status/2128731408013389866",
+          "note": "Talk is cheap, here are the numbers. The image was not read. No new MRR in the text."
         }
       ],
       "non_claims": [

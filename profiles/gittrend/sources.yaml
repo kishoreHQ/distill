@@ -128,3 +128,43 @@
   excerpt: "1. n8n-io/nod"
   original: true
   confidence: high
+- id: S14
+  url: "https://x.com/GitTrend0x/status/2128844354059944019"
+  author: "GitTrend"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "The day list leads with a Jev ecosystem and names Needle, GoodHunch, HookVault, a jev-use-case plugin, and judgment-calibrate. Aggregator feed. The repos were not fetched. Not a person's philosophy."
+  excerpt: "Jev 决策核生态又燃爆了"
+  original: true
+  confidence: high
+- id: S15
+  url: "https://x.com/GitTrend0x/status/2128814216928706654"
+  author: "GitTrend"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "A day list of agent skills names declaude and freeze-anything, among others. Aggregator feed. The repos were not fetched. A mention is not a recommendation."
+  excerpt: "tornikeo 的 declaude 代码法医"
+  original: true
+  confidence: high
+- id: S16
+  url: "https://x.com/GitTrend0x/status/2128776458453516711"
+  author: "GitTrend"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "A Grok Bot day list summarizes other people's posts, including a claim that one setup saves $200 a month. That figure is the feed's summary of someone else. Not an opportunity. A security-checkup item is a link, not a procedure."
+  excerpt: "Grok Bot 实战玩法又燃爆了"
+  original: true
+  confidence: high
+- id: S17
+  url: "https://x.com/GitTrend0x/status/2128746257703158103"
+  author: "GitTrend"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "A Pi-extension day list names pi-google-node, pi-attach, pi-task-status, KATIP, and pi-term-overlay. Aggregator feed. The repos were not fetched."
+  excerpt: "Pi 扩展生态又燃爆了"
+  original: true
+  confidence: high

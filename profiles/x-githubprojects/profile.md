@@ -8,7 +8,7 @@ other_identities: [https://ko-fi.com/githubprojects]
 website: https://ko-fi.com/githubprojects
 organization:            # unofficial; operator not identified
 role:
-research_date: 2026-12-04
+research_date: 2026-12-05
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: verified
 - No first-party expertise, philosophy or products evidenced.
 
 ## C. Core philosophy
+- **2026-12-05.** The newest substantive item is IKEA furniture as 3D models [S27] (https://x.com/GithubProjects/status/2128995277097087417). serve-sim streams an iOS Simulator so an agent can see and control it [S28] (https://x.com/GithubProjects/status/2128956529508536735). fframes renders video from Rust and the feed claims over 30x Remotion [S29] (https://x.com/GithubProjects/status/2128889070541799623). TinyGo runs Go on microcontrollers [S30] (https://x.com/GithubProjects/status/2128686988010434934). Aggregator feed. The repos were not fetched. Not a person's philosophy. [observed statement]
 - **2026-12-04.** The feed names Cyber Detective's OSINT tools collection [S24] (https://x.com/GithubProjects/status/2128370401961205840), Nightshift as an open-source plugin for Claude Code, Codex, and Cursor [S25] (https://x.com/GithubProjects/status/2128399344902733951), and OhMyGame [S26] (https://x.com/GithubProjects/status/2128460254413533492). Other rows name Profiles4limbo, SurfSense, DeepInfer, Memanto, and Happier. One row is only an explore link. One post names no repository. The repos were not fetched. Feed items, not recommendations. [observed statement]
 - **2026-12-03.** The feed says zeroshot makes Claude Code and Codex pass an independent review and tests before merge [S23] (https://x.com/GithubProjects/status/2127969006246404450). The repo was not fetched. A feed item, not a recommendation. [observed statement]
 - **2026-12-02.** The feed describes Folkbench as a one-click switch of Claude Code, Codex, and Gemini CLI across relay providers [S21] (https://x.com/GithubProjects/status/2127707785479737693), and a self-hosted web file manager [S22] (https://x.com/GithubProjects/status/2127602354061267124). Aggregator. Repos were not fetched. Not a recommendation. [observed statement]
@@ -43,6 +44,7 @@ status: verified
 - No evidence found (aggregator). Implicit editorial stance: "open-source alternative to paid tool" [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-05.** IKEA 3D models [S27], serve-sim [S28], fframes [S29], and TinyGo [S30]. A mention is not a recommendation. serve-sim is not a reason to point an agent at a phone or a simulator.
 - **Tools, 2026-12-04.** Cyber Detective's OSINT tools collection [S24], Nightshift [S25], and OhMyGame [S26], as the feed names them. Not recommendations.
 - **Tools, 2026-12-03.** zeroshot, as the feed describes it [S23]. Not a recommendation.
 - **Tools, 2026-12-02.** Folkbench and the file manager, as the feed describes them [S21][S22]. Not recommendations.
@@ -67,6 +69,7 @@ status: verified
 - Success metric: % of surfaced tools Kishore actually trials.
 
 ## F. Evidence summary
+- **2026-12-05 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 195 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z.
 - **2026-12-04 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 183 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z.
 - **2026-12-03 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 173 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 161 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
@@ -85,6 +88,7 @@ status: verified
 - Popularity ≠ expertise: large follower count does not imply vetted recommendations.
 
 ## H. Practical applications for Kishore
+- **2026-12-05.** Do not treat the feed blurbs [S27][S28][S29][S30] as build instructions. The 30x line is the feed's claim. The repos were not fetched.
 - **2026-12-04.** Do not treat the blurbs [S24][S25][S26] as controls to install from this file. The repos were not fetched.
 - **2026-12-03.** Do not treat the zeroshot blurb [S23] as a control to install from this file. The repo was not fetched.
 - **2026-12-02.** Do not install from the blurbs [S21][S22]. The repos were not fetched.
@@ -94,6 +98,7 @@ status: verified
 - Board eligibility: none (aggregator; not an expert). Signal-feed only.
 
 ## I. Profile evolution
+- **2026-12-05.** Before, Nightshift, an OSINT collection, and OhMyGame were the named items [S25][S24][S26]. After, the newest substantive item is IKEA 3D models [S27], with serve-sim [S28], fframes [S29], and TinyGo [S30]. Still an aggregator.
 - **2026-12-04.** Before, zeroshot was a feed item [S23]. After, the feed names an OSINT tools collection [S24], Nightshift [S25], and OhMyGame [S26]. Still an aggregator.
 - **2026-12-03.** Before, Folkbench was a feed item [S21]. After, zeroshot is the review-before-merge item [S23]. Still an aggregator.
 - **2026-12-02.** More feed items. Folkbench is the one that names three harnesses [S21]. Still an aggregator.
@@ -107,6 +112,7 @@ status: verified
 - **2026-11-29.** Still an aggregator. No person to put on a board. The new names do not change that.
 
 ## Changelog
+- **2026-12-05.** IKEA 3D models [S27]. serve-sim [S28]. fframes, 30x is the feed's claim [S29]. TinyGo [S30]. Feed items. Repos not fetched.
 - **2026-12-04.** Cyber Detective's OSINT tools collection [S24], Nightshift [S25], and OhMyGame [S26]. Feed items. Repos not fetched.
 - **2026-12-03.** zeroshot, independent review before merge [S23]. Feed item. Repo not fetched.
 - **2026-12-02.** Folkbench [S21] and a self-hosted file manager [S22]. Feed items. Repos not fetched.

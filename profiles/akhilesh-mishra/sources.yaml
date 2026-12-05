@@ -332,3 +332,33 @@
   excerpt: "a database should never get kill -9 first"
   original: true
   confidence: high
+- id: S34
+  url: "https://x.com/livingdevops/status/2128793856892407966"
+  author: "Akhilesh Mishra"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says everyone will migrate off RSA-2048 to post-quantum encryption, and that companies spent the last two years cutting infrastructure teams. His forecast. Not a rate."
+  excerpt: "Everyone is going to migrate away from RSA-2048 to post quantum encryption"
+  original: true
+  confidence: high
+- id: S35
+  url: "https://x.com/livingdevops/status/2128725641554264119"
+  author: "Akhilesh Mishra"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says Kubernetes users are moving from sidecars to eBPF tools and names Cilium, Calico, and Falco. The stored text cuts off at 'So here is the simple'. Not a guide."
+  excerpt: "Kubernetes users are ditching sidecars and quietly moving to eBPF-based tools."
+  original: true
+  confidence: high
+- id: S36
+  url: "https://x.com/livingdevops/status/2128817004471804371"
+  author: "Akhilesh Mishra"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "A reply says migrating sensitive apps, data, and databases is not a code change and takes a controlled approach. The parent was not fetched."
+  excerpt: "It's not a code change, migrating sensitive apps, data, dbs ll take a controlled approach"
+  original: true
+  confidence: high

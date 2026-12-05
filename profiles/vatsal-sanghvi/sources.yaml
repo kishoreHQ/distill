@@ -238,3 +238,23 @@
   excerpt: "i think most ai companies are now SF HQed global cos"
   original: true
   confidence: high
+- id: S25
+  url: "https://x.com/vatsal_sanghvi/status/2128776642248249625"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says December has been full of experiments at work, that two friends are getting married, and that he is still figuring things out. Personal. He is not promoted."
+  excerpt: "we’re all over the place with work because of so many experiments"
+  original: true
+  confidence: high
+- id: S26
+  url: "https://x.com/vatsal_sanghvi/status/2128891831765340252"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says if he is determined enough he will find a way through a hard problem with no resources. A personal line. Not a product principle."
+  excerpt: "i’ll still find a way through if i am determined enough"
+  original: true
+  confidence: high

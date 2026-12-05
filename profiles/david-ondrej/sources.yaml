@@ -369,3 +369,13 @@
   excerpt: "the government is lying about the numbers"
   original: true
   confidence: high
+- id: S38
+  url: "https://x.com/DavidOndrej1/status/2128969021907141080"
+  author: "David Ondrej"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "The only new row is the word huge. The parent was not fetched. He does not restate the seven-day line or Cloudroom. The never-says-no ad is not withdrawn."
+  excerpt: "huge"
+  original: true
+  confidence: high

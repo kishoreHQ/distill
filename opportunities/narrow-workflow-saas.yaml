@@ -1,6 +1,6 @@
 id: narrow-workflow-saas
 title: One narrow workflow tool, kept beside a day job
-as_of: '2026-12-04'
+as_of: '2026-12-05'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'A single workflow tool with an official platform API, a small paid tier, and public metrics, built beside employment rather than instead of it. Piyush Sachdeva''s ReelDrop posts are the evidence for the shape: he states 56 paid users and $694 MRR on day 104, and he also states that a platform-dependent tool needs the platform''s approval. The opportunity is the shape. It is not "build another Instagram DM product", and his numbers are not a target to promise.
@@ -15,7 +15,7 @@ dimensions:
     note: One founder reports paying users for one tool. That is a data point, not a category study.
   evidence_strength:
     score: 6
-    note: The day-104 numbers are in his own post and are self-reported. The post text in the ledger is truncated. The 2026-11-30 ARR line is also self-reported and does not name the product, so the score stays 6. On 2026-12-02 the $750 MRR line also omits the product name, and the ReelDrop free-plan counts are still his. On 2026-12-04 he writes $10k ARR done and a reply says about $850 MRR. Neither names the product. The score stays 6.
+    note: The day-104 numbers are in his own post and are self-reported. The post text in the ledger is truncated. The 2026-11-30 ARR line is also self-reported and does not name the product, so the score stays 6. On 2026-12-02 the $750 MRR line also omits the product name, and the ReelDrop free-plan counts are still his. On 2026-12-04 he writes $10k ARR done and a reply says about $850 MRR. Neither names the product. The score stays 6. On 2026-12-05 the numbers image was not read, so no new MRR is in the text. The score stays 6.
   fit_with_kishore_skills:
     score: 7
     note: Shipping a small service fits the spec. ReelDrop's Instagram domain does not. Fit is for the operating shape, not for that market.
@@ -24,7 +24,7 @@ dimensions:
     note: His post is day 104, with a day job still in the picture according to the batch summary. That is not a weekend.
   competition_gap:
     score: 4
-    note: His own later post says Claude shipped an Instagram scheduler and comment-DM tool. On 2026-11-25 Levels says labs will try to take over the OS. Same direction. The score stays 4. Piyush's 25% sale is not new demand.
+    note: His own later post says Claude shipped an Instagram scheduler and comment-DM tool. On 2026-11-25 Levels says labs will try to take over the OS. Same direction. The score stays 4. Piyush's 25% sale is not new demand. On 2026-12-05 Levels says most SaaS has no network effects and that prices drop after cheap automation. He calls the same saving both 100x and 50x. The score stays 4.
   monetization_clarity:
     score: 7
     note: He shows a paid tier and an MRR line. The ledger also says many of the payments were lifetime deals, so MRR is not the whole story. On 2026-11-28 he says the pricing model stays the same with the ChatGPT integration. No new MRR. On 2026-11-30 he says close to $10k ARR and does not name the product, and the free-lunch reply states no price. The score stays 7.
@@ -96,6 +96,26 @@ evidence:
   source: S38
   url: https://x.com/techie_piyush/status/2128479745042190353
   note: A reply says around $850 MRR and that $10k MRR has to wait. The product is not named. Self-reported. Score unchanged.
+- profile: pieter-levels
+  source: S56
+  url: https://x.com/levelsio/status/2128798637958582422
+  note: $100 a month versus $5,000 a month, which he calls 100x. $100 versus $5,000 is 50 times. His prices. Not a target.
+- profile: pieter-levels
+  source: S57
+  url: https://x.com/levelsio/status/2128873197147992172
+  note: A reply says 50x cheaper. It does not match the 100x wording. Score unchanged.
+- profile: pieter-levels
+  source: S60
+  url: https://x.com/levelsio/status/2128873774561087977
+  note: Most SaaS has no network effects, in his words.
+- profile: pieter-levels
+  source: S62
+  url: https://x.com/levelsio/status/2128804921227223392
+  note: Cheap automation, then price competition. A prediction. Score unchanged.
+- profile: piyush-sachdeva
+  source: S42
+  url: https://x.com/techie_piyush/status/2128731408013389866
+  note: Talk is cheap, here are the numbers. The image was not read. No new MRR in the text.
 risks:
 - Using his MRR as a personal goal would turn one self-report into a promise. The score does not do that.
 - A tool that depends on another company's API can be cloned by that company or by a lab.

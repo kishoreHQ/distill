@@ -8,7 +8,7 @@ other_identities: [https://www.alexfinn.ai, https://www.skool.com/vibe-coding-ac
 website: https://www.alexfinn.ai
 organization: Henry Intelligent Machines (HIM); Creator Buddy
 role: Founder/CEO (self-described)
-research_date: 2026-12-04
+research_date: 2026-12-05
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -32,6 +32,7 @@ status: verified
 - **Products:** Creator Buddy, Vibe Coding Academy ($99/mo), HIM [S2][S3][S4].
 
 ## C. Core philosophy
+- **2026-12-05.** The only new row is a two-word reply, atta boy [S32] (https://x.com/AlexFinn/status/2128903827244138726). The parent was not fetched. He does not restate Antigravity, Gemini Neon, or an ARR figure. No new ARR. [observed statement]
 - **2026-12-04.** He does not restate the ranking that puts Antigravity first for Gemini Neon [S28]. That ranking is not withdrawn. No new ARR appears. He says Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle are teaming up, and he thinks one or more of these companies broke modern cryptography internally [S29] (https://x.com/AlexFinn/status/2128343998368755909). That is his theory. The announcement was not fetched. He tells Matthew that the vague posting is wildly irresponsible [S30] (https://x.com/AlexFinn/status/2128372452837490740). He says now is the time to use Gemini Neon to build something that changes the world [S31] (https://x.com/AlexFinn/status/2128544025829621953). The money lines in that post are hooks. They are not an ARR. The Cursor-is-dead line [S20] is not in this window and is not withdrawn. [observed statement]
 - **2026-12-03.** He does not restate Cursor is dead or name Ergo. He says a Grok Bot update includes automatic purchases [S27] (https://x.com/AlexFinn/status/2127951066813899114). He says Antigravity is the most important AI tool right now and the best harness for Gemini Neon [S28] (https://x.com/AlexFinn/status/2128256123291746481). Those rankings are his. No new ARR. [observed statement]
 - **2026-12-02.** He says Amazon released Ergo, a 1.1 trillion parameter open-source model made on Amazon's chips, and that open-source models are the future [S26] (https://x.com/AlexFinn/status/2127911616348028998). The announcement was not fetched. The 1.1 trillion figure is his. No new ARR. The Cursor-is-dead line [S20] is not in this post and is not withdrawn. [observed statement]
@@ -45,6 +46,7 @@ status: verified
 - **Mission:** HIM to spread AI value to people who don't use AI [S2].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-05.** No new tool [S32]. The Gemini Neon line is not restated and is not withdrawn.
 - **Tools, 2026-12-04.** Gemini Neon, named again as what to build with [S31]. Antigravity is not restated. No new ARR.
 - **Tools, 2026-12-03.** Grok Bot routines and automatic purchases [S27]. Antigravity as his current top harness [S28].
 - **Tools, 2026-12-02.** Ergo, as he describes it [S26]. The model card was not fetched.
@@ -76,6 +78,7 @@ status: verified
 - Problem: API spend/limits. Steps: run an open-weight coding model locally (or on a rented GPU), point agent runtime at it for bulk tasks, keep frontier models for hard steps. Cost: hardware is expensive ($ thousands) — for Kishore prefer rented GPU/cheap APIs. Risk: his quality claims are personal tests. Metric: $/task, success rate.
 
 ## F. Evidence summary
+- **2026-12-05 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 146 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z. No new ARR.
 - **2026-12-04 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 145 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. No new ARR.
 - **2026-12-03 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 135 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 128 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
@@ -96,6 +99,7 @@ status: verified
 - **Disagreement:** open-weights optimism [S10] vs Theo's "never so behind" [Theo S17]; urges heavy replying while levelsio campaigns against AI-generated replies.
 
 ## H. Practical applications for Kishore
+- **2026-12-05.** The reply [S32] is not a product ranking and not an ARR target.
 - **2026-12-04.** The Gemini Neon line [S31] is a hook. No new ARR appears. Do not treat the cryptography theory [S29] as a finding.
 - **2026-12-03.** The Antigravity ranking [S28] and the Grok Bot purchase feature [S27] are his videos. No new ARR. Not a plan.
 - **2026-12-02.** The Ergo line [S26] is his reading of a lab release. It is not an ARR figure and not a model to treat as audited.
@@ -108,6 +112,7 @@ status: verified
 - **Board eligibility:** creator (core), startup (audience-to-product funnel, but self-reported metrics → lower weight). Not ai-engineering (user, not builder of AI systems), not master.
 
 ## I. Profile evolution
+- **2026-12-05.** Before, he said to use Gemini Neon now and did not restate the Antigravity ranking [S31]. After, this window is one reply [S32]. He does not restate Neon. No new ARR.
 - **2026-12-04.** Before, he ranked Antigravity first as the harness for Gemini Neon [S28], and there was no ARR target. After, he does not restate Antigravity. He says to use Gemini Neon now [S31]. No new ARR appears. The new theory is that companies on a post-quantum push broke modern cryptography internally [S29]. That was not checked.
 - **2026-12-03.** Before, Cursor was dead and Grok Build took its place [S20], and he named Ergo [S26]. After, those lines are not restated. The new ranking is Antigravity plus Gemini Neon [S28], beside another Grok Bot update [S27].
 - **2026-12-02.** Before, he said Cursor is dead and Grok Build takes its place [S20]. After, the only new row is the Ergo announcement [S26]. No new ARR. The Cursor line is not restated and is not withdrawn.
@@ -124,6 +129,7 @@ status: verified
 - **2026-11-29.** Before, the newest lines were a truncated reverse prompt [S16] and a 60% off sale until Monday [S17]. After, the model line is that Neon is the best [S18], and the build line is not to rebuild what exists [S19]. The sale is not repeated here. The seven-agent demo [S14] is not withdrawn.
 
 ## Changelog
+- **2026-12-05.** One reply [S32]. No new ARR. Gemini Neon is not restated.
 - **2026-12-04.** Antigravity ranking not restated and not withdrawn. No new ARR. Gemini Neon is what he says to build with now [S31]. The cryptography-break line is his theory [S29].
 - **2026-12-03.** Antigravity is his top tool and the harness for Neon [S28]. Grok Bot update includes automatic purchases [S27]. No new ARR.
 - **2026-12-02.** Ergo, 1.1 trillion parameters, in his words [S26]. Announcement not fetched. No new ARR.

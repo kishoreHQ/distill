@@ -1962,3 +1962,33 @@
   excerpt: "blow $2000/week on Opus those tasks that Sol could well do in $500 instead."
   original: true
   confidence: medium
+- id: R-53
+  url: "https://x.com/championswimmer/status/2128657429285982418"
+  author: "Arnav Gupta"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says training 10 lakh SDE1s a year is not good for India or for the students, that software engineering is not dead, and that millions of entry-level openings are a thing of the past. The stored text cuts off. His opinion. Not a placement rate."
+  excerpt: "Software engineering is not dead but millions of entry level openings are a thing of the past."
+  original: true
+  confidence: high
+- id: R-54
+  url: "https://x.com/championswimmer/status/2128993399399194668"
+  author: "Arnav Gupta"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says a Ramp list measures growth by how many companies had Ramp spend on a product in 2025 versus 2026, and that PlanetScale looks low because the spend is enterprise. His reading of the list. The list was not fetched."
+  excerpt: "It measures growth in terms of how many companies had Ramp spends towards that product in 2025 vs in 2026."
+  original: true
+  confidence: high
+- id: R-55
+  url: "https://x.com/championswimmer/status/2128949354757259273"
+  author: "Arnav Gupta"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says a model works on the AMD 395, that he is using 4-bit and 6-bit Unsloth quants because 8-bit is too slow, and that the 8-bit still fits in memory. His setup."
+  excerpt: "Works well on the AMD 395 too. 4 and 6 bit quant from unsloth is what I am working with"
+  original: true
+  confidence: high

@@ -8,7 +8,7 @@ other_identities: [https://www.linkedin.com/in/schakraborty007, http://topmate.i
 website:
 organization: Platform9 Systems
 role: Solutions Architect (per X bio and KubeCon India 2026 speaker bio)
-research_date: 2026-12-04
+research_date: 2026-12-05
 confidence: high
 account_type: person
 primary_domain: automation
@@ -31,6 +31,7 @@ status: partial
 - Communities: CNCF India (KubeCon India, KCD Delhi, Cloud Native Kolkata), conference speaker.
 
 ## C. Core philosophy
+- **2026-12-05.** He links an open-source Go CLI that stands up a production-flavored Kubernetes lab from one config.yaml, and he names observability, secrets, identity, GitOps, and security [S22] (https://x.com/itsmesumanc/status/2128935441718264133). He does not say he built it. The page was not fetched. It does not add a principle. He is not promoted. [observed statement]
 - **2026-12-04.** One daily row. He congratulates another account [S21] (https://x.com/itsmesumanc/status/2128403921861566679). It does not add a principle. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-03.** No daily rows. A deepen pass added 25 older posts, from 2025-01-10 through 2025-02-05. They are still mostly tool links, travel, and personal posts. He says he is leaving VMware, now part of Broadcom [S19] (https://x.com/itsmesumanc/status/1882717700335829027). That matches the ex-VMware line already in section A. He calls pod priority and preemption one of the best Kubernetes features [S20] (https://x.com/itsmesumanc/status/1884493092293628057). A share plus an opinion, not a playbook. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-01.** One reply. He says there is no need for an ambulance, and that Yamraj himself is waiting outside [S18] (https://x.com/itsmesumanc/status/2127452298813337751). No technical claim. Not promoted. Research status stays partial. [observed statement]
@@ -40,6 +41,7 @@ status: partial
 - Little opinion content on X; mostly event announcements, certifications, news shares, and some personal/national commentary. Operational philosophy inferred from talk abstracts: move beyond defaults, measure (audit logs, latency metrics) before tuning [S2]. Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-05.** A Go CLI for a Kubernetes lab, as the post names it [S22]. He does not say he built it. The page was not fetched.
 - **2026-12-04.** No new tool and no new principle [S21]. The stateless-versus-VM line [S15] is unchanged.
 - **Tools, 2026-12-03.** Pod priority, as a feature he praises [S20]. The rest of the deepen sample stays shares. Not adopted as a method.
 - **2026-12-01.** No new tool. The reply [S18] is not a method. The stateless-versus-VM line [S15] is unchanged.
@@ -63,6 +65,7 @@ status: partial
 - Steps: enable audit logs -> dashboard apiserver latency by verb/user agent -> identify noisy controllers -> configure APF FlowSchemas -> fix heavy LIST clients. Complexity: high; for large clusters only.
 
 ## F. Evidence summary
+- **2026-12-05 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 174 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z. Not promoted.
 - **2026-12-04 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 173 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. Not promoted. The row does not add a principle.
 - **2026-12-03 refresh.** Appended 25 posts (0 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 172 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z. Not promoted. Oldest new post is 2025-01-10.
 - **2026-12-01 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 147 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. Not promoted. Research status stays partial.
@@ -80,6 +83,7 @@ status: partial
 - No monetization/startup evidence.
 
 ## H. Practical applications for Kishore
+- **2026-12-05.** The lab link [S22] is not a clinic and not a claim that he wrote the tool. He stays partial.
 - **2026-12-04.** The congratulations [S21] does not promote him.
 - **2026-12-03.** The farewell [S19] confirms a role already recorded. The priority line [S20] does not promote him.
 - **2026-12-01.** The reply [S18] is not an operations note, and one post does not promote him.
@@ -89,6 +93,7 @@ status: partial
 - Board eligibility: automation (infra/platform ops). Not creator/startup/master (insufficient evidence).
 
 ## I. Profile evolution
+- **2026-12-05.** Before, one congratulations did not add a principle [S21]. After, one link names a Go CLI for a Kubernetes lab and does not say he built it [S22]. Research status stays partial. Not promoted.
 - **2026-12-04.** Before, older posts reached 2025-01-10 and principles stayed thin [S19][S20]. After, one congratulations [S21]. It does not add a principle. Not promoted. Research status stays partial.
 - **2026-12-03.** Before, the oldest stored post was 2025-02-05 and he stayed partial [S16]. After, 25 older posts reach 2025-01-10. The farewell is 2025-01-24 [S19]. Principles stay thin. Research status stays partial.
 - **2026-12-01.** Before, the new opinion was stateless Kubernetes versus a VM for stateful work [S15], and he stayed partial. After, one reply is a joke [S18]. Not promoted. Research status stays partial.
@@ -100,6 +105,7 @@ status: partial
 - **2026-11-28.** Two short replies, a health note to a community member (https://x.com/itsmesumanc/status/2126363594455671170) and a congratulations. No section A–H change. Research status stays partial.
 
 ## Changelog
+- **2026-12-05.** Not promoted. A Go CLI for a Kubernetes lab, author not claimed [S22]. Page not fetched.
 - **2026-12-04.** Not promoted. One congratulations [S21]. It does not add a principle.
 - **2026-12-03.** Not promoted. 25 older posts back to 2025-01-10. VMware farewell matches section A [S19]. Pod priority is a one-line opinion [S20].
 - **2026-12-01.** Not promoted. One joke [S18]. No new principle.

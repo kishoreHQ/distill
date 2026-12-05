@@ -188,3 +188,13 @@
   excerpt: "That means ed25519? What a mess"
   original: true
   confidence: high
+- id: S20
+  url: "https://x.com/_swanand/status/2128796947985359242"
+  author: "Swanand"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says the other person misread the tweet and made another incorrect assumption. The parent was not fetched. Not a principle. He is not promoted. The $10B line is not restated."
+  excerpt: "This is not a \"candidate\" thing. You have misinterpreted the tweet."
+  original: true
+  confidence: high

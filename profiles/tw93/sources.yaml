@@ -568,3 +568,33 @@
   excerpt: "I haven't dealt with them yet because there are indeed security concerns."
   original: true
   confidence: high
+- id: S57
+  url: "https://x.com/HiTw93/status/2128846691818426454"
+  author: "Tw93"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He writes, in Chinese, that he is writing for fun, that he does not like product-shilling, and that he likes making the product for people to use. Our reading of that sentence. No Mole price is in the post. The collection was capped at 50."
+  excerpt: "不喜欢带货，喜欢做产品，我专心做好产品给大伙用"
+  original: true
+  confidence: high
+- id: S58
+  url: "https://x.com/HiTw93/status/2128832326385975386"
+  author: "Tw93"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says he likes to hand-write his posts and talk with people. Voice note. No dollar price."
+  excerpt: "我的内容喜欢手写 和大伙交流"
+  original: true
+  confidence: high
+- id: S59
+  url: "https://x.com/HiTw93/status/2128810116233544051"
+  author: "Tw93"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says a post took more than two hours of hand typing because he checked orders one by one. No dollar price."
+  excerpt: "手打了我两个多小时"
+  original: true
+  confidence: high

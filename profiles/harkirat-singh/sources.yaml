@@ -218,3 +218,23 @@
   excerpt: "Projects to get you started on full stack"
   original: true
   confidence: "medium"
+- id: S23
+  url: "https://x.com/kirat_tw/status/2128829550616580469"
+  author: "Harkirat Singh"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says most code is or should be a black box, that engineering skill probably takes second priority in hiring, and that agency, availability, and human skills matter a bit more in an employee. His hiring line."
+  excerpt: "most code is/should be a blackbox."
+  original: true
+  confidence: high
+- id: S24
+  url: "https://x.com/kirat_tw/status/2128834848882405739"
+  author: "Harkirat Singh"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "A reply says you can't, and that you hire and get a feel in about two to three weeks. The parent was not fetched, so what cannot be done is not in this post."
+  excerpt: "you cant. you hire and get a feel in ~2-3 weeks"
+  original: true
+  confidence: high

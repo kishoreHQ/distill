@@ -463,3 +463,33 @@
   excerpt: "Sabi is building a cap that picks up brain signals"
   original: true
   confidence: high
+- id: S47
+  url: "https://x.com/systemdesignone/status/2128848961716809990"
+  author: "Neo Kim"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He asks software engineers how they prepare for job interviews in the AI era. The post does not state his answer."
+  excerpt: "How do you prepare for job interviews in the AI era?"
+  original: true
+  confidence: high
+- id: S48
+  url: "https://x.com/systemdesignone/status/2128846241429954581"
+  author: "Neo Kim"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "A reply says new ideas are built on old ones, and so are engineering techniques and systems. His line."
+  excerpt: "new ideas are built on old ones...so are the engineering techniques + systems"
+  original: true
+  confidence: high
+- id: S49
+  url: "https://x.com/systemdesignone/status/2128867360849232093"
+  author: "Neo Kim"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "A reply says AI roleplays are underrated for learning or practicing a skill. His line."
+  excerpt: "AI roleplays are underrated if you want to learn / practice a skill"
+  original: true
+  confidence: high

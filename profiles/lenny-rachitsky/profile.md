@@ -8,7 +8,7 @@ other_identities: [https://www.lennysnewsletter.com, https://linktr.ee/lennyspod
 website: https://www.lennysnewsletter.com
 organization: Lenny's Newsletter / Lenny's Podcast
 role: Author and podcast host (newsletter + podcast)
-research_date: 2026-12-04
+research_date: 2026-12-05
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -31,6 +31,7 @@ status: verified
 - Note: Much of his content transmits guests' ideas (Atlassian, Google Labs, Linear). Those are labelled as guest statements.
 
 ## C. Core philosophy
+- **2026-12-05.** He says everyone says AI means you do not need to hire juniors anymore, and that Atlassian is doing the opposite [S28] (https://x.com/lennysan/status/2128904252085137545). The linked page was not fetched. No guest is named in the post. He also asks what percent are WorkOS customers. The parent was not fetched, so that question is not a figure. [observed statement]
 - **2026-12-04.** He does not name Simon Willison in this window. A post says prompt injection might be solved [S25] (https://x.com/lennysan/status/2128623709594456499). The guest is not named in that post. The link was not fetched. The episode was not transcribed. The post is the whole quote. The earlier line that prompt injection may have been solved [S18] is not restated with a named guest. He says he sends an email when they add new products, about once a quarter [S26] (https://x.com/lennysan/status/2128625284928938056). That cadence is his. A reply says Linear is eating the world [S27] (https://x.com/lennysan/status/2128601334060621912). The benchmark line [S23] is not restated. [observed statement]
 - **2026-12-03.** He quotes a line that engineers now need a marketing co-founder [S22] (https://x.com/lennysan/status/2127922368240894372). The speaker is not named in the stored text. He relays Simon Willison that benchmark authors struggle to find tasks models cannot do, and the quote is truncated in the post [S23] (https://x.com/lennysan/status/2128176713356169676). He says the advice that stuck is to become one person's favorite podcast [S24] (https://x.com/lennysan/status/2128250527721144721). The episode was not transcribed. The injection line is not restated. [observed statement]
 - **2026-12-02.** He quotes Simon Willison on Fable 5.2 mania, six releases on Sunday, and not sleeping well [S20] (https://x.com/lennysan/status/2127848770507555060). Those sentences are the guest's, as Lenny posts them. The episode was not transcribed. He also posts be brief, be brilliant, be gone [S21] (https://x.com/lennysan/status/2127823603051986994). The essay was not fetched. The prompt-injection line is not restated. [observed statement]
@@ -46,6 +47,7 @@ status: verified
 - Monetization: Paid subscription + bundled perks + workshops + jobs [S2][S9].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-05.** He states the junior-hiring contrast in his own sentence and does not name a guest [S28]. The page was not fetched.
 - **Tools, 2026-12-04.** No new tool from a named guest. The injection line does not name a speaker [S25]. Linear is a reply, not a setup [S27].
 - **Tools, 2026-12-03.** No new tool. The benchmark line is a guest's, as he frames it [S23].
 - **Tools, 2026-12-02.** Fable 5.2, named in the guest quote [S20]. Not Lenny's benchmark.
@@ -78,6 +80,7 @@ status: verified
 - Steps: Vibe-code alpha alone -> test with 5-10 users -> only add effort/engineers when pull is measurable.
 
 ## F. Evidence summary
+- **2026-12-05 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 197 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z. The Atlassian page was not fetched.
 - **2026-12-04 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 190 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. The injection post does not name the guest. The episode was not transcribed.
 - **2026-12-03 refresh.** Appended 21 posts (21 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 179 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 17 posts (17 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 158 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
@@ -96,6 +99,7 @@ status: verified
 - Conflicts: sponsors, paid bundle partners (Product Pass), workshop partner Maven - promotional posts interleaved [S2][S9].
 
 ## H. Practical applications for Kishore
+- **2026-12-05.** The junior line [S28] is his framing of Atlassian. The page was not fetched. It is not a hiring quota.
 - **2026-12-04.** Do not treat "prompt injection might be solved" [S25] as a reason to skip review. The guest is not named. The link was not fetched.
 - **2026-12-03.** The co-founder quote [S22] does not name the speaker. It is not a hiring plan for Kishore. The podcast line [S24] is his own show's rule.
 - **2026-12-02.** The six-releases line [S20] is a guest's. Do not treat it as a shipping rate for Kishore. The injection line is not restated.
@@ -107,6 +111,7 @@ status: verified
 - Board eligibility: startup (frameworks), creator (proven newsletter/podcast business), master (synthesizes many operators; skeptic voice on hype).
 
 ## I. Profile evolution
+- **2026-12-05.** Before, he said prompt injection might be solved and did not name the guest [S25]. After, he does not restate injection. The new line is that Atlassian is hiring juniors while everyone says not to [S28]. No guest is named. The page was not fetched.
 - **2026-12-04.** Before, he relayed Simon Willison that benchmarks are running out of tasks [S23], and an earlier takeaway said prompt injection may have been solved [S18]. After, he does not name Simon Willison. A new post says prompt injection might be solved and does not name the guest [S25]. The link was not fetched. The episode was not transcribed. His own cadence is an email about once a quarter when products are added [S26].
 - **2026-12-03.** Before, he quoted Simon Willison on Fable 5.2 [S20]. After, the injection line is not restated. The new guest line is that benchmarks are running out of tasks [S23], and his own note is one favorite listener [S24].
 - **2026-12-02.** Before, he relayed the guest's line that prompt injection may have been solved [S18]. After, he relays a Fable 5.2 mania note and six Sunday releases [S20]. The injection line is not restated. The episode was not transcribed.
@@ -120,6 +125,7 @@ status: verified
 - **2026-11-29.** No stance change. The reminder [S15] cannot be quoted as a lesson because the parent was not fetched.
 
 ## Changelog
+- **2026-12-05.** Juniors, and Atlassian doing the opposite [S28]. No guest named. Page not fetched. Injection line not restated.
 - **2026-12-04.** Prompt injection might be solved, guest not named in the post [S25]. Episode not transcribed. Email about once a quarter [S26]. Simon Willison is not named in this window.
 - **2026-12-03.** Marketing co-founder quote, speaker unnamed [S22]. Simon Willison on benchmarks, quote truncated in the post [S23]. One favorite podcast [S24].
 - **2026-12-02.** Guest quote on Fable 5.2 and six releases [S20]. Injection line not restated.

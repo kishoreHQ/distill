@@ -8,7 +8,7 @@ other_identities: ["https://github.com/piyushsachdeva", "https://youtube.com/tec
 website: "https://www.reeldrop.io"
 organization: "Google (technical solutions, per X bio/GitHub); founder of ReelDrop"
 role: "Technical solutions at Google; founder ReelDrop + CannerAI (self-described)"
-research_date: 2026-12-04
+research_date: 2026-12-05
 confidence: "high"
 account_type: "person"
 primary_domain: "startup-building"
@@ -30,6 +30,7 @@ status: "verified"
 - **Products:** ReelDrop (IG scheduler, comment→DM automation, AI captions/carousels, MCP server) [S18]; CannerAI (earlier micro-SaaS, $219 MRR in May 2026) [S9]; free LinkedIn post generator (lead tool) [S10].
 
 ## C. Core philosophy
+- **2026-12-05.** He does not restate $10k ARR or about $850 MRR. He says talk is cheap, here are the numbers, and tags ReelDrop [S42] (https://x.com/techie_piyush/status/2128731408013389866). The image was not read, so the numbers are not in the text. He says a year of educational Instagram posts got no reach and one corporate satire got 2.6 million views [S43] (https://x.com/techie_piyush/status/2128757824172048458). That count is his. He says generative AI search performance can now be tracked in Google Search Console [S44] (https://x.com/techie_piyush/status/2128865895581913309). The page was not fetched. He calls a post his Instagram drop of 2026 [S45] (https://x.com/techie_piyush/status/2128900136851935246). The image was not read. The send-it-yourself gate is not withdrawn. [observed statement]
 - **2026-12-04.** He writes $10k ARR done and does not name the product [S37] (https://x.com/techie_piyush/status/2128360647524307079). A reply says GTA has to wait until $10k MRR and that he is currently at around $850 mrr [S38] (https://x.com/techie_piyush/status/2128479745042190353). Those figures are his. The images were not read. He does not restate $800 MRR [S36] or 69 customers in 119 days [S35]. A caption says get customers on auto-pilot and that you do not need to spend $1000s on tools [S39] (https://x.com/techie_piyush/status/2128448409942245448). The page was not fetched. That caption does not say he stopped sending the mail himself. The send-it-yourself gate is not withdrawn. The same day he says Reeldrop drop just dropped, and that you can post it as a carousel directly to Instagram [S40] (https://x.com/techie_piyush/status/2128489159954452674). He also says Reeldrop keep tracks of everything so you do not have to [S41] (https://x.com/techie_piyush/status/2128510821273600070). [observed statement]
 - **2026-12-03.** Before, he stated Dec 1 at $750 MRR and did not name the product [S31]. After, he writes $1k MRR or $10k ARR without naming the product [S34] (https://x.com/techie_piyush/status/2128011476871041114), says a playbook has 69 customers over 119 days including steps that brought zero [S35] (https://x.com/techie_piyush/status/2128106414405276093), and says he crossed $800 MRR with 4 paying customers since yesterday [S36] (https://x.com/techie_piyush/status/2128166119706149008). Those figures are his. The images were not read. The send-it-yourself gate is not restated and is not withdrawn. [observed statement]
 - **2026-12-02.** He states Dec 1 at $750 MRR, with 15 days left on a $1k target [S31] (https://x.com/techie_piyush/status/2127724137720238445). That post does not name the product. The same day he says ReelDrop's free plan now caps DMs, posts, and automations, because 6 free accounts sent 75% of free-plan DMs and one sent 8,655 without paying [S32] (https://x.com/techie_piyush/status/2127742761419866193). He also says ReelDrop sent almost half a million Instagram auto DMs in two months [S33] (https://x.com/techie_piyush/status/2127621269076287622). Those figures are his. The send-it-yourself gate is not restated in these posts and is not withdrawn. [observed statement]
@@ -45,6 +46,7 @@ status: "verified"
 - **Distribution:** SEO as moat [S17]; transparent build-in-public numbers [S1][S18].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-05.** Google Search Console for generative AI search, in his words [S44]. The page was not fetched. No new email tool. The send-it-yourself gate is not withdrawn.
 - **Tools, 2026-12-04.** ReelDrop Drop, which he says just dropped [S40]. The $10k ARR line [S37] and the $850 line [S38] do not name the product. No new email tool. The send-it-yourself gate is not withdrawn.
 - **Tools, 2026-12-03.** No new tool. The new numbers are $800 MRR [S36] and 69 customers in 119 days [S35]. The product is unnamed in the text.
 - **Tools, 2026-12-02.** ReelDrop, named on the free-plan post [S32] and the volume post [S33]. The $750 line does not name it [S31].
@@ -75,6 +77,7 @@ status: "verified"
 - **Steps:** use existing teaching audience (YouTube/GitHub repos) to seed first users; dogfood product on own content. **Metric:** % of first 50 customers from own audience.
 
 ## F. Evidence summary
+- **2026-12-05 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 185 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z. No new MRR is in the text. The images were not read.
 - **2026-12-04 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 180 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. The ARR line and the MRR line do not name the product.
 - **2026-12-03 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 168 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 156 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
@@ -94,6 +97,7 @@ status: "verified"
 - **Conflicts of interest:** promotes ReelDrop/CannerAI and his courses (Udemy with Hitesh) [S16].
 
 ## H. Practical applications for Kishore
+- **2026-12-05.** The numbers caption [S42] does not put a figure in the text. The 2.6 million views [S43] are his reach line, not an MRR. Do not adopt them as a target.
 - **2026-12-04.** The $10k ARR line [S37] and the around-$850 line [S38] do not name the product. They are not a planning number. The auto-pilot caption [S39] does not withdraw sending the mail himself.
 - **2026-12-03.** The $800 MRR line [S36] does not name the product. It is not a planning number and it does not withdraw sending the mail himself.
 - **2026-12-02.** The $750 [S31] and the 8,655 [S32] stay attached to him. They are not a target. The free-plan ceiling is his operating note, not a pricing template.
@@ -106,6 +110,7 @@ status: "verified"
 - **Board eligibility:** startup (live micro-SaaS metrics), creator (YouTube/teaching + IG growth tooling), automation (DM automation product).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-05.** Before, he wrote $10k ARR done and a reply said about $850 MRR, and neither named the product [S37][S38]. After, he does not restate those figures. The new lines are an unread numbers image [S42], 2.6 million views on one satire [S43], and Search Console tracking [S44]. The send-it-yourself gate is not withdrawn.
 - **2026-12-04.** Before, he posed $1k MRR or $10k ARR as a question without a product name [S34], stated $800 MRR [S36] and 69 customers in 119 days [S35], and the send-it-yourself gate was not withdrawn. After, he writes $10k ARR done, still unnamed [S37], and a reply says around $850 mrr [S38]. He does not restate the 69 or the $800. The send-it-yourself gate is not withdrawn. ReelDrop Drop is a named feature he says just dropped [S40].
 - **2026-12-03.** Before, the public traction line was $750 MRR without a product name [S31]. After, the same kind of line is $800 MRR [S36], with a 69-customer, 119-day count [S35]. Still unnamed in the text.
 - **2026-12-02.** Before, close to $10k ARR did not name the product [S25], and a caption said to give the work to Claude [S29]. After, he states $750 MRR without a product name [S31], and a ReelDrop post explains a free-plan ceiling [S32]. The send-it-yourself gate is not withdrawn.
@@ -121,6 +126,7 @@ status: "verified"
 - **2026-11-29.** Before, he said the pricing model stays the same with the ChatGPT integration [S23]. After, the sale is extended one day [S24]. No new MRR. The day-104 figure [S1] is not updated.
 
 ## Changelog
+- **2026-12-05.** No new MRR in the text. Numbers image unread [S42]. 2.6 million views, his count [S43]. Search Console for generative AI search [S44]. Send-it-yourself gate not withdrawn.
 - **2026-12-04.** $10k ARR done, product unnamed [S37]. Around $850 mrr, product unnamed [S38]. Those figures are his. The send-it-yourself gate is not withdrawn. ReelDrop Drop just dropped [S40].
 - **2026-12-03.** $800 MRR, product unnamed [S36]. 69 customers, 119 days [S35]. $1k MRR or $10k ARR is a question he poses [S34]. Not a forecast.
 - **2026-12-02.** $750 MRR, product unnamed in that post [S31]. ReelDrop free-plan ceiling, his counts [S32]. Not a forecast.

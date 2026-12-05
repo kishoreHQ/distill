@@ -770,3 +770,43 @@
   excerpt: "identifying suppliers who can get you the same parts while saving on tariff duties."
   original: true
   confidence: high
+- id: S78
+  url: "https://x.com/AravSrinivas/status/2128727663288426797"
+  author: "Aravind Srinivas"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says Gemini 4 Neon crossed 1.11 trillion cumulative served tokens on Perplexity in two weeks, and that daily volume set a new high of 156.81B tokens, pacing to about 170.5B. Those figures are his. Employer product."
+  excerpt: "Gemini 4 Neon crossed 1.11 trillion cumulative served tokens on Perplexity in two weeks."
+  original: true
+  confidence: high
+- id: S79
+  url: "https://x.com/AravSrinivas/status/2128731114110108096"
+  author: "Aravind Srinivas"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "A reply says he has never seen a model grow this fast organically without being the default. His comparison. The parent was not fetched."
+  excerpt: "Yeah never seen a model grow this fast organically without being default"
+  original: true
+  confidence: high
+- id: S80
+  url: "https://x.com/AravSrinivas/status/2128931318352560163"
+  author: "Aravind Srinivas"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says Blender usage on Perplexity is growing and points at a reconstruction of the International Space Station. The image was not read. Employer product."
+  excerpt: "Blender usage on Perplexity is growing."
+  original: true
+  confidence: high
+- id: S81
+  url: "https://x.com/AravSrinivas/status/2128998025779663062"
+  author: "Aravind Srinivas"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says Perplexity helps people build what they want, and that Kevin built his own physical therapist with Perplexity. The page was not fetched. Employer product."
+  excerpt: "Kevin built his own physical therapist with Perplexity"
+  original: true
+  confidence: high

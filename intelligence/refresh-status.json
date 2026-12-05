@@ -1,6 +1,6 @@
 {
   "ran": false,
-  "date": "2026-12-04",
-  "reason": "X_BEARER_TOKEN absent; live refresh skipped",
+  "date": "2026-12-05",
+  "reason": "X_BEARER_TOKEN absent; live refresh skipped. A supplied official public X read was appended offline.",
   "profiles": []
 }

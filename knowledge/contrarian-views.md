@@ -132,3 +132,15 @@ Theo says a thread settles on merge by default, and that the agent should decide
 Goldie says no income is guaranteed [julian-goldie S57] in the same capped window as a hook that takes an account from 0 followers to 1,000 [julian-goldie S60]. Those prompts are not opportunities.
 
 Lenny posts that prompt injection might be solved and does not name the guest [lenny-rachitsky S25]. The episode was not transcribed. The grounding and human-gate notes elsewhere in the corpus are not withdrawn by that sentence.
+
+## 2026-12-05 additions
+
+Levels says a $100 a month Claude or Codex subscription is 100x cheaper than $5,000 a month [pieter-levels S56]. A reply the same day says 50x cheaper [pieter-levels S57]. $100 versus $5,000 is 50 times. Both wordings are his. Neither is a savings figure for anyone else. He also says most SaaS has no network effects [pieter-levels S60]. Piyush is still shipping a narrow tool and does not put a new MRR in the text [piyush-sachdeva S42]. The earlier checkmate line [pieter-levels S6] is not withdrawn.
+
+Theo says a sol reviewer made Neon ignore an instruction and bloat a 400-line change into 5,000 lines [theo-browne S53]. That count is his. It does not replace the multi-model agreement bar [theo-browne S5], and it does not settle the telemetry posts.
+
+Harkirat says engineering skill probably takes second priority in hiring [harkirat-singh S23]. Mischa says a model is good at tasks and cannot hold the system, so somebody has to [mischa-van-den-burg S28]. Both are theirs. The second sentence is the one that matches the human gate already in this file.
+
+Goldie says results are not guaranteed [julian-goldie S66] in the same capped window as a hook that plans a channel up to 10,000 views [julian-goldie S69]. Those prompts are not opportunities.
+
+Lenny says Atlassian is hiring juniors while everyone says not to, and he names no guest [lenny-rachitsky S28]. The page was not fetched. The grounding and human-gate notes elsewhere in the corpus are not withdrawn by that sentence.

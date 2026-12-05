@@ -8,7 +8,7 @@ other_identities: ["https://github.com/ironfisto", "https://lohar.me", "https://
 website: "https://lohar.me"
 organization: "closed (founder); LiveShortly (building); ex-ServiceNow"
 role: "Product security engineer / indie builder"
-research_date: 2026-12-04
+research_date: 2026-12-05
 confidence: "medium"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -31,6 +31,7 @@ status: "verified"
 - **Evidence:** CVE-2025-66021 (high severity) credited to ironfisto [S8].
 
 ## C. Core philosophy (inferred from products and long post)
+- **2026-12-05.** He says he started journaling, and that it gives him clarity on what to do, when to do it, and what he is grateful for [S25] (https://x.com/ironfisto/status/2128911405957181807). The other rows are a caption, a lock-in reply, and a call. He does not restate fc-guard or the bearer-token rule. The bearer-token rule is not withdrawn. [observed statement]
 - **2026-12-04.** A reply says to make it public and does not say what [S24] (https://x.com/ironfisto/status/2128386575331704928). The other row has no text beyond mentions. Neither post withdraws the bearer-token identity rule [S2]. fc-guard remains his project. The repo was not fetched. These posts are not a link to that repo. [observed statement]
 - **2026-12-03.** He says he mapped 448 attention heads of Qwen3-0.6B onto a thermodynamic chart, and the sentence cuts off [S22] (https://x.com/ironfisto/status/2128000923175973229). He says every security engineer should be a developer now [S23] (https://x.com/ironfisto/status/2128188918722142596). The bearer-token rule is not restated and is not withdrawn. [observed statement]
 - **2026-12-02.** He describes a host-side IDS for Firecracker microVMs with zero agents inside the guest, 30 rules, and catches he says happen in under 10ms [S20] (https://x.com/ironfisto/status/2127702416359621097). Those counts are his. The repo was not fetched. He also describes BUMB, a local Qwen3 harness in WSL that he frames as a social feed [S21] (https://x.com/ironfisto/status/2127814610699063647). The bearer-token rule is not in these posts and is not withdrawn. [observed statement]
@@ -44,6 +45,7 @@ status: "verified"
 - **Observability of agents:** make agent sessions watchable/replayable [S9]. [our interpretation]
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-05.** No new security tool. Journaling is personal [S25]. The bearer-token rule stands.
 - **Tools, 2026-12-04.** No new stack. The public reply [S24] does not name fc-guard. The bearer-token rule [S2] stands.
 - **Tools, 2026-12-03.** Qwen3-0.6B, as the model in an analogy [S22]. Not a harness release.
 - **Tools, 2026-12-02.** The host-side Firecracker monitor [S20] and BUMB on Qwen3 [S21]. Neither repo was fetched.
@@ -70,6 +72,7 @@ status: "verified"
 - **Steps:** stream/record coding-agent sessions for team review and client demos; add notifications for permission prompts. **Cost:** free tier. **Risk:** leaking secrets in streamed terminals.
 
 ## F. Evidence summary
+- **2026-12-05 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 111 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z.
 - **2026-12-04 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 107 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. The fc-guard repo was not fetched.
 - **2026-12-03 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 105 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 100 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
@@ -87,6 +90,7 @@ status: "verified"
 - **Conflicts:** promotes own products [S3].
 
 ## H. Practical applications for Kishore
+- **2026-12-05.** The journaling line [S25] is personal. It does not replace the bearer-token rule.
 - **2026-12-04.** The bearer-token rule [S2] stands. The public reply [S24] is not a withdrawal and not a guide.
 - **2026-12-03.** The attention analogy [S22] is not a method. The bearer-token rule stands.
 - **2026-12-02.** The zero-agent-inside-the-guest line [S20] continues the earlier fc-guard note. It does not replace the bearer-token rule. BUMB [S21] is an experiment, not a control.
@@ -98,6 +102,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (security-minded agent design). Not creator/startup — products unproven, audience small.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-05.** Before, a reply said to make it public and did not name the object [S24]. After, he does not restate that reply. The new line is journaling [S25]. The bearer-token rule is not withdrawn.
 - **2026-12-04.** Before, the bearer-token rule stood and fc-guard stayed his description [S18][S2]. After, two rows do not mention tokens or fc-guard [S24]. The rule stands. The repo was not fetched.
 - **2026-12-03.** Before, the host-side monitor had zero agents in the guest [S20]. After, he does not restate that count. The new lines are an attention analogy [S22] and a security-engineer line [S23].
 - **2026-12-02.** Before, fc-guard stayed outside the guest and he said he would open source it [S18][S19]. After, he states 30 rules and a sub-10ms catch [S20], and he describes BUMB [S21]. The bearer-token rule stands. The repo was still not fetched.
@@ -112,6 +117,7 @@ status: "verified"
 - **2026-11-29.** Before, the identity line was that an agent should not identify with a bearer token [S2]. After, this window does not mention tokens. The new line is code plus DSA [S14], and a Firecracker boot [S15]. [S2] is not withdrawn.
 
 ## Changelog
+- **2026-12-05.** Journaling, personal [S25]. Bearer-token rule not restated and not withdrawn.
 - **2026-12-04.** "Make it public" names no object [S24]. Bearer-token rule stands. fc-guard repo was not fetched.
 - **2026-12-03.** 448-head analogy, sentence cuts off [S22]. Security engineers should be developers, his line [S23]. Bearer-token rule stands.
 - **2026-12-02.** Host-side monitor, 0 guest agents, 30 rules, his counts [S20]. BUMB is an experiment [S21].

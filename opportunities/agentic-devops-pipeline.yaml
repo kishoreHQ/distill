@@ -1,6 +1,6 @@
 id: agentic-devops-pipeline
 title: Issue-to-PR pipeline with a human gate and owner-attributable identity
-as_of: '2026-12-04'
+as_of: '2026-12-05'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'Help a team that already has GitHub issues wire a coding agent that opens a pull request only when a written rule passes, and that does not authenticate as a shared bearer token. Pavan Belagatti published an issue-to-PR factory. Mukul Lohar argued for owner-attributable agent identity. Peter Steinberger published a four-check autotriage rule. Theo''s tstack README describes multi-model review. Together they describe a service shape. They do not describe a signed customer.
@@ -15,7 +15,7 @@ dimensions:
     note: Several builders published the pattern. The corpus does not show a queue of teams paying for it.
   evidence_strength:
     score: 8
-    note: Four baseline sources, plus Suman's pager question, Saboo's human-in-the-loop note, Mishra's 2026-11-25 warning not to be only a Jira-to-Claude bridge, Mischa's per-project container credentials, and Pavan's 2026-11-26 curve that ends at guardrails and evaluations. On 2026-11-30 Pavan says review is the bottleneck, Mishra contrasts AWS control with GCP's managed path, and Suman's older reply prefers a VM for stateful work. On 2026-12-04 Pavan says humans stay in the SDLC and that an AI software factory does not replace CI/CD. They still agree with a human gate. They are still single posts, so the score stays 8. None of this is a case study of Kishore's offer.
+    note: Four baseline sources, plus Suman's pager question, Saboo's human-in-the-loop note, Mishra's 2026-11-25 warning not to be only a Jira-to-Claude bridge, Mischa's per-project container credentials, and Pavan's 2026-11-26 curve that ends at guardrails and evaluations. On 2026-11-30 Pavan says review is the bottleneck, Mishra contrasts AWS control with GCP's managed path, and Suman's older reply prefers a VM for stateful work. On 2026-12-04 Pavan says humans stay in the SDLC and that an AI software factory does not replace CI/CD. They still agree with a human gate. They are still single posts, so the score stays 8. None of this is a case study of Kishore's offer. On 2026-12-05 Mischa says a model cannot hold the system so somebody has to, Theo says a reviewer bloated a diff, and Steinberger says to use a better harness because something can reach the local computer. Pavan has no new rows. They still agree with a human gate. The score stays 8.
   fit_with_kishore_skills:
     score: 9
     note: CI, pull requests, credentials, and approval gates sit on the spec's DevOps skills.
@@ -120,6 +120,18 @@ evidence:
   source: S36
   url: https://x.com/Pavan_Belagatti/status/2128350146773848274
   note: An AI software factory does not replace CI/CD. His reply. Score unchanged.
+- profile: mischa-van-den-burg
+  source: S28
+  url: https://x.com/mischavdburg/status/2128882290054816069
+  note: A model cannot hold the enterprise system, so somebody has to. His reason. Score unchanged.
+- profile: theo-browne
+  source: S53
+  url: https://x.com/theo/status/2128958902129832313
+  note: A reviewer ignored his instruction not to let reviews cause scope creep. His counts. Not a settled telemetry post.
+- profile: peter-steinberger
+  source: S47
+  url: https://x.com/steipete/status/2128962741964869684
+  note: Use a better harness because something can access the local computer. CLI-first is not withdrawn.
 risks:
 - Pavan's article is also his public advocacy. Treat it as a design note, not as demand.
 - Steinberger is an OpenAI employee in this snapshot. His model comparisons carry that conflict of interest, as his own profile records.

@@ -133,3 +133,16 @@ The incident thread is Srinivas's account of a failed credential theft [aravind-
 - **OhMyGame.** Named in the same feed [x-githubprojects S26]. A feed item. The repo was not fetched.
 
 Goldie's no-guarantee line is in this window [julian-goldie S57]. The fetched rows state no dollar result. The collection was capped at 50.
+
+## 2026-12-05 names
+
+- **Gemini 4 Neon volume.** Srinivas says it crossed 1.11 trillion cumulative served tokens on Perplexity in two weeks, with a daily high of 156.81B pacing to about 170.5B [aravind-srinivas S78]. Those figures are his. Employer product. He does not restate Code Mode.
+- **Gemini for Business surfaces.** Saboo says one agent runs across cloud threads and a desktop, with Gmail, Drive, Chrome, and long-running cloud agents [shubham-saboo S41]. The sentence cuts off. A Friday list names CellGemma, MedGemma 2, a scientific literature plugin, and Pillowfort [shubham-saboo S43]. Employer product. The pages were not fetched.
+- **sol as a reviewer.** Theo says gpt-6.2-sol as a reviewer made Gemini 4 Neon turn a 400-line change into 5,000 lines [theo-browne S53]. His counts. Not a quality bar.
+- **Jev ecosystem.** An aggregator day list leads with Needle, GoodHunch, and related Jev names [gittrend S14]. A feed item. The repos were not fetched.
+- **declaude and freeze-anything.** Named in an agent-skills day list [gittrend S15]. A feed item. The repos were not fetched. Not a procedure.
+- **serve-sim.** An aggregator post says it lets an agent watch and drive an iOS Simulator [x-githubprojects S28]. A feed item. Not a recommendation to point an agent at a simulator.
+- **fframes.** An aggregator post says it renders video from Rust and claims over 30x Remotion [x-githubprojects S29]. That multiple is the feed's claim. The repo was not fetched.
+- **TinyGo.** An aggregator post says it runs Go on microcontrollers [x-githubprojects S30]. A feed item. The repo was not fetched.
+
+Goldie's no-guarantee line is in this window [julian-goldie S66]. The fetched rows state no dollar result. The collection was capped at 50. Tw93 states no new Mole price [tw93 S57].

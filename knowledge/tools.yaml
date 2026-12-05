@@ -428,3 +428,40 @@
   evidence:
   - profile: x-githubprojects
     source: S26
+- name: Gemini 4 Neon token volume
+  note: "Srinivas says Gemini 4 Neon crossed 1.11 trillion cumulative served tokens on Perplexity in two weeks, with a daily high of 156.81B pacing to about 170.5B [aravind-srinivas S78]. Those figures are his. Employer product. He does not restate Code Mode."
+  evidence:
+  - profile: aravind-srinivas
+    source: S78
+- name: Gemini for Business surfaces
+  note: "Saboo says one agent runs across cloud and desktop, with Gmail, Drive, Chrome, and long-running cloud agents [shubham-saboo S41]. The sentence cuts off. A Friday list names CellGemma, MedGemma 2, and Pillowfort [shubham-saboo S43]. Employer product. The pages were not fetched. The 98% line is not restated."
+  evidence:
+  - profile: shubham-saboo
+    source: S41
+  - profile: shubham-saboo
+    source: S43
+- name: sol reviewer next to Neon
+  note: "Theo says to be careful using gpt-6.2-sol as a reviewer with Gemini 4 Neon, because a 400-line change became 5,000 lines [theo-browne S53]. Those counts are his. This does not settle telemetry."
+  evidence:
+  - profile: theo-browne
+    source: S53
+- name: Jev ecosystem
+  note: "An aggregator day list leads with a Jev ecosystem and names Needle and GoodHunch [gittrend S14]. The repos were not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: gittrend
+    source: S14
+- name: serve-sim
+  note: "An aggregator post says serve-sim lets an agent watch and drive an iOS Simulator [x-githubprojects S28]. The repo was not fetched. Not a recommendation to point an agent at a simulator."
+  evidence:
+  - profile: x-githubprojects
+    source: S28
+- name: fframes
+  note: "An aggregator post says fframes renders video from Rust and claims over 30x Remotion [x-githubprojects S29]. That multiple is the feed's claim. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: x-githubprojects
+    source: S29
+- name: TinyGo
+  note: "An aggregator post says TinyGo runs Go on Arduino and other microcontroller boards [x-githubprojects S30]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: x-githubprojects
+    source: S30

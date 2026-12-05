@@ -409,3 +409,43 @@
   excerpt: "Reeldrop keep tracks of everything so that you dont have to"
   original: true
   confidence: high
+- id: S42
+  url: "https://x.com/techie_piyush/status/2128731408013389866"
+  author: "Piyush Sachdeva"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says talk is cheap and here are the numbers, and he tags ReelDrop. The image was not read, so the numbers are not in the text. No new MRR in the text."
+  excerpt: "Talk is cheap, here are the numbers."
+  original: true
+  confidence: high
+- id: S43
+  url: "https://x.com/techie_piyush/status/2128757824172048458"
+  author: "Piyush Sachdeva"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says a year of educational Instagram posts got no reach, and one corporate satire got 2.6 million views. That count is his. The video was not fetched."
+  excerpt: "I published one corporate sattire, people found it relatable and boom 2.6m views"
+  original: true
+  confidence: high
+- id: S44
+  url: "https://x.com/techie_piyush/status/2128865895581913309"
+  author: "Piyush Sachdeva"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says you can now track generative AI search performance directly in Google Search Console. The page was not fetched."
+  excerpt: "now you can track your generative ai search performance directly into google search console"
+  original: true
+  confidence: high
+- id: S45
+  url: "https://x.com/techie_piyush/status/2128900136851935246"
+  author: "Piyush Sachdeva"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says this is his Instagram drop of 2026. The image was not read. No new MRR in the text."
+  excerpt: "My Instagram drop of 2026"
+  original: true
+  confidence: high

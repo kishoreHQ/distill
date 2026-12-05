@@ -553,3 +553,103 @@
   excerpt: "after holding 75+ sessions in Portugal (in my home)"
   original: true
   confidence: high
+- id: S56
+  url: "https://x.com/levelsio/status/2128798637958582422"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says SaaS existed because people did not want to hire a developer to repeat work, and that a $100 a month Claude or Codex subscription replaces $5,000 a month, which he calls 100x cheaper. $100 versus $5,000 is 50 times, not 100. Those prices are his. The collection was capped at 50."
+  excerpt: "you can pay for a $100/mo Claude/Codex subscription instead of $5,000/mo (so 100x cheaper)"
+  original: true
+  confidence: high
+- id: S57
+  url: "https://x.com/levelsio/status/2128873197147992172"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "A short reply says 50x cheaper, with an asterisk. It does not restate the $100 and $5,000 figures. His number, and it does not match the 100x in the longer post."
+  excerpt: "50x cheaper*"
+  original: true
+  confidence: high
+- id: S58
+  url: "https://x.com/levelsio/status/2128739070125965727"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says everyone creates but nobody consumes. The image was not read. No MRR."
+  excerpt: "Everyone creates but nobody consumes"
+  original: true
+  confidence: high
+- id: S59
+  url: "https://x.com/levelsio/status/2128783312680333619"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says creating with AI can feel like entertainment, that people mostly do not care what you made, and that creating has become like consuming. His reading. No MRR."
+  excerpt: "creating with AI can be kinda like entertainment on crack"
+  original: true
+  confidence: high
+- id: S60
+  url: "https://x.com/levelsio/status/2128873774561087977"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says X has sticky network effects and most SaaS does not. His distinction."
+  excerpt: "Most SaaS do NOT have any network effects"
+  original: true
+  confidence: high
+- id: S61
+  url: "https://x.com/levelsio/status/2128805099736801309"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says web hosting is already a commodity and basically free, and he names a $5 a month VPS. His price."
+  excerpt: "Web hosting? It's already a commodity and basically free ($5/mo VPS)"
+  original: true
+  confidence: high
+- id: S62
+  url: "https://x.com/levelsio/status/2128804921227223392"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says cheap AI automation raises margins first, then price competition drops most prices. A prediction. Good for consumers, not for most businesses, in his words."
+  excerpt: "Then there will be price competition and most prices will drop"
+  original: true
+  confidence: high
+- id: S63
+  url: "https://x.com/levelsio/status/2128910400066388026"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says most software would be bespoke if cost allowed it, and that lower AI development cost makes that possible. His point. A nearby post quotes someone else's responsibility question and cuts off. That question is not his claim."
+  excerpt: "most software would be bespoke/custom if the costs allowed it to be"
+  original: true
+  confidence: high
+- id: S64
+  url: "https://x.com/levelsio/status/2128922973570498642"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says he now realizes a reply he made was to an AI bot. No new blocklist count."
+  excerpt: "I realize now it's an AI bot I replied to"
+  original: true
+  confidence: high
+- id: S65
+  url: "https://x.com/levelsio/status/2128743828937121998"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "A reply says to use ML-KEM. The parent was not fetched. Not a new server audit."
+  excerpt: "Use ML-KEM"
+  original: true
+  confidence: high

@@ -271,3 +271,23 @@
   excerpt: "The first time you postpone your CKA, it's a decision."
   original: true
   confidence: high
+- id: S28
+  url: "https://x.com/mischavdburg/status/2128882290054816069"
+  author: "Mischa van den Burg"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says AI is not replacing DevOps engineers, because a model works inside a context window and cannot hold a full enterprise system. His reason. A million tokens is his example."
+  excerpt: "AI is not replacing DevOps engineers, and the reason is mechanical."
+  original: true
+  confidence: high
+- id: S29
+  url: "https://x.com/mischavdburg/status/2128921472869838982"
+  author: "Mischa van den Burg"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "A reply says to study the reason for the context-window limit. The parent was not fetched."
+  excerpt: "Study the reason for the context window limit and you’ll know"
+  original: true
+  confidence: high

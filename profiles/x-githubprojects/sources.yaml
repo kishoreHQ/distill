@@ -259,3 +259,43 @@
   excerpt: "OhMyGame is an open-source app where an AI agent writes, playtests and publishes your browser game, no code needed."
   original: true
   confidence: high
+- id: S27
+  url: "https://x.com/GithubProjects/status/2128995277097087417"
+  author: "GitHub Projects Community"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "The newest substantive item says you can download IKEA furniture as 3D models from the IKEA site. Aggregator feed. The repo was not fetched."
+  excerpt: "Download IKEA furniture as 3D models directly from the IKEA website."
+  original: true
+  confidence: high
+- id: S28
+  url: "https://x.com/GithubProjects/status/2128956529508536735"
+  author: "GitHub Projects Community"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "An item says serve-sim streams a booted iOS Simulator so agents such as Cursor or Codex can see and control it. Aggregator feed. The repo was not fetched. Not a recommendation to point an agent at a device."
+  excerpt: "Let an AI coding agent watch and drive your iOS Simulator from a browser tab."
+  original: true
+  confidence: high
+- id: S29
+  url: "https://x.com/GithubProjects/status/2128889070541799623"
+  author: "GitHub Projects Community"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "An item says fframes renders video from Rust and claims over 30x the speed of Remotion. That multiple is the feed's claim. The repo was not fetched."
+  excerpt: "fframes renders videos from Rust code"
+  original: true
+  confidence: high
+- id: S30
+  url: "https://x.com/GithubProjects/status/2128686988010434934"
+  author: "GitHub Projects Community"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "An item says TinyGo runs Go on Arduino and other microcontroller boards. Aggregator feed. The repo was not fetched."
+  excerpt: "Run Go code directly on an Arduino and over 150 other microcontroller boards."
+  original: true
+  confidence: high

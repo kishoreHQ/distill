@@ -328,3 +328,13 @@
   excerpt: "most earnest people i've encountered in tech."
   original: true
   confidence: high
+- id: S34
+  url: "https://x.com/mckaywrigley/status/2129004677236986105"
+  author: "Mckay Wrigley"
+  published: "2026-12-05"
+  researched: "2026-12-05"
+  type: x_post
+  description: "A reply says there is way too little data to correlate, and that a chart captures the mood of the last 30 days and the mood into 2027. The parent was not fetched. The warning about competing with the labs is not withdrawn."
+  excerpt: "way too little data to be correlated ofc."
+  original: true
+  confidence: high

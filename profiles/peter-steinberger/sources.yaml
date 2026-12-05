@@ -460,3 +460,33 @@
   excerpt: "sqlite is hard to beat"
   original: true
   confidence: medium
+- id: S47
+  url: "https://x.com/steipete/status/2128962741964869684"
+  author: "Peter Steinberger"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "A reply says they can access your local computer, and to use a better harness. The parent was not fetched. CLI-first is not withdrawn."
+  excerpt: "they can access your local computer. use a better harness"
+  original: true
+  confidence: high
+- id: S48
+  url: "https://x.com/steipete/status/2128679236047401103"
+  author: "Peter Steinberger"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says Codex sessions can talk to dots and the other way around, and he asks whether that fails in the ChatGPT desktop app. His product note."
+  excerpt: "codex sessions can talk to dots and vice versa"
+  original: true
+  confidence: high
+- id: S49
+  url: "https://x.com/steipete/status/2128691417379995885"
+  author: "Peter Steinberger"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He says he fixed one reason a crash might happen and asks for the crash log at an openai.com address. The log was not fetched. This matches the OpenAI role already in section A."
+  excerpt: "I fixed a reason why this might happen"
+  original: true
+  confidence: high

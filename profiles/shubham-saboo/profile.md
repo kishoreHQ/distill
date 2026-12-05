@@ -8,7 +8,7 @@ other_identities: [https://github.com/Shubhamsaboo, https://www.theunwindai.com]
 website: https://www.theunwindai.com
 organization: Google Cloud
 role: Senior AI Product Manager (self-described on X and GitHub)
-research_date: 2026-12-04
+research_date: 2026-12-05
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -32,6 +32,7 @@ status: verified
 - **Projects:** awesome-llm-apps, Unwind AI, Kaggle agents course (Google) [S2][S4][S12].
 
 ## C. Core philosophy
+- **2026-12-05.** He does not restate the 98% Neon line or the terms line. He says Gemini 4 Neon is everywhere, quotes a Vercel CEO line that very little is something Neon plus a linked product cannot do, and says the tip is to give it a design.md [S40] (https://x.com/Saboo_Shubham_/status/2128933361783918864). The quote is his reporting. The page was not fetched. He says Gemini for Business is one agent across surfaces, with cloud threads synced to a desktop, Gmail, Drive, Chrome, and long-running cloud agents [S41] (https://x.com/Saboo_Shubham_/status/2128919262807114060). The stored text cuts off. He says work needs a desktop app that can see and control the computer while it spins agents in the cloud [S42] (https://x.com/Saboo_Shubham_/status/2128901300901589062). A Friday list names Gemini 4 Live, Gemini 4 Live Translate, CellGemma and MedGemma 2 as open models on Gemma 4, a scientific literature plugin in Antigravity, and Pillowfort [S43] (https://x.com/Saboo_Shubham_/status/2128900103784268042). He posts Neon on recursive self-improvement [S44] (https://x.com/Saboo_Shubham_/status/2128749031606431928). The pages were not fetched. He works on the product. [observed statement]
 - **2026-12-04.** He does not restate Gemini 4 Live or the swarm question. He says Gemini for Business is an agent for work, and that it is three things: every model, naming Gemini, Claude, and soon OpenAI; high-ceiling tasks on an agent compute engine; and governance for team agents, naming runtime, a tools and skills registry, and policies [S38] (https://x.com/Saboo_Shubham_/status/2128526920363159854). A reply says this is not for a team of one [S39] (https://x.com/Saboo_Shubham_/status/2128627337315185140). The parent was not fetched. Employer product. The page was not fetched. The 98% line is not restated. [observed statement]
 - **2026-12-03.** He does not restate the terms reading or the 98% Neon line. He asks what agent swarms are [S35] (https://x.com/Saboo_Shubham_/status/2128028126617968737). He says Gemini 4 Live is here and that they are cooking at Google [S36] (https://x.com/Saboo_Shubham_/status/2128184747918774456). A reply says that post is just models [S37] (https://x.com/Saboo_Shubham_/status/2128185835334021449). Employer product. [observed statement]
 - **2026-12-02.** He says an Antigravity terms update allows calling the AGY harness from other harnesses [S29] (https://x.com/Saboo_Shubham_/status/2127599434167210274). A reply says Hermes must invoke the unmodified harness, not use it as a raw model backend [S30] (https://x.com/Saboo_Shubham_/status/2127639946177704261). Another says calling the official agy CLI from Claude Code as a tool or subagent is explicitly permitted [S31] (https://x.com/Saboo_Shubham_/status/2127641596376273330). The terms page was not fetched. He announces another Gemini quota reset [S32] (https://x.com/Saboo_Shubham_/status/2127652658064621961). He says Neon is his daily driver in Antigravity [S33] (https://x.com/Saboo_Shubham_/status/2127813185168380383). The 98% line is not restated. He also posts CellGemma, an open model for how cells react to medicines [S34] (https://x.com/Saboo_Shubham_/status/2127832924926202166). That is an employer science post, not a coding method. [observed statement]
@@ -47,6 +48,7 @@ status: verified
 - **Product:** good AI PMs pick the right problem, ship demos, explain failure modes [S11].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-05.** Gemini 4 Neon, a design.md tip he attributes to a Vercel CEO [S40]. Gemini for Business across Gmail, Drive, and Chrome [S41]. CellGemma, MedGemma 2, a scientific literature plugin, and Pillowfort [S43]. Neon on recursive self-improvement [S44]. The pages were not fetched. The 98% line is not restated.
 - **Tools, 2026-12-04.** Gemini for Business, multi-model, with governance he names [S38]. A reply says this is not for a team of one [S39]. The parent was not fetched. Not a runbook.
 - **Tools, 2026-12-03.** Gemini 4 Live, which he says is models [S36][S37]. The swarm post is a question [S35], not a design.
 - **Tools, 2026-12-02.** AGY harness called from Hermes or Claude Code, on his reading of the terms [S29][S30][S31]. Neon as the daily driver [S33]. CellGemma is not a coding tool [S34].
@@ -83,6 +85,7 @@ status: verified
 - **Cost:** time only. **Time:** ongoing (weekly template). **Complexity:** medium. **Risks:** maintenance burden, model churn breaks templates. **Metric:** stars, newsletter subscribers, sponsor inquiries.
 
 ## F. Evidence summary
+- **2026-12-05 refresh.** Appended 29 posts (29 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 264 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z. The 98% line is not restated.
 - **2026-12-04 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 235 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z.
 - **2026-12-03 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 226 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 20 posts (20 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 216 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
@@ -103,6 +106,7 @@ status: verified
 - **Note:** some posts repeat others' claims (e.g. star counts of third-party repos) — don't treat as verified.
 
 ## H. Practical applications for Kishore
+- **2026-12-05.** The one-agent line [S41] and the desktop-control line [S42] are employer product. They are not a runbook. The 98% line is not restated.
 - **2026-12-04.** Gemini for Business [S38] is his employer's product line. It is not a runbook and not a terms reading. The page was not fetched.
 - **2026-12-03.** Gemini 4 Live [S36] is his employer's model line. It is not a runbook and not a terms reading.
 - **2026-12-02.** The terms lines [S29][S31] are his and the page was not fetched. Do not treat them as permission this repo verified. The 98% line is not restated.
@@ -115,6 +119,7 @@ status: verified
 - **Board eligibility:** ai-engineering (agent patterns), automation (agent company), creator (OSS + newsletter distribution). Not startup (no disclosed revenue business).
 
 ## I. Profile evolution
+- **2026-12-05.** Before, Gemini for Business was every model plus governance for team agents [S38], and a reply said it was not for a team of one [S39]. After, he does not restate that governance sentence. The new line is one agent across cloud and desktop, including Gmail, Drive, and Chrome, and the sentence cuts off [S41]. A Friday list adds Live Translate, CellGemma, MedGemma 2, and Pillowfort [S43]. The 98% line is not restated.
 - **2026-12-04.** Before, he said Gemini 4 Live is just models [S36][S37], and the terms line and the 98% line were not restated. After, those lines are still not restated. The new line is Gemini for Business, with every model and team-agent governance [S38]. A reply says this is not for a team of one [S39]. The parent was not fetched.
 - **2026-12-03.** Before, he said the terms allow other harnesses to call AGY [S29] and that Neon is his daily driver [S33]. After, those lines are not restated. The new lines are a swarm question [S35] and Gemini 4 Live as models [S36][S37].
 - **2026-12-02.** Before, he said Neon was 98% of his work [S27]. After, he does not restate 98%. He says the terms now allow other harnesses to call AGY [S29], with the unmodified-harness condition [S30], and that Neon is the daily driver [S33].
@@ -131,6 +136,7 @@ status: verified
 - **2026-11-29.** Before, he said two prompts in Antigravity nearly solved video editing [S18]. After, he points at Scarlet, an open-source editor he did not claim to build, driven from Antigravity [S21]. [S18] is not withdrawn. No new usage percentage.
 
 ## Changelog
+- **2026-12-05.** Neon is everywhere, and a design.md tip is his report of a Vercel CEO line [S40]. Gemini for Business is one agent across surfaces, text cuts off [S41]. Desktop control plus cloud agents [S42]. Friday list [S43]. The 98% line is not restated.
 - **2026-12-04.** Gemini for Business, every model including soon OpenAI, governance for team agents [S38]. Not for a team of one, parent not fetched [S39]. 98% not restated. The page was not fetched.
 - **2026-12-03.** Gemini 4 Live [S36]. He says it is just models [S37]. Terms and the 98% line are not restated.
 - **2026-12-02.** Terms allow calling the AGY harness, in his reading [S29][S31]. Page not fetched. Neon daily driver [S33]. 98% not restated.

@@ -208,3 +208,13 @@
   excerpt: "Congrats 🎉"
   original: true
   confidence: low
+- id: S22
+  url: "https://x.com/itsmesumanc/status/2128935441718264133"
+  author: "Suman Chakraborty"
+  published: "2026-12-04"
+  researched: "2026-12-05"
+  type: x_post
+  description: "He links an open-source Go CLI that stands up a production-flavored Kubernetes lab from one config.yaml, including observability, secrets, identity, GitOps, and security. He does not say he built it. The page was not fetched. He is not promoted."
+  excerpt: "Opensource Go CLI that stands up a complete, production-flavored Kubernetes lab"
+  original: true
+  confidence: high

@@ -8,7 +8,7 @@ other_identities: [https://github.com/kingskuan]
 website: https://github.com/kingskuan/Claudebot-vibe
 organization:
 role: Aggregator account (operated by @0xKingsKuan per bio)
-research_date: 2026-12-04
+research_date: 2026-12-05
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -30,6 +30,7 @@ status: verified
 - No evidence of original expertise, products with traction, or first-party methods. Linked bot repo is small (~178★) [S5].
 
 ## C. Core philosophy
+- **2026-12-05.** Four day lists. The newest leads with a Jev ecosystem and names Needle, GoodHunch, HookVault, a use-case plugin, and judgment-calibrate [S14] (https://x.com/GitTrend0x/status/2128844354059944019). An agent-skills list names declaude and freeze-anything [S15] (https://x.com/GitTrend0x/status/2128814216928706654). A Grok Bot list summarizes other people, including a $200-a-month figure that belongs to the person the feed is summarizing [S16] (https://x.com/GitTrend0x/status/2128776458453516711). A Pi list names pi-google-node, pi-attach, and KATIP [S17] (https://x.com/GitTrend0x/status/2128746257703158103). Aggregator feed. The repos were not fetched. Not a person's philosophy. [observed statement]
 - **2026-12-04.** The day list leads with n8n-io/nod [S13] (https://x.com/GitTrend0x/status/2128285618266390929). Aggregator feed. The repo was not fetched. Not a person's philosophy. [observed statement]
 - **2026-12-03.** The day list leads with codecrafters-io/build-your-own-x [S12] (https://x.com/GitTrend0x/status/2127923242702655607). Aggregator feed. The repo was not fetched. Not a person's philosophy. [observed statement]
 - **2026-12-02.** The day list leads with Fission-AI/OpenSpec and calls it a spec-driven framework for an AI coding assistant [S11] (https://x.com/GitTrend0x/status/2127560832082927950). Aggregator feed. The repo was not fetched. Not a person's philosophy. [observed statement]
@@ -41,6 +42,7 @@ status: verified
 - Not applicable — aggregator. No stable first-party beliefs extracted (posts are templated summaries).
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-05.** Jev names [S14], declaude and freeze-anything [S15], a Grok Bot roundup [S16], and Pi extensions [S17]. A mention is not a recommendation. The security item in [S16] is not a procedure.
 - **Tools, 2026-12-04.** n8n-io/nod, as the feed names it [S13]. A mention is not a recommendation.
 - **Tools, 2026-12-03.** build-your-own-x, as the feed names it [S12]. A mention is not a recommendation.
 - **Tools, 2026-12-02.** OpenSpec, as the feed names it [S11]. A mention is not a recommendation.
@@ -63,6 +65,7 @@ status: verified
 - **Success metric:** # tools adopted/month from digest; time saved scanning.
 
 ## F. Evidence summary
+- **2026-12-05 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 124 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z.
 - **2026-12-04 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 120 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z.
 - **2026-12-03 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 112 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 104 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
@@ -80,6 +83,7 @@ status: verified
 - **Do not** treat as an advisor.
 
 ## H. Practical applications for Kishore
+- **2026-12-05.** Do not treat the day-list blurbs [S14][S15][S16][S17] as build instructions. The $200 line is someone else's, as the feed tells it. The repos were not fetched.
 - **2026-12-04.** Do not treat the day-list blurb [S13] as a build instruction. The repo was not fetched.
 - **2026-12-03.** Do not treat the day-list blurb [S12] as a build instruction. The repo was not fetched.
 - **2026-12-02.** Do not treat the OpenSpec blurb [S11] as a build instruction. The repo was not fetched.
@@ -89,6 +93,7 @@ status: verified
 - **Board eligibility:** none (aggregator). Use only as an input feed for the intelligence pipeline.
 
 ## I. Profile evolution
+- **2026-12-05.** Before, n8n-io/nod led the day list [S13]. After, a Jev ecosystem leads [S14]. Still an aggregator.
 - **2026-12-04.** Before, build-your-own-x led the day list [S12]. After, n8n-io/nod leads [S13]. Still an aggregator.
 - **2026-12-03.** Before, OpenSpec led the day list [S11]. After, build-your-own-x leads [S12]. Still an aggregator.
 - **2026-12-02.** Another day list. OpenSpec is the first name [S11]. Still an aggregator.
@@ -101,6 +106,7 @@ status: verified
 - **2026-11-29.** Still an aggregator operated by @0xKingsKuan per the bio [S1]. No new first-person stance. The security-audit mention [S8] is not build instructions.
 
 ## Changelog
+- **2026-12-05.** Jev ecosystem leads [S14]. Agent skills [S15]. Grok Bot roundup [S16]. Pi extensions [S17]. Feed items. Repos not fetched.
 - **2026-12-04.** n8n-io/nod leads the day list [S13]. Feed item. Repo not fetched.
 - **2026-12-03.** build-your-own-x leads the day list [S12]. Feed item. Repo not fetched.
 - **2026-12-02.** OpenSpec leads the day list [S11]. Feed item. Repo not fetched.
