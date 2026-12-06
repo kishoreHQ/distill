@@ -8,7 +8,7 @@ other_identities: [https://ugcpulse.app]
 website: https://ugcpulse.app
 organization:            # self-described agent-led consumer app studio; name not verified
 role:                    # self-described "chief distribution officer" (bio wording); not verified
-research_date: 2026-12-05
+research_date: 2026-12-06
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -31,6 +31,7 @@ status: partial
 - Communities: Bengaluru startup scene; Gujarat manufacturing contacts (offers RL-data access) (see posts.jsonl 2026-11-15).
 
 ## C. Core philosophy
+- **2026-12-06.** He is not promoted. One row is a Sanskrit verse he does not gloss [S27] (https://x.com/vatsal_sanghvi/status/2129249059580051829). The other says happy people are attractive [S28] (https://x.com/vatsal_sanghvi/status/2129158429168353423). No product principle. [observed statement]
 - **2026-12-05.** He is not promoted. He says December has been a little crazy, that work is all over the place because of experiments, that two friends are getting married, and that it feels odd to still be figuring things out [S25] (https://x.com/vatsal_sanghvi/status/2128776642248249625). He says he will find a way through a hard problem if he is determined enough [S26] (https://x.com/vatsal_sanghvi/status/2128891831765340252). No product principle. [observed statement]
 - **2026-12-04.** He says his bot went through 3,188 YC companies from 2022 to 2026, and that in 2022 the typical startup was SaaS or fintech from pretty much anywhere [S22] (https://x.com/vatsal_sanghvi/status/2128445774656921903). The next line cuts off at "By". Those counts are his. The list was not fetched. He writes that you have to go after to breadth to explore the menu, and deeper into one item to understand taste [S23] (https://x.com/vatsal_sanghvi/status/2128511982026510645). A reply says most AI companies are now SF HQed global companies, in his wording [S24] (https://x.com/vatsal_sanghvi/status/2128536451654856995). He does not restate the chart counts [S16] or the tool split [S15]. A deepen pass until_id 2034156081463890158 returned no older posts. He stays partial. Not promoted. [observed statement]
 - **2026-12-03.** He asks Railway about drained key claims [S20] (https://x.com/vatsal_sanghvi/status/2128060281175838783). A later post says belief is the point of a wealth target, and the sentence cuts off [S21] (https://x.com/vatsal_sanghvi/status/2128220531925356830). No deepen pass. Not a product principle. Not promoted. Research status stays partial. [observed statement]
@@ -48,6 +49,7 @@ status: partial
 - Large share of posts are personal/lifestyle (coffee, life reflections) - low signal.
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-06.** A verse without a gloss [S27] and a one-line remark [S28]. No product. Not promoted.
 - **Tools, 2026-12-05.** No new tool [S25][S26]. Not a promotion.
 - **Tools, 2026-12-04.** His bot, unnamed beyond @bot, on 3,188 YC companies [S22]. The thread cuts off. Not a stack. He stays partial.
 - **Tools, 2026-12-03.** No new tool. The Railway line is a question [S20].
@@ -78,6 +80,7 @@ status: partial
 - Cost: AI video tools + small ad spend. Complexity: medium. Risks: platform policy on AI UGC; ad fatigue. Metric: CTR, install CPA.
 
 ## F. Evidence summary
+- **2026-12-06 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 158 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z. Not promoted.
 - **2026-12-05 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 156 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z. Not promoted.
 - **2026-12-04 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 149 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. Deepen pass until_id 2034156081463890158 returned 0 older posts. Not promoted. Research status stays partial.
 - **2026-12-03 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 140 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z. Not promoted.
@@ -97,6 +100,7 @@ status: partial
 - Conflicts: advice on UGC/distribution aligns with UGC Pulse product [S2].
 
 ## H. Practical applications for Kishore
+- **2026-12-06.** The verse [S27] and the remark [S28] are not a product method. He stays partial.
 - **2026-12-05.** The experiment line [S25] does not name the experiments. He stays partial.
 - **2026-12-04.** The 3,188 line [S22] is his bot's count and the sentence cuts off. It is not a market you have checked. He stays partial. Not promoted.
 - **2026-12-03.** The wealth sentence [S21] is cut off and is not a result. Not promoted.
@@ -110,6 +114,7 @@ status: partial
 - Board eligibility: startup (distribution/app-factory), creator (UGC/hook workflows). Confidence medium.
 
 ## I. Profile evolution
+- **2026-12-06.** Before, the lines were personal and unnamed experiments [S25][S26]. After, he does not restate them. The new lines are a Sanskrit verse [S27] and a remark that happy people are attractive [S28]. Research status stays partial. Not promoted.
 - **2026-12-05.** Before, a YC count cut off and a deepen pass returned no older posts [S22]. After, he does not restate that count. The new lines are personal [S25][S26]. Research status stays partial. Not promoted.
 - **2026-12-04.** Before, a Railway question and a cut-off wealth sentence did not promote him [S20][S21]. After, a YC count that cuts off [S22] and a breadth-then-depth note [S23] still do not. A deepen pass until_id 2034156081463890158 returned no older posts. He stays partial.
 - **2026-12-03.** Before, his lines did not promote him [S18]. After, a Railway question [S20] and a cut-off wealth sentence [S21] still do not. No deepen pass.
@@ -124,6 +129,7 @@ status: partial
 - **2026-11-29.** Before, good consumer products improve an existing behaviour [S12], and automation cannot replace finding what works [S3]. After, this window does not revise those lines. The new sentence is to take the takeover story less seriously [S14]. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-06.** Not promoted. A Sanskrit verse with no gloss [S27]. Happy people are attractive [S28]. No product principle.
 - **2026-12-05.** Not promoted. Experiments, unnamed [S25]. A determination line [S26]. No product principle.
 - **2026-12-04.** Not promoted. Deepen pass returned 0 older posts. 3,188 YC companies, sentence cuts off [S22]. He stays partial.
 - **2026-12-03.** Not promoted. Asks Railway about drained keys [S20]. Wealth sentence cuts off [S21].

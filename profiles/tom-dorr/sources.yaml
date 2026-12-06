@@ -310,3 +310,13 @@
   excerpt: "Visualizes codebase architecture into an interactive map"
   original: true
   confidence: high
+- id: S32
+  url: "https://x.com/tom_doerr/status/2129366055638241408"
+  author: "Tom Dörr"
+  published: "2026-12-06"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He links a project that scans local networks with ARP and mDNS traffic to passively discover hosts, classify device types, and build live hierarchical topology graphs. He does not say he built it. The repo was not fetched. A link is not a procedure."
+  excerpt: "Scans local networks using ARP and mDNS traffic to passively discover hosts"
+  original: true
+  confidence: high

@@ -8,7 +8,7 @@ other_identities: [https://projectminimi.com]
 website: https://projectminimi.com
 organization: minimi (@minimi_ai / @project_minimi)
 role: Founder (self-described)
-research_date: 2026-12-05
+research_date: 2026-12-06
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -31,6 +31,7 @@ status: partial
 - **Community:** Bangalore founder scene (hosts in-person sessions) [S5].
 
 ## C. Core philosophy
+- **2026-12-06.** No daily rows. A deepen pass until id 1983392670157549588 returned no older posts. She is not promoted. [observed statement]
 - **2026-12-05.** The only new row thanks someone for a home-cooked meal [S19] (https://x.com/Ozacle23/status/2128791551702954207). It does not add a product principle. She is not promoted. [observed statement]
 - **2026-12-03.** Two daily rows. A deepen pass returned no older posts. One row calls a video nice [S18] (https://x.com/Ozacle23/status/2128109643570507786). No product principle. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-02.** Four rows. One reply says she does not think beauty is that subjective [S17] (https://x.com/Ozacle23/status/2127652697331704257). The parent was not fetched. The other rows are a photo caption and short replies. No product principle. Not promoted. Research status stays partial. [observed statement]
@@ -43,6 +44,7 @@ status: partial
 - **Startups:** viral fundraising stories aren't copyable playbooks [S11].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-06.** No new post. Not promoted.
 - **Tools, 2026-12-05.** No new tool [S19]. Not a promotion.
 - **Tools, 2026-12-03.** No new tool.
 - **Tools, 2026-12-02.** No new named tool.
@@ -68,6 +70,7 @@ status: partial
 - **Success metric:** onboarding completion rate; % "very disappointed" answers.
 
 ## F. Evidence summary
+- **2026-12-06 refresh.** Appended 0 posts (0 daily, 0 deepen). `posts.jsonl` still has 116 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z. A deepen pass returned no older posts. Not promoted.
 - **2026-12-05 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 116 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z. Not promoted.
 - **2026-12-03 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 115 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z. Deepen pass returned no older posts. Not promoted.
 - **2026-12-02 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 113 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z. Not promoted. Research status stays partial.
@@ -87,6 +90,7 @@ status: partial
 - **Conflict:** promotes her own product.
 
 ## H. Practical applications for Kishore
+- **2026-12-06.** No new post. She stays partial.
 - **2026-12-05.** The meal line [S19] is not a product claim. She stays partial.
 - **2026-12-03.** Nothing here to apply. Not promoted.
 - **2026-12-02.** Do not infer a product from [S17]. She stays partial.
@@ -98,6 +102,7 @@ status: partial
 - **Board eligibility:** startup (early-stage, Indian consumer-AI founder perspective) — low weight. Not others.
 
 ## I. Profile evolution
+- **2026-12-06.** Before, one daily row was a meal [S19]. After, there is no daily row, and a deepen pass returned no older posts. Research status stays partial. Not promoted.
 - **2026-12-05.** Before, a deepen pass had returned no older posts. After, one daily row is a meal [S19]. Research status stays partial. Not promoted.
 - **2026-12-03.** Before, four rows did not add a product principle [S17]. After, two more rows and an empty deepen pass. Still partial.
 - **2026-12-02.** Before, she reported a session score and 6 people [S16] and stayed partial. After, the new rows do not add a product line [S17]. The surname is still absent. Not promoted.
@@ -114,6 +119,7 @@ status: partial
 - **2026-11-29.** Before, the in-person session was already the method [S5][S12]. After, she repeats it [S14] and adds a hiring line against free work [S13]. A deepen pass with until_id 1983392670157549588 returned no older posts. She is not promoted. The surname is still not in the sources. Research status stays partial.
 
 ## Changelog
+- **2026-12-06.** Not promoted. No daily rows. Deepen returned no older posts.
 - **2026-12-05.** Not promoted. A meal [S19]. No product principle.
 - **2026-12-03.** Not promoted. Deepen returned no older posts. Two daily rows, no product principle [S18].
 - **2026-12-02.** Not promoted. Four rows, no product principle [S17].

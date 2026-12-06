@@ -707,3 +707,93 @@
   excerpt: "Kasra's test sites for belly dancers started ranking within 48 hours"
   original: true
   confidence: high
+- id: S71
+  url: "https://x.com/JulianGoldieSEO/status/2129341295219102148"
+  author: "Julian Goldie"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says no rankings are guaranteed, and to check every page before it goes live. The same post points at a free AI visibility audit. The no-guarantee line is in this window. Not an opportunity."
+  excerpt: "No rankings are guaranteed. Check every page before it goes live."
+  original: true
+  confidence: high
+- id: S72
+  url: "https://x.com/JulianGoldieSEO/status/2129205400176119848"
+  author: "Julian Goldie"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says no income is guaranteed, and that running without you still means checking it every week. The same post points at agents for all 6 inside the AI Profit Boardroom. The no-guarantee line is in this window. Not an opportunity. The collection was capped at 50 fetched posts."
+  excerpt: "No income is guaranteed. \"Runs without you\" still means checking it every week."
+  original: true
+  confidence: high
+- id: S73
+  url: "https://x.com/JulianGoldieSEO/status/2129295997142552838"
+  author: "Julian Goldie"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says results depend on your offer and the work you put in. The same post points at coaching to check it inside the AI Profit Boardroom. A results line in this window. Not an opportunity."
+  excerpt: "Results depend on your offer and the work you put in."
+  original: true
+  confidence: high
+- id: S74
+  url: "https://x.com/JulianGoldieSEO/status/2129250698801844666"
+  author: "Julian Goldie"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says good prompts do not replace your judgement, and that they make it faster. The same post sells tested prompts inside the AI Profit Boardroom. Not an opportunity."
+  excerpt: "Good prompts don't replace your judgement. They make it faster."
+  original: true
+  confidence: high
+- id: S75
+  url: "https://x.com/JulianGoldieSEO/status/2129341293964976148"
+  author: "Julian Goldie"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says Claude asks the questions, and Polar Rank finds the gaps, writes the articles, and publishes them after you approve. A human gate inside the rankings thread. Not an opportunity."
+  excerpt: "Polar Rank finds the gaps, writes the articles and publishes them after you approve."
+  original: true
+  confidence: high
+- id: S76
+  url: "https://x.com/JulianGoldieSEO/status/2129341294757785980"
+  author: "Julian Goldie"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says to show proof on the page, and that AI can send the visit while the page still has to win the customer. Same thread as the no-rankings line. Not an opportunity."
+  excerpt: "AI can send the visit. Your page still has to win the customer."
+  original: true
+  confidence: high
+- id: S77
+  url: "https://x.com/JulianGoldieSEO/status/2129295994709754046"
+  author: "Julian Goldie"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A hook says Claude can turn a quiet website into a lead machine in 30 days, and offers 8 prompts. That line is his marketing. Not an opportunity. The results-depend line is in the same thread."
+  excerpt: "Claude can now turn a quiet website into a lead machine in 30 days."
+  original: true
+  confidence: high
+- id: S78
+  url: "https://x.com/JulianGoldieSEO/status/2129361221606592710"
+  author: "Julian Goldie"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says to write the list before the build and start the agent on read only. The parent post was not fetched. Not a general method and not an opportunity."
+  excerpt: "write that list before the build and start the agent on read only"
+  original: true
+  confidence: medium
+- id: S79
+  url: "https://x.com/JulianGoldieSEO/status/2129341294992626126"
+  author: "Julian Goldie"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says to check again next week, because AI answers change. Same thread as the no-rankings line. Not an opportunity."
+  excerpt: "AI answers change."
+  original: true
+  confidence: high

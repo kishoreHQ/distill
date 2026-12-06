@@ -249,3 +249,13 @@
   excerpt: "One good thing about this year i started journaling."
   original: true
   confidence: high
+- id: S26
+  url: "https://x.com/ironfisto/status/2129173577014649339"
+  author: "Mukul Lohar"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says he is a .5x engineer and not to take his advice seriously. His line. This post does not mention bearer tokens or fc-guard. The bearer-token rule is not withdrawn."
+  excerpt: "I am .5x engineer dont take my advice seriously"
+  original: true
+  confidence: high

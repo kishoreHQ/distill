@@ -146,3 +146,17 @@ Goldie's no-guarantee line is in this window [julian-goldie S57]. The fetched ro
 - **TinyGo.** An aggregator post says it runs Go on microcontrollers [x-githubprojects S30]. A feed item. The repo was not fetched.
 
 Goldie's no-guarantee line is in this window [julian-goldie S66]. The fetched rows state no dollar result. The collection was capped at 50. Tw93 states no new Mole price [tw93 S57].
+
+## 2026-12-06 names
+
+- **Perplexity Orchestrator API volume.** Srinivas says it served 8.59 trillion tokens across 75.8M requests in 18 days, tracking about 15 trillion a month and peaking at 622B in a day [aravind-srinivas S82]. Those figures are his. Employer product. He does not restate the 1.11 trillion Neon line. The 6x clause cuts off.
+- **Gemini 4 Neon, Saboo's count.** He says 100 trillion tokens in two weeks, 50 percent faster than any prior model, with Antigravity daily users up 60 percent or more [shubham-saboo S48]. He states $0.15 a turn versus $0.0075 when cached [shubham-saboo S46]. Those figures are his. This file does not reconcile them with Srinivas's counts. Remote agents keep working with the laptop closed [shubham-saboo S47]. Employer product.
+- **Antigravity bindings.** Theo says they were rewritten and should be more stable [theo-browne S59]. His load percentages are about 60 percent and 70 percent [theo-browne S62] [theo-browne S63]. That does not settle telemetry. The collection was capped at 50.
+- **kagent.** Mischa says an AI agent is a Kubernetes resource and that the YAML sets the prompt, the URLs, and the secrets [mischa-van-den-burg S30]. The context-window line is not withdrawn.
+- **Kami V1.21.** Tw93 says social cards are built in and that this product is free and open source [tw93 S60]. That free line is Kami, not a Mole price.
+- **Hermes Agent.** Finn calls the week's update the biggest and calls it the most powerful open source agent [alex-finn S33]. That ranking is his. The video was not fetched. No new ARR.
+- **Hotelist.** Levels says his robot sends daily messages when hotels change brand and name [pieter-levels S66]. Not an MRR and not an audit.
+- **SLOPGAP.** An aggregator day list leads with OptikToolsGit/SLOPGAP [gittrend S18]. A feed item. The repo was not fetched. Not a procedure.
+- **CybeDefend and Heretic.** An aggregator post calls CybeDefend a self-hosted auditor for a coding agent [x-githubprojects S33] and says Heretic removes refusals from a local model [x-githubprojects S34]. The repos were not fetched. Those blurbs are not procedures.
+
+Goldie says no income is guaranteed [julian-goldie S72]. The collection was capped at 50. The 30-day hook is not an opportunity [julian-goldie S77].

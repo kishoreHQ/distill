@@ -258,3 +258,23 @@
   excerpt: "i’ll still find a way through if i am determined enough"
   original: true
   confidence: high
+- id: S27
+  url: "https://x.com/vatsal_sanghvi/status/2129249059580051829"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "The post is a Sanskrit verse and no English gloss. No product is named. He is not promoted."
+  excerpt: "तस्मादसक्तः सततं कार्यं कर्म समाचर ।"
+  original: true
+  confidence: high
+- id: S28
+  url: "https://x.com/vatsal_sanghvi/status/2129158429168353423"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He writes that happy people are attractive. No product is named. He is not promoted."
+  excerpt: "happy people are attractive"
+  original: true
+  confidence: high

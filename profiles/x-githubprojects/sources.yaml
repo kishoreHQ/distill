@@ -299,3 +299,43 @@
   excerpt: "Run Go code directly on an Arduino and over 150 other microcontroller boards."
   original: true
   confidence: high
+- id: S31
+  url: "https://x.com/GithubProjects/status/2129272093263212786"
+  author: "GitHub Projects Community"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "Newest substantive item. The feed describes Oh My Bash as an MIT-licensed framework that manages bash config and replaces Oh My Zsh, from one curl command. The command itself is not in the text. The account does not say it built it. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "Oh My Bash is an MIT-licensed, community-driven framework that manages your bash config, replacing Oh My Zsh."
+  original: true
+  confidence: high
+- id: S32
+  url: "https://x.com/GithubProjects/status/2129250954033963439"
+  author: "GitHub Projects Community"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "Aggregator post. The stored text is one line. It says LLM agents run pentests autonomously and points at a defender's view. The linked page was not fetched. No steps are in the text. Not a procedure. The account does not say it built a tool."
+  excerpt: "Llm agents run pentests autonomously—here's the defender's view"
+  original: true
+  confidence: high
+- id: S33
+  url: "https://x.com/GithubProjects/status/2129229374373466526"
+  author: "GitHub Projects Community"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "Aggregator post. The feed calls CybeDefend an open-source, self-hosted alternative to Snyk that turns a coding agent into a security auditor. The post names a slash command and several coding agents. That sentence is not a procedure. The account does not say it built CybeDefend. The repo was not fetched. Not a recommendation."
+  excerpt: "An open-source, self-hosted alternative to Snyk that turns your coding agent into a security auditor."
+  original: true
+  confidence: high
+- id: S34
+  url: "https://x.com/GithubProjects/status/2129100976242282985"
+  author: "GitHub Projects Community"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "Aggregator post. The feed says Heretic removes refusals from a local language model without training it. The following sentence names math and scorers. That claim is not a procedure and not a recommendation. The account does not say it built Heretic. The repo was not fetched."
+  excerpt: "An open-source tool that removes refusals from a local language model without training it."
+  original: true
+  confidence: high

@@ -493,3 +493,63 @@
   excerpt: "AI roleplays are underrated if you want to learn / practice a skill"
   original: true
   confidence: high
+- id: S50
+  url: "https://x.com/systemdesignone/status/2129193745396478124"
+  author: "Neo Kim"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "An AI engineering roadmap from LLM fundamentals through product integration. The safety branch names guardrails, AI security, and prompt-injection defense as headings. Those headings are not a procedure. He closes by saying to learn to ship AI systems, not just prompt models. A syllabus. He does not say he built a repo."
+  excerpt: "Learn to ship AI systems, not just prompt models."
+  original: true
+  confidence: high
+- id: S51
+  url: "https://x.com/systemdesignone/status/2129327615995523452"
+  author: "Neo Kim"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A PS offers his AI Engineering Playbook for free and says the newsletter has 250K+ software engineers. That count is his. The playbook page was not fetched."
+  excerpt: "Join my newsletter with 250K+ software engineers"
+  original: true
+  confidence: high
+- id: S52
+  url: "https://x.com/systemdesignone/status/2129215715953852495"
+  author: "Neo Kim"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He links an explainer titled how JWT works. The page was not fetched. No JWT steps are in the stored text."
+  excerpt: "how JWT works"
+  original: true
+  confidence: high
+- id: S53
+  url: "https://x.com/systemdesignone/status/2129288707706601814"
+  author: "Neo Kim"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He writes that there is no immediate threat to the public. The post does not name the subject. The link was not fetched."
+  excerpt: "there is NO immediate threat to the public."
+  original: true
+  confidence: high
+- id: S54
+  url: "https://x.com/systemdesignone/status/2129193410544431269"
+  author: "Neo Kim"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply. He says he is saving something for some side projects. He does not name them. The parent was not fetched."
+  excerpt: "saving for some side projects"
+  original: true
+  confidence: medium
+- id: S55
+  url: "https://x.com/systemdesignone/status/2129193250401497178"
+  author: "Neo Kim"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply. He says now do python. The parent was not fetched. Not a stack he says he runs."
+  excerpt: "now do python"
+  original: true
+  confidence: medium

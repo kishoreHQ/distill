@@ -291,3 +291,23 @@
   excerpt: "Study the reason for the context window limit and you’ll know"
   original: true
   confidence: high
+- id: S30
+  url: "https://x.com/mischavdburg/status/2129244486010057159"
+  author: "Mischa van den Burg"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says that with kagent an AI agent is a Kubernetes resource, and that the YAML defines which agent runs, its initial prompt, the URLs it may reach, and the secrets it may use. He calls that platform engineering rather than prompt engineering."
+  excerpt: "With kagent, an AI agent is a Kubernetes resource."
+  original: true
+  confidence: high
+- id: S31
+  url: "https://x.com/mischavdburg/status/2129246045268017172"
+  author: "Mischa van den Burg"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply agrees and says arguably even 4 engineers, and that DevOps typically have a very high workload. The parent was not fetched. The 4 is his."
+  excerpt: "arguably even 4 engineers"
+  original: true
+  confidence: medium

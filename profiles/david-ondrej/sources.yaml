@@ -379,3 +379,103 @@
   excerpt: "huge"
   original: true
   confidence: high
+- id: S39
+  url: "https://x.com/DavidOndrej1/status/2129342725455851805"
+  author: "David Ondrej"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says the best way to use Antigravity is inside Cloudroom. His product claim. The linked page was not fetched. No new architecture sentence."
+  excerpt: "best way to use antigravity is inside of Cloudroom"
+  original: true
+  confidence: high
+- id: S40
+  url: "https://x.com/DavidOndrej1/status/2129330023781847181"
+  author: "David Ondrej"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says he uses Antigravity in Cloudroom every day, no problem, and that he has two $200 Google AI accounts. Those amounts are his. He does not say he withdrew the earlier warning about main Google accounts."
+  excerpt: "i'm using Antigravity in Cloudroom every day, no problem\n\nand I have two $200 google AI accounts"
+  original: true
+  confidence: high
+- id: S41
+  url: "https://x.com/DavidOndrej1/status/2129329759087952364"
+  author: "David Ondrej"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply. The parent was not fetched. He says Cloudroom has the best Agent Loops. His ranking. No architecture sentence."
+  excerpt: "Cloudroom has the best Agent Loops in the game."
+  original: true
+  confidence: medium
+- id: S42
+  url: "https://x.com/DavidOndrej1/status/2129329101550784821"
+  author: "David Ondrej"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply. The parent was not fetched. He asks for feedback on how to improve Cloudroom. He is still building it. No new feature list."
+  excerpt: "any feedback how we can improve Cloudroom?"
+  original: true
+  confidence: medium
+- id: S43
+  url: "https://x.com/DavidOndrej1/status/2129328936119394589"
+  author: "David Ondrej"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says it is time for Opus 5.6. The stored sentence ends in an ellipsis. He does not say he is running that version."
+  excerpt: "it really is time for Opus 5.6"
+  original: true
+  confidence: high
+- id: S44
+  url: "https://x.com/DavidOndrej1/status/2129343372875751749"
+  author: "David Ondrej"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply. The parent was not fetched, so 'this' has no stored referent. He says you can build a new skyscraper in a month, and that the European mind cannot comprehend this. Not a build method."
+  excerpt: "you can literally build a new skyscraper in a month"
+  original: true
+  confidence: medium
+- id: S45
+  url: "https://x.com/DavidOndrej1/status/2129329503122112800"
+  author: "David Ondrej"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says it really is over. The link was not fetched, so what is over is not stored."
+  excerpt: "it really is over"
+  original: true
+  confidence: high
+- id: S46
+  url: "https://x.com/DavidOndrej1/status/2129329325359190395"
+  author: "David Ondrej"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply. The parent was not fetched. He says high urgency mode is on, that it is 11pm on Saturday, and that there is no time to waste time. Not a method."
+  excerpt: "NO TIME TO WASTE TIME."
+  original: true
+  confidence: medium
+- id: S47
+  url: "https://x.com/DavidOndrej1/status/2129295473156428028"
+  author: "David Ondrej"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says it is sad that X added short-form videos, and he wishes there were a way to permanently disable that. The product page was not fetched."
+  excerpt: "i wish there was a way to permanently disable this"
+  original: true
+  confidence: high
+- id: S48
+  url: "https://x.com/DavidOndrej1/status/2129329686014570614"
+  author: "David Ondrej"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply. The parent was not fetched. He asks how that person found Cloudroom. A question, not a new product claim."
+  excerpt: "how did you find Cloudroom?"
+  original: true
+  confidence: medium

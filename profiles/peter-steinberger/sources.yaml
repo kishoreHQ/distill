@@ -490,3 +490,163 @@
   excerpt: "I fixed a reason why this might happen"
   original: true
   confidence: high
+- id: S50
+  url: "https://x.com/steipete/status/2129344796506657146"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says the bitter lesson strikes again and that the latest models do not need his CLIs anymore because they crack open sqlite. The link was not fetched. CLI-first is not explicitly withdrawn."
+  excerpt: "Latest gen models don’t need my clis anymore, they just crack open sqlite without issues."
+  original: true
+  confidence: high
+- id: S51
+  url: "https://x.com/steipete/status/2129344259367281013"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says even his CLIs are no longer necessary and that no special harness framework or CLI is needed anymore, because models crack open raw sqlite. The parent was not fetched. CLI-first is not explicitly withdrawn."
+  excerpt: "Even my clis are no longer necessary, latest models crack open the raw sqlite without issues. no special harness framework or cli needed anymore."
+  original: true
+  confidence: medium
+- id: S52
+  url: "https://x.com/steipete/status/2129344435087688144"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says they still help a bit with fewer token, his wording, but dot is free and does not use the token pool. The sentence cuts off. The parent was not fetched. Those token claims are his."
+  excerpt: "still help a bit with using fewer token, but since dot is free and does not use your token pool"
+  original: true
+  confidence: medium
+- id: S53
+  url: "https://x.com/steipete/status/2129359192150741318"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says wacrawl just opens an existing desktop database, with no server access, and that that is wacli. The parent was not fetched. Not a procedure."
+  excerpt: "wacrawl just opens your existing desktop db, no server access. that is wacli"
+  original: true
+  confidence: medium
+- id: S54
+  url: "https://x.com/steipete/status/2129340638739255473"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says wacli maybe, but not the crawler. The parent was not fetched."
+  excerpt: "wacli maybe but not the crawler"
+  original: true
+  confidence: medium
+- id: S55
+  url: "https://x.com/steipete/status/2129347028425883814"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply argues these should become stateless MCPs, and calls it weekend work. The parent was not fetched, so the referent is not in this post."
+  excerpt: "stateless mcps."
+  original: true
+  confidence: medium
+- id: S56
+  url: "https://x.com/steipete/status/2129330053276426242"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says dot usage is free and about unlimited and does not count against the sub limit. Sub is his word. Those terms are his."
+  excerpt: "dot usage is free and ~unlimited and doesn’t count against your sub limit"
+  original: true
+  confidence: high
+- id: S57
+  url: "https://x.com/steipete/status/2129329840520339954"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says to ask a dot to install two links to access iMessage and WhatsApp without computer use, and he offers a prompt to check messages every 10 minutes. The links were not fetched. Not a procedure."
+  excerpt: "access your iMessage/WhatsApp messages without having to use computer use."
+  original: true
+  confidence: high
+- id: S58
+  url: "https://x.com/steipete/status/2129331569391550546"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says location can be shared to a dot via iMessage, and that his dot plays DJ at the gym when combined with a link. The link was not fetched. Not a procedure."
+  excerpt: "You can share your location to your dot via iMessage."
+  original: true
+  confidence: high
+- id: S59
+  url: "https://x.com/steipete/status/2129332800243573198"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says MCP is harder to set up but whatever works. The parent was not fetched. The earlier auth line is not restated."
+  excerpt: "harder to setup but yah, whatever works"
+  original: true
+  confidence: medium
+- id: S60
+  url: "https://x.com/steipete/status/2129020247370060267"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says cloud sessions have a local executor and that he will look into a case that should work. The parent was not fetched. This matches the OpenAI role already recorded."
+  excerpt: "Cloud sessions have a local executor."
+  original: true
+  confidence: medium
+- id: S61
+  url: "https://x.com/steipete/status/2129339428904817061"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says his uses some unspeakable hacks. The parent was not fetched. No steps are in the post. Not a procedure."
+  excerpt: "mine uses some unspeakable hacks"
+  original: true
+  confidence: medium
+- id: S62
+  url: "https://x.com/steipete/status/2129340210244898816"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says both OpenClaw and dot users increase weekly and calls Twitter a bubble. No count is in the post. The parent was not fetched."
+  excerpt: "both openclaw and dot users increase weekly."
+  original: true
+  confidence: medium
+- id: S63
+  url: "https://x.com/steipete/status/2129342919190736929"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says 1P works with a service account when a Mac or Pc is connected. The parent was not fetched. Not a procedure."
+  excerpt: "1P works when you use a service account and connect your Mac or Pc."
+  original: true
+  confidence: medium
+- id: S64
+  url: "https://x.com/steipete/status/2129331777357721892"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says that is a separate app, needs more permissions, and that it works. The parent was not fetched. The link was not fetched. Not a procedure."
+  excerpt: "needs more permissions but yes, that works."
+  original: true
+  confidence: medium
+- id: S65
+  url: "https://x.com/steipete/status/2129339345689772458"
+  author: "Peter Steinberger"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says to ask an agent about OpenClaw crawlers. The parent was not fetched. The link was not fetched. Not a procedure."
+  excerpt: "just ask your agent about openclaw crawlers"
+  original: true
+  confidence: medium

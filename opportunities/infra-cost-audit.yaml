@@ -1,6 +1,6 @@
 id: infra-cost-audit
 title: Agent-assisted infra and vendor cost audit for a small SaaS
-as_of: '2026-12-05'
+as_of: '2026-12-06'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'A Linux/DevOps operator could offer a short, cited audit of cloud and vendor spend for a small SaaS team: read the bills, propose routing and lifecycle changes, and show the commands. The shape comes from one public write-up by Pieter Levels, not from a market study. The first version can be a fixed-scope service before it is a product.
@@ -15,7 +15,7 @@ dimensions:
     note: One detailed public write-up of a solo founder cutting vendor spend. No buyer interviews in the corpus.
   evidence_strength:
     score: 8
-    note: First-party blog. The ledger description itemises the savings and marks them self-reported. The excerpt confirms he used Claude Code to find cost cuts. On 2026-12-05 he calls web hosting a commodity at $5 a month and says to use ML-KEM. Neither is a new audit method. The score stays 8.
+    note: First-party blog. The ledger description itemises the savings and marks them self-reported. The excerpt confirms he used Claude Code to find cost cuts. On 2026-12-05 he calls web hosting a commodity at $5 a month and says to use ML-KEM. Neither is a new audit method. The score stays 8. On 2026-12-06 he does not restate an MRR or the $100 versus $5,000 line. Hotelist is not an audit. The score stays 8.
   fit_with_kishore_skills:
     score: 9
     note: Matches the spec's Linux/DevOps context and the low-capital constraint. It uses skills the spec already names.

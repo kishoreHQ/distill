@@ -168,3 +168,63 @@
   excerpt: "Pi 扩展生态又燃爆了"
   original: true
   confidence: high
+- id: S18
+  url: "https://x.com/GitTrend0x/status/2129206821864780130"
+  author: "GitTrend"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "Newest day list. The first named repo is OptikToolsGit/SLOPGAP, a Claude Code skill the feed describes as watching agent sessions. The checks in that blurb are not a procedure. The account does not say it built the repo. The repo was not fetched. Other names in the post are satoshi3128/torise, anxkhn/JevPlaysPokemon, alexei-led/claude-router, and justinhe16/trade-jev. Dollar and backtest lines are the feed's retelling of those authors. Not an opportunity."
+  excerpt: "OptikToolsGit/SLOPGAP"
+  original: true
+  confidence: high
+- id: S19
+  url: "https://x.com/GitTrend0x/status/2129176588814029164"
+  author: "GitTrend"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "Claude Code skills list. The first name is edsmashd/sandbagging-audit-skill. The same post also names PROROBLOX43/roblox-devkit-ai. Both blurbs are about finding problems. They are not procedures. The account does not say it built them. The repos were not fetched. Other names are aaldrich29/gridfinity-workshop, sandeco/fast-fix, and michaelrubloff/splat-walkthrough."
+  excerpt: "edsmashd/sandbagging-audit-skill"
+  original: true
+  confidence: high
+- id: S20
+  url: "https://x.com/GitTrend0x/status/2129108555554783630"
+  author: "GitTrend"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "Pi extension list. The feed names krishnanunnir/tandem as a desktop shell with a permission step, and Mnstanchev/pi-codemode-kit. Those blurbs are not procedures. A cost-and-speed line is the author's figure as the feed tells it. The account does not say it built them. The repos were not fetched. The first name is RielJ/pi-canopy. Other names are xiyanzhou/pi-freehand and sekobus/tacet."
+  excerpt: "krishnanunnir/tandem"
+  original: true
+  confidence: high
+- id: S21
+  url: "https://x.com/GitTrend0x/status/2129063235504447723"
+  author: "GitTrend"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "Hermes plugin list. The feed names ilanoh/cve-agent and Minkuuuuuuu/hereabouts. The CVE blurb and the location blurb are not procedures. The account does not say it built them. The repos were not fetched. Other names are GottZ/hermes-gadget-cardputerzero, kenhendricks00/hermes-order-cards, and DeezGit21/trigger-doctor. The order-cards blurb says the approval card is an instruction to the model, not a technical payment gate. That sentence is not a procedure."
+  excerpt: "ilanoh/cve-agent"
+  original: true
+  confidence: high
+- id: S22
+  url: "https://x.com/GitTrend0x/status/2129033114810798270"
+  author: "GitTrend"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "Roundup of other people's posts. One item relays a Chrome warning for sites without a post-quantum certificate, attributed to Guillermo Rauch, plus a Vercel P-384 line. That is not a procedure and not this account's work. Other items name a Jared Kaplan loss-curve post, a DSPy guide from Dan Shipper, Seb Oliver on Glass, and dax on ElevenLabs. The pages were not fetched."
+  excerpt: "没有后量子证书的网站在 Chrome 上会显示红屏警告"
+  original: true
+  confidence: high
+- id: S23
+  url: "https://x.com/GitTrend0x/status/2129010383650251157"
+  author: "GitTrend"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "Star-surge day list. The first repo is andrewyng/openworker. The same post names Infisical/infisical and an Agent Vault line about credentials. That secrets blurb is not a procedure. The account does not say it built these repos. The repos were not fetched. Other names are thesysdev/openui, ravindu644/Droidspaces-OSS, and Universidade-Livre/ciencia-da-computacao. Star counts are the feed's."
+  excerpt: "andrewyng/openworker"
+  original: true
+  confidence: high

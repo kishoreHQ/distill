@@ -8,7 +8,7 @@ other_identities: [https://github.com/davidondrej, https://www.youtube.com/@Davi
 website: https://www.cloudroom.dev
 organization: Cloudroom
 role: Founder (self-described "founder of Cloudroom" on GitHub)
-research_date: 2026-12-05
+research_date: 2026-12-06
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: verified
 - **Projects:** Cloudroom (~1.8K★), skills (~4.4K★), superbot (self-hosted assistant), autogit [S2][S3].
 
 ## C. Core philosophy
+- **2026-12-06.** He says the best way to use Antigravity is inside Cloudroom [S39] (https://x.com/DavidOndrej1/status/2129342725455851805). He says he uses Antigravity in Cloudroom every day, no problem, and that he has two $200 Google AI accounts [S40] (https://x.com/DavidOndrej1/status/2129330023781847181). Those dollar amounts are his. He does not restate the warning to decouple main Google accounts from Antigravity [S27], and this window does not withdraw it. He says Cloudroom has the best Agent Loops [S41] (https://x.com/DavidOndrej1/status/2129329759087952364). That is a reply, and the parent was not fetched. He asks for feedback on how to improve Cloudroom [S42] (https://x.com/DavidOndrej1/status/2129329101550784821). The parent was not fetched. He says it is time for Opus 5.6, and the stored sentence ends in an ellipsis [S43] (https://x.com/DavidOndrej1/status/2129328936119394589). He does not say he is running that version. He says you can build a new skyscraper in a month, and that the European mind cannot comprehend this [S44] (https://x.com/DavidOndrej1/status/2129343372875751749). The parent was not fetched, so the word this has no stored referent. He says it really is over [S45] (https://x.com/DavidOndrej1/status/2129329503122112800). The link was not fetched. He says high urgency mode is on at 11pm on Saturday and that there is no time to waste time [S46] (https://x.com/DavidOndrej1/status/2129329325359190395). The parent was not fetched. He says it is sad that X added short-form videos, and he wishes there were a way to permanently disable that [S47] (https://x.com/DavidOndrej1/status/2129295473156428028). He asks how someone found Cloudroom [S48] (https://x.com/DavidOndrej1/status/2129329686014570614). The parent was not fetched. The seven-day line [S33] is not restated. The never-says-no ad [S16] is not in this window and is not withdrawn. [observed statement]
 - **2026-12-05.** The only new row is the word huge [S38] (https://x.com/DavidOndrej1/status/2128969021907141080). The parent was not fetched, so what is huge is not stored. He does not restate the seven-day line or Cloudroom. The never-says-no ad is not in this window and is not withdrawn. [observed statement]
 - **2026-12-04.** The window is short replies. He does not restate the seven-day line [S33]. He says Cloudroom fixes this [S34] (https://x.com/DavidOndrej1/status/2128430017667551410). The parent was not fetched, so what it fixes is not stored. A second reply points at Cloudroom and does not say how [S35] (https://x.com/DavidOndrej1/status/2128445253929537709). He says he strongly agrees [S36] (https://x.com/DavidOndrej1/status/2128479613227782449). The linked post is not in this digest, so the agreement is not a new claim. He says the government is lying about the numbers [S37] (https://x.com/DavidOndrej1/status/2128494094502568278). Those numbers are not in this post. The parent was not fetched. That is not a count. No chart was fetched. The never-says-no ad is not in this window and is not withdrawn. [observed statement]
 - **2026-12-03.** He says half of all power users use AI coding agents seven days with no breaks [S33] (https://x.com/DavidOndrej1/status/2128179736576950646). The chart was not fetched. That share is his. The never-says-no ad is not in this window and is not withdrawn. [observed statement]
@@ -47,6 +48,7 @@ status: verified
 - **Entrepreneurship/monetization:** distribution ≥50% of time; master one channel where your customer lives [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-06.** Antigravity inside Cloudroom, which he calls the best way [S39], used every day with no problem [S40]. Two $200 Google AI accounts, his figure [S40]. Agent Loops, his ranking of Cloudroom [S41]. Opus 5.6 is a version he says it is time for [S43]. He does not say he is running it. No new architecture sentence.
 - **Tools, 2026-12-05.** No new tool [S38]. Cloudroom is not restated.
 - **Tools, 2026-12-04.** Cloudroom, named again as the fix [S34] and in a pointer reply [S35]. No new architecture. No chart.
 - **Tools, 2026-12-03.** No new tool name. The 7-day line is a chart reading [S33].
@@ -86,6 +88,7 @@ status: verified
 - **Cost:** time. **Complexity:** low. **Risks:** slow feedback if channel is wrong; switch only after a set period. **Metric:** qualified conversations/week, paying users.
 
 ## F. Evidence summary
+- **2026-12-06 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 dupes. `posts.jsonl` now has 265 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z. No chart was fetched.
 - **2026-12-05 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 253 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z. No chart was fetched.
 - **2026-12-04 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 252 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. No chart was fetched. The seven-day share is not restated.
 - **2026-12-03 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 243 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
@@ -107,6 +110,7 @@ status: verified
 - **Conflicts of interest:** sells a paid community promoted in videos [S4][S6]; discount/affiliate promos [S12]; promotes his own Cloudroom.
 
 ## H. Practical applications for Kishore
+- **2026-12-06.** The two $200 accounts [S40] are his spend, not an audit and not Cloudroom revenue. The best-way line [S39] is a product pitch. The skyscraper line [S44] is not a build method. Opus 5.6 [S43] is not a version he says he runs. The never-says-no ad is not withdrawn.
 - **2026-12-05.** The one-word reply [S38] is not a cadence and not a product claim. The never-says-no ad is not withdrawn.
 - **2026-12-04.** The Cloudroom line [S34] does not name the problem it fixes. The government line [S37] has no figure in the post. The never-says-no ad is not withdrawn. The seven-day line is not restated and is not a cadence to copy.
 - **2026-12-03.** The seven-day line [S33] is his reading of a chart this repo did not fetch. It is not a cadence to copy. The never-says-no ad is not withdrawn.
@@ -120,6 +124,7 @@ status: verified
 - **Board eligibility:** ai-engineering (harness tooling), creator (large YouTube education business, self-reported). Not startup (revenue unverified), not master.
 
 ## I. Profile evolution
+- **2026-12-06.** Before, the only new row was the word huge, and Cloudroom was not restated [S38] (https://x.com/DavidOndrej1/status/2128969021907141080). After, he says the best way to use Antigravity is inside Cloudroom [S39] (https://x.com/DavidOndrej1/status/2129342725455851805), that he uses it there every day with no problem, and that he has two $200 Google AI accounts [S40] (https://x.com/DavidOndrej1/status/2129330023781847181). He says Cloudroom has the best Agent Loops [S41] (https://x.com/DavidOndrej1/status/2129329759087952364). The never-says-no ad [S16] is not restated and is not withdrawn. The seven-day line [S33] is not restated. The decoupling warning [S27] is not restated and is not withdrawn.
 - **2026-12-05.** Before, Cloudroom was the fix and the parent was not fetched [S34]. After, he does not restate Cloudroom or the seven-day line. The new row is one word [S38]. The never-says-no ad is not withdrawn.
 - **2026-12-04.** Before, he said half of power users run coding agents seven days [S33]. After, he does not restate that share. The new lines are Cloudroom replies whose parents were not fetched [S34][S35] and an accusation that the government is lying about numbers that are not in the post [S37]. The never-says-no ad is not withdrawn.
 - **2026-12-03.** Before, he stated 7,599 unique agents in November [S31]. After, he does not restate that count. The new line is that half of power users run coding agents seven days [S33].
@@ -137,6 +142,7 @@ status: verified
 - **2026-11-29.** Before, he said frontier models are refusing [S20] and that he is focused on Cloudroom [S22], and the never-says-no ad [S16] was still up. After, the new claim is a 9x multi-account line and a verdict that OpenAI is losing [S23]. The sandbox line is repeated [S24]. The never-says-no ad is not withdrawn.
 
 ## Changelog
+- **2026-12-06.** Antigravity inside Cloudroom, called the best way [S39]. Daily use and two $200 Google AI accounts, his figures [S40]. Best Agent Loops [S41]. Time for Opus 5.6, sentence ends in an ellipsis [S43]. Never-says-no ad not restated and not withdrawn.
 - **2026-12-05.** One word [S38]. Parent not fetched. Seven-day line not restated. Never-says-no ad not withdrawn.
 - **2026-12-04.** No new count. Cloudroom reply, parent not fetched [S34]. Government-numbers line is his and has no figure [S37]. Never-says-no ad not withdrawn. Seven-day line not restated.
 - **2026-12-03.** Half of power users, seven days, chart not fetched [S33]. Never-says-no ad not withdrawn.

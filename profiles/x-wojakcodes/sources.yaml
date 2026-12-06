@@ -108,3 +108,23 @@
   excerpt: "CONGRATULATIONS JACK!!"
   original: true
   confidence: high
+- id: S12
+  url: "https://x.com/wojakcodes/status/2129182034140799344"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says an agent deleted all validation logic and replaced abstraction layers with a single utils file. The parent was not fetched. No product is named. He is not promoted."
+  excerpt: "it deleted all validation logic and replaced all abstraction layers with a single utils file"
+  original: true
+  confidence: medium
+- id: S13
+  url: "https://x.com/wojakcodes/status/2129121202866393541"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says game development at this scale is not profitable for indie developers and small companies, and criticizes Indian companies that have the money. The parent was not fetched. No product and no legal name. He is not promoted."
+  excerpt: "game development at this scale is not profitable for indie devs and small companies."
+  original: true
+  confidence: medium

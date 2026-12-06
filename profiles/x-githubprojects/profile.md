@@ -8,7 +8,7 @@ other_identities: [https://ko-fi.com/githubprojects]
 website: https://ko-fi.com/githubprojects
 organization:            # unofficial; operator not identified
 role:
-research_date: 2026-12-05
+research_date: 2026-12-06
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: verified
 - No first-party expertise, philosophy or products evidenced.
 
 ## C. Core philosophy
+- **2026-12-06.** The newest row is only an explore link. The substantive item beside it is Oh My Bash [S31] (https://x.com/GithubProjects/status/2129272093263212786). A one-line post says LLM agents run pentests and points at a defender's view [S32] (https://x.com/GithubProjects/status/2129250954033963439). The feed calls CybeDefend a self-hosted alternative to Snyk that turns a coding agent into a security auditor [S33] (https://x.com/GithubProjects/status/2129229374373466526). The feed says Heretic removes refusals from a local model without training [S34] (https://x.com/GithubProjects/status/2129100976242282985). Other rows name Freehand, MAKO, Faker, and Dulus. One row only repeats the words open-source. Five rows are only an explore link. One row is a Product Hunt link for CybeDefend and does not add a method. Aggregator feed. The account does not say it built these repos. The repos were not fetched. Not a person's philosophy. The security blurbs are not procedures. [observed statement]
 - **2026-12-05.** The newest substantive item is IKEA furniture as 3D models [S27] (https://x.com/GithubProjects/status/2128995277097087417). serve-sim streams an iOS Simulator so an agent can see and control it [S28] (https://x.com/GithubProjects/status/2128956529508536735). fframes renders video from Rust and the feed claims over 30x Remotion [S29] (https://x.com/GithubProjects/status/2128889070541799623). TinyGo runs Go on microcontrollers [S30] (https://x.com/GithubProjects/status/2128686988010434934). Aggregator feed. The repos were not fetched. Not a person's philosophy. [observed statement]
 - **2026-12-04.** The feed names Cyber Detective's OSINT tools collection [S24] (https://x.com/GithubProjects/status/2128370401961205840), Nightshift as an open-source plugin for Claude Code, Codex, and Cursor [S25] (https://x.com/GithubProjects/status/2128399344902733951), and OhMyGame [S26] (https://x.com/GithubProjects/status/2128460254413533492). Other rows name Profiles4limbo, SurfSense, DeepInfer, Memanto, and Happier. One row is only an explore link. One post names no repository. The repos were not fetched. Feed items, not recommendations. [observed statement]
 - **2026-12-03.** The feed says zeroshot makes Claude Code and Codex pass an independent review and tests before merge [S23] (https://x.com/GithubProjects/status/2127969006246404450). The repo was not fetched. A feed item, not a recommendation. [observed statement]
@@ -44,6 +45,7 @@ status: verified
 - No evidence found (aggregator). Implicit editorial stance: "open-source alternative to paid tool" [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-06.** Oh My Bash [S31], a pentest defender's-view link [S32], CybeDefend [S33], and Heretic [S34], as the feed names them. Other rows also name Freehand, MAKO, Faker, and Dulus. A mention is not a recommendation. The pentest line, the CybeDefend blurb, and the Heretic blurb are not procedures.
 - **Tools, 2026-12-05.** IKEA 3D models [S27], serve-sim [S28], fframes [S29], and TinyGo [S30]. A mention is not a recommendation. serve-sim is not a reason to point an agent at a phone or a simulator.
 - **Tools, 2026-12-04.** Cyber Detective's OSINT tools collection [S24], Nightshift [S25], and OhMyGame [S26], as the feed names them. Not recommendations.
 - **Tools, 2026-12-03.** zeroshot, as the feed describes it [S23]. Not a recommendation.
@@ -69,6 +71,7 @@ status: verified
 - Success metric: % of surfaced tools Kishore actually trials.
 
 ## F. Evidence summary
+- **2026-12-06 refresh.** Appended 15 posts (15 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 210 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z. Aggregator. Repos not fetched. Security blurbs are not procedures.
 - **2026-12-05 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 195 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z.
 - **2026-12-04 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 183 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z.
 - **2026-12-03 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 173 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
@@ -88,6 +91,7 @@ status: verified
 - Popularity ≠ expertise: large follower count does not imply vetted recommendations.
 
 ## H. Practical applications for Kishore
+- **2026-12-06.** Do not treat the blurbs [S31][S32][S33][S34] as build instructions or as security procedures. The repos were not fetched. Heretic is not a reason to remove a model's refusals.
 - **2026-12-05.** Do not treat the feed blurbs [S27][S28][S29][S30] as build instructions. The 30x line is the feed's claim. The repos were not fetched.
 - **2026-12-04.** Do not treat the blurbs [S24][S25][S26] as controls to install from this file. The repos were not fetched.
 - **2026-12-03.** Do not treat the zeroshot blurb [S23] as a control to install from this file. The repo was not fetched.
@@ -98,6 +102,7 @@ status: verified
 - Board eligibility: none (aggregator; not an expert). Signal-feed only.
 
 ## I. Profile evolution
+- **2026-12-06.** Before, the newest substantive item was IKEA furniture as 3D models [S27] (https://x.com/GithubProjects/status/2128995277097087417), with serve-sim, fframes, and TinyGo. After, the newest substantive item is Oh My Bash [S31] (https://x.com/GithubProjects/status/2129272093263212786). The new security blurbs are a pentest line [S32] (https://x.com/GithubProjects/status/2129250954033963439), CybeDefend [S33] (https://x.com/GithubProjects/status/2129229374373466526), and Heretic [S34] (https://x.com/GithubProjects/status/2129100976242282985). Still an aggregator.
 - **2026-12-05.** Before, Nightshift, an OSINT collection, and OhMyGame were the named items [S25][S24][S26]. After, the newest substantive item is IKEA 3D models [S27], with serve-sim [S28], fframes [S29], and TinyGo [S30]. Still an aggregator.
 - **2026-12-04.** Before, zeroshot was a feed item [S23]. After, the feed names an OSINT tools collection [S24], Nightshift [S25], and OhMyGame [S26]. Still an aggregator.
 - **2026-12-03.** Before, Folkbench was a feed item [S21]. After, zeroshot is the review-before-merge item [S23]. Still an aggregator.
@@ -112,6 +117,7 @@ status: verified
 - **2026-11-29.** Still an aggregator. No person to put on a board. The new names do not change that.
 
 ## Changelog
+- **2026-12-06.** Oh My Bash [S31]. Pentest line, not a procedure [S32]. CybeDefend, not a procedure [S33]. Heretic, not a procedure [S34]. Feed items. The account does not say it built them. Repos not fetched.
 - **2026-12-05.** IKEA 3D models [S27]. serve-sim [S28]. fframes, 30x is the feed's claim [S29]. TinyGo [S30]. Feed items. Repos not fetched.
 - **2026-12-04.** Cyber Detective's OSINT tools collection [S24], Nightshift [S25], and OhMyGame [S26]. Feed items. Repos not fetched.
 - **2026-12-03.** zeroshot, independent review before merge [S23]. Feed item. Repo not fetched.

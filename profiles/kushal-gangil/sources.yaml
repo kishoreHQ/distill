@@ -334,3 +334,153 @@
   excerpt: "Claude Ultra at $0 (claim now)"
   original: true
   confidence: high
+- id: S34
+  url: "https://x.com/techyoutbe/status/2129310045758444024"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply. The parent was not fetched, so the opening 'nothing like that' has no stored referent. He says he keeps sharing what he knows, learns, and comes across, and that results are converting into numbers. He does not name the numbers. Not a promotion."
+  excerpt: "I just keep sharing what I know, learn and come across which is helpful consistently"
+  original: true
+  confidence: medium
+- id: S35
+  url: "https://x.com/techyoutbe/status/2129309199733862782"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says you can't keep AI away from DevOps, and that he is learning it along, when and how to use it. The linked page was not fetched. A principle. Not a procedure and not a promotion."
+  excerpt: "You can't keep AI away from DevOps"
+  original: true
+  confidence: high
+- id: S36
+  url: "https://x.com/techyoutbe/status/2129305145410568518"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says one post helped someone to 3M website visitors, 60M+ impressions, 1M+ bookmarks, 25K+ X followers, and 'Huge Money ($)'. He does not name the person and does not give a dollar amount. He says to keep posting because you do not know when your turn will be. Those figures are his. Not his income."
+  excerpt: "you don't know when will be your turn...Keep posting!"
+  original: true
+  confidence: high
+- id: S37
+  url: "https://x.com/techyoutbe/status/2129301569183314163"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply. The parent was not fetched. He says he saw someone making money by giving access to AI-generated UGC videos, that this is easy to create, and that a new income stream is unlocked. That income is not his. Not a procedure."
+  excerpt: "new income stream unlocked"
+  original: true
+  confidence: medium
+- id: S38
+  url: "https://x.com/techyoutbe/status/2129298174074642664"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He asks whether these UGC videos can be sold. The image was not fetched. The question is not an answer and not his revenue."
+  excerpt: "Can we really sell these UGC videos?"
+  original: true
+  confidence: high
+- id: S39
+  url: "https://x.com/techyoutbe/status/2129199176449937464"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He titles a post consistency versus distraction. The image was not fetched. A principle title. Not a promotion."
+  excerpt: "Consistency vs Distraction"
+  original: true
+  confidence: high
+- id: S40
+  url: "https://x.com/techyoutbe/status/2129244103464661046"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply. The parent was not fetched. He says that in school it looks like a fake story, that it is good to see in reality, that he shows it to his kids, and he names the importance of consistency."
+  excerpt: "in school it looks like a fake story"
+  original: true
+  confidence: medium
+- id: S41
+  url: "https://x.com/techyoutbe/status/2129198550957666561"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply. The parent was not fetched. He says he is showing his story of slow and consistent growth. His story, as he tells it. Not a promotion."
+  excerpt: "slow &amp; consistent growth"
+  original: true
+  confidence: medium
+- id: S42
+  url: "https://x.com/techyoutbe/status/2129244454787895370"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply. The parent was not fetched. He says it is time to be consistent as a tortoise."
+  excerpt: "time to be consistent as tortoise"
+  original: true
+  confidence: medium
+- id: S43
+  url: "https://x.com/techyoutbe/status/2129198756252070352"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply. The parent was not fetched. He says the distraction a hare has after every walk is just natural action. His sentence. Not a procedure."
+  excerpt: "distraction hare is having after every walk"
+  original: true
+  confidence: medium
+- id: S44
+  url: "https://x.com/techyoutbe/status/2129242729934971009"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says the first tweet in 3 years got 1 million. He does not name the unit beyond that phrase. The short link is the same as the kids post. The page was not fetched. His figure."
+  excerpt: "First tweet in 3 years to get 1 Million"
+  original: true
+  confidence: high
+- id: S45
+  url: "https://x.com/techyoutbe/status/2129269933230211112"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply. The parent was not fetched. He says the first tweet hit the M. He does not name the unit. Not equated here with a specific impression count."
+  excerpt: "first tweet hit the M"
+  original: true
+  confidence: medium
+- id: S46
+  url: "https://x.com/techyoutbe/status/2129307724110561344"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says 500+ in a day, that efforts are paying off, and thanks people for joining. He does not name what 500 counts. His figure."
+  excerpt: "500+ in a day"
+  original: true
+  confidence: high
+- id: S47
+  url: "https://x.com/techyoutbe/status/2129303828499664980"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply. The parent was not fetched, so what was shared is not in this text. He thanks the tech community for sharing it multiple times so it would reach feeds and be checked."
+  excerpt: "Thanks to the tech community who shared it multiple times"
+  original: true
+  confidence: medium
+- id: S48
+  url: "https://x.com/techyoutbe/status/2129303214445261162"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says to show this to your kids. The short link matches the 1 million post. The page was not fetched."
+  excerpt: "Show this to your kids and thank me later"
+  original: true
+  confidence: high

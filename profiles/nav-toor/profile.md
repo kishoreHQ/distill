@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/navtoor]
 website: https://linktr.ee/navtoor
 organization:
 role: AI content creator (self-described; sponsorships)
-research_date: 2026-12-04
+research_date: 2026-12-06
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -30,6 +30,7 @@ status: verified
 - No evidence of building products or technical systems.
 
 ## C. Core philosophy
+- **2026-12-06.** No tool list in this window. He says the spaghetti test is officially retired, that in 2023 AI Will Smith couldn't eat spaghetti without his face melting, that 2025 looked real and avatars could talk, and that in 2026 you can literally FaceTime him [S32] (https://x.com/heynavtoor/status/2129239738091769862). He ends with Pretty sure this is how we'll talk. The clip was not fetched. That is not a product recommendation. He retells Google buying DeepMind in 2014 for a reported $500 million or more, and says Mark Zuckerberg had reportedly offered more [S33] (https://x.com/heynavtoor/status/2129206680730886393). The stored text stops at Elon Musk and. He retells Microsoft offering a 28-year-old $160 million in 1997, the founder asking for $700 million, and Microsoft reportedly paying about $400 million, and he names Hotmail and Sabeer Bhatia [S34] (https://x.com/heynavtoor/status/2129187789120168017). Those amounts are his. This repo did not check them. He does not say he built DeepMind or Hotmail. Not an opportunity. [observed statement]
 - **2026-12-04.** Two more founder retellings, with his figures. He says a Cisco vice president quit in 2011 after Cisco said no, about 40 engineers followed, the app was Zoom, and the US turned down Eric Yuan's visa eight times [S30] (https://x.com/heynavtoor/status/2128460699454390680). The text stops at "He barely". He says the site after a Paul Graham rejection sold for $10 million and is worth about $18.8 billion, and that it was Reddit [S31] (https://x.com/heynavtoor/status/2128490432816685196). The stored text ends at Steve Huffman and Alexis Ohanian. Those amounts are his. This repo did not check them. Not an opportunity. Replies say the same kind of locks protect bank apps and chats [S27] (https://x.com/heynavtoor/status/2128459481352937915), that stablecoins are now the dollar's best customer [S28] (https://x.com/heynavtoor/status/2128459947956707469), and that this is the longest bear market ever [S29] (https://x.com/heynavtoor/status/2128460447611600937). The parents were not fetched. Those lines are his. [observed statement]
 - **2026-12-03.** He describes Anna as a family calendar AI [S25] (https://x.com/heynavtoor/status/2128141962184446368). He states Eon at $4B a year ago and $7B now, with ARR up 10x [S26] (https://x.com/heynavtoor/status/2128161801997275645). Those figures are his summary. The filing was not fetched. Not an opportunity. [observed statement]
 - **2026-12-02.** He says agents offer access to everything and that there was no yes-but-only-this [S23] (https://x.com/heynavtoor/status/2127832961915765116). He also says an insurer is underwriting fully autonomous code with a $1M policy and names Obvious [S24] (https://x.com/heynavtoor/status/2127802205428457756). The pages were not fetched. He does not say he built Obvious. Whether these posts are ads is uncertain. [observed statement]
@@ -42,6 +43,7 @@ status: verified
 - Only content strategy can be inferred (our interpretation): storytelling + practical free tools + consistency. One early prompting opinion: don't have AI write its own prompts [S7].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-06.** A video observation [S32] and two acquisition retellings [S33][S34]. No tool list. The dollar figures are his. A mention in this window is not a recommendation.
 - **Voice, 2026-12-04.** Zoom and Reddit retellings [S30][S31]. The dollar figures are his. The crypto replies [S27][S28][S29] are not a method.
 - **Tools, 2026-12-03.** Anna and Eon, as he describes them [S25][S26]. Not verified.
 - **Tools, 2026-12-02.** Obvious and the $1M policy, as he names them [S24]. Not fetched. Not his product in the text.
@@ -70,6 +72,7 @@ status: verified
 - **Success metric:** median impressions/post, follower growth/week.
 
 ## F. Evidence summary
+- **2026-12-06 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 164 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z. The acquisition figures are his retellings and were not checked. The DeepMind text stops at Elon Musk and. No tool list.
 - **2026-12-04 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 161 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. The acquisition figures are his retellings and were not checked. The Zoom text stops early.
 - **2026-12-03 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 156 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
 - **2026-12-02 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 146 rows. Window 2026-11-30T22:12:00Z to 2026-12-02T00:13:54.144Z, collected 2026-12-02T00:13:54.144Z.
@@ -89,6 +92,7 @@ status: verified
 - **Conflicts:** paid partnerships — tool recommendations may be sponsored [S2].
 
 ## H. Practical applications for Kishore
+- **2026-12-06.** Do not repeat the $500 million line [S33] or the $160 million, $700 million, and $400 million lines [S34] as checked history. The spaghetti post [S32] is not a product to adopt.
 - **2026-12-04.** Do not repeat the $10 million line or the $18.8 billion line [S31] as checked history. The Zoom visa count [S30] was not checked. The bear-market line [S29] is not a trade.
 - **2026-12-03.** The Eon valuation [S26] is his summary. It is not a market number and not an opportunity.
 - **2026-12-02.** The missing scoped yes [S23] is the usable sentence. The $1M policy [S24] is not a coverage this repo verified.
@@ -99,6 +103,7 @@ status: verified
 - **Board eligibility:** creator only (format case study). Not a source of technical or business advice.
 
 ## I. Profile evolution
+- **2026-12-06.** Before, Zoom [S30] (https://x.com/heynavtoor/status/2128460699454390680) and Reddit [S31] (https://x.com/heynavtoor/status/2128490432816685196) were the retellings. After, DeepMind [S33] (https://x.com/heynavtoor/status/2129206680730886393) and Hotmail [S34] (https://x.com/heynavtoor/status/2129187789120168017) are two more, and the spaghetti post [S32] (https://x.com/heynavtoor/status/2129239738091769862) is an observation. No new method. No tool he argues for.
 - **2026-12-04.** Before, the feed was founder retellings and product mentions [S25][S26]. After, Zoom [S30] and Reddit [S31] are two more retellings. The Zoom text stops early. The new reply lines are locks on bank apps [S27], stablecoins as a dollar customer [S28], and a longest-bear-market label [S29]. No new method.
 - **2026-12-03.** Before, the profile was a story feed. After, Anna [S25] and the Eon figures [S26] are more of that feed. The figures were not checked.
 - **2026-12-02.** Before, a reply said privacy should not be a premium feature [S21]. After, he says the agent offer had no scoped yes [S23], and he relays a $1M autonomous-code policy [S24]. Uncertain if that post is an ad.
@@ -115,6 +120,7 @@ status: verified
 - **2026-11-29.** No change to the audience-building lines already in the profile. The new material is a medical-model pointer [S14] and valuation stories [S15]. The dollar figures are not audited here.
 
 ## Changelog
+- **2026-12-06.** Spaghetti-test observation, clip not fetched [S32]. DeepMind and Hotmail retellings, his figures, not checked [S33][S34]. No tool list. Not opportunities.
 - **2026-12-04.** Zoom and Reddit retellings, his figures, not checked [S30][S31]. Crypto replies are his [S27][S28][S29]. Not opportunities.
 - **2026-12-03.** Anna family AI [S25]. Eon $4B to $7B is his summary [S26]. Not an opportunity.
 - **2026-12-02.** No scoped yes [S23]. $1M policy is his wording of someone else's announcement [S24]. Page not fetched.

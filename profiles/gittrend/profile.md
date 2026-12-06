@@ -8,7 +8,7 @@ other_identities: [https://github.com/kingskuan]
 website: https://github.com/kingskuan/Claudebot-vibe
 organization:
 role: Aggregator account (operated by @0xKingsKuan per bio)
-research_date: 2026-12-05
+research_date: 2026-12-06
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -30,6 +30,7 @@ status: verified
 - No evidence of original expertise, products with traction, or first-party methods. Linked bot repo is small (~178★) [S5].
 
 ## C. Core philosophy
+- **2026-12-06.** Six day lists. The newest leads with OptikToolsGit/SLOPGAP [S18] (https://x.com/GitTrend0x/status/2129206821864780130). A Claude Code skills list leads with edsmashd/sandbagging-audit-skill and also names PROROBLOX43/roblox-devkit-ai [S19] (https://x.com/GitTrend0x/status/2129176588814029164). A Pi list names krishnanunnir/tandem and Mnstanchev/pi-codemode-kit [S20] (https://x.com/GitTrend0x/status/2129108555554783630). A Hermes list names ilanoh/cve-agent and Minkuuuuuuu/hereabouts [S21] (https://x.com/GitTrend0x/status/2129063235504447723). An X roundup relays a post-quantum certificate warning [S22] (https://x.com/GitTrend0x/status/2129033114810798270). The star-surge list leads with andrewyng/openworker and also names Infisical [S23] (https://x.com/GitTrend0x/status/2129010383650251157). Aggregator feed. The account does not say it built these repos. The repos were not fetched. Not a person's philosophy. The security blurbs are not procedures. [observed statement]
 - **2026-12-05.** Four day lists. The newest leads with a Jev ecosystem and names Needle, GoodHunch, HookVault, a use-case plugin, and judgment-calibrate [S14] (https://x.com/GitTrend0x/status/2128844354059944019). An agent-skills list names declaude and freeze-anything [S15] (https://x.com/GitTrend0x/status/2128814216928706654). A Grok Bot list summarizes other people, including a $200-a-month figure that belongs to the person the feed is summarizing [S16] (https://x.com/GitTrend0x/status/2128776458453516711). A Pi list names pi-google-node, pi-attach, and KATIP [S17] (https://x.com/GitTrend0x/status/2128746257703158103). Aggregator feed. The repos were not fetched. Not a person's philosophy. [observed statement]
 - **2026-12-04.** The day list leads with n8n-io/nod [S13] (https://x.com/GitTrend0x/status/2128285618266390929). Aggregator feed. The repo was not fetched. Not a person's philosophy. [observed statement]
 - **2026-12-03.** The day list leads with codecrafters-io/build-your-own-x [S12] (https://x.com/GitTrend0x/status/2127923242702655607). Aggregator feed. The repo was not fetched. Not a person's philosophy. [observed statement]
@@ -42,6 +43,7 @@ status: verified
 - Not applicable — aggregator. No stable first-party beliefs extracted (posts are templated summaries).
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-06.** Feed names only: OptikToolsGit/SLOPGAP [S18], edsmashd/sandbagging-audit-skill [S19], tandem and pi-codemode-kit [S20], ilanoh/cve-agent and hereabouts [S21], a post-quantum certificate blurb [S22], andrewyng/openworker and Infisical [S23]. A mention is not a recommendation. Those security lines are not procedures. Repos not fetched.
 - **Tools, 2026-12-05.** Jev names [S14], declaude and freeze-anything [S15], a Grok Bot roundup [S16], and Pi extensions [S17]. A mention is not a recommendation. The security item in [S16] is not a procedure.
 - **Tools, 2026-12-04.** n8n-io/nod, as the feed names it [S13]. A mention is not a recommendation.
 - **Tools, 2026-12-03.** build-your-own-x, as the feed names it [S12]. A mention is not a recommendation.
@@ -65,6 +67,7 @@ status: verified
 - **Success metric:** # tools adopted/month from digest; time saved scanning.
 
 ## F. Evidence summary
+- **2026-12-06 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 130 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z. Aggregator. Repos not fetched. Security blurbs are not procedures.
 - **2026-12-05 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 124 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z.
 - **2026-12-04 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 120 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z.
 - **2026-12-03 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 112 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
@@ -83,6 +86,7 @@ status: verified
 - **Do not** treat as an advisor.
 
 ## H. Practical applications for Kishore
+- **2026-12-06.** Do not treat the blurbs [S18][S19][S20][S21][S22][S23] as build instructions or as security procedures. Dollar, star, and backtest lines are the feed's retelling of other people. The repos were not fetched.
 - **2026-12-05.** Do not treat the day-list blurbs [S14][S15][S16][S17] as build instructions. The $200 line is someone else's, as the feed tells it. The repos were not fetched.
 - **2026-12-04.** Do not treat the day-list blurb [S13] as a build instruction. The repo was not fetched.
 - **2026-12-03.** Do not treat the day-list blurb [S12] as a build instruction. The repo was not fetched.
@@ -93,6 +97,7 @@ status: verified
 - **Board eligibility:** none (aggregator). Use only as an input feed for the intelligence pipeline.
 
 ## I. Profile evolution
+- **2026-12-06.** Before, a Jev ecosystem led and the names were Needle, GoodHunch, and HookVault [S14]. After, the newest list is still a Jev circle and the first name is OptikToolsGit/SLOPGAP [S18] (https://x.com/GitTrend0x/status/2129206821864780130). The star-surge lead is andrewyng/openworker [S23] (https://x.com/GitTrend0x/status/2129010383650251157). Still an aggregator.
 - **2026-12-05.** Before, n8n-io/nod led the day list [S13]. After, a Jev ecosystem leads [S14]. Still an aggregator.
 - **2026-12-04.** Before, build-your-own-x led the day list [S12]. After, n8n-io/nod leads [S13]. Still an aggregator.
 - **2026-12-03.** Before, OpenSpec led the day list [S11]. After, build-your-own-x leads [S12]. Still an aggregator.
@@ -106,6 +111,7 @@ status: verified
 - **2026-11-29.** Still an aggregator operated by @0xKingsKuan per the bio [S1]. No new first-person stance. The security-audit mention [S8] is not build instructions.
 
 ## Changelog
+- **2026-12-06.** Newest list leads with OptikToolsGit/SLOPGAP [S18]. Security blurbs, not procedures: sandbagging-audit [S19], tandem [S20], cve-agent and hereabouts [S21], a post-quantum line [S22], Infisical [S23]. Star-surge lead is andrewyng/openworker [S23]. Feed items. The account does not say it built them. Repos not fetched.
 - **2026-12-05.** Jev ecosystem leads [S14]. Agent skills [S15]. Grok Bot roundup [S16]. Pi extensions [S17]. Feed items. Repos not fetched.
 - **2026-12-04.** n8n-io/nod leads the day list [S13]. Feed item. Repo not fetched.
 - **2026-12-03.** build-your-own-x leads the day list [S12]. Feed item. Repo not fetched.

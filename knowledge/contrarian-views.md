@@ -144,3 +144,13 @@ Harkirat says engineering skill probably takes second priority in hiring [harkir
 Goldie says results are not guaranteed [julian-goldie S66] in the same capped window as a hook that plans a channel up to 10,000 views [julian-goldie S69]. Those prompts are not opportunities.
 
 Lenny says Atlassian is hiring juniors while everyone says not to, and he names no guest [lenny-rachitsky S28]. The page was not fetched. The grounding and human-gate notes elsewhere in the corpus are not withdrawn by that sentence.
+
+## 2026-12-06 additions
+
+Saboo says Gemini 4 Neon ran 100 trillion tokens in two weeks on their APIs [shubham-saboo S48]. Srinivas, the day before, said 1.11 trillion cumulative Neon tokens on Perplexity [aravind-srinivas S78], and on this day says the Orchestrator API served 8.59 trillion tokens in 18 days [aravind-srinivas S82]. Those figures are each the author's. This file does not reconcile them.
+
+Steinberger says the latest models do not need his CLIs and crack open sqlite [peter-steinberger S50]. A reply says no special harness or CLI is needed anymore [peter-steinberger S51]. The CLI-first essay is not withdrawn [peter-steinberger S5].
+
+Arnav says unit tests bring no value and that his files allow only e2e tests [arnav-gupta R-56]. Pavan does not withdraw humans on the approval, and he says the factory is the whole lifecycle rather than only CI/CD automation [pavan-belagatti S39]. Both sentences are theirs.
+
+Goldie says no income is guaranteed and that runs-without-you still means checking every week [julian-goldie S72], in the same capped window as a 30-day lead-machine hook [julian-goldie S77]. Those prompts are not opportunities.

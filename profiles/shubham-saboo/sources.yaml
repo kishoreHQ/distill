@@ -439,3 +439,73 @@
   excerpt: "Gemini 4 Neon on Recursive Self Improvement."
   original: true
   confidence: high
+- id: S45
+  url: "https://x.com/Saboo_Shubham_/status/2129350415456313633"
+  author: "Shubham Saboo"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says Antigravity has 5 million weekly active users and announces another Gemini quota reset for all. The 5 million is his. Employer product. The links were not fetched. The 98% line is not restated."
+  excerpt: "5 million weekly active users on Antigravity"
+  original: true
+  confidence: high
+- id: S46
+  url: "https://x.com/Saboo_Shubham_/status/2129267062908555589"
+  author: "Shubham Saboo"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says an agent re-reads the same 50,000 tokens every turn, that Gemini 4 Neon is $0.15 a turn and $0.0075 cached, and that rewriting the system prompt mid-session drops the cache. Those prices are his. Employer product. The link was not fetched. Not a runbook."
+  excerpt: "On Gemini 4 Neon that's $0.15 a turn. Cached, it's $0.0075."
+  original: true
+  confidence: high
+- id: S47
+  url: "https://x.com/Saboo_Shubham_/status/2129027528098799965"
+  author: "Shubham Saboo"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says Antigravity remote agents browse the web, run on a schedule, and spin up agent swarms in the cloud, and that they keep working if the laptop is closed. Employer product. He works on it. The link was not fetched."
+  excerpt: "Antigravity remote agents now browse the web, run on a schedule and spin up agent swarms in the cloud."
+  original: true
+  confidence: high
+- id: S48
+  url: "https://x.com/Saboo_Shubham_/status/2129012161464905780"
+  author: "Shubham Saboo"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says Gemini 4 Neon has run 100 trillion tokens in two weeks on our APIs, 50% faster than any model before it, and that Antigravity daily users are up 60%+. Those figures are his. The no-going-back line is his and is not the 98% mix. The link was not fetched."
+  excerpt: "100 trillion tokens in two weeks."
+  original: true
+  confidence: high
+- id: S49
+  url: "https://x.com/Saboo_Shubham_/status/2129285428792659972"
+  author: "Shubham Saboo"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says the team building it is super smart and that he is just explaining. The parent was not fetched, so what it is is not in this post. He still works on his employer's product."
+  excerpt: "The team building it is super smart. I am just explaining."
+  original: true
+  confidence: medium
+- id: S50
+  url: "https://x.com/Saboo_Shubham_/status/2129268264278839576"
+  author: "Shubham Saboo"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says prompt caching is super powerful. The parent was not fetched."
+  excerpt: "Prompt caching is super powerful."
+  original: true
+  confidence: medium
+- id: S51
+  url: "https://x.com/Saboo_Shubham_/status/2129268035068612777"
+  author: "Shubham Saboo"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply gives kudos to the Gemini model team and the Antigravity team. The parent was not fetched."
+  excerpt: "Big Kudos to Gemini model team and the @antigravity team."
+  original: true
+  confidence: medium

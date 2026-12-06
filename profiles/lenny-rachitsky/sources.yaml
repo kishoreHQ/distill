@@ -278,3 +278,13 @@
   excerpt: "Everyone says AI means you don’t need to hire juniors anymore. Atlassian is doing the opposite."
   original: true
   confidence: high
+- id: S29
+  url: "https://x.com/lennysan/status/2129332656974569603"
+  author: "Lenny Rachitsky"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply is two emojis. The parent was not fetched. No guest is named. The junior line is not restated."
+  excerpt: "🫡👀"
+  original: true
+  confidence: medium

@@ -318,3 +318,53 @@
   excerpt: "atta boy"
   original: true
   confidence: high
+- id: S33
+  url: "https://x.com/AlexFinn/status/2129353134606823829"
+  author: "Alex Finn"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says Hermes Agent had its biggest update this week, with a new interface, cross device, and a simpler UI, and he calls it the most powerful open source agent. That ranking is his. The video was not fetched. No new ARR."
+  excerpt: "It's the most powerful open source agent"
+  original: true
+  confidence: high
+- id: S34
+  url: "https://x.com/AlexFinn/status/2129355215967244605"
+  author: "Alex Finn"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says every time he updates openclaw it breaks. The parent was not fetched. No new ARR."
+  excerpt: "every time i update openclaw it breaks"
+  original: true
+  confidence: medium
+- id: S35
+  url: "https://x.com/AlexFinn/status/2129347202174882012"
+  author: "Alex Finn"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply calls something the bible of agentic engineering. The parent was not fetched, so the sentence does not name the work. No new ARR."
+  excerpt: "This is the bible of agentic engineering"
+  original: true
+  confidence: medium
+- id: S36
+  url: "https://x.com/AlexFinn/status/2129103732113883514"
+  author: "Alex Finn"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says it depends on the hardware and is blazing on his M5 Max MacBook Pro. That hardware line is his. The parent was not fetched. No new ARR."
+  excerpt: "blazing on my m5 max macbook pro"
+  original: true
+  confidence: medium
+- id: S37
+  url: "https://x.com/AlexFinn/status/2129033908729835874"
+  author: "Alex Finn"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says unlimited Opus 4.8 on your laptop, calls it private super intelligence almost everyone can run, says anyone can build any product or business they can think of, and says success is 100% democratized. Those lines are his hooks, not an ARR. The last sentence cuts off at a computer with a link."
+  excerpt: "As long as you have a computer with a"
+  original: true
+  confidence: high

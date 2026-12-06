@@ -653,3 +653,33 @@
   excerpt: "Use ML-KEM"
   original: true
   confidence: high
+- id: S66
+  url: "https://x.com/levelsio/status/2129121693528625612"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says his Hotelist robot sends daily messages when it detects hotels completely changing their brand and name. He says a hotel is a real estate asset whose investors hire a management company that licenses a brand, and that brands and owners switch, so a brand is not a certificate of quality. He names Four Seasons as an exception and writes that Bill Gates owns it. He says privately owned boutique hotels get swept up by private equity and become franchise hotels. Those lines are his. Not an MRR and not a cost audit."
+  excerpt: "seeing my Hotelist robot send daily messages how it detects hotels completely changing their brand and name"
+  original: true
+  confidence: high
+- id: S67
+  url: "https://x.com/levelsio/status/2129255087558279584"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says he will give him $1000 and a flight to Bangkok, and that executive dysfunction gets solved pretty fast. The parent was not fetched, so the post does not name who that is. That figure is his. It is not the $100 versus $5,000 subscription comparison and not an MRR."
+  excerpt: "I'll give him $1000 and a flight to Bangkok"
+  original: true
+  confidence: medium
+- id: S68
+  url: "https://x.com/levelsio/status/2129151463515652155"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says he never believed ADHD was a real thing, that it is behavioral traits of a different type of brain, and that he was interested in making music, creating art, then building websites and later startups. He says he can build fun things and make money with it. Those lines are his. The money sentence names no amount. It is not an MRR. This file does not treat the medical lines as a method."
+  excerpt: "I can build fun things and make money with it"
+  original: true
+  confidence: high

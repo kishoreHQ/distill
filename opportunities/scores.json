@@ -7,7 +7,7 @@
       "id": "infra-cost-audit",
       "title": "Agent-assisted infra and vendor cost audit for a small SaaS",
       "file": "opportunities/infra-cost-audit.yaml",
-      "as_of": "2026-12-05",
+      "as_of": "2026-12-06",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -109,7 +109,7 @@
       "id": "agentic-devops-pipeline",
       "title": "Issue-to-PR pipeline with a human gate and owner-attributable identity",
       "file": "opportunities/agentic-devops-pipeline.yaml",
-      "as_of": "2026-12-05",
+      "as_of": "2026-12-06",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -323,7 +323,7 @@
       "id": "open-core-cli",
       "title": "Free DevOps CLI with a paid desktop app, shipped slowly",
       "file": "opportunities/open-core-cli.yaml",
-      "as_of": "2026-12-05",
+      "as_of": "2026-12-06",
       "status": "hypothesis",
       "domains": [
         "developer-tools-oss",
@@ -501,7 +501,7 @@
       "id": "cited-runbook-answers",
       "title": "Cited answers over a team's own Linux and incident notes",
       "file": "opportunities/cited-runbook-answers.yaml",
-      "as_of": "2026-12-05",
+      "as_of": "2026-12-06",
       "status": "hypothesis",
       "domains": [
         "ai-engineering-agents",
@@ -589,7 +589,7 @@
       "id": "narrow-workflow-saas",
       "title": "One narrow workflow tool, kept beside a day job",
       "file": "opportunities/narrow-workflow-saas.yaml",
-      "as_of": "2026-12-05",
+      "as_of": "2026-12-06",
       "status": "hypothesis",
       "domains": [
         "indie-hacking",

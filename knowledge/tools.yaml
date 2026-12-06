@@ -465,3 +465,48 @@
   evidence:
   - profile: x-githubprojects
     source: S30
+
+- name: Perplexity Orchestrator API volume
+  note: "Srinivas says the Orchestrator API served 8.59 trillion tokens across 75.8M requests in 18 days, tracking about 15 trillion a month and peaking at 622B in a day [aravind-srinivas S82]. Those figures are his. Employer product. He does not restate the 1.11 trillion Neon line. The 6x clause cuts off."
+  evidence:
+  - profile: aravind-srinivas
+    source: S82
+- name: Gemini 4 Neon, Saboo count
+  note: "Saboo says Gemini 4 Neon ran 100 trillion tokens in two weeks, 50 percent faster than any prior model, with daily users up 60 percent or more [shubham-saboo S48]. He states a cache price of $0.15 a turn versus $0.0075 [shubham-saboo S46]. Those figures are his. This file does not reconcile them with Srinivas. Remote agents keep working with the laptop closed [shubham-saboo S47]. Employer product."
+  evidence:
+  - profile: shubham-saboo
+    source: S48
+  - profile: shubham-saboo
+    source: S46
+  - profile: shubham-saboo
+    source: S47
+- name: kagent
+  note: "Mischa says an AI agent is a Kubernetes resource and that the YAML sets which agent runs, its prompt, the URLs it may reach, and the secrets it may use [mischa-van-den-burg S30]. The context-window line is not withdrawn."
+  evidence:
+  - profile: mischa-van-den-burg
+    source: S30
+- name: Kami
+  note: "Tw93 says Kami V1.21 adds social cards and is free and open source [tw93 S60]. That free line is Kami, not a Mole price. The free Mac CLI is not restated and is not withdrawn."
+  evidence:
+  - profile: tw93
+    source: S60
+- name: Hermes Agent update
+  note: "Finn says Hermes Agent had its biggest update and calls it the most powerful open source agent [alex-finn S33]. That ranking is his. The video was not fetched. No new ARR."
+  evidence:
+  - profile: alex-finn
+    source: S33
+- name: SLOPGAP
+  note: "An aggregator day list leads with OptikToolsGit/SLOPGAP [gittrend S18]. The repo was not fetched. A feed item, not a recommendation and not a procedure."
+  evidence:
+  - profile: gittrend
+    source: S18
+- name: CybeDefend
+  note: "An aggregator post calls CybeDefend a self-hosted alternative to Snyk that turns a coding agent into a security auditor [x-githubprojects S33]. The repo was not fetched. A feed item, not a procedure."
+  evidence:
+  - profile: x-githubprojects
+    source: S33
+- name: Heretic
+  note: "An aggregator post says Heretic removes refusals from a local model without training [x-githubprojects S34]. The repo was not fetched. A link is not a procedure."
+  evidence:
+  - profile: x-githubprojects
+    source: S34

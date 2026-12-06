@@ -1,6 +1,6 @@
 id: cited-runbook-answers
 title: Cited answers over a team's own Linux and incident notes
-as_of: '2026-12-05'
+as_of: '2026-12-06'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'A small tool that answers only from a team''s own runbooks and refuses when the notes do not contain the answer. The grounding rule is Aravind Srinivas''s public description of Perplexity. The safe-fetch note in his later post is a reminder that pages an agent reads are untrusted. This is not a plan to rebuild Perplexity, and it is not a plan to crawl sites that forbid crawling.
@@ -15,7 +15,7 @@ dimensions:
     note: The principle is public and repeated. The corpus has no buyer for a runbook product specifically.
   evidence_strength:
     score: 7
-    note: The grounding sentence is a first-party interview transcript. Demand for this exact product is an interpretation. On 2026-12-05 the 1.11 trillion token line is employer volume, not a cited-answer product. The score stays 7.
+    note: The grounding sentence is a first-party interview transcript. Demand for this exact product is an interpretation. On 2026-12-05 the 1.11 trillion token line is employer volume, not a cited-answer product. The score stays 7. On 2026-12-06 the Orchestrator 8.59 trillion line and Saboo's 100 trillion line are employer volume, not a cited-answer product. The score stays 7.
   fit_with_kishore_skills:
     score: 9
     note: Runbooks, Linux, and incident notes match the spec's DevOps context. Low capital if the corpus is the customer's own files.

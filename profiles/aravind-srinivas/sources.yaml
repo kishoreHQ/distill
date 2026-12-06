@@ -810,3 +810,23 @@
   excerpt: "Kevin built his own physical therapist with Perplexity"
   original: true
   confidence: high
+- id: S82
+  url: "https://x.com/AravSrinivas/status/2129350984346526148"
+  author: "Aravind Srinivas"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says the Perplexity Orchestrator API served 8.59 trillion tokens across 75.8M requests in 18 days, and that the run rate is about 15 trillion tokens a month, peaking at 622B in a day, compounding at about 11 percent week over week, with active orgs up 6x since a link. The 6x clause does not finish. Those figures are his. Employer product."
+  excerpt: "Perplexity Orchestrator API has served 8.59 trillion tokens across 75.8M requests in the 18 days since launch."
+  original: true
+  confidence: high
+- id: S83
+  url: "https://x.com/AravSrinivas/status/2129031298304077835"
+  author: "Aravind Srinivas"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply congratulates a team and names no product. The parent was not fetched."
+  excerpt: "Congrats to you and the team!"
+  original: true
+  confidence: medium

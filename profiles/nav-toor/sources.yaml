@@ -312,3 +312,33 @@
   excerpt: "sold for $10 million. Today it's worth about $18.8 billion."
   original: true
   confidence: high
+- id: S32
+  url: "https://x.com/heynavtoor/status/2129239738091769862"
+  author: "Nav Toor"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says the spaghetti test is officially retired. He says a 2023 AI Will Smith couldn't eat spaghetti without his face melting, that 2025 looked real and avatars could talk, and that in 2026 you can literally FaceTime him. He ends with Pretty sure this is how we'll talk. The clip was not fetched. Not a product recommendation. He does not name a repo."
+  excerpt: "The spaghetti test is officially retired."
+  original: true
+  confidence: high
+- id: S33
+  url: "https://x.com/heynavtoor/status/2129206680730886393"
+  author: "Nav Toor"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A founder retelling. He says Google bought a small AI startup in London in 2014 for a reported $500 million or more, that Mark Zuckerberg had reportedly offered more, that they said no, and that the startup was DeepMind. He names Demis Hassabis, Shane Legg, and Mustafa Suleyman, started in 2010. The stored text stops at Elon Musk and. His figures. Not checked. He does not say he built DeepMind. Not an opportunity."
+  excerpt: "a reported $500 million or more."
+  original: true
+  confidence: high
+- id: S34
+  url: "https://x.com/heynavtoor/status/2129187789120168017"
+  author: "Nav Toor"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A founder retelling. He says Microsoft offered a 28-year-old $160 million in 1997, the founder asked for $700 million, and Microsoft reportedly ended up paying about $400 million. He names Hotmail and Sabeer Bhatia, who grew up in India and came to the US in 1988 to study. Those amounts are his. Not checked. He does not say he built Hotmail. Not an opportunity."
+  excerpt: "Microsoft offered a 28-year-old $160 million for his startup."
+  original: true
+  confidence: high

@@ -598,3 +598,53 @@
   excerpt: "手打了我两个多小时"
   original: true
   confidence: high
+- id: S60
+  url: "https://x.com/HiTw93/status/2129217980961538195"
+  author: "Tw93"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says Kami V1.21 is out, that the AI writes the words and Kami gives them good paper, and that social cards are built in as 3:4 cards for X and Instagram in 5 languages, across 8 papers, keeping the exact wording. He says it is free and open source. That free line is Kami. It does not restate the Mole CLI and it states no dollar price."
+  excerpt: "Social cards are now built in: 3:4 cards for X and Instagram in 5 languages, across 8 papers, keeping your exact wording. Free and open source."
+  original: true
+  confidence: high
+- id: S61
+  url: "https://x.com/HiTw93/status/2129078702860603435"
+  author: "Tw93"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply, in Chinese, says Duo is 非常逗, too big, and too heavy, and that he prefers its pure tablet. Our reading of 太大了，太重了 and 纯平板. The parent was not fetched, so this file does not name the product. It does not treat this Duo as the Mole three-device plan and does not withdraw that plan. Not a price."
+  excerpt: "太大了，太重了，我不是很喜欢。我反而喜欢它的纯平板。"
+  original: true
+  confidence: medium
+- id: S62
+  url: "https://x.com/HiTw93/status/2129030178617819372"
+  author: "Tw93"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says he 全清了 at 85k. Our reading is that he sold out then. No asset and no currency word are in the post. The parent was not fetched. Not a Mole price, not a dollar price, and not an income figure."
+  excerpt: "我在 85k 的时候全清了"
+  original: true
+  confidence: medium
+- id: S63
+  url: "https://x.com/HiTw93/status/2129030809453842689"
+  author: "Tw93"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says not to buy Xiaomi. He says a Xiaomi router at 快1000 feels worse than a TP-Link he bought earlier at 300多. No currency word. Those numbers are his. The parent was not fetched. Not a Mole price and not a dollar price."
+  excerpt: "快1000的小米路由器，我感觉不如之前好久买了 300多的tplink"
+  original: true
+  confidence: medium
+- id: S64
+  url: "https://x.com/HiTw93/status/2129031647500857382"
+  author: "Tw93"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply, in Chinese, says he used to like this idea, that the atmosphere became 逐利、杠杆、赌, unlike the investment he expected, and that he still looks well on the technology's own application and development. Our reading. He also writes that almost no newcomers enter and that old participants are the ones inside. Our reading of that clause. The characters 有不会人 are in the post and this file does not repair them. The parent was not fetched, so the technology is not named. Not a price."
+  excerpt: "还是很看好这个技术本身的应用和发展"
+  original: true
+  confidence: medium

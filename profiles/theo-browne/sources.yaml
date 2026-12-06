@@ -578,3 +578,183 @@
   excerpt: "It's not \"inspiration\" it's literally our code."
   original: true
   confidence: high
+- id: S59
+  url: "https://x.com/theo/status/2129348795649704357"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says they have pretty much entirely rewritten the Antigravity bindings since the last release and that they should be way more stable. His stability claim. The link was not fetched. This does not settle telemetry."
+  excerpt: "we have pretty much entirely rewritten the Antigravity bindings"
+  original: true
+  confidence: high
+- id: S60
+  url: "https://x.com/theo/status/2129348596642525664"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says this is the start of the Neon performance overhaul for mobile. His announcement. The link was not fetched. He does not restate the earlier mobile bench percentages. This does not settle telemetry."
+  excerpt: "the Neon performance overhaul for mobile"
+  original: true
+  confidence: high
+- id: S61
+  url: "https://x.com/theo/status/2129328144226349447"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He asks for more personal fork posts and says Ryan has been a hero of his for almost a decade. His fork encouragement. The link was not fetched. He does not restate the code accusation."
+  excerpt: "More personal fork posting please!"
+  original: true
+  confidence: high
+- id: S62
+  url: "https://x.com/theo/status/2129194594898526592"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says the next Android release will load threads about 60% faster across the board. That percentage is his. The parent was not fetched. This does not settle telemetry."
+  excerpt: "Next Android release will load threads ~60% faster"
+  original: true
+  confidence: medium
+- id: S63
+  url: "https://x.com/theo/status/2129194511599624333"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says warm loads are about 70% faster in most cases in the current test flight, and that it should get better over the next 1-2 weeks. Those figures are his. The parent was not fetched. This does not settle telemetry."
+  excerpt: "Warm loads are ~70% faster in most cases"
+  original: true
+  confidence: medium
+- id: S64
+  url: "https://x.com/theo/status/2129190895102967888"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says it is still way too slow, and that he and julius are trying to make it faster. No method is stated. The parent was not fetched. This does not settle telemetry."
+  excerpt: "It's still way too slow imo"
+  original: true
+  confidence: medium
+- id: S65
+  url: "https://x.com/theo/status/2129103237873860850"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says he deleted a prior post because it was unnecessary, and that he is leaving a record because he is not trying to hide it. The deleted text was not fetched. This does not name telemetry."
+  excerpt: "I have deleted my prior post because it was unnecessary."
+  original: true
+  confidence: high
+- id: S66
+  url: "https://x.com/theo/status/2129103053102133408"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says he was unfair, supports Andrej making a product from a custom T3 Code build, apologizes for the negative comments, and says they made T3 Code open source for a reason so he hopes to see more forks. His walkback. He does not restate the code accusation."
+  excerpt: "We made T3 Code open source for a reason."
+  original: true
+  confidence: high
+- id: S67
+  url: "https://x.com/theo/status/2129092775539097614"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says Sign In With ChatGPT is pretty rough and causes them a lot of problems, and asks who to talk to. The parent was not fetched."
+  excerpt: "Sign In With ChatGPT is pretty rough and causes us a lot of problems."
+  original: true
+  confidence: medium
+- id: S68
+  url: "https://x.com/theo/status/2129085508395671853"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says that, so far, every example of a T3 Code related Antigravity ban has been from using auth somewhere else, and that T3 Code is totally safe to use with Antigravity subs. That cause is his. The link was not fetched. This is not a procedure and it does not settle telemetry."
+  excerpt: "every example of a \"t3 code\" related Antigravity ban has been from using auth somewhere else"
+  original: true
+  confidence: high
+- id: S69
+  url: "https://x.com/theo/status/2129064912160997676"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says he loves forks and expects them to add something, or ideally be open source too. The parent was not fetched."
+  excerpt: "I love forks, I just expect them to add something"
+  original: true
+  confidence: medium
+- id: S70
+  url: "https://x.com/theo/status/2129071208654426612"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says a permissive license does not mean the code is not theirs. The parent was not fetched."
+  excerpt: "A permissive license doesn’t mean the code isn’t ours"
+  original: true
+  confidence: medium
+- id: S71
+  url: "https://x.com/theo/status/2129107272567869581"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says in-app credit was not quite broad enough, that it was fixed soon after, and that he is trying to give people the benefit of the doubt more often. The parent was not fetched."
+  excerpt: "credit wasn’t quite broad enough"
+  original: true
+  confidence: medium
+- id: S72
+  url: "https://x.com/theo/status/2129361279219597559"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says to run Cmd+k triage to fix for now, and to write an issue if there is a good root cause. The parent was not fetched. Not a telemetry disclosure."
+  excerpt: "Run Cmd+k “triage” to fix for now"
+  original: true
+  confidence: medium
+- id: S73
+  url: "https://x.com/theo/status/2129087898356183435"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply asks if the topic is T3 Connect on mobile and, if so, says they are working on fixes. The parent was not fetched. He does not restate that T3 Connect is free."
+  excerpt: "For T3 Connect on mobile?"
+  original: true
+  confidence: medium
+- id: S74
+  url: "https://x.com/theo/status/2129071368776077577"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says they have more token throughput than openrouter. That comparison is his and states no count. The parent was not fetched."
+  excerpt: "We have more token throughput than openrouter"
+  original: true
+  confidence: medium
+- id: S75
+  url: "https://x.com/theo/status/2129326366311211265"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says Claude is taking 7gb there, and tells the reader to have agents audit history for what is resource hungry. That figure is his. The parent was not fetched. This is not a procedure and not a vendor-cost audit."
+  excerpt: "Claude is also taking 7gb here."
+  original: true
+  confidence: medium
+- id: S76
+  url: "https://x.com/theo/status/2129327571771003022"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says something is behind GPT-6.1-Terra. The parent was not fetched, so the sentence does not name the model being compared. This is not a new priority floor."
+  excerpt: "It’s behind GPT-6.1-Terra"
+  original: true
+  confidence: medium

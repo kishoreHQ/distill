@@ -1992,3 +1992,163 @@
   excerpt: "Works well on the AMD 395 too. 4 and 6 bit quant from unsloth is what I am working with"
   original: true
   confidence: high
+- id: R-56
+  url: "https://x.com/championswimmer/status/2129170405755596980"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says his AGENTS.md and skills say at project creation that unit tests are not allowed, only e2e tests, that this has been his philosophy all his life, that unit tests bring no value, and that he aims for as close to 100% with e2e coverage. He says to test real APIs, databases, and SDKs where it is safe and does not nuke user data, then ephemeral ones, and mocks last. The coverage aim is his. This post does not mention Meta or Railway."
+  excerpt: "unit tests are not allowed, only e2e tests."
+  original: true
+  confidence: high
+- id: R-57
+  url: "https://x.com/championswimmer/status/2129251202604916944"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says he does not mean e2e as an entire mesh of 50 services tested with Uber-style 24hr prod data, that critical places can still have that, and that not that much e2e is what he meant. The next sentence cuts off. The parent was not fetched. The 50 services figure is his example, not a count of a system in this text."
+  excerpt: "not that much e2e is what I meant here"
+  original: true
+  confidence: medium
+- id: R-58
+  url: "https://x.com/championswimmer/status/2129281526474920128"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says he does not believe testing 5-line functions is ever useful, and that his pyramid starts a bit higher and is more tower shaped, a tall pyramid rather than a flat one. The parent was not fetched."
+  excerpt: "I do not believe testing 5-line functions is ever useful."
+  original: true
+  confidence: medium
+- id: R-59
+  url: "https://x.com/championswimmer/status/2129306879058665772"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says a classic unit test, in an Uncle Bob and domain-driven java shop, of an absolutely abstract 5 line function with no real implementation, passes while the app still does not work. The parent was not fetched."
+  excerpt: "And it passes. And the app still doesn't work."
+  original: true
+  confidence: medium
+- id: R-60
+  url: "https://x.com/championswimmer/status/2129251553164845173"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says that if agents write tests they test even sum(a,b) type functions, which is CI compute wastage. His line. The parent was not fetched. No dollar figure is in the text."
+  excerpt: "which is just CI compute wastage"
+  original: true
+  confidence: medium
+- id: R-61
+  url: "https://x.com/championswimmer/status/2129306262907293762"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says in his world the e2e tests are easy too, that wherever they are not he makes it easy, and that these are the fun bits of post AI engineering. The parent was not fetched."
+  excerpt: "These are the fun bits of post AI engineering after all."
+  original: true
+  confidence: medium
+- id: R-62
+  url: "https://x.com/championswimmer/status/2129307495965311223"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says the thread is about the deluge of tests that AI creates and that people are cleaning up, that pre Opus era skills nudge models toward tests for sum functions, and that he has seen this first hand at many places. The sentence cuts off after my own. The parent was not fetched."
+  excerpt: "Seen first hand at many places."
+  original: true
+  confidence: medium
+- id: R-63
+  url: "https://x.com/championswimmer/status/2129174135255265316"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He says he keeps noticing rebuilding where the argument does not talk about maintaining, and that even before AI building a v1.0 SoR was always cheaper or easier than maintaining it for decades, which is what he says enterprises get locked in for. The quoted opening sentence is one he says is not his original point. His wording. This post does not mention Meta."
+  excerpt: "building a v1.0 SoR was always cheaper/easier than maintaining it for decades"
+  original: true
+  confidence: high
+- id: R-64
+  url: "https://x.com/championswimmer/status/2129195705395027969"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says pay for CI, that CI is good, and to pay for all good things in life. No price is in the post. The parent was not fetched."
+  excerpt: "pay for CI. CI is good."
+  original: true
+  confidence: medium
+- id: R-65
+  url: "https://x.com/championswimmer/status/2129194897714598308"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "He asks whether models have been explicitly trained to make this mistake, or trained in harnesses where they have not learnt to be cautious about how to do pkill, and he says this happens so often now. The linked post was not fetched. A question, not a procedure."
+  excerpt: "how to do pkill?"
+  original: true
+  confidence: high
+- id: R-66
+  url: "https://x.com/championswimmer/status/2129347151184720020"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says Claude and Codex both have monitors and schedules, that Agy probably does not, and that he made his own pi extension that does this because he liked how well OC does it. OC and Agy are not spelled out in the post. The parent was not fetched. The repo was not fetched."
+  excerpt: "I made my own pi extension that does this because I liked how well OC does it."
+  original: true
+  confidence: medium
+- id: R-67
+  url: "https://x.com/championswimmer/status/2129317499082621258"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says his self-pruning extension improves, in his quotation marks, on his personal benchmark with gpt, gemini, and deepseek and gets worse, compared with no pruning and hitting compaction as normal, on kimi, glm, and claude. He writes that some models are better are pruning their own contexts than others. His benchmark note. The parent was not fetched."
+  excerpt: "Some models are better are pruning their own contexts than others."
+  original: true
+  confidence: medium
+- id: R-68
+  url: "https://x.com/championswimmer/status/2129314450469523562"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says he already tried it, that it does not beat his pi with subagents enabled on anything in personal benchmarks, and that OpenCode beats it at more cost. No dollar figure is in the text. He says recent harness benchmarks tend to have pi scoring a bit low because the sentence cuts off. The parent was not fetched, so it is not named here."
+  excerpt: "Even OpenCode beats it (at more cost though)."
+  original: true
+  confidence: medium
+- id: R-69
+  url: "https://x.com/championswimmer/status/2129194248813854725"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply says that if a cleanup pass is needed, use Neon, or even better Carbon, which he says is very good at writing, and that Sonnet and Opus models make sentence formation robotic. The parent was not fetched. This reply does not restate the earlier Opus cost split."
+  excerpt: "Carbon is very good at writing"
+  original: true
+  confidence: medium
+- id: R-70
+  url: "https://x.com/championswimmer/status/2129242662456696881"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply names browser-use, agent-browser, playwright, and maestro. He does not say he built them. The parent was not fetched."
+  excerpt: "browser-use/agent-browser/playwright/maestro"
+  original: true
+  confidence: medium
+- id: R-71
+  url: "https://x.com/championswimmer/status/2129345095241482311"
+  author: "Arnav Gupta"
+  published: "2026-12-05"
+  researched: "2026-12-06"
+  type: x_post
+  description: "A reply asks to allow AI Ultra on Pi soon. A request. He does not say he already has it. The parent was not fetched."
+  excerpt: "Please allow us AI Ultra on Pi soon"
+  original: true
+  confidence: medium
