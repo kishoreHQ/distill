@@ -830,3 +830,33 @@
   excerpt: "Congrats to you and the team!"
   original: true
   confidence: medium
+- id: S84
+  url: "https://x.com/AravSrinivas/status/2129639749929652274"
+  author: "Aravind Srinivas"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says the Neon model inside the Perplexity harness is a really good combination. His taste. Employer product. The link was not fetched. This is not a new token count."
+  excerpt: "Neon model inside Perplexity harness is a really good combination."
+  original: true
+  confidence: high
+- id: S85
+  url: "https://x.com/AravSrinivas/status/2129403927212999161"
+  author: "Aravind Srinivas"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says Chief of Staff and Personal/Executive Assistant roles are well adopted, and that legal, compliance, accounting, ads and marketing are growing really fast. Several improvements are coming soon next week. He does not name them. Employer product."
+  excerpt: "really fast growth in legal, compliance, accounting, ads and marketing."
+  original: true
+  confidence: high
+- id: S86
+  url: "https://x.com/AravSrinivas/status/2129403924558049744"
+  author: "Aravind Srinivas"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A month after launch, he says Perplexity Teammates handled 1M+ completed automations across 130K teammates, that nearly 7000 enterprise orgs use them, growing at 45% week over week, and that Teammates contribute 20% of credit-based revenue. Those figures are his. Employer product. The sentence continues and revenue from Teammates and cuts off. The link was not fetched."
+  excerpt: "Teammates already contribute to 20% of Perplexity’s credit-based revenue, and revenue from Teammates"
+  original: true
+  confidence: high

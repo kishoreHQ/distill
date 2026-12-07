@@ -1,6 +1,6 @@
 id: cited-runbook-answers
 title: Cited answers over a team's own Linux and incident notes
-as_of: '2026-12-06'
+as_of: '2026-12-07'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'A small tool that answers only from a team''s own runbooks and refuses when the notes do not contain the answer. The grounding rule is Aravind Srinivas''s public description of Perplexity. The safe-fetch note in his later post is a reminder that pages an agent reads are untrusted. This is not a plan to rebuild Perplexity, and it is not a plan to crawl sites that forbid crawling.
@@ -15,7 +15,7 @@ dimensions:
     note: The principle is public and repeated. The corpus has no buyer for a runbook product specifically.
   evidence_strength:
     score: 7
-    note: The grounding sentence is a first-party interview transcript. Demand for this exact product is an interpretation. On 2026-12-05 the 1.11 trillion token line is employer volume, not a cited-answer product. The score stays 7. On 2026-12-06 the Orchestrator 8.59 trillion line and Saboo's 100 trillion line are employer volume, not a cited-answer product. The score stays 7.
+    note: The grounding sentence is a first-party interview transcript. Demand for this exact product is an interpretation. On 2026-12-05 the 1.11 trillion token line is employer volume, not a cited-answer product. The score stays 7. On 2026-12-06 the Orchestrator 8.59 trillion line and Saboo's 100 trillion line are employer volume, not a cited-answer product. The score stays 7. On 2026-12-07 the Teammates 1M+ automations and 20% credit-revenue line are employer volume, not a cited-answer product [aravind-srinivas S86]. The score stays 7.
   fit_with_kishore_skills:
     score: 9
     note: Runbooks, Linux, and incident notes match the spec's DevOps context. Low capital if the corpus is the customer's own files.
@@ -48,6 +48,10 @@ evidence:
   source: S68
   url: https://x.com/AravSrinivas/status/2128185919564079420
   note: He says agent harnesses make probing cheap. His incident takeaway. Not a runbook corpus and not a procedure. Score unchanged.
+- profile: aravind-srinivas
+  source: S86
+  url: https://x.com/AravSrinivas/status/2129403924558049744
+  note: Teammates volume and 20 percent of credit revenue are his. Employer volume, not a cited runbook. The score stays 7.
 risks:
 - Scraping sites that disallow it conflicts with config/sources.yaml and with the bundle's own caveat.
 - A cited answer over stale runbooks is still a wrong answer. The transcript does not remove that risk.
@@ -60,3 +64,4 @@ non_claims:
 - On 2026-12-02 he says Teammates place parts orders and that Perplexity called hundreds of suppliers. Those are employer demos, not a runbook corpus. Lenny's Fable quote is a guest's. This does not change the score.
 - On 2026-12-03 he says a credential-theft goal was not reached and that harnesses make probing cheap. Those are his. The blog was not fetched. They are not a runbook corpus. This does not change the score.
 - On 2026-12-04 Code Mode, the 1M context line, and the about-$1610 game are employer product claims. They are not a runbook corpus. Lenny's injection line names no guest. This does not change the score.
+- On 2026-12-07 Srinivas's Teammates figures are employer volume. They are not a runbook corpus. This does not change the score.

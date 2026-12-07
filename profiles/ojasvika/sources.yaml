@@ -189,3 +189,23 @@
   excerpt: "finally a home cooked healthy meal"
   original: true
   confidence: high
+- id: S20
+  url: "https://x.com/Ozacle23/status/2129548938416206276"
+  author: "Ojasvika (Oz)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says she was revisiting rahman classics. The parent was not fetched. No product principle. She is not promoted. Research status stays partial."
+  excerpt: "was revisiting rahman classics"
+  original: true
+  confidence: high
+- id: S21
+  url: "https://x.com/Ozacle23/status/2129470693888954880"
+  author: "Ojasvika (Oz)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "She says she is about to find out what sunday afternoon naps feel like. No product principle. She is not promoted. Research status stays partial."
+  excerpt: "about to find out what sunday afternoon naps feel like"
+  original: true
+  confidence: high

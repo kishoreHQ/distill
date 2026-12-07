@@ -8,7 +8,7 @@ other_identities: ["https://github.com/ironfisto", "https://lohar.me", "https://
 website: "https://lohar.me"
 organization: "closed (founder); LiveShortly (building); ex-ServiceNow"
 role: "Product security engineer / indie builder"
-research_date: 2026-12-06
+research_date: 2026-12-07
 confidence: "medium"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -31,6 +31,7 @@ status: "verified"
 - **Evidence:** CVE-2025-66021 (high severity) credited to ironfisto [S8].
 
 ## C. Core philosophy (inferred from products and long post)
+- **2026-12-07.** He does not restate that he is a .5x engineer or that his advice should not be taken seriously [S26]. A caption says it may be one sided only, and he names hashing [S27] (https://x.com/ironfisto/status/2129651020213219334). The link was not fetched. No count is stated. The other rows are short replies and a question. The bearer-token rule [S2] is not restated and is not withdrawn. The fc-guard repo was not fetched. [observed statement]
 - **2026-12-06.** He says he is a .5x engineer and not to take his advice seriously [S26] (https://x.com/ironfisto/status/2129173577014649339). That line is his. He does not restate journaling, fc-guard, or the bearer-token rule. The bearer-token rule is not withdrawn. [observed statement]
 - **2026-12-05.** He says he started journaling, and that it gives him clarity on what to do, when to do it, and what he is grateful for [S25] (https://x.com/ironfisto/status/2128911405957181807). The other rows are a caption, a lock-in reply, and a call. He does not restate fc-guard or the bearer-token rule. The bearer-token rule is not withdrawn. [observed statement]
 - **2026-12-04.** A reply says to make it public and does not say what [S24] (https://x.com/ironfisto/status/2128386575331704928). The other row has no text beyond mentions. Neither post withdraws the bearer-token identity rule [S2]. fc-guard remains his project. The repo was not fetched. These posts are not a link to that repo. [observed statement]
@@ -46,6 +47,7 @@ status: "verified"
 - **Observability of agents:** make agent sessions watchable/replayable [S9]. [our interpretation]
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-07.** No new security tool. A hashing caption whose link was not fetched [S27] (https://x.com/ironfisto/status/2129651020213219334). No count is stated. The bearer-token rule [S2] stands. The fc-guard repo was not fetched. [observed statement]
 - **Tools, 2026-12-06.** No new security tool. The .5x line is a self-description [S26] (https://x.com/ironfisto/status/2129173577014649339). The bearer-token rule [S2] stands. [observed statement]
 - **Tools, 2026-12-05.** No new security tool. Journaling is personal [S25]. The bearer-token rule stands.
 - **Tools, 2026-12-04.** No new stack. The public reply [S24] does not name fc-guard. The bearer-token rule [S2] stands.
@@ -74,6 +76,7 @@ status: "verified"
 - **Steps:** stream/record coding-agent sessions for team review and client demos; add notifications for permission prompts. **Cost:** free tier. **Risk:** leaking secrets in streamed terminals.
 
 ## F. Evidence summary
+- **2026-12-07 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 123 rows. Window 2026-12-05T22:11:58Z to 2026-12-07T00:11:58.485Z, collected 2026-12-07T00:11:58.485Z. The hashing link was not fetched. The fc-guard repo was not fetched.
 - **2026-12-06 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 118 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z.
 - **2026-12-05 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 111 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z.
 - **2026-12-04 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 107 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. The fc-guard repo was not fetched.
@@ -93,6 +96,7 @@ status: "verified"
 - **Conflicts:** promotes own products [S3].
 
 ## H. Practical applications for Kishore
+- **2026-12-07.** The hashing line [S27] (https://x.com/ironfisto/status/2129651020213219334) is not a control and states no count. The link was not fetched. It does not replace the bearer-token rule [S2]. The fc-guard repo was not fetched. [observed statement]
 - **2026-12-06.** The .5x line [S26] (https://x.com/ironfisto/status/2129173577014649339) says not to take his advice seriously. It does not replace the bearer-token rule [S2]. [observed statement]
 - **2026-12-05.** The journaling line [S25] is personal. It does not replace the bearer-token rule.
 - **2026-12-04.** The bearer-token rule [S2] stands. The public reply [S24] is not a withdrawal and not a guide.
@@ -106,6 +110,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (security-minded agent design). Not creator/startup — products unproven, audience small.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-07.** Before, he said he is a .5x engineer and not to take his advice seriously [S26] (https://x.com/ironfisto/status/2129173577014649339). After, he does not restate that line. The new caption names hashing and the link was not fetched [S27] (https://x.com/ironfisto/status/2129651020213219334). No count is stated. The bearer-token rule is not withdrawn. [observed statement]
 - **2026-12-06.** Before, journaling was personal and the bearer-token rule stood [S25] (https://x.com/ironfisto/status/2128911405957181807) [S2]. After, he does not restate journaling. The new line is that he is a .5x engineer and not to take his advice seriously [S26] (https://x.com/ironfisto/status/2129173577014649339). The bearer-token rule is not withdrawn. [observed statement]
 - **2026-12-05.** Before, a reply said to make it public and did not name the object [S24]. After, he does not restate that reply. The new line is journaling [S25]. The bearer-token rule is not withdrawn.
 - **2026-12-04.** Before, the bearer-token rule stood and fc-guard stayed his description [S18][S2]. After, two rows do not mention tokens or fc-guard [S24]. The rule stands. The repo was not fetched.
@@ -122,6 +127,7 @@ status: "verified"
 - **2026-11-29.** Before, the identity line was that an agent should not identify with a bearer token [S2]. After, this window does not mention tokens. The new line is code plus DSA [S14], and a Firecracker boot [S15]. [S2] is not withdrawn.
 
 ## Changelog
+- **2026-12-07.** Hashing caption, link not fetched, no count [S27] (https://x.com/ironfisto/status/2129651020213219334). Bearer-token rule not restated and not withdrawn. fc-guard repo was not fetched.
 - **2026-12-06.** .5x engineer, his line, and do not take the advice seriously [S26] (https://x.com/ironfisto/status/2129173577014649339). Bearer-token rule not restated and not withdrawn.
 - **2026-12-05.** Journaling, personal [S25]. Bearer-token rule not restated and not withdrawn.
 - **2026-12-04.** "Make it public" names no object [S24]. Bearer-token rule stands. fc-guard repo was not fetched.

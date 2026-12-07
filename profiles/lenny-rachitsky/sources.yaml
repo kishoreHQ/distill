@@ -288,3 +288,53 @@
   excerpt: "🫡👀"
   original: true
   confidence: medium
+- id: S30
+  url: "https://x.com/lennysan/status/2129624145013133504"
+  author: "Lenny Rachitsky"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He names Jack Gaul (@tone_it_downn), founding FDE at @getserval, and calls that company the $3B AI startup coming for ServiceNow. The $3B figure is as he writes it. It is not his revenue. The episode was not fetched. The post cuts off at Why there's so."
+  excerpt: "the $3B AI startup coming for ServiceNow."
+  original: true
+  confidence: high
+- id: S31
+  url: "https://x.com/lennysan/status/2129649712043266253"
+  author: "Lenny Rachitsky"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He posts that FDE roles are exploding, with two links. The links were not fetched. No guest is named in this post. No dollar figure is in the text."
+  excerpt: "Why FDE roles are exploding"
+  original: true
+  confidence: high
+- id: S32
+  url: "https://x.com/lennysan/status/2129688993692569638"
+  author: "Lenny Rachitsky"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He posts product sense three times, with two links. The links were not fetched. No guest is named in this post."
+  excerpt: "Product sense, product sense, product sense"
+  original: true
+  confidence: high
+- id: S33
+  url: "https://x.com/lennysan/status/2129624147261260017"
+  author: "Lenny Rachitsky"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A sponsor thank-you names @WorkOS, with SSO, SCIM, and RBAC, and @DeveloperXM, engineering intelligence for the AI era. The note cuts off at Also. The link after Also was not fetched. Not a guest lesson."
+  excerpt: "Thank you to our wonderful sponsors"
+  original: true
+  confidence: high
+- id: S34
+  url: "https://x.com/lennysan/status/2129635467285107058"
+  author: "Lenny Rachitsky"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says they talk about this in the chat. The parent was not fetched. The reply tags @tone_it_downn and @getserval. It names no figure."
+  excerpt: "We talk about this in the chat."
+  original: true
+  confidence: medium

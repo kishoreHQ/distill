@@ -1,6 +1,6 @@
 id: agentic-devops-pipeline
 title: Issue-to-PR pipeline with a human gate and owner-attributable identity
-as_of: '2026-12-06'
+as_of: '2026-12-07'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'Help a team that already has GitHub issues wire a coding agent that opens a pull request only when a written rule passes, and that does not authenticate as a shared bearer token. Pavan Belagatti published an issue-to-PR factory. Mukul Lohar argued for owner-attributable agent identity. Peter Steinberger published a four-check autotriage rule. Theo''s tstack README describes multi-model review. Together they describe a service shape. They do not describe a signed customer.
@@ -15,7 +15,7 @@ dimensions:
     note: Several builders published the pattern. The corpus does not show a queue of teams paying for it.
   evidence_strength:
     score: 8
-    note: Four baseline sources, plus Suman's pager question, Saboo's human-in-the-loop note, Mishra's 2026-11-25 warning not to be only a Jira-to-Claude bridge, Mischa's per-project container credentials, and Pavan's 2026-11-26 curve that ends at guardrails and evaluations. On 2026-11-30 Pavan says review is the bottleneck, Mishra contrasts AWS control with GCP's managed path, and Suman's older reply prefers a VM for stateful work. On 2026-12-04 Pavan says humans stay in the SDLC and that an AI software factory does not replace CI/CD. They still agree with a human gate. They are still single posts, so the score stays 8. None of this is a case study of Kishore's offer. On 2026-12-05 Mischa says a model cannot hold the system so somebody has to, Theo says a reviewer bloated a diff, and Steinberger says to use a better harness because something can reach the local computer. Pavan has no new rows. They still agree with a human gate. The score stays 8. On 2026-12-06 Pavan widens the factory to the whole lifecycle and does not withdraw the human [pavan-belagatti S39]. Mischa says kagent YAML sets the agent, the URLs, and the secrets [mischa-van-den-burg S30]. Arnav says unit tests are not allowed, only e2e [arnav-gupta R-56]. Mukul says not to take his advice seriously and does not withdraw the bearer-token rule [mukul-lohar S26]. Steinberger says latest models crack open sqlite without his CLIs [peter-steinberger S50]. CLI-first is not withdrawn. They still agree with a human gate. The score stays 8.
+    note: Four baseline sources, plus Suman's pager question, Saboo's human-in-the-loop note, Mishra's 2026-11-25 warning not to be only a Jira-to-Claude bridge, Mischa's per-project container credentials, and Pavan's 2026-11-26 curve that ends at guardrails and evaluations. On 2026-11-30 Pavan says review is the bottleneck, Mishra contrasts AWS control with GCP's managed path, and Suman's older reply prefers a VM for stateful work. On 2026-12-04 Pavan says humans stay in the SDLC and that an AI software factory does not replace CI/CD. They still agree with a human gate. They are still single posts, so the score stays 8. None of this is a case study of Kishore's offer. On 2026-12-05 Mischa says a model cannot hold the system so somebody has to, Theo says a reviewer bloated a diff, and Steinberger says to use a better harness because something can reach the local computer. Pavan has no new rows. They still agree with a human gate. The score stays 8. On 2026-12-06 Pavan widens the factory to the whole lifecycle and does not withdraw the human [pavan-belagatti S39]. Mischa says kagent YAML sets the agent, the URLs, and the secrets [mischa-van-den-burg S30]. Arnav says unit tests are not allowed, only e2e [arnav-gupta R-56]. Mukul says not to take his advice seriously and does not withdraw the bearer-token rule [mukul-lohar S26]. Steinberger says latest models crack open sqlite without his CLIs [peter-steinberger S50]. CLI-first is not withdrawn. They still agree with a human gate. The score stays 8. On 2026-12-07 Pavan says writing code with AI is the easiest part and names 9 skills, and the sentence cuts off [pavan-belagatti S40]. Theo says agents should learn a project by reading the code [theo-browne S78]. Arnav says unit-test coverage is too atomic and does not withdraw the e2e line [arnav-gupta R-72]. Steinberger does not withdraw CLI-first [peter-steinberger S66]. They still agree with a human gate. The score stays 8.
   fit_with_kishore_skills:
     score: 9
     note: CI, pull requests, credentials, and approval gates sit on the spec's DevOps skills.
@@ -132,8 +132,6 @@ evidence:
   source: S47
   url: https://x.com/steipete/status/2128962741964869684
   note: Use a better harness because something can access the local computer. CLI-first is not withdrawn.
-risks:
-
 - profile: pavan-belagatti
   source: S39
   url: https://x.com/Pavan_Belagatti/status/2129091194370294134
@@ -146,6 +144,22 @@ risks:
   source: R-56
   url: https://x.com/championswimmer/status/2129170405755596980
   note: He says unit tests are not allowed in his AGENTS.md, only e2e tests. His philosophy. He stays partial. The Meta gap stays open.
+- profile: pavan-belagatti
+  source: S40
+  url: https://x.com/Pavan_Belagatti/status/2129630639653859657
+  note: Writing code with AI is the easiest part. Nine skills, and the sentence cuts off. Humans-stay is not withdrawn. The score stays 8.
+- profile: theo-browne
+  source: S78
+  url: https://x.com/theo/status/2129504520174776748
+  note: Agents should learn a project by reading the code. Not a signed customer. The score stays 8.
+- profile: arnav-gupta
+  source: R-72
+  url: https://x.com/championswimmer/status/2129705526413959465
+  note: Unit-test coverage is too atomic. The e2e line is not withdrawn. The Meta gap stays open. The score stays 8.
+- profile: peter-steinberger
+  source: S66
+  url: https://x.com/steipete/status/2129480609798185064
+  note: OpenClaw is independent. CLI-first is not withdrawn. The score stays 8.
 risks:
 - Pavan's article is also his public advocacy. Treat it as a design note, not as demand.
 - Steinberger is an OpenAI employee in this snapshot. His model comparisons carry that conflict of interest, as his own profile records.
@@ -158,3 +172,4 @@ non_claims:
 - On 2026-12-02 Pavan's spec-driven line, Steinberger's contract reading, and Mukul's 30-rule monitor do not add a signed pilot. The scores stay.
 - On 2026-12-03 Pavan's CI/CD hook and walk-back, and Arnav's review gap, do not add a signed pilot. The scores stay.
 - On 2026-12-04 Pavan keeps humans in the SDLC and keeps CI/CD. Mukul's public reply names no object and does not withdraw the bearer-token rule. No signed pilot. The scores stay.
+- On 2026-12-07 the new lines still do not show a signed pilot. The human gate is not withdrawn. The scores stay.

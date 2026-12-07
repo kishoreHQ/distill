@@ -368,3 +368,53 @@
   excerpt: "As long as you have a computer with a"
   original: true
   confidence: high
+- id: S38
+  url: "https://x.com/AlexFinn/status/2129705428523401726"
+  author: "Alex Finn"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says Orca is the best coding tool right now, to use literally any model and create bots to act as project managers, and that nothing else comes close. That ranking is his. No new ARR. Antigravity is not named."
+  excerpt: "Orca is the best coding tool right now."
+  original: true
+  confidence: high
+- id: S39
+  url: "https://x.com/AlexFinn/status/2129681282334654865"
+  author: "Alex Finn"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "His list names Google Gemini Neon as best AI model, Orca as best coding harness, Grok Bot as best AI agent, Google AI $100 as best AI plan, ChatGPT Desktop w/ Astra as best computer use agent, and Hermes as best open source agent. Those rankings are his. The $100 is a plan price. It is not an ARR."
+  excerpt: "Best AI plan: Google AI $100"
+  original: true
+  confidence: high
+- id: S40
+  url: "https://x.com/AlexFinn/status/2129610691124584753"
+  author: "Alex Finn"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says it is hard to think of a better value than the $99 Google AI Ultra plan, and that it includes the best model in the world (Neon), youtube premium, 20TB of storage, and cloud GPU usage. Those figures are his. The $99 is a plan price. It is not an ARR. This file does not merge it with the $100 line."
+  excerpt: "the $99 Google AI Ultra plan"
+  original: true
+  confidence: high
+- id: S41
+  url: "https://x.com/AlexFinn/status/2129688494230696160"
+  author: "Alex Finn"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says he uses Grok Bot for his knowledge work and Hermes to manage his network and computers, and that it is a lot more willing to jump between computers and do riskier things. The parent was not fetched. No new ARR."
+  excerpt: "I use Grok Bot for my knowledge work"
+  original: true
+  confidence: medium
+- id: S42
+  url: "https://x.com/AlexFinn/status/2129686398538232211"
+  author: "Alex Finn"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says more frontier labs were needed and that he is glad Google delivered. The parent was not fetched. He does not name what Google delivered. No new ARR."
+  excerpt: "glad Google delivered"
+  original: true
+  confidence: medium

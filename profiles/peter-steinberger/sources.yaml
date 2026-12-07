@@ -650,3 +650,73 @@
   excerpt: "just ask your agent about openclaw crawlers"
   original: true
   confidence: medium
+- id: S66
+  url: "https://x.com/steipete/status/2129480609798185064"
+  author: "Peter Steinberger"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says they ship every week, the community is kicking, and openclaw is independent. The parent was not fetched, so what the refusal answers is not in the post. It does not restate the OpenAI role and does not withdraw it. CLI-first is not withdrawn."
+  excerpt: "we ship every week and community is kicking, openclaw is independent"
+  original: true
+  confidence: medium
+- id: S67
+  url: "https://x.com/steipete/status/2129459324531699757"
+  author: "Peter Steinberger"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says that is wacli. The parent was not fetched. It does not restate the earlier no-server-access description."
+  excerpt: "that is wacli"
+  original: true
+  confidence: medium
+- id: S68
+  url: "https://x.com/steipete/status/2129459200552300993"
+  author: "Peter Steinberger"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says no, only reads sqlite. The parent was not fetched, so the subject is not in the post. It does not restate or withdraw the line that models crack open sqlite."
+  excerpt: "no, only reads sqlite"
+  original: true
+  confidence: medium
+- id: S69
+  url: "https://x.com/steipete/status/2129397140938272807"
+  author: "Peter Steinberger"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says WhatsApp is cross platform, and imsg too, but Apple blocks it. Not a procedure."
+  excerpt: "whatsapp is cross platform. imsg too but Apple blocks it"
+  original: true
+  confidence: high
+- id: S70
+  url: "https://x.com/steipete/status/2129375882427195724"
+  author: "Peter Steinberger"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says iMessage only works on Mac unless you go into dirty hack land. No steps are in the post. Not a procedure."
+  excerpt: "iMessage only work on Mac unless you wanna go into the real dirty hack land"
+  original: true
+  confidence: high
+- id: S71
+  url: "https://x.com/steipete/status/2129375369002410108"
+  author: "Peter Steinberger"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says not for reading a local database. The parent was not fetched, so the subject is not in the post. Not a procedure."
+  excerpt: "not for reading a local database"
+  original: true
+  confidence: medium
+- id: S72
+  url: "https://x.com/steipete/status/2129376002644349160"
+  author: "Peter Steinberger"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says don't use Claude. The parent was not fetched. That is not a model policy and it does not withdraw CLI-first."
+  excerpt: "easy, don’t use Claude :)"
+  original: true
+  confidence: medium

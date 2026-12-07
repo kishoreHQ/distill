@@ -8,7 +8,7 @@ other_identities: [https://www.lennysnewsletter.com, https://linktr.ee/lennyspod
 website: https://www.lennysnewsletter.com
 organization: Lenny's Newsletter / Lenny's Podcast
 role: Author and podcast host (newsletter + podcast)
-research_date: 2026-12-06
+research_date: 2026-12-07
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -31,6 +31,7 @@ status: verified
 - Note: Much of his content transmits guests' ideas (Atlassian, Google Labs, Linear). Those are labelled as guest statements.
 
 ## C. Core philosophy
+- **2026-12-07.** He does not restate the junior line [S28]. He names Jack Gaul (@tone_it_downn), founding FDE at @getserval, and he calls that company the $3B AI startup coming for ServiceNow [S30] (https://x.com/lennysan/status/2129624145013133504). The $3B figure is as he writes it. It is not his revenue. The episode was not fetched. The post cuts off at "Why there's so". A post says FDE roles are exploding [S31] (https://x.com/lennysan/status/2129649712043266253). The links were not fetched. A post says product sense three times [S32] (https://x.com/lennysan/status/2129688993692569638). The links were not fetched. That post names no guest. A sponsor note thanks @WorkOS and @DeveloperXM and cuts off at "Also" [S33] (https://x.com/lennysan/status/2129624147261260017). The link after Also was not fetched. A reply says they talk about this in the chat [S34] (https://x.com/lennysan/status/2129635467285107058). The parent was not fetched. The other replies are short and name no figure. [observed statement]
 - **2026-12-06.** He does not restate the junior line [S28]. The only new row is a reply of two emojis [S29] (https://x.com/lennysan/status/2129332656974569603). The parent was not fetched. No guest is named. [observed statement]
 - **2026-12-05.** He says everyone says AI means you do not need to hire juniors anymore, and that Atlassian is doing the opposite [S28] (https://x.com/lennysan/status/2128904252085137545). The linked page was not fetched. No guest is named in the post. He also asks what percent are WorkOS customers. The parent was not fetched, so that question is not a figure. [observed statement]
 - **2026-12-04.** He does not name Simon Willison in this window. A post says prompt injection might be solved [S25] (https://x.com/lennysan/status/2128623709594456499). The guest is not named in that post. The link was not fetched. The episode was not transcribed. The post is the whole quote. The earlier line that prompt injection may have been solved [S18] is not restated with a named guest. He says he sends an email when they add new products, about once a quarter [S26] (https://x.com/lennysan/status/2128625284928938056). That cadence is his. A reply says Linear is eating the world [S27] (https://x.com/lennysan/status/2128601334060621912). The benchmark line [S23] is not restated. [observed statement]
@@ -48,6 +49,7 @@ status: verified
 - Monetization: Paid subscription + bundled perks + workshops + jobs [S2][S9].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-07.** He names Jack Gaul and calls getserval the $3B AI startup coming for ServiceNow [S30] (https://x.com/lennysan/status/2129624145013133504). That figure is as he writes it. The episode was not fetched. The post cuts off. Product sense is his line and names no guest [S32] (https://x.com/lennysan/status/2129688993692569638). The junior line is not restated.
 - **Voice, 2026-12-06.** Two emojis [S29]. No guest. The junior line is not restated.
 - **Voice, 2026-12-05.** He states the junior-hiring contrast in his own sentence and does not name a guest [S28]. The page was not fetched.
 - **Tools, 2026-12-04.** No new tool from a named guest. The injection line does not name a speaker [S25]. Linear is a reply, not a setup [S27].
@@ -82,6 +84,7 @@ status: verified
 - Steps: Vibe-code alpha alone -> test with 5-10 users -> only add effort/engineers when pull is measurable.
 
 ## F. Evidence summary
+- **2026-12-07 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 208 rows. Window 2026-12-05T22:11:58Z to 2026-12-07T00:11:58.485Z, collected 2026-12-07T00:11:58.485Z. He names Jack Gaul. The episode was not fetched. The FDE post cuts off.
 - **2026-12-06 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 198 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z. No guest is named.
 - **2026-12-05 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 197 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z. The Atlassian page was not fetched.
 - **2026-12-04 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 190 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. The injection post does not name the guest. The episode was not transcribed.
@@ -102,6 +105,7 @@ status: verified
 - Conflicts: sponsors, paid bundle partners (Product Pass), workshop partner Maven - promotional posts interleaved [S2][S9].
 
 ## H. Practical applications for Kishore
+- **2026-12-07.** The $3B line [S30] (https://x.com/lennysan/status/2129624145013133504) is his label for getserval. It is not a revenue target. The episode was not fetched. The post cuts off. The junior line is not restated and is not withdrawn. Product sense [S32] (https://x.com/lennysan/status/2129688993692569638) names no guest, and the links were not fetched.
 - **2026-12-06.** The emoji reply [S29] is not a hiring lesson. The junior line is not restated and is not withdrawn.
 - **2026-12-05.** The junior line [S28] is his framing of Atlassian. The page was not fetched. It is not a hiring quota.
 - **2026-12-04.** Do not treat "prompt injection might be solved" [S25] as a reason to skip review. The guest is not named. The link was not fetched.
@@ -115,6 +119,7 @@ status: verified
 - Board eligibility: startup (frameworks), creator (proven newsletter/podcast business), master (synthesizes many operators; skeptic voice on hype).
 
 ## I. Profile evolution
+- **2026-12-07.** Before, the only new row was two emojis and he named no guest [S29] (https://x.com/lennysan/status/2129332656974569603), and the junior line was not restated [S28]. After, he does not restate the junior line. He names Jack Gaul, founding FDE at getserval, and calls it the $3B AI startup coming for ServiceNow [S30] (https://x.com/lennysan/status/2129624145013133504). That figure is as he writes it. The episode was not fetched. The post cuts off. Product sense names no guest [S32] (https://x.com/lennysan/status/2129688993692569638).
 - **2026-12-06.** Before, he said Atlassian is hiring juniors while everyone says not to, and he named no guest [S28]. After, he does not restate that. The new row is two emojis [S29]. No guest is named.
 - **2026-12-05.** Before, he said prompt injection might be solved and did not name the guest [S25]. After, he does not restate injection. The new line is that Atlassian is hiring juniors while everyone says not to [S28]. No guest is named. The page was not fetched.
 - **2026-12-04.** Before, he relayed Simon Willison that benchmarks are running out of tasks [S23], and an earlier takeaway said prompt injection may have been solved [S18]. After, he does not name Simon Willison. A new post says prompt injection might be solved and does not name the guest [S25]. The link was not fetched. The episode was not transcribed. His own cadence is an email about once a quarter when products are added [S26].
@@ -130,6 +135,7 @@ status: verified
 - **2026-11-29.** No stance change. The reminder [S15] cannot be quoted as a lesson because the parent was not fetched.
 
 ## Changelog
+- **2026-12-07.** Jack Gaul named. $3B is his label for getserval, not his revenue [S30] (https://x.com/lennysan/status/2129624145013133504). Episode not fetched. Post cuts off. FDE roles exploding, links not fetched [S31] (https://x.com/lennysan/status/2129649712043266253). Product sense, no guest [S32] (https://x.com/lennysan/status/2129688993692569638). Sponsor note cuts off [S33] (https://x.com/lennysan/status/2129624147261260017). Junior line not restated.
 - **2026-12-06.** Two emojis [S29]. No guest. The junior line is not restated.
 - **2026-12-05.** Juniors, and Atlassian doing the opposite [S28]. No guest named. Page not fetched. Injection line not restated.
 - **2026-12-04.** Prompt injection might be solved, guest not named in the post [S25]. Episode not transcribed. Email about once a quarter [S26]. Simon Willison is not named in this window.

@@ -758,3 +758,133 @@
   excerpt: "It’s behind GPT-6.1-Terra"
   original: true
   confidence: medium
+- id: S77
+  url: "https://x.com/theo/status/2129511998375555301"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says we are not really programmers anymore and that the best analogy for the role now is gardener. The explanation is a link that was not fetched."
+  excerpt: "We're not really programmers anymore."
+  original: true
+  confidence: high
+- id: S78
+  url: "https://x.com/theo/status/2129504520174776748"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says agents should be able to figure out a project by reading the code, and that if they cannot, the code sucks and should be fixed. The parent was not fetched."
+  excerpt: "your agents should be able to figure out a project by reading the code."
+  original: true
+  confidence: high
+- id: S79
+  url: "https://x.com/theo/status/2129518392927490296"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says bespoke complex memory systems are made up and cope, and that people actually shipping write code that agents know how to navigate. He names poteto and mario (pi guy) as examples. The parent was not fetched."
+  excerpt: "bespoke complex \"memory systems\""
+  original: true
+  confidence: high
+- id: S80
+  url: "https://x.com/theo/status/2129385293396820462"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says pushing your Claude auth to a random sandbox is a huge terms-of-service violation, and that he is amazed so many alternatives just do that. The alternatives are not named. Not a procedure."
+  excerpt: "Pushing your Claude auth to a random sandbox is a huge tos violation"
+  original: true
+  confidence: high
+- id: S81
+  url: "https://x.com/theo/status/2129679493052899486"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says on subscriptions, one account means one person prompting, and that they would have to charge or make you bring API keys. The product is not named in the post. The parent was not fetched. Not a revenue figure."
+  excerpt: "We would have to charge or make you bring api keys"
+  original: true
+  confidence: medium
+- id: S82
+  url: "https://x.com/theo/status/2129677074403393711"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says soon, and that if it is your inference it needs your approval or it is technically account sharing. The product is not named. The parent was not fetched."
+  excerpt: "if it’s your inference it needs your approval"
+  original: true
+  confidence: medium
+- id: S83
+  url: "https://x.com/theo/status/2129412840327090379"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says they are not scoring great and that he thinks that is acceptable, because they take a hit for generating a branch name before starting the agent so it does not get confused when branch names change, and that they will continue to improve. The score and the benchmark are not in the post. The parent was not fetched."
+  excerpt: "generating a branch name before starting the agent"
+  original: true
+  confidence: medium
+- id: S84
+  url: "https://x.com/theo/status/2129723030347886778"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says Electron is precisely 0% of the problem. The parent was not fetched, so the problem is not named."
+  excerpt: "Electron is precisely 0% of the problem"
+  original: true
+  confidence: medium
+- id: S85
+  url: "https://x.com/theo/status/2129685687033307581"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says they are never beating the allegation that T3 Code is just YouTuber slop, and that he thinks he is okay with that. The link was not fetched."
+  excerpt: "T3 Code is just YouTuber slop"
+  original: true
+  confidence: high
+- id: S86
+  url: "https://x.com/theo/status/2129557903547957302"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says the usual cause is clock drift and that npx t3 triage can help too. Not a procedure. The parent was not fetched."
+  excerpt: "npx t3 triage"
+  original: true
+  confidence: high
+- id: S87
+  url: "https://x.com/theo/status/2129512414811217945"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says Julius is on a plane, so he is merging a bunch of questionable code before Julius lands, and that the next T3 Code nightly is going to be lit."
+  excerpt: "Next T3 Code nightly is gonna be lit"
+  original: true
+  confidence: high
+- id: S88
+  url: "https://x.com/theo/status/2129472567857852581"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says he thanos-snapped his Claude limits. No number is in the text. The images were not read. This does not settle telemetry."
+  excerpt: "thanos snap'd my claude limits"
+  original: true
+  confidence: medium
+- id: S89
+  url: "https://x.com/theo/status/2129722879248113682"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says he stayed up till 6am working on improvements and that they should be top 3 next run. That is a hope, not a result. The parent was not fetched."
+  excerpt: "We should be top 3 next run"
+  original: true
+  confidence: medium

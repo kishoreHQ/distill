@@ -198,3 +198,73 @@
   excerpt: "This is not a \"candidate\" thing. You have misinterpreted the tweet."
   original: true
   confidence: high
+- id: S21
+  url: "https://x.com/_swanand/status/2129586623155413039"
+  author: "Swanand"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says the fireworks show that the live broadcast on Tod is 22 seconds behind reality. The 22 seconds is his observation of a broadcast. Not a product metric. A daily row, and it is personal."
+  excerpt: "the live broadcast on Tod is 22 seconds behind reality"
+  original: true
+  confidence: high
+- id: S22
+  url: "https://x.com/_swanand/status/1793873351372312729"
+  author: "Swanand"
+  published: "2024-05-24"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says there are enough employers, never work for exploitative companies, and that the recruitment process is a strong signal it will get worse once you join. The link was not fetched. Same day as the walk-away note already stored. One career sentence. Not a new framework. Not a promotion."
+  excerpt: "Your recruitment process is a strong signal: it'll get worse once you join."
+  original: true
+  confidence: high
+- id: S23
+  url: "https://x.com/_swanand/status/1793519191389327610"
+  author: "Swanand"
+  published: "2024-05-23"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He writes that maybe they should have taught us to stay put and fix things. The sentence does not name who they are or what to fix. Not stored as a reversal of the walk-away note."
+  excerpt: "stay put and fix things."
+  original: true
+  confidence: medium
+- id: S24
+  url: "https://x.com/_swanand/status/1793342639485386830"
+  author: "Swanand"
+  published: "2024-05-22"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply uses the placeholder Father's name, then Jr., and calls that pattern the most capitalist name. The placeholder is not his surname. Surname remains unfound."
+  excerpt: "<Father's name> Jr."
+  original: true
+  confidence: high
+- id: S25
+  url: "https://x.com/_swanand/status/1793550878269710834"
+  author: "Swanand"
+  published: "2024-05-23"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply about car tint. He says he was talking about looks, that the advantages are minor, and that the AC is powerful enough not to matter even here in UAE. The 10x is tinted glass, not a business metric. The UAE line matches the location already on the profile. Not a surname and not a title."
+  excerpt: "even here in UAE. (Tinted glass makes 10x difference)"
+  original: true
+  confidence: high
+- id: S26
+  url: "https://x.com/_swanand/status/1793618932089442407"
+  author: "Swanand"
+  published: "2024-05-23"
+  researched: "2026-12-07"
+  type: x_post
+  description: "The post says Sold and includes a link. The link was not fetched. The text has no price and does not say what was sold. Not revenue."
+  excerpt: "Sold!"
+  original: true
+  confidence: medium
+- id: S27
+  url: "https://x.com/_swanand/status/1793545213727973802"
+  author: "Swanand"
+  published: "2024-05-23"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply. He says that in 2024 he has no idea, and that as he recalls, in 2021 everyone was forced to be in Indore. Not stored as his residence. Not a surname."
+  excerpt: "in 2021 everyone was forced to be Indore"
+  original: true
+  confidence: medium

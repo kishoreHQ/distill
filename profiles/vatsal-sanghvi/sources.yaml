@@ -278,3 +278,23 @@
   excerpt: "happy people are attractive"
   original: true
   confidence: high
+- id: S29
+  url: "https://x.com/vatsal_sanghvi/status/2129440679319458226"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He writes sunday motivation. The link was not fetched. The stored text names no product. He is not promoted. Research status stays partial."
+  excerpt: "sunday motivation"
+  original: true
+  confidence: medium
+- id: S30
+  url: "https://x.com/vatsal_sanghvi/status/2129561843786285216"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "The post is two mentions and no other text. No product is named. He is not promoted. Research status stays partial."
+  excerpt: "@anteeqboiii @reddy2go"
+  original: true
+  confidence: high

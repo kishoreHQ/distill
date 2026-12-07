@@ -160,3 +160,16 @@ Goldie's no-guarantee line is in this window [julian-goldie S66]. The fetched ro
 - **CybeDefend and Heretic.** An aggregator post calls CybeDefend a self-hosted auditor for a coding agent [x-githubprojects S33] and says Heretic removes refusals from a local model [x-githubprojects S34]. The repos were not fetched. Those blurbs are not procedures.
 
 Goldie says no income is guaranteed [julian-goldie S72]. The collection was capped at 50. The 30-day hook is not an opportunity [julian-goldie S77].
+
+## 2026-12-07 names
+
+- **Perplexity Teammates adoption.** Srinivas says 1M+ completed automations, 130K teammates, nearly 7000 orgs, 45% week over week, and 20% of credit-based revenue [aravind-srinivas S86]. Those figures are his. Employer product. The revenue clause cuts off. He does not restate the 8.59 trillion line. Neon inside the harness is a really good combination [aravind-srinivas S84]. Fast growth in legal, compliance, accounting, ads and marketing [aravind-srinivas S85].
+- **Gemini 4 Neon, Saboo's daily use.** He says to use it for everything [shubham-saboo S52]. The 100 trillion line is not restated. A swarm splits the task and a verifier checks before you see it [shubham-saboo S54]. The link was not fetched. Employer product. Whether Carbon is dropped is uncertain.
+- **Orca.** Finn says it is the best coding tool right now and that nothing else comes close [alex-finn S38]. That ranking is his. The same day he ranks the harness as Orca and the open-source agent as Hermes [alex-finn S39]. No new ARR.
+- **Gardener, not a memory system.** Theo says the role analogy is gardener [theo-browne S77] and that agents should learn a project by reading the code [theo-browne S78]. Bespoke memory systems are cope, in his words [theo-browne S79]. That does not settle telemetry. This window was not capped.
+- **OpenClaw, still independent.** Steinberger says they ship every week and OpenClaw is independent [peter-steinberger S66]. The parent was not fetched. CLI-first is not withdrawn.
+- **Kaku.** Tw93 says Kaku V0.32 is his free open-source Mac terminal for AI coding [tw93 S65]. That free line is Kaku, not a Mole price. The free CLI is not withdrawn. The collection was capped at 50.
+- **Jev command check.** An aggregator day list says anpicasso lets Jev act as a command approver for Hermes [gittrend S24]. The repo was not fetched. A feed item, not a procedure.
+- **Strata and LLPlayer.** An aggregator post says Strata runs local models with a one-click installer [x-githubprojects S36] and that LLPlayer plays two subtitle tracks [x-githubprojects S35]. The repos were not fetched. Feed items, not recommendations.
+
+Goldie says no rankings are guaranteed [julian-goldie S80]. The collection was capped at 50. Hooks in the same window are not opportunities.

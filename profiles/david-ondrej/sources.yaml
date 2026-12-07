@@ -479,3 +479,44 @@
   excerpt: "how did you find Cloudroom?"
   original: true
   confidence: medium
+- id: S49
+  url: "https://x.com/DavidOndrej1/status/2129535711795675142"
+  author: "David Ondrej"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says Anthropic needs to give us a new model. The stored sentence ends in an ellipsis. He does not name Opus 5.6. He does not say he is running a new model."
+  excerpt: "Anthropic NEEDS to give us a new model..."
+  original: true
+  confidence: high
+- id: S50
+  url: "https://x.com/DavidOndrej1/status/2129524684802666995"
+  author: "David Ondrej"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says this is not a crazy statement and that the amount of Neon usage you get is insane. No number is in the post. The link was not fetched. Not a price. Not a chart this repo fetched."
+  excerpt: "the amount of Neon usage you get is insane"
+  original: true
+  confidence: high
+- id: S51
+  url: "https://x.com/DavidOndrej1/status/2129519246367670736"
+  author: "David Ondrej"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says Cloudroom gives you cloud agents and t3 does not. The parent was not fetched. A product comparison, not a price."
+  excerpt: "cloudroom gives you cloud agents, t3 does not"
+  original: true
+  confidence: medium
+- id: S52
+  url: "https://x.com/DavidOndrej1/status/2129519184069759463"
+  author: "David Ondrej"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says it lets you run any agent harness in the cloud, that it is open-source, and that the free plan gives you cloud agents. The parent was not fetched. He states no paid price."
+  excerpt: "the free plan gives you cloud agents"
+  original: true
+  confidence: medium
+

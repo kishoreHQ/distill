@@ -311,3 +311,23 @@
   excerpt: "arguably even 4 engineers"
   original: true
   confidence: medium
+- id: S32
+  url: "https://x.com/mischavdburg/status/2129606845622861934"
+  author: "Mischa van den Burg"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says the command line is a Bash script you have not saved yet. This post does not withdraw the context-window line or kagent."
+  excerpt: "The command line is a Bash script you haven't saved yet."
+  original: true
+  confidence: high
+- id: S33
+  url: "https://x.com/mischavdburg/status/2129587658653380750"
+  author: "Mischa van den Burg"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says the main problem he sees is air quality, that it has some of the worst air quality in the world because of oil refineries, and that this is the only reason he has not moved his business there. The parent was not fetched, so the place is not named. This post does not mention kagent or the context window."
+  excerpt: "The main problem I see is air quality."
+  original: true
+  confidence: medium

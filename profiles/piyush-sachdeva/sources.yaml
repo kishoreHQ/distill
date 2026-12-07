@@ -449,3 +449,23 @@
   excerpt: "My Instagram drop of 2026"
   original: true
   confidence: high
+- id: S46
+  url: "https://x.com/techie_piyush/status/2129457056990265831"
+  author: "Piyush Sachdeva"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He writes $136 more for $1K MRR. The product is unnamed. The links were not read. Those figures are his. This file does not compute another MRR from those words. It is not a forecast. The send-it-yourself gate is not in this post."
+  excerpt: "$136 more for $1K MRR"
+  original: true
+  confidence: high
+- id: S47
+  url: "https://x.com/techie_piyush/status/2129693388966711361"
+  author: "Piyush Sachdeva"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says if you are serious about growing on instagram, you just need this. The product is unnamed. The link was not read. Not an MRR. The send-it-yourself gate is not in this post."
+  excerpt: "if you are serious about growing on instagram, you just need this"
+  original: true
+  confidence: high

@@ -339,3 +339,213 @@
   excerpt: "An open-source tool that removes refusals from a local language model without training it."
   original: true
   confidence: high
+- id: S35
+  url: "https://x.com/GithubProjects/status/2129646573076586907"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "Newest substantive item. The feed says LLPlayer is an open-source video player for language learners, with dual subtitles, instant word lookup, and real-time translation, and that it plays two subtitle tracks and translates them live. The account does not say it built LLPlayer. The repo was not fetched. A mention is not a recommendation."
+  excerpt: "LLPlayer plays videos with two subtitle tracks at once and translates them live, replacing VLC for study."
+  original: true
+  confidence: high
+- id: S36
+  url: "https://x.com/GithubProjects/status/2129624415990383097"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "The feed says Strata is an open-source desktop app that runs large AI models locally with a one-click installer, on Intel, AMD, Nvidia, and Apple hardware. The install sentence is not a procedure. The account does not say it built Strata. The repo was not fetched."
+  excerpt: "Strata works on Intel, AMD, Nvidia and Apple hardware"
+  original: true
+  confidence: high
+- id: S37
+  url: "https://x.com/GithubProjects/status/2129599268705222971"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A companion row says no per-seat pricing, with a free Community edition, and that project imports from Linear, Trello, and Plane are supported, with Jira and Asana on paid plans. No dollar price is stated. The repo was not fetched."
+  excerpt: "No per-seat pricing, with a free Community edition."
+  original: true
+  confidence: high
+- id: S38
+  url: "https://x.com/GithubProjects/status/2129599256541745269"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "The feed calls It's a Plan an open-source, self-hosted alternative to Linear and Plane, built for teams and AI agents. It says the product tracks issues, delegates work to agents, discusses tasks in comments, and schedules work, and that it includes an MCP server with 200+ tools. That count is the feed's. Not a procedure. The account does not say it built it. The repo was not fetched."
+  excerpt: "An open-source, self-hosted alternative to Linear and Plane, built for teams and AI agents."
+  original: true
+  confidence: high
+- id: S39
+  url: "https://x.com/GithubProjects/status/2129582150240620593"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "The feed says OpenUI is an MIT-licensed framework where a model builds structured UI from your own components, using up to 67% fewer tokens than JSON. That percentage is the feed's. Not a procedure. The account does not say it built OpenUI. The repo was not fetched."
+  excerpt: "using up to 67% fewer tokens than JSON"
+  original: true
+  confidence: high
+- id: S40
+  url: "https://x.com/GithubProjects/status/2129541115976241317"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "Aggregator post. The feed says ArtexPot runs seven fake targets locally so you can watch an AI pentest agent get code execution inside its own container. That sentence is not a procedure and not a recommendation. The account does not say it built ArtexPot. The repo was not fetched."
+  excerpt: "ArtexPot runs seven fake targets locally so you can watch an AI pentest agent get code execution inside its own container."
+  original: true
+  confidence: high
+- id: S41
+  url: "https://x.com/GithubProjects/status/2129513936630566926"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "The feed says PeerTube is an open-source video platform you can host yourself, ad-free and federated. The account does not say it built PeerTube. The repo was not fetched. A mention is not a recommendation."
+  excerpt: "PeerTube lets viewers and creators watch and upload videos on community-run instances instead of YouTube"
+  original: true
+  confidence: high
+- id: S42
+  url: "https://x.com/GithubProjects/status/2129492042128699587"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "The feed says echo-dot-assist turns an old Echo Dot into a private Home Assistant voice satellite with no Amazon cloud, keeps Amazon's mic and wake word, and replaces Alexa with a local daemon. That blurb is not a procedure. The account does not say it built it. The repo was not fetched."
+  excerpt: "echo-dot-assist keeps Amazon's mic and wake word, replaces Alexa with a local daemon."
+  original: true
+  confidence: high
+- id: S43
+  url: "https://x.com/GithubProjects/status/2129482032170561751"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "The stored text says turn an old Android phone into a home server with one APK, no root. It does not name the project. Not a procedure. The link was not fetched. The account does not say it built a named repo."
+  excerpt: "Turn an old Android phone into a home server with one APK, no root."
+  original: true
+  confidence: high
+- id: S44
+  url: "https://x.com/GithubProjects/status/2129474426697929214"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "The stored text says turn an existing Laravel app into a multi-tenant SaaS without rewriting its code. It does not name the project. Not a procedure. The link was not fetched."
+  excerpt: "Turn an existing Laravel app into a multi-tenant SaaS without rewriting its code."
+  original: true
+  confidence: high
+- id: S45
+  url: "https://x.com/GithubProjects/status/2129449506513305680"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "Weekly-list item 9. The feed names doory as an open-source Canva alternative with browser-side background removal. Doory was already a feed name. The account does not say it built doory. The repo was not fetched. A mention is not a recommendation."
+  excerpt: "doory: Open source canva alternative"
+  original: true
+  confidence: high
+- id: S46
+  url: "https://x.com/GithubProjects/status/2129449492110012510"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "Weekly-list item 8. The feed says happier runs and steers multiple coding agents from a phone, desktop, or browser. The post includes a start line. That line is not a procedure and is not copied here. MIT is the feed's license line. The account does not say it built happier. The repo was not fetched."
+  excerpt: "happier: Run and steer multiple coding agents from a phone, desktop or browser"
+  original: true
+  confidence: high
+- id: S47
+  url: "https://x.com/GithubProjects/status/2129449477882982474"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "Weekly-list item 7. The feed names luna-translator as open-source real-time speech translation with Web, Go backend, and iOS clients. The post includes a start line. That line is not a procedure and is not copied here. The account does not say it built it. The repo was not fetched."
+  excerpt: "luna-translator: Open-source real-time speech translation"
+  original: true
+  confidence: high
+- id: S48
+  url: "https://x.com/GithubProjects/status/2129449463643353403"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "Weekly-list item 6. The feed names osint_stuff_tool_collection. The post includes a start line. That line is not a procedure and is not copied here. GPL-3.0 is the feed's license line. The account does not say it built the repo. The repo was not fetched. Not a recommendation."
+  excerpt: "osint_stuff_tool_collection: An open-source project on GitHub"
+  original: true
+  confidence: high
+- id: S49
+  url: "https://x.com/GithubProjects/status/2129449449504354685"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "Weekly-list item 5. The feed says opengame turns a coding agent into a game studio. The post includes a start line. That line is not a procedure and is not copied here. OpenGame was already a feed name. The account does not say it built it. The repo was not fetched."
+  excerpt: "opengame: Turn a coding agent into a game studio"
+  original: true
+  confidence: high
+- id: S50
+  url: "https://x.com/GithubProjects/status/2129449435528908956"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "Weekly-list item 4. The feed says apkstart is an open-source Windows app that runs Android apps as ordinary desktop windows. MIT is the feed's license line. The account does not say it built apkstart. The repo was not fetched."
+  excerpt: "apkstart: An open-source Windows app that runs Android apps as ordinary desktop windows."
+  original: true
+  confidence: high
+- id: S51
+  url: "https://x.com/GithubProjects/status/2129449421360488859"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "Weekly-list item 3. The feed says nightshift turns an idea into a plan an AI coding agent executes autonomously. The post includes a start line. That line is not a procedure and is not copied here. Nightshift was already a feed name. The account does not say it built it. The repo was not fetched."
+  excerpt: "nightshift: Turn an idea into a plan an AI coding agent executes autonomously"
+  original: true
+  confidence: high
+- id: S52
+  url: "https://x.com/GithubProjects/status/2129449407208960309"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "Weekly-list item 2. The feed says phonebox turns an old Android phone into a PC stats and control panel. The post includes a start line. That line is not a procedure and is not copied here. The account does not say it built phonebox. The repo was not fetched."
+  excerpt: "phonebox: Turn an old Android phone into a PC stats and control panel"
+  original: true
+  confidence: high
+- id: S53
+  url: "https://x.com/GithubProjects/status/2129449392705077609"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "Weekly-list item 1. The feed says tubehaus is a self-hosted YouTube client that falls back to SABR when side doors close. The post includes a start line. That line is not a procedure and is not copied here. The account does not say it built tubehaus. The repo was not fetched."
+  excerpt: "tubehaus: Self-hosted YouTube client that falls back to SABR when side doors close"
+  original: true
+  confidence: high
+- id: S54
+  url: "https://x.com/GithubProjects/status/2129449377211318275"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "The feed says 9 projects readers could not leave alone this week. This post does not name them. Not a procedure."
+  excerpt: "9 projects readers couldn't leave alone this week."
+  original: true
+  confidence: high
+- id: S55
+  url: "https://x.com/GithubProjects/status/2129415042978492684"
+  author: "GitHub Projects Community"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "The feed says NiubiGEO is an open-source tool that shows which competitors AI models name for your keywords, with the original answers kept. Not a procedure. The account does not say it built NiubiGEO. The repo was not fetched."
+  excerpt: "NiubiGEO is an open-source tool that shows which competitors AI models name for your keywords, with the original answers kept."
+  original: true
+  confidence: high

@@ -218,3 +218,53 @@
   excerpt: "Opensource Go CLI that stands up a complete, production-flavored Kubernetes lab"
   original: true
   confidence: high
+- id: S23
+  url: "https://x.com/itsmesumanc/status/1871790868681879579"
+  author: "Suman Chakraborty"
+  published: "2024-12-25"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says CPU is a compressible resource, so Kubernetes can throttle a process that requests too much CPU without stopping it, and that memory is incompressible, so a process that uses more memory than allocated may be terminated. The image was not fetched. A short fact. Not a method. Not a promotion."
+  excerpt: "CPU is a compressible resource in #Kubernetes"
+  original: true
+  confidence: high
+- id: S24
+  url: "https://x.com/itsmesumanc/status/1877443696871846183"
+  author: "Suman Chakraborty"
+  published: "2025-01-09"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He posts a Kyverno Certified Associate badge and a Credly link. The Credly page was not fetched. A credential post. Not a playbook. Not a promotion."
+  excerpt: "Kyverno Certified Associate"
+  original: true
+  confidence: high
+- id: S25
+  url: "https://x.com/itsmesumanc/status/1873240567846678857"
+  author: "Suman Chakraborty"
+  published: "2024-12-29"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says he obtained LFEL1014, Scaling Cloud Native Applications with KEDA, from LF Training, and he links Credly. The Credly page was not fetched. A credential post. Not a playbook."
+  excerpt: "LFEL1014: Scaling Cloud Native Applications with KEDA"
+  original: true
+  confidence: high
+- id: S26
+  url: "https://x.com/itsmesumanc/status/1875912544600408279"
+  author: "Suman Chakraborty"
+  published: "2025-01-05"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He links a Linux Foundation Credly badge and does not name the certificate in the text. The page was not fetched. Not a named credential."
+  excerpt: "View my verified achievement from @linuxfoundation."
+  original: true
+  confidence: medium
+- id: S27
+  url: "https://x.com/itsmesumanc/status/1874884334811013408"
+  author: "Suman Chakraborty"
+  published: "2025-01-02"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply. The parent was not fetched. He says they are DevOps engineers looking to minimize cloud footprint to reduce cost. No dollar figure. Not his bill. Not a method."
+  excerpt: "minimize footprint on Cloud to reduce cost"
+  original: true
+  confidence: medium

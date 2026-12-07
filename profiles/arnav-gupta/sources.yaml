@@ -2152,3 +2152,93 @@
   excerpt: "Please allow us AI Ultra on Pi soon"
   original: true
   confidence: medium
+- id: R-72
+  url: "https://x.com/championswimmer/status/2129705526413959465"
+  author: "Arnav Gupta"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says what the Uncle Bob / Domain Driven gang call unit tests just test tiny things, that the coverage is too atomic and not how logic flows in prod, and he gives a lego-block tolerance analogy. This elaborates the e2e-only line. It does not withdraw it."
+  excerpt: "just test tiny tiny things."
+  original: true
+  confidence: high
+- id: R-73
+  url: "https://x.com/championswimmer/status/2129529802998808784"
+  author: "Arnav Gupta"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says a razor for which mocks are useful is very good. The parent was not fetched, so the razor is not in the post."
+  excerpt: "what mocks are useful and what are not"
+  original: true
+  confidence: medium
+- id: R-74
+  url: "https://x.com/championswimmer/status/2129702918026625448"
+  author: "Arnav Gupta"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says he wants to fork worktrees, open a matching tab in his multiplexer, start an agent, and start a task, and that doing it correctly across an MxN combo of tools is a pain. The link was not fetched. Not a procedure."
+  excerpt: "MxN combo of tools is a pain!"
+  original: true
+  confidence: high
+- id: R-75
+  url: "https://x.com/championswimmer/status/2129702471928865097"
+  author: "Arnav Gupta"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says worktrunk is the og, that it makes worktrees sensible and does not do perf stuff like Clove, that it is for simpler use cases, and that a heavy setup with big nix or direnv and warm build caches should stick with clove. He does not say he built either."
+  excerpt: "worktrunk is the og, it just makes worktrees sensible"
+  original: true
+  confidence: high
+- id: R-76
+  url: "https://x.com/championswimmer/status/2129694297784238524"
+  author: "Arnav Gupta"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says he is trying two different worktree management solutions and three different terminal muxers. He does not name them. The image was not read."
+  excerpt: "2 different worktree management solutions and 3 different terminal muxers"
+  original: true
+  confidence: medium
+- id: R-77
+  url: "https://x.com/championswimmer/status/2129529028621242598"
+  author: "Arnav Gupta"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says for an advisor you can also use Carbon, that it is not a good agentic model, does not run as long as Neon, and gets stuck, but that for planning and advising it is a notch above Neon. His comparison."
+  excerpt: "for planning and advising it is a notch above Neon"
+  original: true
+  confidence: high
+- id: R-78
+  url: "https://x.com/championswimmer/status/2129386909524701421"
+  author: "Arnav Gupta"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says he tried a vibes-based review of why people, including him, like working with Neon versus Opus, on a task that reads a lot of code and outputs a subjective presentation, so it cannot be objectively benchmarked. The link was not fetched. Not a score."
+  excerpt: "cannot be objectively benchmarked."
+  original: true
+  confidence: medium
+- id: R-79
+  url: "https://x.com/championswimmer/status/2129370614137848100"
+  author: "Arnav Gupta"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says he made a home-WLAN tool for sharing env keys, not for password management, that it is far from ironclad, and that he compares the principles to iroh. The link was not fetched. Not a procedure."
+  excerpt: "this is far from 'iron clad' security"
+  original: true
+  confidence: high
+- id: R-80
+  url: "https://x.com/championswimmer/status/2129568625308701147"
+  author: "Arnav Gupta"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says there are pockets where spending $100 or $1000 or even $10000 of tokens a day still has a positive ROI. Those amounts are his hypotheticals. He recalls mid-year planning when at Meta, and he calls Jake our CEO without naming the company. He does not mention Railway. He does not retract the Meta timeline."
+  excerpt: "I love Jake, our CEO"
+  original: true
+  confidence: high

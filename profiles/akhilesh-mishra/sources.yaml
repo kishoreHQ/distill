@@ -372,3 +372,23 @@
   excerpt: "Will give it a try"
   original: true
   confidence: medium
+- id: S38
+  url: "https://x.com/livingdevops/status/2129480889159794689"
+  author: "Akhilesh Mishra"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He sets a senior engineer without AI against a junior engineer with Claude, cursor, and codex. The image was not fetched, so the post does not say who wins. Not a rate and not a price."
+  excerpt: "Junior engineer with Claude, cursor and codex."
+  original: true
+  confidence: medium
+- id: S39
+  url: "https://x.com/livingdevops/status/2129477975943028757"
+  author: "Akhilesh Mishra"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says this is the blog he will recommend to anyone starting with AI today. The page was not fetched. Not a rate."
+  excerpt: "This is the blog i will recommend to anyone starting with AI today."
+  original: true
+  confidence: high

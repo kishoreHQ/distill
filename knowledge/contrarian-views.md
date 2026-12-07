@@ -154,3 +154,15 @@ Steinberger says the latest models do not need his CLIs and crack open sqlite [p
 Arnav says unit tests bring no value and that his files allow only e2e tests [arnav-gupta R-56]. Pavan does not withdraw humans on the approval, and he says the factory is the whole lifecycle rather than only CI/CD automation [pavan-belagatti S39]. Both sentences are theirs.
 
 Goldie says no income is guaranteed and that runs-without-you still means checking every week [julian-goldie S72], in the same capped window as a 30-day lead-machine hook [julian-goldie S77]. Those prompts are not opportunities.
+
+## 2026-12-07 additions
+
+Saboo says to use Gemini 4 Neon for everything [shubham-saboo S52]. Finn says Orca is the best coding tool right now [alex-finn S38]. Both rankings are the author's. This file does not pick one.
+
+Theo says bespoke memory systems are cope and that agents should learn a project by reading the code [theo-browne S79] [theo-browne S78]. Steinberger says OpenClaw is independent and does not withdraw CLI-first [peter-steinberger S66]. The CLI-first essay is not withdrawn [peter-steinberger S5].
+
+Arnav says unit-test coverage is too atomic [arnav-gupta R-72]. He does not restate, and does not withdraw, the line that only e2e tests count [arnav-gupta R-56]. Pavan says writing code with AI is the easiest part and names 9 skills [pavan-belagatti S40]. The sentence cuts off. Humans-stay is not withdrawn.
+
+Levels says marked AI posts are not so bad and that AI reply spam is the problem [pieter-levels S70]. Goldie says no rankings are guaranteed and to check every page before it goes live [julian-goldie S80], in the same capped window as income-shaped hooks. Those prompts are not opportunities.
+
+Suman's older reply says CPU is compressible and memory is incompressible [suman-chakraborty S23]. That is one sentence, not a method, and he stays partial.

@@ -8,7 +8,7 @@ other_identities: [https://superlinear.tech]
 website: https://superlinear.tech
 organization: Superlinear (enterprise AI services) — linked from X bio and site names him
 role: CTO (self-described in X bio; exact title at Superlinear not stated on site)
-research_date: 2026-12-05
+research_date: 2026-12-07
 confidence: medium
 account_type: person
 primary_domain: automation
@@ -31,6 +31,7 @@ status: partial
 - **Case studies listed (company claims):** VC-firm AI OS, LegalTech inside MS Word, six-language emergency voice agent for Bangalore police, text-to-SQL for a family office [S2].
 
 ## C. Core philosophy
+- **2026-12-07.** Five daily rows, separate from the deepen history. The daily rows are personal: a Birkin line, gifting, an F1 lap, a reply that says stop attacking me, and a live broadcast he times at 22 seconds behind the fireworks [S21] (https://x.com/_swanand/status/2129586623155413039). The 22 seconds is his. The deepen pass is the first non-empty one, 25 older posts from 2024-05-22 through 2024-05-24. He says there are enough employers, never work for exploitative companies, and that the recruitment process is a strong signal it will get worse once you join [S22] (https://x.com/_swanand/status/1793873351372312729). The link was not fetched. That post is the same day as the walk-away note already stored [S6]. He also writes that maybe they should have taught us to stay put and fix things [S23] (https://x.com/_swanand/status/1793519191389327610). The sentence does not name who they are or what to fix, so it is not a reversal of [S6]. A reply is the placeholder "Father's name" Jr. and calls that the most capitalist name [S24] (https://x.com/_swanand/status/1793342639485386830). The placeholder is not a surname. A car reply says the AC does not matter even here in UAE and that tinted glass makes a 10x difference [S25] (https://x.com/_swanand/status/1793550878269710834). The 10x is about tint, and the UAE line matches the location already in section A. A post says Sold and the link was not fetched, so the text has no price and no object [S26] (https://x.com/_swanand/status/1793618932089442407). A reply says that in 2021 everyone was forced to be in Indore [S27] (https://x.com/_swanand/status/1793545213727973802). That sentence is not stored as his residence. The other deepen rows are car colours, coffee, and cricket. No post names Superlinear or a title. He is not promoted. The surname is still unfound, the title is still unstated, the X sample is still mostly personal, and the principles are still the one framework plus short career lines. Research status stays partial. [observed statement]
 - **2026-12-05.** He says a reply misread the tweet and made another incorrect assumption, and that it is not a candidate thing [S20] (https://x.com/_swanand/status/2128796947985359242). The parent was not fetched, so the original claim is not stored. He does not restate the Baseten line. He is not promoted. [observed statement]
 - **2026-12-04.** Nine daily rows. A deepen pass with until_id 1793874318599794973 returned no older posts. He says Baseten is unmatched and will most likely be acquired by Microsoft for $10B+ [S18] (https://x.com/_swanand/status/2128528647543804322). The $10B+ is his prediction, not a reported deal. He asks whether something means ed25519 and calls it a mess [S19] (https://x.com/_swanand/status/2128373496069947873). The link was not fetched. That is his reaction, not a finding that a system uses ed25519. The other rows are short replies and links that were not fetched. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-03.** Eleven daily rows. No deepen pass. He describes a cold DM whose AI-generated lines he ignored, and says he answered because of a specific company and a specific detail [S17] (https://x.com/_swanand/status/2128063200482799809). The other rows are a race, a joke, and a game code. Not a product principle. Not promoted. Research status stays partial. [observed statement]
@@ -45,6 +46,7 @@ status: partial
 - **Careers:** three paths (job ladder, free agent, equity owner); BATNA mindset [S5][S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-07.** No new tool. The daily number is a 22-second broadcast delay [S21]. The recruitment line [S22] sits beside the walk-away note [S6]. The stay-put sentence does not name a subject [S23]. The name in [S24] is a placeholder. The 10x in [S25] is car tint. Sold has no price [S26]. The Indore line is not a residence [S27]. Not a promotion.
 - **Tools, 2026-12-05.** No new tool [S20]. Not a promotion.
 - **Tools, 2026-12-04.** Baseten, in a prediction he makes [S18]. The $10B+ is his. ed25519 is a question in his reply [S19], and the link was not fetched. Not a promotion.
 - **Tools, 2026-12-03.** No new stack. The DM note is a filter on inbound copy [S17].
@@ -69,6 +71,7 @@ status: partial
 - **Success metric:** cycle time before/after; pilot→production rate.
 
 ## F. Evidence summary
+- **2026-12-07 refresh.** Added 30 (5 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 163 rows. Window 2026-12-05T22:11:58Z to 2026-12-07T00:11:58.485Z, collected 2026-12-07T00:11:58.485Z. This is the first non-empty deepen, back to 2024-05-22. Not promoted.
 - **2026-12-05 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 133 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z. Not promoted.
 - **2026-12-04 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 132 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. Deepen pass until_id 1793874318599794973 returned no older posts. Not promoted.
 - **2026-12-03 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 123 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z. Not promoted.
@@ -88,6 +91,7 @@ status: partial
 - **Conflict of interest:** runs/works at an AI services firm — recommendations favour bespoke enterprise builds.
 
 ## H. Practical applications for Kishore
+- **2026-12-07.** The recruitment line [S22] is one more career sentence. The placeholder in [S24] is not a surname. The 22-second line [S21] is a broadcast. He stays partial.
 - **2026-12-05.** The correction [S20] does not state a principle. He stays partial.
 - **2026-12-04.** The $10B+ line [S18] is his prediction. It does not promote him.
 - **2026-12-03.** The DM filter [S17] is one anecdote. It does not promote him.
@@ -98,6 +102,7 @@ status: partial
 - **Board eligibility:** automation (enterprise workflow automation perspective). Not others yet — too little first-party evidence; revisit after finding talks/blog.
 
 ## I. Profile evolution
+- **2026-12-07.** Before, a deepen pass returned no older posts, and a misread-tweet reply did not restate the Baseten line [S20]. After, the first non-empty deepen reaches 2024-05-22. Daily rows are personal, including a 22-second broadcast delay [S21]. The new career sentence is that a recruitment process signals what the job will be like [S22], beside the walk-away note from the same day [S6]. Stay put and fix things does not name a subject [S23], so it is not a reversal of [S6]. The surname is still absent: [S24] is a placeholder. No title appears. The Baseten line is not restated. Research status stays partial. Not promoted.
 - **2026-12-05.** Before, a $10B+ Baseten line was a prediction [S18] and a deepen pass returned no older posts. After, he does not restate that prediction. The new row says a tweet was misread [S20]. The parent was not fetched. Research status stays partial. Not promoted.
 - **2026-12-04.** Before, eleven daily rows added a cold-DM filter and he stayed partial [S17]. After, nine daily rows add his Baseten prediction [S18] and an ed25519 question [S19]. A deepen pass with until_id 1793874318599794973 returned no older posts. Not promoted. Research status stays partial.
 - **2026-12-03.** Before, Neon deep-research artefacts were 10x better than Opus 5.5, in his words [S13], and he stayed partial. After, eleven daily rows add a cold-DM filter [S17] and no older posts. Not promoted.
@@ -114,6 +119,7 @@ status: partial
 - **2026-11-29.** Before, the new lines were about direct speech to a model [S10]. After, these two replies do not add a principle. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-07.** Not promoted. Added 30 (5 daily, 25 deepen). First non-empty deepen, back to 2024-05-22. Recruitment signal [S22] beside walk-away [S6]. Surname is still the placeholder [S24]. 22-second broadcast is his [S21]. Sold has no price [S26].
 - **2026-12-05.** Not promoted. A misread-tweet reply, parent not fetched [S20]. Baseten line not restated.
 - **2026-12-04.** Not promoted. Nine daily rows. Deepen until_id 1793874318599794973 returned nothing. Baseten at $10B+ is his prediction [S18]. ed25519 is his question [S19].
 - **2026-12-03.** Not promoted. 11 daily rows. Cold DM: he ignored the generated lines [S17].

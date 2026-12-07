@@ -259,3 +259,13 @@
   excerpt: "I am .5x engineer dont take my advice seriously"
   original: true
   confidence: high
+- id: S27
+  url: "https://x.com/ironfisto/status/2129651020213219334"
+  author: "Mukul Lohar"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says it may be one sided only, and he names hashing. The link was not fetched. No count is stated. This post does not withdraw the bearer-token rule. The fc-guard repo was not fetched."
+  excerpt: "May be its one sided only , hashing"
+  original: true
+  confidence: medium

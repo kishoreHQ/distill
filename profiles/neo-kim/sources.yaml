@@ -553,3 +553,54 @@
   excerpt: "now do python"
   original: true
   confidence: medium
+- id: S56
+  url: "https://x.com/systemdesignone/status/2129587544199254346"
+  author: "Neo Kim"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He links a title, 11 System Design Concepts Explained, Simply. The page was not fetched. No concepts are listed in the stored text. He does not say he built a repo."
+  excerpt: "11 System Design Concepts Explained, Simply"
+  original: true
+  confidence: high
+- id: S57
+  url: "https://x.com/systemdesignone/status/2129575916292743258"
+  author: "Neo Kim"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says to do more mock interviews to get used to it. The parent was not fetched. Not a placement rate."
+  excerpt: "do more mock interviews to get used to it"
+  original: true
+  confidence: medium
+- id: S58
+  url: "https://x.com/systemdesignone/status/2129569381529075932"
+  author: "Neo Kim"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says to take responsibility when you make decisions. The parent was not fetched."
+  excerpt: "take responsibility when you make decisions"
+  original: true
+  confidence: medium
+- id: S59
+  url: "https://x.com/systemdesignone/status/2129569242601107542"
+  author: "Neo Kim"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He posts a 12-step DSA interview framework, from requirements and a one-minute brute-force explanation through a dry run, edge cases, complexity, tests or concurrency, and the interviewer's feedback. The stored text is complete. He says to do more mock interviews and to communicate while coding. A teaching list. Not a placement rate. He does not say he built a repo."
+  excerpt: "If you're preparing for DSA interviews, practice this framework!"
+  original: true
+  confidence: high
+- id: S60
+  url: "https://x.com/systemdesignone/status/2129569168189960439"
+  author: "Neo Kim"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says that if you have private projects, this makes sense to self host. The parent was not fetched, so this is not named. Not a product name and not a biography."
+  excerpt: "if you have private projects, this makes sense to self host"
+  original: true
+  confidence: medium
+

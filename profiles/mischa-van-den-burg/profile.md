@@ -8,7 +8,7 @@ other_identities: [https://kubecraft.dev, https://roadmap.kubecraft.dev/]
 website: https://kubecraft.dev
 organization: KubeCraft (founder)
 role: Founder, KubeCraft; DevOps/Kubernetes YouTuber (self-described 120K subs)
-research_date: 2026-12-06
+research_date: 2026-12-07
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -31,6 +31,7 @@ status: verified
 - Communities: career-switchers into DevOps, homelab community.
 
 ## C. Core philosophy
+- **2026-12-07.** He does not restate that with kagent an agent is a Kubernetes resource, or that the YAML sets the prompt, the URLs, and the secrets [S30]. He does not restate the 4-engineer reply [S31]. The context-window line, that a model cannot hold the enterprise system [S28], is not restated and is not withdrawn. kagent is not withdrawn. He says the command line is a Bash script you haven't saved yet [S32] (https://x.com/mischavdburg/status/2129606845622861934). A reply says air quality is the only reason he has not moved his business there [S33] (https://x.com/mischavdburg/status/2129587658653380750). The parent was not fetched, so the place is not named. The other rows are personal and are not used. [observed statement]
 - **2026-12-06.** He does not restate the context-window line [S28]. It is not withdrawn. He says that with kagent an AI agent is a Kubernetes resource, and that the YAML defines which agent runs, its initial prompt, the URLs it may reach, and the secrets it may use, and that this is platform engineering rather than prompt engineering [S30] (https://x.com/mischavdburg/status/2129244486010057159). A reply says arguably even 4 engineers, and that DevOps typically have a very high workload [S31] (https://x.com/mischavdburg/status/2129246045268017172). The parent was not fetched. The 4 is his. [observed statement]
 - **2026-12-05.** He says AI is not replacing DevOps engineers, and that the reason is mechanical: a model works inside a context window, a million tokens is not enough for a full enterprise distributed system, the model is good at tasks, and it cannot hold the system, so somebody has to [S28] (https://x.com/mischavdburg/status/2128882290054816069). A reply says to study why the context window is limited [S29] (https://x.com/mischavdburg/status/2128921472869838982). The parent was not fetched. [observed statement]
 - **2026-12-04.** He says the first time you postpone your CKA it is a decision, and after that it is a habit [S27] (https://x.com/mischavdburg/status/2128519736241607152). That continues the cert line. The other two rows are a link that was not fetched and a one-word reply. They are not used. [observed statement]
@@ -48,6 +49,7 @@ status: verified
 - Infra: Self-host on cheap dedicated servers rather than cloud for his own business [S8].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-07.** No new named product. The command line is an unsaved Bash script, in his words [S32]. kagent is not withdrawn. The context-window line is not restated.
 - **Tools, 2026-12-06.** kagent, an agent as a Kubernetes resource whose YAML names the prompt, the URLs, and the secrets [S30]. The context-window line is not restated.
 - **Tools, 2026-12-05.** No new named tool. The context window is the constraint he names [S28].
 - **Voice, 2026-12-04.** The CKA postponement line [S27]. No new named tool.
@@ -84,6 +86,7 @@ status: verified
 - Risks: You own ops/on-call; backups essential. Metric: monthly infra cost, uptime.
 
 ## F. Evidence summary
+- **2026-12-07 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 176 rows. Window 2026-12-05T22:11:58Z to 2026-12-07T00:11:58.485Z, collected 2026-12-07T00:11:58.485Z. The place in the business reply was not fetched.
 - **2026-12-06 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 170 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z.
 - **2026-12-05 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 168 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z.
 - **2026-12-04 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 165 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. One row is the CKA line. The link in another row was not fetched.
@@ -105,6 +108,7 @@ status: verified
 - Risks: high-ticket coaching requires calls/coaching time - not low-maintenance.
 
 ## H. Practical applications for Kishore
+- **2026-12-07.** The command-line line [S32] is a habit, not a claim that the context window now holds the system. kagent is not withdrawn. The air-quality reply [S33] does not name the place. Not a rate.
 - **2026-12-06.** The kagent line [S30] is a platform boundary (which agent, which URLs, which secrets), not a claim that the context window now holds the system. The 4-engineer reply [S31] is his and the parent was not fetched. Not a rate.
 - **2026-12-05.** The context-window line [S28] is a reason to keep a person on the system. It is not a claim that a job is safe, and it states no placement rate.
 - **2026-12-04.** The CKA line [S27] is his warning about postponing the exam. It states no placement rate.
@@ -118,6 +122,7 @@ status: verified
 - Board eligibility: creator (YouTube + funnel), startup (productized education business). Not ai-engineering.
 
 ## I. Profile evolution
+- **2026-12-07.** Before, kagent made an agent a Kubernetes resource and the YAML was the control [S30]. After, he does not restate that. The new line is that an unsaved command line is an unsaved Bash script [S32]. The context-window line [S28] is not withdrawn. kagent is not withdrawn.
 - **2026-12-06.** Before, a model cannot hold the enterprise system, so somebody has to [S28]. After, he does not restate that sentence. The new line is that an agent is a Kubernetes resource and the YAML is the control [S30]. The context-window line is not withdrawn.
 - **2026-12-05.** Before, postponing the CKA becomes a habit [S27], and an older line said DevOps is AI-resilient because the context is large [S9]. After, he states the mechanical version: a model cannot hold the enterprise system, so somebody has to [S28]. The CKA line is not restated and is not withdrawn.
 - **2026-12-04.** Before, he compressed the editor to cat, vim, and Claude Code and CI tools to syntax [S25][S26]. After, he says postponing the CKA becomes a habit [S27]. The build-over-certs line is not withdrawn.
@@ -133,6 +138,7 @@ status: verified
 - **2026-11-29.** Before, the isolation note was a rootless per-project container [S16]. After, the new line is that a homelab is the most relevant experience [S19]. That is a hiring slogan, not a measured placement result. The container line is not withdrawn.
 
 ## Changelog
+- **2026-12-07.** The command line is a Bash script you haven't saved yet [S32]. Air quality is why he has not moved the business; the place is not named [S33]. The context-window line and kagent are not withdrawn.
 - **2026-12-06.** kagent makes an agent a Kubernetes resource [S30]. YAML sets the prompt, URLs, and secrets. A reply says arguably 4 engineers [S31]. The context-window line is not restated and is not withdrawn.
 - **2026-12-05.** AI is not replacing DevOps engineers, because the context window cannot hold the system [S28]. Study the limit [S29].
 - **2026-12-04.** Postponing the CKA becomes a habit, his line [S27]. The other two rows were not used.

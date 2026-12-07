@@ -8,7 +8,7 @@ other_identities: [https://github.com/kingskuan]
 website: https://github.com/kingskuan/Claudebot-vibe
 organization:
 role: Aggregator account (operated by @0xKingsKuan per bio)
-research_date: 2026-12-06
+research_date: 2026-12-07
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -30,6 +30,7 @@ status: verified
 - No evidence of original expertise, products with traction, or first-party methods. Linked bot repo is small (~178★) [S5].
 
 ## C. Core philosophy
+- **2026-12-07.** This window does not restate OptikToolsGit/SLOPGAP [S18], the sandbagging-audit list [S19], tandem [S20], cve-agent [S21], the post-quantum line [S22], or andrewyng/openworker [S23]. Seven day lists. The stored text of each one cuts off. The newest is Jev applications [S24] (https://x.com/GitTrend0x/status/2129569182878503087). It names anpicasso, funkadelic, Rhys Lindmark, moeghashim, and eyaltoledano. Our reading of the anpicasso clause is that Jev is a command approver for Hermes. The stored text cuts off at 「Agent 安全审批官 +. That line is not a procedure. An agent-skills list names xikhar's pixelcore, MitchStares, oil-oil's Oil Slide, 花叔, and zemul, and it cuts off [S25] (https://x.com/GitTrend0x/status/2129538960330297605). Our reading of the zemul clause is a Wi-Fi fix. That line is not a procedure. A Grok Bot list names 0xMorlex, RichSilver, BenjDicken, sairajchicago, and wayofzorro, and it cuts off [S26] (https://x.com/GitTrend0x/status/2129501196360519733). The 20+, 10 张卡, 两小时, and 10 个 Bot figures are the feed's retelling of other people. A Pi list names coctostan, n-r-w, shariqriazz, mizorewww, and yixin2021, and it cuts off [S27] (https://x.com/GitTrend0x/status/2129470956611436616). Our reading of the coctostan clause is read-write tools with a hash anchor. That line is not a procedure. A Hermes list names gigantsc, canyrtcn, ArmorIQ, CastIronPlatypus, and jeiel85, and it cuts off [S28] (https://x.com/GitTrend0x/status/2129425723098075355). Our reading of the ArmorIQ clause is a check on each tool call. That line is not a procedure. An X roundup says kenshi 晒出 3 个人加一支 Agent 舰队 7 个月做到 8000 万美元年化营收, relays kimmonismus on DeepMind and 2.8 万篇, and the Peter Steinberger clause cuts off at 教你让 AI [S29] (https://x.com/GitTrend0x/status/2129395424876265494). The 8000 万美元 figure is the feed's retelling of kenshi. It is not this account's revenue. The joint statement was not fetched. The Steinberger clause is not a procedure. The star-surge list says five projects and the stored text names only VoltAgent/awesome-design-md before it cuts off at DeepSeek [S30] (https://x.com/GitTrend0x/status/2129372773369655376). The other four names are not in the stored text. Aggregator feed. The account does not say it built these repos. The repos were not fetched. A mention is not a recommendation. Not a person's philosophy. The security blurbs are not procedures. [observed statement]
 - **2026-12-06.** Six day lists. The newest leads with OptikToolsGit/SLOPGAP [S18] (https://x.com/GitTrend0x/status/2129206821864780130). A Claude Code skills list leads with edsmashd/sandbagging-audit-skill and also names PROROBLOX43/roblox-devkit-ai [S19] (https://x.com/GitTrend0x/status/2129176588814029164). A Pi list names krishnanunnir/tandem and Mnstanchev/pi-codemode-kit [S20] (https://x.com/GitTrend0x/status/2129108555554783630). A Hermes list names ilanoh/cve-agent and Minkuuuuuuu/hereabouts [S21] (https://x.com/GitTrend0x/status/2129063235504447723). An X roundup relays a post-quantum certificate warning [S22] (https://x.com/GitTrend0x/status/2129033114810798270). The star-surge list leads with andrewyng/openworker and also names Infisical [S23] (https://x.com/GitTrend0x/status/2129010383650251157). Aggregator feed. The account does not say it built these repos. The repos were not fetched. Not a person's philosophy. The security blurbs are not procedures. [observed statement]
 - **2026-12-05.** Four day lists. The newest leads with a Jev ecosystem and names Needle, GoodHunch, HookVault, a use-case plugin, and judgment-calibrate [S14] (https://x.com/GitTrend0x/status/2128844354059944019). An agent-skills list names declaude and freeze-anything [S15] (https://x.com/GitTrend0x/status/2128814216928706654). A Grok Bot list summarizes other people, including a $200-a-month figure that belongs to the person the feed is summarizing [S16] (https://x.com/GitTrend0x/status/2128776458453516711). A Pi list names pi-google-node, pi-attach, and KATIP [S17] (https://x.com/GitTrend0x/status/2128746257703158103). Aggregator feed. The repos were not fetched. Not a person's philosophy. [observed statement]
 - **2026-12-04.** The day list leads with n8n-io/nod [S13] (https://x.com/GitTrend0x/status/2128285618266390929). Aggregator feed. The repo was not fetched. Not a person's philosophy. [observed statement]
@@ -43,6 +44,7 @@ status: verified
 - Not applicable — aggregator. No stable first-party beliefs extracted (posts are templated summaries).
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-07.** Feed names only, and each stored text cuts off. Jev applications [S24], agent skills [S25], a Grok Bot roundup [S26], Pi plugins [S27], Hermes plugins including ArmorIQ [S28], an X roundup [S29], and VoltAgent/awesome-design-md as the only star-surge name in the stored text [S30]. A mention is not a recommendation. The command-approver line, the Wi-Fi line, and the ArmorIQ line are not procedures. Repos not fetched. The account does not say it built them.
 - **Tools, 2026-12-06.** Feed names only: OptikToolsGit/SLOPGAP [S18], edsmashd/sandbagging-audit-skill [S19], tandem and pi-codemode-kit [S20], ilanoh/cve-agent and hereabouts [S21], a post-quantum certificate blurb [S22], andrewyng/openworker and Infisical [S23]. A mention is not a recommendation. Those security lines are not procedures. Repos not fetched.
 - **Tools, 2026-12-05.** Jev names [S14], declaude and freeze-anything [S15], a Grok Bot roundup [S16], and Pi extensions [S17]. A mention is not a recommendation. The security item in [S16] is not a procedure.
 - **Tools, 2026-12-04.** n8n-io/nod, as the feed names it [S13]. A mention is not a recommendation.
@@ -67,6 +69,7 @@ status: verified
 - **Success metric:** # tools adopted/month from digest; time saved scanning.
 
 ## F. Evidence summary
+- **2026-12-07 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 137 rows. Window 2026-12-05T22:11:58Z to 2026-12-07T00:11:58.485Z, collected 2026-12-07T00:11:58.485Z. Aggregator. Repos not fetched. Stored texts cut off. Security blurbs are not procedures.
 - **2026-12-06 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 130 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z. Aggregator. Repos not fetched. Security blurbs are not procedures.
 - **2026-12-05 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 124 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z.
 - **2026-12-04 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 120 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z.
@@ -86,6 +89,7 @@ status: verified
 - **Do not** treat as an advisor.
 
 ## H. Practical applications for Kishore
+- **2026-12-07.** Do not treat the blurbs [S24][S25][S26][S27][S28][S29][S30] as build instructions or as security procedures. The 8000 万美元 line [S29] (https://x.com/GitTrend0x/status/2129395424876265494) is the feed's retelling of kenshi. The Steinberger clause cuts off and is not a procedure. The repos were not fetched.
 - **2026-12-06.** Do not treat the blurbs [S18][S19][S20][S21][S22][S23] as build instructions or as security procedures. Dollar, star, and backtest lines are the feed's retelling of other people. The repos were not fetched.
 - **2026-12-05.** Do not treat the day-list blurbs [S14][S15][S16][S17] as build instructions. The $200 line is someone else's, as the feed tells it. The repos were not fetched.
 - **2026-12-04.** Do not treat the day-list blurb [S13] as a build instruction. The repo was not fetched.
@@ -97,6 +101,7 @@ status: verified
 - **Board eligibility:** none (aggregator). Use only as an input feed for the intelligence pipeline.
 
 ## I. Profile evolution
+- **2026-12-07.** Before, the newest list led with OptikToolsGit/SLOPGAP [S18] (https://x.com/GitTrend0x/status/2129206821864780130) and the star-surge lead was andrewyng/openworker [S23] (https://x.com/GitTrend0x/status/2129010383650251157). After, those names are not restated. The newest list is Jev applications and the stored text cuts off [S24] (https://x.com/GitTrend0x/status/2129569182878503087). The star-surge lead is VoltAgent/awesome-design-md and the stored text cuts off before naming the other four [S30] (https://x.com/GitTrend0x/status/2129372773369655376). Still an aggregator.
 - **2026-12-06.** Before, a Jev ecosystem led and the names were Needle, GoodHunch, and HookVault [S14]. After, the newest list is still a Jev circle and the first name is OptikToolsGit/SLOPGAP [S18] (https://x.com/GitTrend0x/status/2129206821864780130). The star-surge lead is andrewyng/openworker [S23] (https://x.com/GitTrend0x/status/2129010383650251157). Still an aggregator.
 - **2026-12-05.** Before, n8n-io/nod led the day list [S13]. After, a Jev ecosystem leads [S14]. Still an aggregator.
 - **2026-12-04.** Before, build-your-own-x led the day list [S12]. After, n8n-io/nod leads [S13]. Still an aggregator.
@@ -111,6 +116,7 @@ status: verified
 - **2026-11-29.** Still an aggregator operated by @0xKingsKuan per the bio [S1]. No new first-person stance. The security-audit mention [S8] is not build instructions.
 
 ## Changelog
+- **2026-12-07.** Newest list is Jev applications and cuts off at a security-approver phrase [S24]. Skills, Grok Bot, Pi, and Hermes lists cut off [S25][S26][S27][S28]. ArmorIQ line is not a procedure [S28]. 8000 万美元 is the feed's retelling of kenshi [S29]. Star-surge names VoltAgent/awesome-design-md and cuts off [S30]. Feed items. The account does not say it built them. Repos not fetched.
 - **2026-12-06.** Newest list leads with OptikToolsGit/SLOPGAP [S18]. Security blurbs, not procedures: sandbagging-audit [S19], tandem [S20], cve-agent and hereabouts [S21], a post-quantum line [S22], Infisical [S23]. Star-surge lead is andrewyng/openworker [S23]. Feed items. The account does not say it built them. Repos not fetched.
 - **2026-12-05.** Jev ecosystem leads [S14]. Agent skills [S15]. Grok Bot roundup [S16]. Pi extensions [S17]. Feed items. Repos not fetched.
 - **2026-12-04.** n8n-io/nod leads the day list [S13]. Feed item. Repo not fetched.

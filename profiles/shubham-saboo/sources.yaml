@@ -509,3 +509,63 @@
   excerpt: "Big Kudos to Gemini model team and the @antigravity team."
   original: true
   confidence: medium
+- id: S52
+  url: "https://x.com/Saboo_Shubham_/status/2129475053171662864"
+  author: "Shubham Saboo"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says one thing that changed for him in the last 30 days is to use Gemini 4 Neon for everything. His usage line. He does not mention Carbon. He works on his employer's product."
+  excerpt: "use Gemini 4 Neon for everything"
+  original: true
+  confidence: high
+- id: S53
+  url: "https://x.com/Saboo_Shubham_/status/2129474841376109001"
+  author: "Shubham Saboo"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says throwing out existing workflows and updating them is super critical, whether that is updating a model or trying a new harness. His habit line. The parent was not fetched."
+  excerpt: "Throwing out your existing workflows and updating them is super critical."
+  original: true
+  confidence: high
+- id: S54
+  url: "https://x.com/Saboo_Shubham_/status/2129473676299125183"
+  author: "Shubham Saboo"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says agent /swarm is one agent that splits a task across parallel agents, with a verifier that checks their work before you see it, and he says to try it with Gemini 4 Neon in Antigravity. Employer product. The link was not fetched. Not a procedure."
+  excerpt: "a verifier checks their work before you see it."
+  original: true
+  confidence: high
+- id: S55
+  url: "https://x.com/Saboo_Shubham_/status/2129676394921861189"
+  author: "Shubham Saboo"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says a context-window visualization in Antigravity is pretty neat for long context tasks. Employer product. The images were not read."
+  excerpt: "Context window visualization in Antigravity."
+  original: true
+  confidence: high
+- id: S56
+  url: "https://x.com/Saboo_Shubham_/status/2129682126501261556"
+  author: "Shubham Saboo"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He asks whether GrokBot and Hermes are both needed, and says he feels @bot has become a single destination for personal agents, life, and productivity. He does not say he stopped using Hermes."
+  excerpt: "single destination for all things personal agents, life and productivity."
+  original: true
+  confidence: medium
+- id: S57
+  url: "https://x.com/Saboo_Shubham_/status/2129696321435234716"
+  author: "Shubham Saboo"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply agrees that doing riskier things makes sense. The parent was not fetched, so the risk is not defined in his post."
+  excerpt: "do \"riskier\" things - yess, this makes sense!"
+  original: true
+  confidence: medium

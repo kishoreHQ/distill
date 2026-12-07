@@ -683,3 +683,93 @@
   excerpt: "I can build fun things and make money with it"
   original: true
   confidence: high
+- id: S69
+  url: "https://x.com/levelsio/status/2129469186409628074"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says Nomads went viral after he tweeted it as a Google Sheet, then he made a site, then a Slack, and added a $1 payment for anti-spam, and then kept increasing that price. For Hotelist he says he is just collecting the data himself and tweeting about it, and the sentence cuts off at hoping people. The parent was not fetched. That $1 is his historical anti-spam price. He does not state the current price. It is not an MRR."
+  excerpt: "added $1 payment for anti-spam, and then kept increasing that price"
+  original: true
+  confidence: medium
+- id: S70
+  url: "https://x.com/levelsio/status/2129477847542858067"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says these are AI posts which are then marked as AI, not so bad, and that AI reply spam is the problem. The parent was not fetched. No new list count and no handoff receipt."
+  excerpt: "AI reply spam is the problem"
+  original: true
+  confidence: medium
+- id: S71
+  url: "https://x.com/levelsio/status/2129490035439550609"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says that is not AI replies but AI posts. The parent was not fetched. Same distinction as the marked-posts reply. No new list count."
+  excerpt: "That's not AI replies but AI posts"
+  original: true
+  confidence: medium
+- id: S72
+  url: "https://x.com/levelsio/status/2129462485401149710"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says she was removed 26 November, that both accounts are paid AI promos so no wonder it ended up on the list, and that he does not see AI replies so none of them are on the list. The parent was not fetched. Who she is, and what it is, are not in this text. No new false-positive count."
+  excerpt: "She was removed 26 November"
+  original: true
+  confidence: medium
+- id: S73
+  url: "https://x.com/levelsio/status/2129626280379519105"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says no, 40% of his replies were not AI. The parent was not fetched. That sentence denies a 40% claim. It is not a new list count."
+  excerpt: "No, 40% of my replies were not AI"
+  original: true
+  confidence: medium
+- id: S74
+  url: "https://x.com/levelsio/status/2129489619582640559"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "His Dubai review says the place is not perfect but pretty great, and that everything is super fast and convenient, and the sentence cuts off at in most of the. The link was not read. Not an MRR."
+  excerpt: "in most of the"
+  original: true
+  confidence: high
+- id: S75
+  url: "https://x.com/levelsio/status/2129458535947968706"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says that is his point and the Economist's, and that it is not something you should be treating as a disorder. The parent was not fetched. It does not restate the earlier wording that he does not believe ADHD is a real thing. This file does not treat it as a method."
+  excerpt: "It's not something you should be treating as a disorder"
+  original: true
+  confidence: medium
+- id: S76
+  url: "https://x.com/levelsio/status/2129631950759662038"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply attributes executive dysfunction to processed junk food, seed oils, and a diet and hormonal system out of balance. The parent was not fetched. The link was not read. This file does not treat it as a method. It is not the $1000 reply."
+  excerpt: "processed junk food full of seed oils and trash"
+  original: true
+  confidence: medium
+- id: S77
+  url: "https://x.com/levelsio/status/2129597258547314786"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply says his sleep is perfect and that voices in his head are gone because he exercises hard 4x per week, eats clean food, does not drink alcohol, and is healthy and fit. The parent was not fetched. His health report. This file does not treat it as a method."
+  excerpt: "My sleep is perfect what are you talking about"
+  original: true
+  confidence: medium

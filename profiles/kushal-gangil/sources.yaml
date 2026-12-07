@@ -484,3 +484,173 @@
   excerpt: "Show this to your kids and thank me later"
   original: true
   confidence: high
+- id: S49
+  url: "https://x.com/techyoutbe/status/2129635461857735047"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A joke history of Docker, Kubernetes, Helm, Terraform, Ansible, Argo CD, Prometheus, Grafana, AWS, and Jenkins. He says every generation of DevOps tools solves an existing problem and introduces a new one, and that complexity was moved to another layer. The Jenkins line says it still runs half your pipelines. That wording is his, not a measured share of his pipelines, and the AWS line is not his bill. The supplied full text includes the ending. posts.jsonl stores a shorter excerpt. A hook. Not a system he says he operates. Not a promotion."
+  excerpt: "We never eliminated complexity. We just moved it to another layer."
+  original: true
+  confidence: high
+- id: S50
+  url: "https://x.com/techyoutbe/status/2129489001031893135"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says working with Indian and US management is harder than working with management elsewhere, and that this is his experience over the past 16 years. The 16 years is his. No employer is named."
+  excerpt: "my experience over the past 16 years."
+  original: true
+  confidence: high
+- id: S51
+  url: "https://x.com/techyoutbe/status/2129642798072893456"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply. He says a lot of effort rarely works and a low-effort post sometimes does wonders, then he goes back to making resources that simplify complex topics for people he counts as 95% non-premium members who follow for learning. The 95% is his. The sentence cuts off at I started it. The supplied full text includes the 95% line. posts.jsonl stores a shorter excerpt."
+  excerpt: "95% non premium members, who are following me just for learning"
+  original: true
+  confidence: medium
+- id: S52
+  url: "https://x.com/techyoutbe/status/2129496302954352784"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply. He says he worked on more than 30 projects for delivery and they went within time because of a clear understanding of scope and commitments, and that management commits on its own terms. The text cuts off at without actually. The 30 is his. No employer is named."
+  excerpt: "more than 30 projects just for delivery"
+  original: true
+  confidence: medium
+- id: S53
+  url: "https://x.com/techyoutbe/status/2129492475429675500"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply. He says this is his experience, that the reason is micro-management and giving work a higher value than an employee's work-life, and that they think people are available 24*7 even with a contract for only 9 hours. He does not name who they are. No employer."
+  excerpt: "contract for only 9 hours"
+  original: true
+  confidence: medium
+- id: S54
+  url: "https://x.com/techyoutbe/status/2129507189245239734"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says he created a DevOps with AI visual playbook so engineers can master traditional DevOps fundamentals while learning how to integrate AI into modern workflows, and that it was added in a bundle with 6 more visual guides. The pages were not fetched. Authorship of a guide, as he states it. Not an employer."
+  excerpt: "I created this DevOps with AI Visual Playbook"
+  original: true
+  confidence: high
+- id: S55
+  url: "https://x.com/techyoutbe/status/2129507339409731989"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He points to a bundle and says it has 100+ tech guides. The count is his. The page was not fetched. An April 2026 post of his said 50+ guides. This file does not audit the catalog."
+  excerpt: "100+ Tech Guides"
+  original: true
+  confidence: high
+- id: S56
+  url: "https://x.com/techyoutbe/status/2129485606640316907"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He posts 200K beside a line about learning what matters to implement and to crack interviews. He does not name the unit. His figure. The page was not fetched."
+  excerpt: "200K"
+  original: true
+  confidence: high
+- id: S57
+  url: "https://x.com/techyoutbe/status/2129493660790292979"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply. He writes for 1-2 assigned and names Dennis, Anatoly, and Walter on the US side and Souvik on the Indian side. He does not say what 1-2 counts, and he does not name a company."
+  excerpt: "Dennis, Anatoly & Walter"
+  original: true
+  confidence: medium
+- id: S58
+  url: "https://x.com/techyoutbe/status/2129634474912833624"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply. He says this means Infosys guys are safe at least. The parent was not fetched. The sentence does not say he works at Infosys."
+  excerpt: "Infosys guys are safe atleast..."
+  original: true
+  confidence: medium
+- id: S59
+  url: "https://x.com/techyoutbe/status/2129668455716762035"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply. He says a new opportunity domain is unlocked and that he needs to focus on it. The domain is not named in the text. The parent was not fetched."
+  excerpt: "New opportunity domain unlocked…need to focus on it"
+  original: true
+  confidence: medium
+- id: S60
+  url: "https://x.com/techyoutbe/status/2129643039442567309"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply. He says he is happy to see such a number after a comeback. The number is not in the sentence. The parent was not fetched."
+  excerpt: "such number after comeback"
+  original: true
+  confidence: medium
+- id: S61
+  url: "https://x.com/techyoutbe/status/2129534466494505455"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply. He says this is after his statement of 70 hours working in a week. The person is not named in the text. The 70 hours are not stated as Kushal's hours."
+  excerpt: "After his statement of 70 hours working in a week"
+  original: true
+  confidence: medium
+- id: S62
+  url: "https://x.com/techyoutbe/status/2129498544948301972"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply. He says it gave the tech community hope that efforts will pay off and that we only need one post. The parent was not fetched. The same posting stance as the day before. Not his income."
+  excerpt: "we only need one post"
+  original: true
+  confidence: medium
+- id: S63
+  url: "https://x.com/techyoutbe/status/2129513394760012185"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says this is the first time he agrees with him, and he links a post. The link was not fetched, so the subject of the agreement is not in the text."
+  excerpt: "First time I agree him"
+  original: true
+  confidence: medium
+- id: S64
+  url: "https://x.com/techyoutbe/status/2129492071639867449"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply. He says he had a very great experience with them, even with Argentina management as well. The parent was not fetched. Them is not named in this text. Not an employer."
+  excerpt: "even with Argentina mgmt as well..."
+  original: true
+  confidence: medium
+- id: S65
+  url: "https://x.com/techyoutbe/status/2129512257382199792"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "A reply. He says he found these easier to understand quickly, and that this format was the one through school life. The parent was not fetched. A note on the visual format. The image was not fetched."
+  excerpt: "this format throughout our school life"
+  original: true
+  confidence: medium

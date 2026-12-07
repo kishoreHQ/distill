@@ -389,3 +389,13 @@
   excerpt: "The next big opportunity for software engineers is understanding how to build and orchestrate an AI Software Factory."
   original: true
   confidence: high
+- id: S40
+  url: "https://x.com/Pavan_Belagatti/status/2129630639653859657"
+  author: "Pavan Belagatti"
+  published: "2026-12-06"
+  researched: "2026-12-07"
+  type: x_post
+  description: "He says writing code with AI is probably the easiest part today, that with some of these skills you can thrive in 2027, and that staying relevant means 9 skills. The stored text cuts off at Agentic. The list was not fetched. The 9 is his. No gate count. This post does not withdraw humans staying in the SDLC or CI/CD staying."
+  excerpt: "writing code with AI is probably the easiest part today."
+  original: true
+  confidence: high

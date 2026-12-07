@@ -1,6 +1,6 @@
 id: open-core-cli
 title: Free DevOps CLI with a paid desktop app, shipped slowly
-as_of: '2026-12-06'
+as_of: '2026-12-07'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'Keep a small DevOps or agent utility as a free open-source CLI, and charge once for a desktop app for people who do not live in the terminal. Tw93 describes that split for Mole and for Pake. He also says he answered support by hand and automated a reply only after the question repeated. That is a slow path. It fits low capital. It does not fit a wish for fast revenue.
@@ -15,7 +15,7 @@ dimensions:
     note: Two of his products use the free-CLI / paid-app split. Star counts in the ledger are not purchase counts.
   evidence_strength:
     score: 8
-    note: First-party launch post and a first-party essay. The refund-rate line is in the ledger description and is self-reported.
+    note: First-party launch post and a first-party essay. The refund-rate line is in the ledger description and is self-reported. On 2026-12-07 Kaku is free and open source. That free line is Kaku, not the Mole CLI. No Mole dollar price is restated. The free CLI is not withdrawn. The score stays 8.
   fit_with_kishore_skills:
     score: 8
     note: A CLI is close to the spec's Linux/DevOps skills. A native desktop app is extra scope he has not been shown doing.
@@ -27,7 +27,7 @@ dimensions:
     note: Devtools CLIs are crowded. The corpus does not show a protected niche.
   monetization_clarity:
     score: 8
-    note: The Pake launch post states the CLI stays free and the native app is a one-time purchase. On 2026-11-25 and again on 2026-11-26 he posts Mole at $15.20, the second time for Mac and Windows, and he says the Mac open-source build stays free. That price is his. On 2026-11-28 he says an 8折 discount is a psychological burden and that he does not like marketing Mole. The 8折 is his and is not converted here into a dollar price. On 2026-11-30 the last day of the sale is still $15.20, and he says Windows AI removal is not entering Mole yet. It does not raise the score. On 2026-12-05 he does not restate $15.20, $19, or $10. He says he does not like shilling and likes making the product. The free CLI is not restated and is not withdrawn. The score stays 8. On 2026-12-06 Kami V1.21 is free and open source. That free line is Kami, not the Mole CLI. No Mole dollar price is restated. The free CLI is not withdrawn. The score stays 8.
+    note: The Pake launch post states the CLI stays free and the native app is a one-time purchase. On 2026-11-25 and again on 2026-11-26 he posts Mole at $15.20, the second time for Mac and Windows, and he says the Mac open-source build stays free. That price is his. On 2026-11-28 he says an 8折 discount is a psychological burden and that he does not like marketing Mole. The 8折 is his and is not converted here into a dollar price. On 2026-11-30 the last day of the sale is still $15.20, and he says Windows AI removal is not entering Mole yet. It does not raise the score. On 2026-12-05 he does not restate $15.20, $19, or $10. He says he does not like shilling and likes making the product. The free CLI is not restated and is not withdrawn. The score stays 8. On 2026-12-06 Kami V1.21 is free and open source. That free line is Kami, not the Mole CLI. No Mole dollar price is restated. The free CLI is not withdrawn. The score stays 8. On 2026-12-07 Kaku V0.32 is free and open source. That free line is Kaku, not the Mole CLI. No Mole dollar price is restated. The free CLI is not withdrawn. The score stays 8.
   risk_inverse:
     score: 7
     note: Low capital if support stays manual. Reputation risk if the paid app is a thin wrapper. Refund behaviour is his, not a template.
@@ -108,12 +108,14 @@ evidence:
   source: S57
   url: https://x.com/HiTw93/status/2128846691818426454
   note: He does not like shilling and likes making the product. No new Mole dollar price. The free CLI is not withdrawn. Score unchanged.
-risks:
-
 - profile: tw93
   source: S60
   url: https://x.com/HiTw93/status/2129217980961538195
   note: Kami V1.21 social cards are free and open source, in his words. That free line is Kami, not a new Mole price. The free Mac CLI is not restated and is not withdrawn.
+- profile: tw93
+  source: S65
+  url: https://x.com/HiTw93/status/2129580368621932732
+  note: Kaku is his free open-source Mac terminal. That free line is Kaku, not a Mole price. The free CLI is not withdrawn. The score stays 8.
 risks:
 - Star counts are not revenue. The ledger does not disclose his sales total.
 - Copying the shape without a painful workflow of one's own is how this becomes a wrapper.
@@ -126,3 +128,4 @@ non_claims:
 - On 2026-12-02 he states $15.20 instead of $19, and $10 for Windows with a code. Those are his prices. The free Mac CLI is not withdrawn. This does not change the score.
 - On 2026-12-03 he does not restate those dollar prices. The Gemini price comparison is not a Mole price. He restates that the open-source CLI stays free. This does not change the score.
 - On 2026-12-04 he does not restate $15.20, $19, or $10. The new CLI post does not say free. The free CLI is not withdrawn. This does not change the score.
+- On 2026-12-07 Kaku's free line is not a Mole price. No Mole dollar price is restated. The free CLI is not withdrawn. This does not change the score.
