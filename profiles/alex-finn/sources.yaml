@@ -418,3 +418,33 @@
   excerpt: "glad Google delivered"
   original: true
   confidence: medium
+- id: S43
+  url: "https://x.com/AlexFinn/status/2130023489201713376"
+  author: "Alex Finn"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He calls /swarm inside Google Antigravity the most underrated AI feature on earth right now, and says it creates swarms of Gemini Neon agents. The post cuts off at if you use /swarm to have your. That ranking is his. No new ARR. Orca is not in this post."
+  excerpt: "The most underrated AI feature on earth right now is /swarm inside Google Antigravity"
+  original: true
+  confidence: high
+- id: S44
+  url: "https://x.com/AlexFinn/status/2129748102110445856"
+  author: "Alex Finn"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says grok bot is significantly better using a virtual computer. The parent was not fetched. No new ARR."
+  excerpt: "grok bot significantly better using a virtual computer"
+  original: true
+  confidence: high
+- id: S45
+  url: "https://x.com/AlexFinn/status/2130041967946178633"
+  author: "Alex Finn"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says tell your agent not to edit the same file at once. The parent was not fetched. No new ARR."
+  excerpt: "don't edit the same file at once"
+  original: true
+  confidence: high
