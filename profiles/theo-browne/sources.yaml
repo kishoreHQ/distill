@@ -888,3 +888,143 @@
   excerpt: "We should be top 3 next run"
   original: true
   confidence: medium
+- id: S90
+  url: "https://x.com/theo/status/2130086034553831561"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says subagents mostly, that threads spawned by agents should default to a less intrusive state, and that he has plans. The parent was not fetched. A plan, not a shipped change."
+  excerpt: "Subagents mostly. I agree that threads spawned by agents should default to a less intrusive state."
+  original: true
+  confidence: high
+- id: S91
+  url: "https://x.com/theo/status/2130084809032769789"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says one main thread for triaging issues and PRs has lots of delegates. The parent was not fetched."
+  excerpt: "One main thread for \"triaging issues/prs\" that has lots of delegates :)"
+  original: true
+  confidence: high
+- id: S92
+  url: "https://x.com/theo/status/2130082349060968849"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says multiple agents editing the same file at the same time sounds like hell. The parent was not fetched."
+  excerpt: "Multiple agents editing the same file at the same time? This sounds like actual fucking hell tbh"
+  original: true
+  confidence: high
+- id: S93
+  url: "https://x.com/theo/status/2130078899304640765"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says the point is inbox zero and a goal of about 5 threads in the inbox. He says the changes concat titles so aggressively they become useless, and that he will die on the hill of the defaults. The about-5 figure is his. The note is marked truncated. The parent was not fetched."
+  excerpt: "It’s meant to encourage “inbox zero” and keep you from leaving old threads unsettled. Goal is to only have ~5 “in your inbox” at any given time."
+  original: true
+  confidence: high
+- id: S94
+  url: "https://x.com/theo/status/2130078471569453139"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says he hates all of these decisions and that that is the fun of open source. The parent was not fetched, so the decisions are not named."
+  excerpt: "I hate all of these decisions but that’s the fun of open source :)"
+  original: true
+  confidence: high
+- id: S95
+  url: "https://x.com/theo/status/2130066901783236650"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says it happened again, this time from 800 lines to 61,000 lines, and that it ran for 2+ days without him noticing. Those figures are his. The links were not fetched. He does not name the prior incident in this post. This does not settle telemetry."
+  excerpt: "This time it went from 800 lines to 61,000 lines and ran for 2+ days without me noticing"
+  original: true
+  confidence: high
+- id: S96
+  url: "https://x.com/theo/status/2130031588285292619"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says this has been the case for almost 5 years, that Vercel is correct, that CF's DNS removes a lot of the signals Vercel needs for bot blocking, and that he had fewer bot issues when he turned CF off. His experience. The almost-5-years line is his. Not a procedure. The parent was not fetched."
+  excerpt: "I personally had fewer issues with bots/DDOS when I turned off CF in-between"
+  original: true
+  confidence: high
+- id: S97
+  url: "https://x.com/theo/status/2130030968937615704"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says if you like Orca, do not rush to switch, and that it is a great product. He does not say he built it."
+  excerpt: "If you like Orca, don’t rush to switch! It’s a great product :)"
+  original: true
+  confidence: high
+- id: S98
+  url: "https://x.com/theo/status/2130029602651426821"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He lists what currently sucks about T3 Code: no built-in computer use, no built-in Chrome control, onboarding, and lack of thread grouping. The link was not fetched."
+  excerpt: "No built-in computer use"
+  original: true
+  confidence: high
+- id: S99
+  url: "https://x.com/theo/status/2130016406364385735"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says they really need computer use built in, that installing CUA manually is the best bet, and that an integration is coming. Not a procedure. No install steps are in the post."
+  excerpt: "Installing CUA manually is your best bet but we'll have an integration in asap"
+  original: true
+  confidence: high
+- id: S100
+  url: "https://x.com/theo/status/2129761845640909068"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply prefers agents that control the sandboxes rather than agents that run on the sandboxes. The parent was not fetched."
+  excerpt: "Agents control the sandboxes or agents run on the sandboxes? I prefer the former"
+  original: true
+  confidence: high
+- id: S101
+  url: "https://x.com/theo/status/2129747771091808564"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says to be on the latest T3 Code and an up-to-date antigravity binary, and that he uses Neon and antigravity in T3 Code upwards of a billion tokens a day, so he is relatively confident the bindings are good. That figure is his. This does not settle telemetry."
+  excerpt: "I use Neon and antigravity in T3 Code upwards of a billion tokens a day"
+  original: true
+  confidence: high
+- id: S102
+  url: "https://x.com/theo/status/2129747574102089806"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says automatic background updates are coming soon, hopefully. A plan, not a shipped change."
+  excerpt: "Automatic background updates coming soon, hopefully!"
+  original: true
+  confidence: high
+- id: S103
+  url: "https://x.com/theo/status/2129746848105787760"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says he made a stupid amount of small performance improvements to T3 Code and that the latest nightly should feel a bit snappier. No number is in the post."
+  excerpt: "Latest nightly should feel a bit snappier"
+  original: true
+  confidence: high

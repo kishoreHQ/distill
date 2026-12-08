@@ -860,3 +860,63 @@
   excerpt: "Teammates already contribute to 20% of Perplexity’s credit-based revenue, and revenue from Teammates"
   original: true
   confidence: high
+- id: S87
+  url: "https://x.com/AravSrinivas/status/2130061558688653511"
+  author: "Aravind Srinivas"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says at Perplexity, agents now handle nearly all day-to-day security operations, and he names alert triage, PR security review, bug bounty validation, continuous penetration testing, and preparing patches, with human approval enforced for consequential actions. His scope list. Employer product. Not a procedure."
+  excerpt: "At Perplexity, agents now handle nearly all of our day-to-day security operations: alert triage, PR security review, bug bounty validation, continuous penetration testing, and preparing patches, with human approval enforced for consequential actions."
+  original: true
+  confidence: high
+- id: S88
+  url: "https://x.com/AravSrinivas/status/2130061560882319819"
+  author: "Aravind Srinivas"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says a flood of security alerts is not the same as defenses failing. The sentence cuts off. Not a procedure."
+  excerpt: "There is a misconception that getting flooded with security alerts means your defenses are failing"
+  original: true
+  confidence: high
+- id: S89
+  url: "https://x.com/AravSrinivas/status/2130061564552397289"
+  author: "Aravind Srinivas"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He states 27 network-bypass trials from Escaping SPACE research, which he describes as limited network access and no source code, a median run of about 103 minutes, and roughly 10 seconds between consecutive commands. Those figures are his. Not a procedure."
+  excerpt: "In the 27 network-bypass trials from our Escaping SPACE research (limited network access, no source code), the median run took about 103 minutes, with roughly 10 seconds between consecutive commands."
+  original: true
+  confidence: high
+- id: S90
+  url: "https://x.com/AravSrinivas/status/2130061568763388378"
+  author: "Aravind Srinivas"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says they run most of these security agents on Perplexity Computer, names supply-chain defense, and says they built and open-sourced Bumblebee, a lightweight scanner. He names LiteLLM, Axios, and TanStack as packages that were hit. The sentence cuts off. Employer product. Not a scanner how-to."
+  excerpt: "we built and open-sourced Bumblebee, a lightweight scanner"
+  original: true
+  confidence: high
+- id: S91
+  url: "https://x.com/AravSrinivas/status/2130061572395647376"
+  author: "Aravind Srinivas"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He points at a blog by @kpolley and team. The page was not fetched."
+  excerpt: "Read more here on this blog by @kpolley and team:"
+  original: true
+  confidence: high
+- id: S92
+  url: "https://x.com/AravSrinivas/status/2130031327235977327"
+  author: "Aravind Srinivas"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says video generation models will soon be irrelevant, because models in a good harness are getting good at simulations with pure code. The link was not fetched. This is not a new token count."
+  excerpt: "Video generation models will soon be irrelevant, given how quickly models in a good harness are getting good at simulations with pure code."
+  original: true
+  confidence: high

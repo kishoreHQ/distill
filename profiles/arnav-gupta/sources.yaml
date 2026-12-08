@@ -2242,3 +2242,43 @@
   excerpt: "I love Jake, our CEO"
   original: true
   confidence: high
+- id: R-81
+  url: "https://x.com/championswimmer/status/2130063740934717862"
+  author: "Arnav Gupta"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says he hit his agy limit and had to go back to Claude, and within the first 2 minutes. agy is not spelled out. The image was not read, so the 2-minute result is not stored. He does not name a current employer."
+  excerpt: "hit my agy limit to had to go back to claude for a second and within first 2 min"
+  original: true
+  confidence: high
+- id: R-82
+  url: "https://x.com/championswimmer/status/2130043617901424853"
+  author: "Arnav Gupta"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He asks whether anyone at LinkedIn is left on frontend teams and whether it is still a 15 year old Emberjs monolith. He says he is on Morocco right now and that LinkedIn's UI became RTL while the language stayed English. The note is marked truncated. This question does not name his employer."
+  excerpt: "Is anyone at LinkedIn left working on frontend teams? Is it still that 15 year old Emberjs monolith?"
+  original: true
+  confidence: high
+- id: R-83
+  url: "https://x.com/championswimmer/status/2130040330640916987"
+  author: "Arnav Gupta"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He asks a regulatory nightmare generator to generate one more regulation to snap the growth switch back on. The page was not fetched. He does not name an employer."
+  excerpt: "Asking the \"regulatory nightmare generator\" to generate one more regulation to snap the growth switch back on."
+  original: true
+  confidence: high
+- id: R-84
+  url: "https://x.com/championswimmer/status/2130035073126936940"
+  author: "Arnav Gupta"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says his games never glitched or crashed before 2023. The parent was not fetched. He does not name a current employer."
+  excerpt: "Never once have my games glitched or crashed before 2023."
+  original: true
+  confidence: high
