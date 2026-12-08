@@ -331,3 +331,13 @@
   excerpt: "The main problem I see is air quality."
   original: true
   confidence: medium
+- id: S34
+  url: "https://x.com/mischavdburg/status/2129969234453164290"
+  author: "Mischa van den Burg"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says a separate cluster for monitoring is not overkill, and that monitoring that goes down with production is a dashboard, not monitoring. This post does not withdraw kagent or the context-window line. Not a rate."
+  excerpt: "A separate cluster for monitoring is not overkill."
+  original: true
+  confidence: high

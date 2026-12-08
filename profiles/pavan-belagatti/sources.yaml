@@ -399,3 +399,53 @@
   excerpt: "writing code with AI is probably the easiest part today."
   original: true
   confidence: high
+- id: S41
+  url: "https://x.com/Pavan_Belagatti/status/2129980194505302089"
+  author: "Pavan Belagatti"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says rushing to build a software factory without preparation leads to chaos, and that you turn on the lights by building visibility and standards, including a catalog of agents, skills, and MCP servers. The talk was not fetched. No gate count. This post does not name Port. He works at Port."
+  excerpt: "Rushing to build a software factory without preparation leads to chaos."
+  original: true
+  confidence: high
+- id: S42
+  url: "https://x.com/Pavan_Belagatti/status/2129968283063578863"
+  author: "Pavan Belagatti"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says you do not have to scrap existing developer tools or CI/CD, and that you build agentic workflows on top. He keeps a human on the plan and a human gate on the merge. He says not every stage needs an agent, and that the goal is not to eliminate developers. He states no gate count. He says his goal is to teach 100k devs about agentic engineering in 2027. Those figures are his. He says you can build the pipeline using Port, and to try Port for free. He works at Port. Try-for-free is not a rate. The pages were not fetched. Humans-stay is not withdrawn."
+  excerpt: "You don’t have to scrap your existing developer tools or CI/CD pipelines."
+  original: true
+  confidence: high
+- id: S43
+  url: "https://x.com/Pavan_Belagatti/status/2129931904279626136"
+  author: "Pavan Belagatti"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says Port acts as the control plane, that GitHub loads agents.md and skill.md, that Claude executes with scoped MCP tools, and that independent acceptance checks send failures back for rework. The talk was not fetched. No gate count. He works at Port. Not a procedure. The page was not fetched."
+  excerpt: "First, Port acts as the control plane"
+  original: true
+  confidence: high
+- id: S44
+  url: "https://x.com/Pavan_Belagatti/status/2129838878345543884"
+  author: "Pavan Belagatti"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A title and links. The page was not fetched. No gate count. He works at Port."
+  excerpt: "Software Factories: The Next Big Opportunity for Software Engineers!"
+  original: true
+  confidence: high
+- id: S45
+  url: "https://x.com/Pavan_Belagatti/status/2129833289477493039"
+  author: "Pavan Belagatti"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply describes a coordinated SDLC pipeline with agents, workflows, human gates, and guardrails. He states no count of gates. The parent was not fetched. Humans-stay is not withdrawn."
+  excerpt: "A well-coordinated SDLC pipeline with agents, workflows, human gates, guardrails"
+  original: true
+  confidence: high

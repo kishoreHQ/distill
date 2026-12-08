@@ -8,7 +8,7 @@ other_identities: ["https://github.com/pavanbelagatti", "https://www.youtube.com
 website: "https://www.youtube.com/@pavanbelagatti"
 organization: "Port (port.io)"
 role: "Agentic Engineering Advocate / Developer Advocate"
-research_date: 2026-12-07
+research_date: 2026-12-08
 confidence: "high"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -31,6 +31,7 @@ status: "verified"
 - **Communities:** Bengaluru AI meetups ("Build with AI"), DevRel/DevOps audiences.
 
 ## C. Core philosophy
+- **2026-12-08.** He does not restate the 9-skill line [S40]. That sentence had cut off at Agentic. It is not withdrawn. The easy-part line [S38][S40] is not restated and is not withdrawn. Humans-stay [S34] is not withdrawn. No gate count. He works at Port [S15]. He says you do not have to scrap existing developer tools or CI/CD, that a human approves the plan, and that a human gate stays on the merge [S42] (https://x.com/Pavan_Belagatti/status/2129968283063578863). He says the goal is not to eliminate developers. He says his goal is to teach 100k devs about agentic engineering in 2027. Those figures are his. He says you can build the pipeline using Port and to try Port for free. Try-for-free is not a rate. The pages were not fetched. He says rushing a factory without preparation leads to chaos, and to turn on the lights with a catalog of agents, skills, and MCP servers [S41] (https://x.com/Pavan_Belagatti/status/2129980194505302089). The talk was not fetched. He says Port acts as the control plane and that independent acceptance checks send failures back for rework [S43] (https://x.com/Pavan_Belagatti/status/2129931904279626136). That talk was not fetched. Not a procedure. A title calls software factories the next big opportunity [S44] (https://x.com/Pavan_Belagatti/status/2129838878345543884). The page was not fetched. A reply names agents, workflows, human gates, and guardrails and states no count [S45] (https://x.com/Pavan_Belagatti/status/2129833289477493039). [observed statement]
 - **2026-12-07.** He does not restate that the next opportunity is the whole lifecycle rather than only coding assistants or CI/CD automation [S39]. That sentence had cut off at "Many people". The humans-stay line [S34] and the line that a factory does not replace CI/CD [S36] are still not restated and are not withdrawn. He says writing code with AI is probably the easiest part today, which continues the easy-part line [S38], and that with some of these skills you can thrive in 2027, in his words. Staying relevant means knowing 9 skills he shared [S40] (https://x.com/Pavan_Belagatti/status/2129630639653859657). The stored text cuts off at "Agentic". The list was not fetched. The 9 is his. No gate count. [observed statement]
 - **2026-12-06.** He does not restate that humans stay in the SDLC [S34] or that a factory does not replace CI/CD [S36]. Those lines are not withdrawn. He says the next opportunity is building and orchestrating an AI software factory, not only mastering coding assistants or automating CI/CD, and that it is about streamlining the whole lifecycle [S39] (https://x.com/Pavan_Belagatti/status/2129091194370294134). The stored text cuts off at "Many people". No gate count. [observed statement]
 - **2026-12-04.** He says humans are still very much part of the SDLC [S34] (https://x.com/Pavan_Belagatti/status/2128344835509866848). The same post keeps human approvals in the governance layer and says the challenge is the environment agents operate in. A reply says he would still retain deterministic validation and independent quality gates rather than getting rid of pipelines [S35] (https://x.com/Pavan_Belagatti/status/2128349616521490602). Another reply says an AI software factory does not replace CI/CD [S36] (https://x.com/Pavan_Belagatti/status/2128350146773848274). He says a factory without a proper context layer is going to mess up [S37] (https://x.com/Pavan_Belagatti/status/2128479403307127098). A later post keeps human approvals at critical stages and says building a factory does not mean removing developers [S38] (https://x.com/Pavan_Belagatti/status/2128512686107623629). He says the workflow image is an overview and not an actual blueprint. No post states a fixed gate count. The human stays on the approval. [observed statement]
@@ -49,6 +50,7 @@ status: "verified"
 - **Careers:** devs should move to building agents/workflows, FDE-type roles [S9].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-08.** Do not scrap CI/CD. A human stays on the plan and on the merge. No gate count [S42]. Port is the control plane he names [S43]. He works at Port [S15]. 100k is his teaching goal. Those figures are his. Try Port for free is not a rate. Humans-stay is not withdrawn. The 9-skill line is not restated.
 - **Voice, 2026-12-07.** Writing code with AI is the easiest part, in his words, and a list of 9 skills cuts off at Agentic [S40]. No gate count. Humans-stay and CI/CD-stays are not withdrawn.
 - **Voice, 2026-12-06.** The factory is the whole lifecycle, in his words [S39]. No gate count. The sentence cuts off.
 - **Tools, 2026-12-04.** The same factory layers, with CI/CD kept [S35][S36] and a context layer called out [S37]. Port is still the platform he names [S34]. Human approvals stay [S34][S38]. He says generating code with AI is the easy part [S38].
@@ -82,6 +84,7 @@ status: "verified"
 - **Cost:** low. **Complexity:** medium. **Metric:** change-failure rate.
 
 ## F. Evidence summary
+- **2026-12-08 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 142 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. The talks and the title page were not fetched. No gate count.
 - **2026-12-07 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 137 rows. Window 2026-12-05T22:11:58Z to 2026-12-07T00:11:58.485Z, collected 2026-12-07T00:11:58.485Z. The sentence cuts off. No gate count.
 - **2026-12-06 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 136 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z. The sentence cuts off. No gate count.
 - **2026-12-04 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 135 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. The guide and the video were not fetched.
@@ -104,6 +107,7 @@ status: "verified"
 - **Provocative framings** ("DevOps is dead") [S6] are marketing hooks; his substantive position is "agentic DevOps augments DevOps" [S6][S7].
 
 ## H. Practical applications for Kishore
+- **2026-12-08.** The usable sentence is still a human on the approval [S42] (https://x.com/Pavan_Belagatti/status/2129968283063578863). No gate count. He works at Port [S15]. Try-for-free is not a rate. The 100k line is his. Those figures are his. Humans-stay [S34] is not withdrawn. The 9-skill list [S40] is not restated and is not withdrawn. The talks were not fetched [S41][S43]. Not a procedure.
 - **2026-12-07.** The 9-skill line [S40] names no skill in the stored text and no gate count. Humans-stay [S34] and CI/CD-stays [S36] are not withdrawn.
 - **2026-12-06.** The factory line [S39] still names no gate count. The human-approval line is not restated and is not withdrawn.
 - **2026-12-04.** The usable sentence is still a human on the approval [S34][S38]. Independent quality gates have no count in the text [S35]. The context-layer warning [S37] is his. Not a rate.
@@ -117,6 +121,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (harness/factory/RAG), automation (SDLC automation with human gates). Not creator (low engagement) or startup (no venture evidence).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-08.** Before, writing code with AI was the easiest part and staying relevant meant 9 skills that the stored text did not list [S40]. Humans-stay was not withdrawn. No gate count. After, he does not restate the 9. He says do not scrap CI/CD, keep a human on the plan and on the merge, and he states no gate count [S42] (https://x.com/Pavan_Belagatti/status/2129968283063578863). He names Port as the control plane [S43] (https://x.com/Pavan_Belagatti/status/2129931904279626136). He works at Port. Humans-stay is not withdrawn. The easy-part line is not restated and is not withdrawn.
 - **2026-12-07.** Before, the opportunity was the whole lifecycle and the sentence cut off [S39]. After, he does not restate that sentence. He says writing code with AI is the easiest part and points at 9 skills that are not in the stored text [S40]. That easy-part line was already his [S38]. Humans-stay [S34] and CI/CD-stays [S36] are not withdrawn. No gate count.
 - **2026-12-06.** Before, humans stay in the SDLC [S34] and a factory does not replace CI/CD [S36]. After, he does not restate those lines. He says the opportunity is the whole lifecycle, not only assistants or pipeline automation [S39]. The sentence cuts off. The human-approval line is not withdrawn.
 - **2026-12-04.** Before, the hook said CI/CD is dead and the same post said it is not, with humans still approving and no fixed gate count [S30][S31][S33]. After, he repeats that humans stay in the SDLC [S34], that pipelines stay [S35][S36], and that approvals sit at critical stages [S38]. No post withdraws the human. No count was added.
@@ -134,6 +139,7 @@ status: "verified"
 - **2026-11-29.** Before, the curve ended at guardrails and evaluations [S22], and a hiring line was truncated [S23]. After, the new sentence is agentic engineering reshaping the SDLC [S24]. The file names are missing, so this does not replace [S22].
 
 ## Changelog
+- **2026-12-08.** Do not scrap CI/CD. Human on the plan and on the merge. No gate count [S42]. 100k is his goal. Those figures are his. He works at Port. Try-for-free is not a rate. Port is the control plane [S43]. Turn on the lights before the factory [S41]. Humans-stay and the 9-skill line are not restated and are not withdrawn.
 - **2026-12-07.** Writing code with AI is the easiest part. 9 skills, text cuts off at Agentic [S40]. No gate count. Humans-stay and CI/CD-stays are not restated and are not withdrawn.
 - **2026-12-06.** AI software factory is the whole lifecycle, not only assistants or CI/CD automation [S39]. Sentence cuts off. No gate count. Humans-stay and pipelines-stay are not restated and are not withdrawn.
 - **2026-12-04.** Humans stay in the SDLC [S34][S38]. Pipelines stay, no gate count [S35][S36]. Context layer [S37].

@@ -392,3 +392,73 @@
   excerpt: "This is the blog i will recommend to anyone starting with AI today."
   original: true
   confidence: high
+- id: S40
+  url: "https://x.com/livingdevops/status/2130019902413287707"
+  author: "Akhilesh Mishra"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says the 10-person engineering team is about to become one person and a fleet of agents. He says he recently tried Mirasim. He does not say he built it. He says Mira Bot can assign tasks to several agents and brings you in when a decision needs approval. Those claims are his. Not a rate. He sells a DevOps bootcamp, and that conflict is separate."
+  excerpt: "The 10-person engineering team is about to become one person and a fleet of agents."
+  original: true
+  confidence: high
+- id: S41
+  url: "https://x.com/livingdevops/status/2129954083578778042"
+  author: "Akhilesh Mishra"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says he uses Claude Code to build features and sometimes switches to Codex to review, spot issues, or help debug. He says every time you switch tools, you lose context. He says that with Mira you can switch coding agents in the same session without losing working context, and that this is something he found interesting about Mira. He does not say he built Mira. The demo was not fetched. Not a rate."
+  excerpt: "I use Claude Code to build features. Sometimes, I switch to Codex to review my code, spot issues, or help me debug."
+  original: true
+  confidence: high
+- id: S42
+  url: "https://x.com/livingdevops/status/2129976244762783771"
+  author: "Akhilesh Mishra"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says the re-explain part is where mira comes in to manage the shared context. He names mira. He does not say he built it. The parent was not fetched. Not a rate."
+  excerpt: "Re-explain part is where mira comes in to manage the shared context"
+  original: true
+  confidence: high
+- id: S43
+  url: "https://x.com/livingdevops/status/2129954691610280159"
+  author: "Akhilesh Mishra"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A signup line offers $15 in free credits. The spelling in the same post is ture, and this file does not repair it. The $15 is a promo, not a rate and not Kishore's income. The page was not fetched. He does not say he built Mira. Not a bootcamp price."
+  excerpt: "Sign up through the link below to get $15 in free credits"
+  original: true
+  confidence: high
+- id: S44
+  url: "https://x.com/livingdevops/status/2130035276651372589"
+  author: "Akhilesh Mishra"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "The post is the sentence that NAT is one of the most misunderstood AWS services. The text does not teach NAT. A topic label, not a lesson. The image was not read. Not a rate."
+  excerpt: "NAT is one of the most misunderstood AWS services"
+  original: true
+  confidence: high
+- id: S45
+  url: "https://x.com/livingdevops/status/2129917493351481451"
+  author: "Akhilesh Mishra"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "The post is a caption and a link. The image was not read. Not a lesson and not a rate."
+  excerpt: "How I see all programming languages"
+  original: true
+  confidence: high
+- id: S46
+  url: "https://x.com/livingdevops/status/2130026923682344966"
+  author: "Akhilesh Mishra"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says safe context sharing across agents and workflows. The spelling in the post is shaing, and this file does not repair it. It does not name Mira. The parent was not fetched. Not a lesson."
+  excerpt: "Safe context shaing across agents and workflows"
+  original: true
+  confidence: high

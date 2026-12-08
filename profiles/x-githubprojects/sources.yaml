@@ -549,3 +549,63 @@
   excerpt: "NiubiGEO is an open-source tool that shows which competitors AI models name for your keywords, with the original answers kept."
   original: true
   confidence: high
+- id: S56
+  url: "https://x.com/GithubProjects/status/2130011717421965385"
+  author: "GitHub Projects Community"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "The feed names HedgeDoc as open-source markdown notes edited with other people in real time. AGPL-3.0 is the feed's license line. It says you can self-host it or try the demo. The account does not say it built HedgeDoc. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "Open-source markdown notes you write and edit with other people in real time."
+  original: true
+  confidence: high
+- id: S57
+  url: "https://x.com/GithubProjects/status/2129979756133417215"
+  author: "GitHub Projects Community"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "The feed's claim is an open-source skill that has a coding agent audit a codebase and return verified vulnerability findings, and that the agent that checks a finding is never the one that found it. The post does not name the repository. This file does not turn that blurb into steps. Not a procedure. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "An open-source skill that has your coding agent audit a codebase and return verified vulnerability findings."
+  original: true
+  confidence: high
+- id: S58
+  url: "https://x.com/GithubProjects/status/2129949307541610760"
+  author: "GitHub Projects Community"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "The feed names Manifest LLM Gateway as one OpenAI-compatible endpoint for API keys, subscriptions, and local models, with fallback when one fails. The account does not say it built it. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "Manifest LLM Gateway is open source: point your apps at it and each query goes to the right model, with fallback when one fails."
+  original: true
+  confidence: high
+- id: S59
+  url: "https://x.com/GithubProjects/status/2129907278086344845"
+  author: "GitHub Projects Community"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "The feed names Don't Be Michael as an open-source desktop app that runs a small office of Claude Code agents and routes email and admin work to specialist agents. The account does not say it built it. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "Don't Be Michael lets an AI office manager route your email and admin work to specialist agents, no code needed."
+  original: true
+  confidence: high
+- id: S60
+  url: "https://x.com/GithubProjects/status/2129873807020286382"
+  author: "GitHub Projects Community"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "The feed names V as a small compiled language that also translates C code to V, and says a language that compiles itself in under a second does not need a fast machine. That speed line is the feed's. The account does not say it built V. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "V is a small, safe compiled language you can learn in a weekend, and it also translates C code to V."
+  original: true
+  confidence: high
+- id: S61
+  url: "https://x.com/GithubProjects/status/2129771383953719636"
+  author: "GitHub Projects Community"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "The feed names the Nginx Ultimate Bad Bot Blocker and claims it blocks 699 bad user-agents and 7,116 spam referrers. Those counts are the feed's. This file does not turn the blurb into steps. Not a procedure. The account does not say it built it. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "The Nginx Ultimate Bad Bot Blocker filters malicious bot and referrer traffic at the server level."
+  original: true
+  confidence: high
