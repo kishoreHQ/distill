@@ -510,3 +510,26 @@
   evidence:
   - profile: x-githubprojects
     source: S34
+
+- name: Bumblebee
+  note: "Srinivas says Perplexity built and open-sourced Bumblebee, a lightweight scanner, after supply-chain attacks on packages he names [aravind-srinivas S90]. The sentence cuts off. The repo was not fetched. Employer product. Not a procedure."
+  evidence:
+  - profile: aravind-srinivas
+    source: S90
+- name: Antigravity swarms
+  note: "Saboo says to use agent /swarms with /teamwork, and that the thing to understand is the problem [shubham-saboo S61]. Finn calls /swarm the most underrated AI feature, and the post cuts off [alex-finn S43]. Employer product for Saboo. No new ARR for Finn."
+  evidence:
+  - profile: shubham-saboo
+    source: S61
+  - profile: alex-finn
+    source: S43
+- name: Mirasim
+  note: "Mishra says he tried Mirasim and that a person is brought in when a decision needs approval [akhilesh-mishra S40]. He does not say he built it. A $15 credit signup is a promo, not a rate."
+  evidence:
+  - profile: akhilesh-mishra
+    source: S40
+- name: HedgeDoc
+  note: "An aggregator post calls HedgeDoc open-source markdown notes you write with other people, and says you can self-host it [x-githubprojects S56]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: x-githubprojects
+    source: S56

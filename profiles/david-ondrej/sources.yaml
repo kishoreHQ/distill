@@ -520,3 +520,57 @@
   original: true
   confidence: medium
 
+- id: S53
+  url: "https://x.com/DavidOndrej1/status/2129886722733298173"
+  author: "David Ondrej"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply. He says he does not think there has been a time he used OpenAI products so little, that he has been an OpenAI customer since the first ChatGPT paid plan, and that if he lost access to their products he would not care. A stance about OpenAI dependence. He does not name Cloudroom in this post."
+  excerpt: "if I lost access to their products... i wouldn't care."
+  original: true
+  confidence: high
+
+- id: S54
+  url: "https://x.com/DavidOndrej1/status/2129884541087256675"
+  author: "David Ondrej"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He writes terrible UI decision and links a post. The parent was not fetched. The image was not read. The text does not say what the UI is."
+  excerpt: "terrible UI decision"
+  original: true
+  confidence: high
+
+- id: S55
+  url: "https://x.com/DavidOndrej1/status/2129894086228553765"
+  author: "David Ondrej"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He writes strongly agree and links a post. The parent was not fetched. The image was not read. The text does not say what he agrees with."
+  excerpt: "strongly agree."
+  original: true
+  confidence: high
+
+- id: S56
+  url: "https://x.com/DavidOndrej1/status/2130057758670049540"
+  author: "David Ondrej"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He writes concerning and links a post. The parent was not fetched. The image was not read. The text does not say what is concerning."
+  excerpt: "concerning"
+  original: true
+  confidence: high
+
+- id: S57
+  url: "https://x.com/DavidOndrej1/status/2130055284622024859"
+  author: "David Ondrej"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says well said. The parent was not fetched. The text does not say what was well said."
+  excerpt: "well said"
+  original: true
+  confidence: high

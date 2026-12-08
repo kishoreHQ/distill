@@ -1,6 +1,182 @@
 {
-  "ran": false,
-  "date": "2026-12-07",
-  "reason": "X_BEARER_TOKEN absent; live refresh skipped",
-  "profiles": []
+ "ran": false,
+ "date": "2026-12-08",
+ "reason": "X_BEARER_TOKEN absent; live refresh skipped. A supplied official public X read was appended offline. This environment did not call the X API.",
+ "profiles": [
+  {
+   "id": "akhilesh-mishra",
+   "added": 11,
+   "skipped_duplicates": 0,
+   "daily": 11,
+   "deepen": 0
+  },
+  {
+   "id": "alex-finn",
+   "added": 9,
+   "skipped_duplicates": 0,
+   "daily": 9,
+   "deepen": 0
+  },
+  {
+   "id": "aravind-srinivas",
+   "added": 10,
+   "skipped_duplicates": 0,
+   "daily": 10,
+   "deepen": 0
+  },
+  {
+   "id": "arnav-gupta",
+   "added": 4,
+   "skipped_duplicates": 0,
+   "daily": 4,
+   "deepen": 0
+  },
+  {
+   "id": "dan-koe",
+   "added": 1,
+   "skipped_duplicates": 0,
+   "daily": 1,
+   "deepen": 0
+  },
+  {
+   "id": "david-ondrej",
+   "added": 5,
+   "skipped_duplicates": 0,
+   "daily": 5,
+   "deepen": 0
+  },
+  {
+   "id": "gittrend",
+   "added": 6,
+   "skipped_duplicates": 0,
+   "daily": 6,
+   "deepen": 0
+  },
+  {
+   "id": "julian-goldie",
+   "added": 50,
+   "skipped_duplicates": 0,
+   "daily": 50,
+   "deepen": 0
+  },
+  {
+   "id": "kushal-gangil",
+   "added": 35,
+   "skipped_duplicates": 0,
+   "daily": 35,
+   "deepen": 0
+  },
+  {
+   "id": "lenny-rachitsky",
+   "added": 22,
+   "skipped_duplicates": 0,
+   "daily": 22,
+   "deepen": 0
+  },
+  {
+   "id": "mischa-van-den-burg",
+   "added": 2,
+   "skipped_duplicates": 0,
+   "daily": 2,
+   "deepen": 0
+  },
+  {
+   "id": "nav-toor",
+   "added": 4,
+   "skipped_duplicates": 0,
+   "daily": 4,
+   "deepen": 0
+  },
+  {
+   "id": "neo-kim",
+   "added": 24,
+   "skipped_duplicates": 0,
+   "daily": 24,
+   "deepen": 0
+  },
+  {
+   "id": "ojasvika",
+   "added": 22,
+   "skipped_duplicates": 0,
+   "daily": 22,
+   "deepen": 0
+  },
+  {
+   "id": "pavan-belagatti",
+   "added": 5,
+   "skipped_duplicates": 0,
+   "daily": 5,
+   "deepen": 0
+  },
+  {
+   "id": "peter-steinberger",
+   "added": 8,
+   "skipped_duplicates": 0,
+   "daily": 8,
+   "deepen": 0
+  },
+  {
+   "id": "pieter-levels",
+   "added": 50,
+   "skipped_duplicates": 0,
+   "daily": 50,
+   "deepen": 0
+  },
+  {
+   "id": "piyush-sachdeva",
+   "added": 3,
+   "skipped_duplicates": 0,
+   "daily": 3,
+   "deepen": 0
+  },
+  {
+   "id": "shubham-saboo",
+   "added": 28,
+   "skipped_duplicates": 0,
+   "daily": 28,
+   "deepen": 0
+  },
+  {
+   "id": "swanand",
+   "added": 1,
+   "skipped_duplicates": 0,
+   "daily": 1,
+   "deepen": 0
+  },
+  {
+   "id": "theo-browne",
+   "added": 34,
+   "skipped_duplicates": 0,
+   "daily": 34,
+   "deepen": 0
+  },
+  {
+   "id": "tw93",
+   "added": 50,
+   "skipped_duplicates": 0,
+   "daily": 50,
+   "deepen": 0
+  },
+  {
+   "id": "vatsal-sanghvi",
+   "added": 26,
+   "skipped_duplicates": 0,
+   "daily": 1,
+   "deepen": 25
+  },
+  {
+   "id": "x-githubprojects",
+   "added": 9,
+   "skipped_duplicates": 0,
+   "daily": 9,
+   "deepen": 0
+  },
+  {
+   "id": "x-wojakcodes",
+   "added": 34,
+   "skipped_duplicates": 0,
+   "daily": 9,
+   "deepen": 25
+  }
+ ]
 }

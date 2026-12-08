@@ -1,12 +1,12 @@
 version: 1
 source: distill-research-bundles
 snapshot_date: '2026-11-24'
-last_refresh: '2026-12-07'
+last_refresh: '2026-12-08'
 counts:
   registry: 33
   active: 32
   excluded: 1
-  posts_imported: 8468
+  posts_imported: 8921
   arnav_evidence_sources: 144
   arnav_evidence_posts: 57
 profiles:
@@ -21,7 +21,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: automation
-  posts_imported: 137
+  posts_imported: 148
 - id: akshay-saini
   path: profiles/akshay-saini
   display_name: Akshay Saini
@@ -45,7 +45,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: content-creation
-  posts_imported: 159
+  posts_imported: 168
 - id: aravind-srinivas
   path: profiles/aravind-srinivas
   display_name: Aravind Srinivas
@@ -57,7 +57,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: ai-engineering
-  posts_imported: 265
+  posts_imported: 275
 - id: arnav-gupta
   path: profiles/arnav-gupta
   display_name: Arnav Gupta
@@ -69,7 +69,7 @@ profiles:
   research_status: partial
   registry_status: active
   primary_research_domain: ai-engineering
-  posts_imported: 376
+  posts_imported: 380
 - id: dan-koe
   path: profiles/dan-koe
   display_name: Dan Koe
@@ -81,7 +81,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: content-creation
-  posts_imported: 109
+  posts_imported: 110
 - id: david-ondrej
   path: profiles/david-ondrej
   display_name: David Ondrej
@@ -93,7 +93,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: ai-engineering
-  posts_imported: 269
+  posts_imported: 274
 - id: gittrend
   path: profiles/gittrend
   display_name: GitTrend
@@ -105,7 +105,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: ai-engineering
-  posts_imported: 137
+  posts_imported: 143
 - id: harkirat-singh
   path: profiles/harkirat-singh
   display_name: Harkirat Singh
@@ -129,7 +129,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: content-creation
-  posts_imported: 1067
+  posts_imported: 1117
 - id: jyotsna-gupta
   path: profiles/jyotsna-gupta
   display_name: Jyotsna Gupta
@@ -153,7 +153,7 @@ profiles:
   research_status: partial
   registry_status: active
   primary_research_domain: content-creation
-  posts_imported: 425
+  posts_imported: 460
 - id: lenny-rachitsky
   path: profiles/lenny-rachitsky
   display_name: Lenny Rachitsky
@@ -165,7 +165,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: startup-building
-  posts_imported: 208
+  posts_imported: 230
 - id: mckay-wrigley
   path: profiles/mckay-wrigley
   display_name: Mckay Wrigley
@@ -189,7 +189,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: content-creation
-  posts_imported: 176
+  posts_imported: 178
 - id: mukul-lohar
   path: profiles/mukul-lohar
   display_name: Mukul Lohar
@@ -213,7 +213,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: content-creation
-  posts_imported: 164
+  posts_imported: 168
 - id: neo-kim
   path: profiles/neo-kim
   display_name: Neo Kim
@@ -225,7 +225,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: content-creation
-  posts_imported: 323
+  posts_imported: 347
 - id: ojasvika
   path: profiles/ojasvika
   display_name: Ojasvika (Oz)
@@ -237,7 +237,7 @@ profiles:
   research_status: partial
   registry_status: active
   primary_research_domain: startup-building
-  posts_imported: 118
+  posts_imported: 140
 - id: pavan-belagatti
   path: profiles/pavan-belagatti
   display_name: Pavan Belagatti
@@ -249,7 +249,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: ai-engineering
-  posts_imported: 137
+  posts_imported: 142
 - id: peter-steinberger
   path: profiles/peter-steinberger
   display_name: Peter Steinberger
@@ -261,7 +261,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: ai-engineering
-  posts_imported: 208
+  posts_imported: 216
 - id: pieter-levels
   path: profiles/pieter-levels
   display_name: '@levelsio (Pieter Levels)'
@@ -273,7 +273,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: startup-building
-  posts_imported: 795
+  posts_imported: 845
 - id: piyush-sachdeva
   path: profiles/piyush-sachdeva
   display_name: Piyush Sachdeva
@@ -285,7 +285,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: startup-building
-  posts_imported: 187
+  posts_imported: 190
 - id: shubham-saboo
   path: profiles/shubham-saboo
   display_name: Shubham Saboo
@@ -297,7 +297,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: ai-engineering
-  posts_imported: 305
+  posts_imported: 333
 - id: suman-chakraborty
   path: profiles/suman-chakraborty
   display_name: Suman Chakraborty
@@ -321,7 +321,7 @@ profiles:
   research_status: partial
   registry_status: active
   primary_research_domain: automation
-  posts_imported: 163
+  posts_imported: 164
 - id: theo-browne
   path: profiles/theo-browne
   display_name: Theo Browne (Theo - t3.gg)
@@ -333,7 +333,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: ai-engineering
-  posts_imported: 655
+  posts_imported: 689
 - id: tom-dorr
   path: profiles/tom-dorr
   display_name: Tom Dörr
@@ -357,7 +357,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: ai-engineering
-  posts_imported: 668
+  posts_imported: 718
 - id: vatsal-sanghvi
   path: profiles/vatsal-sanghvi
   display_name: Vatsal Sanghvi
@@ -369,7 +369,7 @@ profiles:
   research_status: partial
   registry_status: active
   primary_research_domain: startup-building
-  posts_imported: 160
+  posts_imported: 186
 - id: x-aravind
   path: profiles/x-aravind
   display_name: Aravind
@@ -395,7 +395,7 @@ profiles:
   research_status: verified
   registry_status: active
   primary_research_domain: ai-engineering
-  posts_imported: 232
+  posts_imported: 241
 - id: x-wojakcodes
   path: profiles/x-wojakcodes
   display_name: Wojak Codes (pseudonymous)
@@ -407,4 +407,4 @@ profiles:
   research_status: partial
   registry_status: active
   primary_research_domain: ai-engineering
-  posts_imported: 87
+  posts_imported: 121

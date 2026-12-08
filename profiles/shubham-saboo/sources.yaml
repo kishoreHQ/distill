@@ -569,3 +569,83 @@
   excerpt: "do \"riskier\" things - yess, this makes sense!"
   original: true
   confidence: medium
+- id: S58
+  url: "https://x.com/Saboo_Shubham_/status/2130083466842972654"
+  author: "Shubham Saboo"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says it is Gemini 4 Neon time. He does not say for everything. That earlier line is not withdrawn. He works on his employer's product."
+  excerpt: "It's Gemini 4 Neon time!!"
+  original: true
+  confidence: high
+- id: S59
+  url: "https://x.com/Saboo_Shubham_/status/2130018461829242930"
+  author: "Shubham Saboo"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says Google's 5 Days of AI is back and this time it is all about evals for AI agents, quotes that when you can literally build anything, evals are the only thing that matters, and says the course is 100% free. Employer product. The link was not fetched."
+  excerpt: "When you can literally build anything, evals are the only thing that matters."
+  original: true
+  confidence: high
+- id: S60
+  url: "https://x.com/Saboo_Shubham_/status/2130019825871417666"
+  author: "Shubham Saboo"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says the team is focused on delivering the best and free content on evals this time. Employer product."
+  excerpt: "the team is focused on delivering the best and free content on evals this time."
+  original: true
+  confidence: high
+- id: S61
+  url: "https://x.com/Saboo_Shubham_/status/2129806221549195721"
+  author: "Shubham Saboo"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says to use agent /swarms with /teamwork in Antigravity, that the only thing to understand before building software factories is the problem you are solving, and to try to build taste in the process. He does not restate the verifier. That line is not withdrawn. The link was not fetched. Not a procedure. Employer product."
+  excerpt: "Just use agent /swarms with /teamwork in Antigravity folks."
+  original: true
+  confidence: high
+- id: S62
+  url: "https://x.com/Saboo_Shubham_/status/2129807755246739623"
+  author: "Shubham Saboo"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says software factories are not literally building the same thing. They are multi-agent harness loops dynamically building software on scale. Not a procedure. He works on the product."
+  excerpt: "It's multi agent harness loops dynamically building software on scale."
+  original: true
+  confidence: high
+- id: S63
+  url: "https://x.com/Saboo_Shubham_/status/2129807908737278182"
+  author: "Shubham Saboo"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says building, testing and verfying with a multi-agent harness in a loop and on scale. The spelling verfying is his. Not a procedure."
+  excerpt: "Building, testing and verfying with multi-agent harness in loop and on scale."
+  original: true
+  confidence: high
+- id: S64
+  url: "https://x.com/Saboo_Shubham_/status/2129810555062108377"
+  author: "Shubham Saboo"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says clarity in knowing what to build is all you need. The parent was not fetched, so the build is not named. He asks for a plugin once it is ready. He does not say he built it."
+  excerpt: "clarity in knowing what to build."
+  original: true
+  confidence: high
+- id: S65
+  url: "https://x.com/Saboo_Shubham_/status/2130020823578857826"
+  author: "Shubham Saboo"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says they are currently running a linked page. The page was not fetched, so what is running is not in the text."
+  excerpt: "Currently we are running"
+  original: true
+  confidence: high

@@ -7,7 +7,7 @@
       "id": "infra-cost-audit",
       "title": "Agent-assisted infra and vendor cost audit for a small SaaS",
       "file": "opportunities/infra-cost-audit.yaml",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -101,6 +101,12 @@
           "source": "S27",
           "url": "https://x.com/itsmesumanc/status/1874884334811013408",
           "note": "Older reply. Minimize cloud footprint to reduce cost. No dollar figure. Not a method. The score stays 8."
+        },
+        {
+          "profile": "pieter-levels",
+          "source": "S86",
+          "url": "https://x.com/levelsio/status/2129906138275864638",
+          "note": "A Thai bank question. Not an MRR and not an audit. The score stays 8."
         }
       ],
       "non_claims": [
@@ -122,7 +128,7 @@
       "id": "agentic-devops-pipeline",
       "title": "Issue-to-PR pipeline with a human gate and owner-attributable identity",
       "file": "opportunities/agentic-devops-pipeline.yaml",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -360,6 +366,24 @@
           "source": "S66",
           "url": "https://x.com/steipete/status/2129480609798185064",
           "note": "OpenClaw is independent. CLI-first is not withdrawn. The score stays 8."
+        },
+        {
+          "profile": "pavan-belagatti",
+          "source": "S42",
+          "url": "https://x.com/Pavan_Belagatti/status/2129968283063578863",
+          "note": "Do not scrap CI/CD. A human approves the plan and a human gate stays on the merge. No gate count. The score stays 8."
+        },
+        {
+          "profile": "akhilesh-mishra",
+          "source": "S40",
+          "url": "https://x.com/livingdevops/status/2130019902413287707",
+          "note": "He tried Mirasim and says a person is brought in when a decision needs approval. He does not say he built it. Not a rate. The score stays 8."
+        },
+        {
+          "profile": "aravind-srinivas",
+          "source": "S87",
+          "url": "https://x.com/AravSrinivas/status/2130061558688653511",
+          "note": "Employer security operations, with human approval for consequential actions. Not a procedure and not Kishore's offer. The score stays 8."
         }
       ],
       "non_claims": [
@@ -379,7 +403,7 @@
       "id": "open-core-cli",
       "title": "Free DevOps CLI with a paid desktop app, shipped slowly",
       "file": "opportunities/open-core-cli.yaml",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "status": "hypothesis",
       "domains": [
         "developer-tools-oss",
@@ -551,6 +575,12 @@
           "source": "S65",
           "url": "https://x.com/HiTw93/status/2129580368621932732",
           "note": "Kaku is his free open-source Mac terminal. That free line is Kaku, not a Mole price. The free CLI is not withdrawn. The score stays 8."
+        },
+        {
+          "profile": "tw93",
+          "source": "S74",
+          "url": "https://x.com/HiTw93/status/2129881152039309598",
+          "note": "Five Mole updates and no dollar price. The free CLI is not restated and is not withdrawn. The score stays 8."
         }
       ],
       "non_claims": [
@@ -570,7 +600,7 @@
       "id": "cited-runbook-answers",
       "title": "Cited answers over a team's own Linux and incident notes",
       "file": "opportunities/cited-runbook-answers.yaml",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "status": "hypothesis",
       "domains": [
         "ai-engineering-agents",
@@ -646,6 +676,12 @@
           "source": "S86",
           "url": "https://x.com/AravSrinivas/status/2129403924558049744",
           "note": "Teammates volume and 20 percent of credit revenue are his. Employer volume, not a cited runbook. The score stays 7."
+        },
+        {
+          "profile": "aravind-srinivas",
+          "source": "S87",
+          "url": "https://x.com/AravSrinivas/status/2130061558688653511",
+          "note": "Day-to-day security operations with human approval. Employer program, not a cited runbook. Not a procedure. The score stays 7."
         }
       ],
       "non_claims": [
@@ -665,7 +701,7 @@
       "id": "narrow-workflow-saas",
       "title": "One narrow workflow tool, kept beside a day job",
       "file": "opportunities/narrow-workflow-saas.yaml",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "status": "hypothesis",
       "domains": [
         "indie-hacking",
@@ -849,6 +885,18 @@
           "source": "S69",
           "url": "https://x.com/levelsio/status/2129469186409628074",
           "note": "$1 anti-spam payment later increased. Not an MRR. The score stays 6."
+        },
+        {
+          "profile": "piyush-sachdeva",
+          "source": "S48",
+          "url": "https://x.com/techie_piyush/status/2129969740470985191",
+          "note": "First 77 paying customers. Product unnamed. His count, not an MRR. The score stays 6."
+        },
+        {
+          "profile": "pieter-levels",
+          "source": "S86",
+          "url": "https://x.com/levelsio/status/2129906138275864638",
+          "note": "A Thai bank question. Not an MRR. The score stays 6."
         }
       ],
       "non_claims": [

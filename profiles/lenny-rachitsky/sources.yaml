@@ -338,3 +338,73 @@
   excerpt: "We talk about this in the chat."
   original: true
   confidence: medium
+- id: S35
+  url: "https://x.com/lennysan/status/2130052233106731030"
+  author: "Lenny Rachitsky"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "His own update. He says he does not believe the UXR role is disappearing. He says he asked if it was going extinct, and he states about 100 open UXR roles against 2k design, 8k PM, 10k DS, and 65k eng. Those counts are his. He relays Indeed data back to around 2018 and lists limits: through 2025, unclear category, US companies only. Quotes of beh_zod, juddantin, and noamseg are theirs, as he writes them. The older job report was not fetched."
+  excerpt: "I do not believe the UXR role is disappearing."
+  original: true
+  confidence: high
+- id: S36
+  url: "https://x.com/lennysan/status/2130052233488412891"
+  author: "Lenny Rachitsky"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A same-minute PSA says noamseg offered to host a UXR community conversation. The signup page was not fetched."
+  excerpt: "host a UXR community conversation"
+  original: true
+  confidence: high
+- id: S37
+  url: "https://x.com/lennysan/status/2129957904593928594"
+  author: "Lenny Rachitsky"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "Takeaways from tone_it_downn. He says open FDE roles grew about 400% over the past year and that Jack ties this growth to potential energy. That 400% is the guest's, as Lenny relays it. The same post says Serval grew past 200 people and a $3B valuation without a traditional product manager. That valuation is the guest's company, as he writes it. It is not Lenny's revenue. He says Jack says product sense is the scarcest trait. The episode was not fetched."
+  excerpt: "Open FDE roles grew about 400% over the past year"
+  original: true
+  confidence: high
+- id: S38
+  url: "https://x.com/lennysan/status/2130005911699878324"
+  author: "Lenny Rachitsky"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He pastes 25 FDE roles with salary ranges, including an OpenAI range and an Nvidia range. Those ranges are the listings as he pasted them, not audited offers. The job pages were not fetched. Not his income."
+  excerpt: "25 FDE roles hiring right now"
+  original: true
+  confidence: high
+- id: S39
+  url: "https://x.com/lennysan/status/2130076420043145517"
+  author: "Lenny Rachitsky"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He offers a full free year of Google AI Pro with a Lenny's Newsletter Insider subscription, calls it the best deal in town, and names Neon as the excuse to try it. That offer is his. It is not a salary and not his income. The terms pages were not fetched."
+  excerpt: "Get a full free year of Google AI Pro with your Lenny's Newsletter Insider subscription."
+  original: true
+  confidence: high
+- id: S40
+  url: "https://x.com/lennysan/status/2130076422182240582"
+  author: "Lenny Rachitsky"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says to check Google's terms for the deal and their Product Pass terms before subscribing, and that the offer is real. Those pages were not fetched. Not his income."
+  excerpt: "this is all true and a real (killer) offer."
+  original: true
+  confidence: high
+- id: S41
+  url: "https://x.com/lennysan/status/2130011811294687734"
+  author: "Lenny Rachitsky"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says Jack talks about Deployment Strategists, which Lenny calls basically a forward deployed PM. The episode was not fetched. The parent was not fetched."
+  excerpt: "which is basically a forward deployed PM"
+  original: true
+  confidence: high

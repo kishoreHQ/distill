@@ -739,3 +739,83 @@
   original: true
   confidence: medium
 
+- id: S74
+  url: "https://x.com/HiTw93/status/2129881152039309598"
+  author: "Tw93"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He shares five Mole updates he likes: accessory power, hiding icons and widgets, Command+X to cut files, closing the inner or outer screen, and stronger fans. He says he bought an Apple Studio Display. No price is in the post. He thanks buyers and jokes that they are his shareholders. That joke is not an equity figure. He writes Inter 芯片, and this file does not repair it. He says he feels you can uninstall Macs Fan Control. That is his comparison, not a procedure. People who have not bought can try a few times. That trial line is not a new price. He says test builds are almost daily and a formal version is about every 1 to 2 weeks. No dollar price. The free CLI is not restated and is not withdrawn. The links were not fetched."
+  excerpt: "好久没有给大伙介绍 Mole 最近的一些好更新了"
+  original: true
+  confidence: high
+- id: S75
+  url: "https://x.com/HiTw93/status/2129887419935883507"
+  author: "Tw93"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says Mole will focus on cleaning up and uninstalling things, and that he will put these little features in corners where they will not be seen when he is not using them. Not a price. The free CLI is not withdrawn. The parent was not fetched."
+  excerpt: "Mole will focus on cleaning up and uninstalling things."
+  original: true
+  confidence: high
+- id: S76
+  url: "https://x.com/HiTw93/status/2129883375620251759"
+  author: "Tw93"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says the iPhone version is not called Mole and has a new interesting name. The name is not in the post. Our reading: it can manage an iPhone together with a Mac, and it is a small tool to control a Mac from an iPhone. He says it is in internal testing. Not Kami and not Kaku. Not a price. The parent was not fetched."
+  excerpt: "iphone 版本不叫 Mole，叫一个新的有意思的名字"
+  original: true
+  confidence: high
+- id: S77
+  url: "https://x.com/HiTw93/status/2129977811498910172"
+  author: "Tw93"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says he is launching yado this week. Our reading of 推出. The post does not say what yado is. Not a Mole price. Not Kami. Not Kaku. The parent was not fetched."
+  excerpt: "这周推出 yado"
+  original: true
+  confidence: high
+- id: S78
+  url: "https://x.com/HiTw93/status/2129921169721823281"
+  author: "Tw93"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says another new product and does not name it. Our reading. Not a price. This file does not merge it with yado or with the unnamed iPhone title. The parent was not fetched."
+  excerpt: "另外一个新产品"
+  original: true
+  confidence: high
+- id: S79
+  url: "https://x.com/HiTw93/status/2129968378425270576"
+  author: "Tw93"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says this does not belong to Mole's features. Our reading. The parent was not fetched, so the feature is not named. This post does not withdraw the free CLI and does not state a price."
+  excerpt: "这个不属于 mole 的功能"
+  original: true
+  confidence: high
+- id: S80
+  url: "https://x.com/HiTw93/status/2129926252828230051"
+  author: "Tw93"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply recommends the latest version and says it now supports 4, and that the other person's looks like an old version. Our reading. The parent was not fetched, so the 4 is not named. This file does not treat the 4 as the three-device plan. Not a price."
+  excerpt: "以及支持4个了，你这个看着是老版本"
+  original: true
+  confidence: high
+- id: S81
+  url: "https://x.com/HiTw93/status/2129897995571437619"
+  author: "Tw93"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says he will send a code. Our reading of 码. No amount is in the post. Not a Mole price and not a dollar price. The parent was not fetched."
+  excerpt: "给你送一个码"
+  original: true
+  confidence: high

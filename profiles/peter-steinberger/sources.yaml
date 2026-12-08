@@ -720,3 +720,83 @@
   excerpt: "easy, don’t use Claude :)"
   original: true
   confidence: medium
+- id: S73
+  url: "https://x.com/steipete/status/2129994739374321963"
+  author: "Peter Steinberger"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says his openclaw can do anything, esp because he can pick the model, that dots has a large machine behind and is maintained for you, that it comes with the full OpenAI security stack, and that both are very useful. His description. Not a procedure. He does not restate independent. That line is not withdrawn. CLI-first is not withdrawn."
+  excerpt: "also comes with the full openai security stack."
+  original: true
+  confidence: high
+- id: S74
+  url: "https://x.com/steipete/status/2129994391137956216"
+  author: "Peter Steinberger"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says he makes his slides in HTML now and that agents are really good at it. The parent was not fetched."
+  excerpt: "I make my slides in html now, agents are really good at it."
+  original: true
+  confidence: high
+- id: S75
+  url: "https://x.com/steipete/status/2129994045573456000"
+  author: "Peter Steinberger"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply rejects claims like this will fix siri, and says header management is broken. The link was not fetched. The parent was not fetched. Not a procedure."
+  excerpt: "not with claims like “this will fix siri”"
+  original: true
+  confidence: high
+- id: S76
+  url: "https://x.com/steipete/status/2129797091077861518"
+  author: "Peter Steinberger"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says it only works local, and that Apple does not offer a server API to read. The parent was not fetched, so the subject is not in the post. Not a procedure."
+  excerpt: "Yeah only works local, Apple doesn’t offer server API to read"
+  original: true
+  confidence: high
+- id: S77
+  url: "https://x.com/steipete/status/2129779788596588694"
+  author: "Peter Steinberger"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says the iOS app has sharing. The parent was not fetched, so the app is not named."
+  excerpt: "iOS app has sharing!"
+  original: true
+  confidence: high
+- id: S78
+  url: "https://x.com/steipete/status/2129779679691501755"
+  author: "Peter Steinberger"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says that exists already on chatgpt . com, with spaces around the dot in the post. The parent was not fetched, so the feature is not named."
+  excerpt: "that exists already on chatgpt . com"
+  original: true
+  confidence: high
+- id: S79
+  url: "https://x.com/steipete/status/2129779457380802587"
+  author: "Peter Steinberger"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says crawl and wacli have different risk profiles, that crawl only touches your db and is zero risk, and that wacli is a full client and Meta likes that less. Zero risk is his claim. Not a procedure."
+  excerpt: "crawl only touches your db. zero risk. wacli is a full client and Meta likes that less"
+  original: true
+  confidence: high
+- id: S80
+  url: "https://x.com/steipete/status/2129779183777952194"
+  author: "Peter Steinberger"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says moving to Solid 2 as a web framework really paid off. No metric is in the post. CLI-first is not withdrawn."
+  excerpt: "Moving to Solid 2 as web framework really paid off."
+  original: true
+  confidence: high

@@ -8,7 +8,7 @@ other_identities: [https://livingdevops.com, https://github.com/akhileshmishrabi
 website: https://livingdevops.com
 organization: Living Devops (founder, self-described)
 role: Founder/instructor, Living Devops; self-described AI Platform Engineer / DevOps lead (14+ yrs, self-reported)
-research_date: 2026-12-07
+research_date: 2026-12-08
 confidence: high
 account_type: person
 primary_domain: automation
@@ -33,6 +33,7 @@ status: verified
 - Products: Living Devops bootcamps, Discord community, GitHub learning repos (Devops-zero-to-hero ~404 stars), toffee-terraform-wrapper [S2][S3].
 
 ## C. Core philosophy
+- **2026-12-08.** He does not restate the senior-without-AI comparison [S38]. That line is not withdrawn. The image on that post was not fetched. Not a rate. He sells a DevOps bootcamp [S2]. That conflict stays. He says the 10-person engineering team is about to become one person and a fleet of agents, and that he recently tried Mirasim [S40] (https://x.com/livingdevops/status/2130019902413287707). He says Mira Bot can assign tasks to several agents and brings you in when a decision needs approval. He does not say he built Mira. He says he uses Claude Code to build features and sometimes switches to Codex to review, and that every time you switch tools you lose context [S41] (https://x.com/livingdevops/status/2129954083578778042). He says that with Mira you can switch coding agents in the same session without losing working context. That is what he says he found interesting. He does not say he built it. The demo was not fetched. A reply says mira comes in to manage the shared context [S42] (https://x.com/livingdevops/status/2129976244762783771). The parent was not fetched. A reply says safe context sharing and spells it shaing [S46] (https://x.com/livingdevops/status/2130026923682344966). This file does not repair shaing. It does not name Mira. A signup offers $15 in free credits [S43] (https://x.com/livingdevops/status/2129954691610280159). The $15 is a promo, not a rate and not Kishore's income. The page was not fetched. The spelling in that post is ture, and this file does not repair it. NAT is one of the most misunderstood AWS services [S44] (https://x.com/livingdevops/status/2130035276651372589). The text does not teach NAT. A topic label, not a lesson. The image was not read. Another post is a caption about programming languages [S45] (https://x.com/livingdevops/status/2129917493351481451). The image was not read. The other rows are short replies and are not used. [observed statement]
 - **2026-12-07.** He does not restate the try reply [S37]. The other two rows are replies. Neither states a price. He sets a senior engineer without AI against a junior engineer with Claude, cursor, and codex [S38] (https://x.com/livingdevops/status/2129480889159794689). The image was not fetched, so the post does not say who wins. He says this is the blog he will recommend to anyone starting with AI today [S39] (https://x.com/livingdevops/status/2129477975943028757). The page was not fetched. Not a rate. [observed statement]
 - **2026-12-06.** He does not restate the post-quantum forecast [S34] or the eBPF list [S35]. The only new row is a reply, "Will give it a try" [S37] (https://x.com/livingdevops/status/2129084817820258664). The parent was not fetched. Not a rate. [observed statement]
 - **2026-12-04.** He says everyone will migrate from RSA-2048 to post-quantum encryption, which means new infrastructure, architectures, deployments, testing, and migration work, and that companies spent the last two years cutting infrastructure teams [S34] (https://x.com/livingdevops/status/2128793856892407966). Those claims are his. A reply says migrating sensitive apps, data, and databases is not a code change and takes a controlled approach [S36] (https://x.com/livingdevops/status/2128817004471804371). The parent was not fetched. He says Kubernetes users are leaving sidecars for eBPF tools, and he names Cilium, Calico, and Falco [S35] (https://x.com/livingdevops/status/2128725641554264119). The stored text cuts off. Not a guide and not a rate. The increase reply from the day before is not restated. [observed statement]
@@ -52,6 +53,7 @@ status: verified
 - Monetization: Content -> community (Discord) -> paid live cohorts [S2].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-08.** Mira, named as a product he tried, not as a product he says he built [S40][S41]. Claude Code to build and Codex to review, and switching tools loses context [S41]. A reply says mira manages the shared context [S42]. $15 in free credits is a promo, not a rate [S43]. NAT is a topic label and the text does not teach it [S44]. The image posts were not read [S44][S45]. He still sells a DevOps bootcamp [S2].
 - **Tools, 2026-12-07.** Claude, cursor, and codex, named in a comparison whose image was not fetched [S38]. A blog pointer whose page was not fetched [S39]. Not a rate.
 - **Voice, 2026-12-06.** One reply and no tool name [S37]. Not a rate.
 - **Tools, 2026-12-05.** Post-quantum encryption as migration work, in his words [S34]. eBPF, Cilium, Calico, and Falco, named and then cut off [S35]. Not a runbook.
@@ -93,6 +95,7 @@ status: verified
 - Success metric: enrollments per cohort, completion, referrals.
 
 ## F. Evidence summary
+- **2026-12-08 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 148 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. The image posts were not read. The $15 is a promo, not a rate. He sells a DevOps bootcamp.
 - **2026-12-07 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 137 rows. Window 2026-12-05T22:11:58Z to 2026-12-07T00:11:58.485Z, collected 2026-12-07T00:11:58.485Z. The image and the blog page were not fetched. Not a rate.
 - **2026-12-06 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 133 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z. Not a rate.
 - **2026-12-05 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 132 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z. The eBPF post cuts off. Not a rate.
@@ -116,6 +119,7 @@ status: verified
 - Risks: Live-cohort model is time-heavy; X engagement concentrated on fundamentals, not monetization proof.
 
 ## H. Practical applications for Kishore
+- **2026-12-08.** The $15 credit line [S43] (https://x.com/livingdevops/status/2129954691610280159) is a promo, not a rate and not Kishore's income. The page was not fetched. He sells a DevOps bootcamp [S2]. That conflict stays. He does not say he built Mira [S40] (https://x.com/livingdevops/status/2130019902413287707). NAT is not a lesson [S44] (https://x.com/livingdevops/status/2130035276651372589). The image posts were not read. The senior-versus-junior line [S38] is not restated and is not withdrawn. Not a rate.
 - **2026-12-07.** The comparison [S38] and the blog pointer [S39] name no price. Not a rate.
 - **2026-12-06.** The try reply [S37] names no price and no method.
 - **2026-12-05.** The post-quantum line [S34] is his forecast of migration work. It is not a price. The eBPF list [S35] cuts off and is not a guide.
@@ -131,6 +135,7 @@ status: verified
 - Board eligibility: automation (infra orchestration practitioner), creator (DevOps content + education funnel in India). Not ai-engineering (insufficient evidence), not master.
 
 ## I. Profile evolution
+- **2026-12-08.** Before, he set a senior engineer without AI against a junior with Claude, cursor, and codex, and the image was not fetched [S38]. Not a rate. After, he does not restate that comparison. He says a 10-person team becomes one person and a fleet of agents, and that he tried Mirasim [S40] (https://x.com/livingdevops/status/2130019902413287707). He uses Claude Code to build and Codex to review, and says switching tools loses context [S41] (https://x.com/livingdevops/status/2129954083578778042). Mira is named as managing shared context [S42] (https://x.com/livingdevops/status/2129976244762783771). A signup offers $15 in free credits [S43] (https://x.com/livingdevops/status/2129954691610280159). That is a promo, not a rate. NAT is a topic label and the text does not teach it [S44]. The image posts were not read. The bootcamp conflict [S2] stays. The senior-versus-junior line is not withdrawn.
 - **2026-12-07.** Before, the only new row was a try reply and it was not a rate [S37]. After, he does not restate that reply. The new lines name Claude, cursor, and codex without saying who wins [S38], and a blog for anyone starting with AI [S39]. The image and the page were not fetched. Not a rate.
 - **2026-12-06.** Before, the lines were a post-quantum migration forecast [S34] and an eBPF list that cuts off [S35]. After, he does not restate them. The only new row does not name a tool [S37]. Not a rate.
 - **2026-12-05.** Before, the increase reply named no price and a Linux note said not to kill -9 a database first [S32][S33]. After, he does not restate those lines. The new lines are a post-quantum migration forecast [S34] and an eBPF-over-sidecars list that cuts off [S35]. A reply says a sensitive migration is not a code change [S36]. Not a rate.
@@ -149,6 +154,7 @@ status: verified
 - **2026-11-29.** Before, the public line was that the 12-term list is fundamentals, not an agent guide [S23][S24]. After, the new line is how to explain a switch: impact, tradeoffs, and owned work [S25]. The hike range [S26] is a reply, not a placement statistic. The Jira-to-Claude warning [S17] is not withdrawn.
 
 ## Changelog
+- **2026-12-08.** 10-person team becomes one person and agents. He tried Mirasim. He does not say he built it [S40]. Claude Code to build, Codex to review, switching loses context [S41]. Mira manages shared context [S42]. $15 free credits is a promo, not a rate [S43]. NAT is a topic label, not a lesson [S44]. Image posts were not read. Bootcamp conflict [S2] stays. The senior-versus-junior line [S38] is not restated and is not withdrawn.
 - **2026-12-07.** Senior without AI versus junior with Claude, cursor, and codex. Image not fetched [S38]. Blog pointer, page not fetched [S39]. Not a rate. The try reply is not restated.
 - **2026-12-06.** A reply says he will give it a try [S37]. No tool and no rate. Post-quantum and eBPF are not restated.
 - **2026-12-05.** Post-quantum migration is his forecast [S34]. eBPF over sidecars, text cuts off [S35]. Sensitive migration is not a code change [S36]. Not a rate.
