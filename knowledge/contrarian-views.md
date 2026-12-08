@@ -166,3 +166,15 @@ Arnav says unit-test coverage is too atomic [arnav-gupta R-72]. He does not rest
 Levels says marked AI posts are not so bad and that AI reply spam is the problem [pieter-levels S70]. Goldie says no rankings are guaranteed and to check every page before it goes live [julian-goldie S80], in the same capped window as income-shaped hooks. Those prompts are not opportunities.
 
 Suman's older reply says CPU is compressible and memory is incompressible [suman-chakraborty S23]. That is one sentence, not a method, and he stays partial.
+
+## 2026-12-08 additions
+
+Srinivas says video generation models will soon be irrelevant because models in a good harness are getting good at simulations with pure code [aravind-srinivas S92]. That is his prediction. The link was not fetched.
+
+Saboo says a software factory is not one shared build. It is multi-agent harness loops [shubham-saboo S62]. Pavan says not to scrap CI/CD, and that a human stays on the plan and on the merge [pavan-belagatti S42]. Both sentences are theirs.
+
+Theo says T3 Code still has no built-in computer use [theo-browne S98]. Steinberger says his OpenClaw can do anything because he can pick the model [peter-steinberger S73]. CLI-first is not withdrawn [peter-steinberger S5].
+
+Ondrej says he would not care if he lost access to OpenAI products [david-ondrej S53]. The never-says-no ad is not withdrawn. Goldie says one result is not a promise [julian-goldie S94], in the same capped window as a $39 a month sale [julian-goldie S93]. Those prompts are not opportunities.
+
+Neo Kim says DevOps will be the only engineering role AI will not replace [neo-kim S61]. That claim is his. The list is not a method.

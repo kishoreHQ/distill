@@ -8,7 +8,7 @@ other_identities: [https://ugcpulse.app]
 website: https://ugcpulse.app
 organization:            # self-described agent-led consumer app studio; name not verified
 role:                    # self-described "chief distribution officer" (bio wording); not verified
-research_date: 2026-12-07
+research_date: 2026-12-08
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -31,6 +31,7 @@ status: partial
 - Communities: Bengaluru startup scene; Gujarat manufacturing contacts (offers RL-data access) (see posts.jsonl 2026-11-15).
 
 ## C. Core philosophy
+- **2026-12-08.** He is not promoted. He stays partial. One daily row and 25 deepen rows, oldest 2026-03-14. The daily row says v deep [S31] (https://x.com/vatsal_sanghvi/status/2129975973554860155). The parent was not fetched. The deepen rows are personal or thin. He says an experienced friend thinks everything can be done with claude or some agent, in his spelling, and that they are kinda stupid, in his wording, spending so much time doing things in a hybrid manner, and that they extensively use AI and the team is on max plans [S32] (https://x.com/vatsal_sanghvi/status/2032888490493620725). The stored text cuts off. That is not a method. He says most of his dating-app matches are because he is a founder, and that almost 70% fall into job asks or journey questions [S33] (https://x.com/vatsal_sanghvi/status/2033126795571249506). The 70% is his. The stored text cuts off. That post is personal. He asks how people run ads at scale on Meta with the ads manager [S34] (https://x.com/vatsal_sanghvi/status/2033577408843182575). A question, not a method. He says most housing and rental startups are a big shit show and tags nobrokercom [S35] (https://x.com/vatsal_sanghvi/status/2033937812857528714). The image was not read. Not a product he built. The other deepen rows are personal: a Sunday detox, a friend rebuilding a circle, walks, and short replies. No product principle. Research status stays partial. [observed statement]
 - **2026-12-07.** He does not restate the Sanskrit verse [S27] or the line that happy people are attractive [S28]. One row says sunday motivation [S29] (https://x.com/vatsal_sanghvi/status/2129440679319458226). The link was not fetched. The other row is mentions only [S30] (https://x.com/vatsal_sanghvi/status/2129561843786285216). No product principle. He is not promoted. Research status stays partial. [observed statement]
 - **2026-12-06.** He is not promoted. One row is a Sanskrit verse he does not gloss [S27] (https://x.com/vatsal_sanghvi/status/2129249059580051829). The other says happy people are attractive [S28] (https://x.com/vatsal_sanghvi/status/2129158429168353423). No product principle. [observed statement]
 - **2026-12-05.** He is not promoted. He says December has been a little crazy, that work is all over the place because of experiments, that two friends are getting married, and that it feels odd to still be figuring things out [S25] (https://x.com/vatsal_sanghvi/status/2128776642248249625). He says he will find a way through a hard problem if he is determined enough [S26] (https://x.com/vatsal_sanghvi/status/2128891831765340252). No product principle. [observed statement]
@@ -50,6 +51,7 @@ status: partial
 - Large share of posts are personal/lifestyle (coffee, life reflections) - low signal.
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-08.** v deep, parent not fetched [S31]. A hybrid-versus-agent complaint that cuts off [S32]. A dating note, 70% is his [S33]. An ads-manager question [S34]. A housing complaint [S35]. The image was not read. Personal or thin. Not promoted.
 - **Voice, 2026-12-07.** Sunday motivation, link not fetched [S29], and a mentions-only row [S30]. No product. Not promoted.
 - **Voice, 2026-12-06.** A verse without a gloss [S27] and a one-line remark [S28]. No product. Not promoted.
 - **Tools, 2026-12-05.** No new tool [S25][S26]. Not a promotion.
@@ -82,6 +84,7 @@ status: partial
 - Cost: AI video tools + small ad spend. Complexity: medium. Risks: platform policy on AI UGC; ad fatigue. Metric: CTR, install CPA.
 
 ## F. Evidence summary
+- **2026-12-08 refresh.** Appended 26 posts (1 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 186 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. Deepen rows go back to 2026-03-14. Not promoted.
 - **2026-12-07 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 160 rows. Window 2026-12-05T22:11:58Z to 2026-12-07T00:11:58.485Z, collected 2026-12-07T00:11:58.485Z. Not promoted.
 - **2026-12-06 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 158 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z. Not promoted.
 - **2026-12-05 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 156 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z. Not promoted.
@@ -103,6 +106,7 @@ status: partial
 - Conflicts: advice on UGC/distribution aligns with UGC Pulse product [S2].
 
 ## H. Practical applications for Kishore
+- **2026-12-08.** The deepen rows do not name a product to build. The 70% [S33] is his and is personal. The ads line [S34] is a question. The hybrid line [S32] cuts off. He stays partial. Not promoted.
 - **2026-12-07.** The motivation line [S29] and the mentions-only row [S30] are not a product method. He stays partial. Not promoted.
 - **2026-12-06.** The verse [S27] and the remark [S28] are not a product method. He stays partial.
 - **2026-12-05.** The experiment line [S25] does not name the experiments. He stays partial.
@@ -118,6 +122,7 @@ status: partial
 - Board eligibility: startup (distribution/app-factory), creator (UGC/hook workflows). Confidence medium.
 
 ## I. Profile evolution
+- **2026-12-08.** Before, the lines were sunday motivation and mentions only [S29][S30]. After, he does not restate them. The daily row is v deep [S31] (https://x.com/vatsal_sanghvi/status/2129975973554860155). The parent was not fetched. The deepen sample back to 2026-03-14 is personal or thin [S32][S33][S34][S35]. The automation rule [S3] is not restated and is not withdrawn. The chart counts [S16] are not restated and are not withdrawn. Research status stays partial. Not promoted.
 - **2026-12-07.** Before, the lines were a Sanskrit verse and a remark [S27][S28]. After, he does not restate them. The new rows are sunday motivation with an unfetched link [S29] and mentions only [S30]. Research status stays partial. Not promoted.
 - **2026-12-06.** Before, the lines were personal and unnamed experiments [S25][S26]. After, he does not restate them. The new lines are a Sanskrit verse [S27] and a remark that happy people are attractive [S28]. Research status stays partial. Not promoted.
 - **2026-12-05.** Before, a YC count cut off and a deepen pass returned no older posts [S22]. After, he does not restate that count. The new lines are personal [S25][S26]. Research status stays partial. Not promoted.
@@ -134,6 +139,7 @@ status: partial
 - **2026-11-29.** Before, good consumer products improve an existing behaviour [S12], and automation cannot replace finding what works [S3]. After, this window does not revise those lines. The new sentence is to take the takeover story less seriously [S14]. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-08.** Not promoted. Appended 26 (1 daily, 25 deepen), oldest 2026-03-14. Personal or thin. Hybrid complaint cuts off [S32]. 70% is his [S33]. He stays partial.
 - **2026-12-07.** Not promoted. Sunday motivation, link not fetched [S29]. One row is mentions only [S30]. No product principle.
 - **2026-12-06.** Not promoted. A Sanskrit verse with no gloss [S27]. Happy people are attractive [S28]. No product principle.
 - **2026-12-05.** Not promoted. Experiments, unnamed [S25]. A determination line [S26]. No product principle.

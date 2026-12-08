@@ -173,3 +173,16 @@ Goldie says no income is guaranteed [julian-goldie S72]. The collection was capp
 - **Strata and LLPlayer.** An aggregator post says Strata runs local models with a one-click installer [x-githubprojects S36] and that LLPlayer plays two subtitle tracks [x-githubprojects S35]. The repos were not fetched. Feed items, not recommendations.
 
 Goldie says no rankings are guaranteed [julian-goldie S80]. The collection was capped at 50. Hooks in the same window are not opportunities.
+
+## 2026-12-08 names
+
+- **Perplexity security agents.** Srinivas says agents handle nearly all day-to-day security operations, with human approval for consequential actions [aravind-srinivas S87]. Those are his. Employer product. Not a procedure.
+- **Bumblebee.** He says they built and open-sourced Bumblebee, a lightweight scanner, after supply-chain attacks on packages he names [aravind-srinivas S90]. The sentence cuts off. The repo was not fetched. Not a procedure.
+- **5 Days of AI, evals.** Saboo says the course is 100% free and about evals for agents [shubham-saboo S59]. He says to use /swarms with /teamwork [shubham-saboo S61]. Employer product. The course page was not fetched.
+- **T3 Code gaps.** Theo says there is no built-in computer use, no built-in Chrome control, weak onboarding, and no thread grouping [theo-browne S98]. He states upwards of a billion tokens a day [theo-browne S101]. Those figures are his. That does not settle telemetry.
+- **Mole updates, no price.** Tw93 describes five Mole updates and states no dollar price [tw93 S74]. The iPhone version is not called Mole [tw93 S76]. yado is a name only [tw93 S77]. The free CLI is not withdrawn. The collection was capped at 50.
+- **Mira.** Mishra says he tried Mirasim and that a person is brought in when a decision needs approval [akhilesh-mishra S40]. He does not say he built it. A $15 credit line is a promo, not a rate [akhilesh-mishra S43].
+- **Don't Be Michael and HedgeDoc.** An aggregator post describes a desktop office of Claude Code agents [x-githubprojects S59] and shared markdown notes [x-githubprojects S56]. The repos were not fetched. Feed items, not recommendations.
+- **icm-architect.** An aggregator day list names RinDig/icm-architect [gittrend S36]. The repo was not fetched. A feed item, not a recommendation.
+
+Goldie says one result is not a promise [julian-goldie S94]. The collection was capped at 50. The $39 a month sale is not an opportunity [julian-goldie S93].

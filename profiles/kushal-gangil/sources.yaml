@@ -654,3 +654,79 @@
   excerpt: "this format throughout our school life"
   original: true
   confidence: medium
+- id: S66
+  url: "https://x.com/techyoutbe/status/2129993177428107573"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He offers 41 free copies of his AI Security Visual Playbook and says it explains protecting AI applications and data visually. The 41 is his. A free playbook is a promo, not an opportunity and not a security procedure. The image was not read. The page was not fetched."
+  excerpt: "41 FREE copies of my AI Security Visual Playbook!"
+  original: true
+  confidence: high
+
+- id: S67
+  url: "https://x.com/techyoutbe/status/2129990870921568530"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He posts an MLOps Engineer Roadmap for Beginners, 2027, as a numbered list of stages from Python and Linux through an end-to-end project. The close says to start with one simple model, then build, deploy, monitor, and improve the system around it. A list. Not a system he says he operates. Lists do not promote him."
+  excerpt: "Start with one simple model. Build, deploy, monitor, and improve the complete system around it."
+  original: true
+  confidence: high
+
+- id: S68
+  url: "https://x.com/techyoutbe/status/2129930732676252088"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A caption asks how to secure MCP, tools, and AI agents, and links an image. The image was not read. Not expanded into steps. Not a security procedure."
+  excerpt: "How to secure MCP, tools & AI Agents?"
+  original: true
+  confidence: high
+
+- id: S69
+  url: "https://x.com/techyoutbe/status/2129931942640721947"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says that is true, but a true engineer covers the gaps others missed to follow. The parent was not fetched. One reply is not a repeated principle."
+  excerpt: "true engineer cover the gaps what others missed to follow"
+  original: true
+  confidence: high
+
+- id: S70
+  url: "https://x.com/techyoutbe/status/2129990333698281972"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says let's make it atleast 1M. The unit is not named. The parent was not fetched."
+  excerpt: "let's make it atleast 1M"
+  original: true
+  confidence: high
+
+- id: S71
+  url: "https://x.com/techyoutbe/status/2129818432841671018"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says both are free from org and that he planned both step by step to go through the complete content. The org is not named. The parent was not fetched. Not an employer."
+  excerpt: "For me both are free from org"
+  original: true
+  confidence: high
+
+- id: S72
+  url: "https://x.com/techyoutbe/status/2129922902271373714"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A caption is titled AI Security, step by step, what to focus, and links an image. The image was not read. Not a procedure and not an opportunity."
+  excerpt: "AI Security (Step by Step) - What to focus?"
+  original: true
+  confidence: high

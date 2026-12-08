@@ -773,3 +773,103 @@
   excerpt: "My sleep is perfect what are you talking about"
   original: true
   confidence: medium
+- id: S78
+  url: "https://x.com/levelsio/status/2130017939428651376"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A post is only an @blocked4aireply mention. It states no new count, no MRR, and no handoff receipt."
+  excerpt: "@massi_corveth @blocked4aireply"
+  original: true
+  confidence: high
+- id: S79
+  url: "https://x.com/levelsio/status/2130017982437015719"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says Thx nuked him. The parent was not fetched. That sentence is not a list count and not an MRR."
+  excerpt: "Thx nuked him"
+  original: true
+  confidence: high
+- id: S80
+  url: "https://x.com/levelsio/status/2130000333783097735"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says if you can't see this is AI, you're extremely blind or low IQ. The parent was not fetched. That is not the AI-reply-spam line and not an MRR."
+  excerpt: "If you can't see this is AI, you're extremely blind or low IQ"
+  original: true
+  confidence: high
+- id: S81
+  url: "https://x.com/levelsio/status/2129893975863824604"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A diet reply lists whole foods and cuts off at Try. The parent was not fetched. This file does not treat it as a method. Not an MRR."
+  excerpt: "Eat whole foods, meat and vegetables, some fish, eggs, nuts, fruit, water or sparkling water, olive oil, butter, ghee, beef tallow"
+  original: true
+  confidence: high
+- id: S82
+  url: "https://x.com/levelsio/status/2129993664399118509"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says it might take 3-6 months of consistent clean diet and exercise. The parent was not fetched. This file does not treat it as a method."
+  excerpt: "3-6 months of consistent clean diet and exercise"
+  original: true
+  confidence: high
+- id: S83
+  url: "https://x.com/levelsio/status/2130027634847519191"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says do not take sleeping pills. The parent was not fetched. This file does not treat it as a method. Not an MRR."
+  excerpt: "DO NOT TAKE SLEEPING PILLS"
+  original: true
+  confidence: high
+- id: S84
+  url: "https://x.com/levelsio/status/2130016843570278665"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says stay away from painkillers. The parent was not fetched. The link was not read. This file does not treat it as a method."
+  excerpt: "You should especially stay away from painkillers yes"
+  original: true
+  confidence: high
+- id: S85
+  url: "https://x.com/levelsio/status/2130027540882538905"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says fire your doctor and asks where your T is. The parent was not fetched. The marker link was not read. This file does not treat it as a method."
+  excerpt: "Fire your doctor"
+  original: true
+  confidence: high
+- id: S86
+  url: "https://x.com/levelsio/status/2129906138275864638"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He asks if he can open a Thai bank account on a tourist visa in 2026, and which banks. That question is not an MRR."
+  excerpt: "Can I open a Thai bank account on tourist visa in 2026?"
+  original: true
+  confidence: high
+- id: S87
+  url: "https://x.com/levelsio/status/2129892425607020651"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says it is all crowdsourced and mostly true. The parent was not fetched. He does not name the product. Not an MRR."
+  excerpt: "it's all crowdsourced and mostly true"
+  original: true
+  confidence: high

@@ -209,3 +209,68 @@
   excerpt: "about to find out what sunday afternoon naps feel like"
   original: true
   confidence: high
+- id: S22
+  url: "https://x.com/Ozacle23/status/2129904956211945558"
+  author: "Ojasvika (Oz)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "She says she just launched a larger screen for minimi. A product mention of a screen, because the post says she launched it. The image was not read. No surname. She stays partial. Not promoted."
+  excerpt: "just launched a larger screen for minimi"
+  original: true
+  confidence: high
+
+- id: S23
+  url: "https://x.com/Ozacle23/status/2129889909330608345"
+  author: "Ojasvika (Oz)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "She says she is breaking her silence on what is up and tags minimi_ai. The image was not read. The text does not say what is up and does not say she launched a screen. No surname."
+  excerpt: "breaking my silence on what is up"
+  original: true
+  confidence: high
+
+- id: S24
+  url: "https://x.com/Ozacle23/status/2129766252235333942"
+  author: "Ojasvika (Oz)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "She writes a personal compass for big decisions: do what you would want your daughter to do. Personal. Not a product principle. Not promoted."
+  excerpt: "what would you want your daughter to do if she were in your shoes?"
+  original: true
+  confidence: high
+
+- id: S25
+  url: "https://x.com/Ozacle23/status/2129938478314168740"
+  author: "Ojasvika (Oz)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "She says she is trying to get her retired dad a job as a voice actor. The image was not read. Personal. The text does not state a surname."
+  excerpt: "tryin to get my retired dad a job...as a voice actor"
+  original: true
+  confidence: high
+
+- id: S26
+  url: "https://x.com/Ozacle23/status/2129943826416697663"
+  author: "Ojasvika (Oz)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "She says he kept his dream of becoming a voice actor aside because he wanted to educate her and her brother first. Personal. The text does not state a surname."
+  excerpt: "he kept his dream of becoming a voice actor aside"
+  original: true
+  confidence: high
+
+- id: S27
+  url: "https://x.com/Ozacle23/status/2129892447031566667"
+  author: "Ojasvika (Oz)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply tags minimi_ai and says its real. The parent was not fetched, so what is real is not in the text."
+  excerpt: "its real"
+  original: true
+  confidence: high
