@@ -604,3 +604,57 @@
   original: true
   confidence: medium
 
+- id: S61
+  url: "https://x.com/systemdesignone/status/2129932329262997856"
+  author: "Neo Kim"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "His claim. He says DevOps will be the only engineering role AI won't replace, and to learn these 15 concepts to get started. The numbered posts are titles with one-line glosses and links, from Docker through Lambda. A list, not a new method. The pages were not fetched. He does not say he built those systems."
+  excerpt: "DevOps will be the only engineering role AI won't replace."
+  original: true
+  confidence: high
+
+- id: S62
+  url: "https://x.com/systemdesignone/status/2129985230761009514"
+  author: "Neo Kim"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says you need an AI boss, not another AI assistant, and that someone built an AI boss called Color, with its own computer, a face, and a voice. He says Color helps get unfinished work done. He does not say he built Color."
+  excerpt: "Apparently, someone built an AI boss for this. It's called Color."
+  original: true
+  confidence: high
+
+- id: S63
+  url: "https://x.com/systemdesignone/status/2129984967543488607"
+  author: "Neo Kim"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says an AI that keeps track of things he has forgotten is useful and saves back and forth. The parent was not fetched. He does not say he built Color."
+  excerpt: "Having an AI keep track of things I've forgotten is actually pretty useful."
+  original: true
+  confidence: high
+
+- id: S64
+  url: "https://x.com/systemdesignone/status/2130014922389983578"
+  author: "Neo Kim"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says system scalability was hard until he learned these 11 techniques, and links a page. The page was not fetched. The 11 techniques are not in the text. Not a new method."
+  excerpt: "system scalability was HARD until I learned these 11 techniques"
+  original: true
+  confidence: high
+
+- id: S65
+  url: "https://x.com/systemdesignone/status/2129932377879105573"
+  author: "Neo Kim"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He asks what else should make this list, asks for a repost to help others learn DevOps, and says the account will help people get there. A call to action. Not a new method."
+  excerpt: "What else should make this list?"
+  original: true
+  confidence: high

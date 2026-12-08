@@ -298,3 +298,57 @@
   excerpt: "@anteeqboiii @reddy2go"
   original: true
   confidence: high
+- id: S31
+  url: "https://x.com/vatsal_sanghvi/status/2129975973554860155"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "The only daily row. A reply says v deep. The parent was not fetched. No product principle. He stays partial. Not promoted."
+  excerpt: "v deep"
+  original: true
+  confidence: high
+
+- id: S32
+  url: "https://x.com/vatsal_sanghvi/status/2032888490493620725"
+  author: "Vatsal Sanghvi"
+  published: "2026-03-14"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says an experienced friend thinks everything can be done with claude or some agent, in his spelling, and that they are kinda stupid, in his wording, spending so much time doing things in a hybrid manner. The next lines say they extensively use AI and the team is on max plans, and the stored text cuts off. Not a method. Personal or thin. Not promoted."
+  excerpt: "everything can be done with claude or some agent"
+  original: true
+  confidence: high
+
+- id: S33
+  url: "https://x.com/vatsal_sanghvi/status/2033126795571249506"
+  author: "Vatsal Sanghvi"
+  published: "2026-03-15"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says most of his dating-app matches are because he is a founder and because he does not have a life outside work, gym, and sport, and that almost 70% fall into job asks or journey questions. The 70% is his. The stored text cuts off at in either. Personal. Not promoted."
+  excerpt: "almost 70% of my matches"
+  original: true
+  confidence: high
+
+- id: S34
+  url: "https://x.com/vatsal_sanghvi/status/2033577408843182575"
+  author: "Vatsal Sanghvi"
+  published: "2026-03-16"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He asks how people run ads at scale on Meta with the ads manager. A question. Not a method and not a product he built."
+  excerpt: "how tf do people run ads at scale on meta with the shit af ads manager?"
+  original: true
+  confidence: high
+
+- id: S35
+  url: "https://x.com/vatsal_sanghvi/status/2033937812857528714"
+  author: "Vatsal Sanghvi"
+  published: "2026-03-17"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says most housing and rental startups are a big shit show and tags nobrokercom. The image was not read. Not a product he built. Personal or thin."
+  excerpt: "most housing/rental startups are a big shit show"
+  original: true
+  confidence: high

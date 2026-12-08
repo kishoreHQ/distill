@@ -128,3 +128,134 @@
   excerpt: "game development at this scale is not profitable for indie devs and small companies."
   original: true
   confidence: medium
+- id: S14
+  url: "https://x.com/wojakcodes/status/2129974256826270115"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says that when a task might hit his usage limit he asks Claude for a milestones-based plan in an md file, updates the plan when a milestone succeeds, and switches to another agent with that file if it fails. A workflow he states. The image was not read. Not a product he says he built."
+  excerpt: "I ask Claude to make milestones based plan in an md file."
+  original: true
+  confidence: high
+
+- id: S15
+  url: "https://x.com/wojakcodes/status/2129997136024756245"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says Microsoft tested a setup called freehand: one bash tool, a 200-word prompt, and a model with it's own notes, in his spelling. He says it did better than the official Claude Code, Codex, and Gemini CLI setups and cost about half. The stored text cuts off at you can't use it for your average. He does not say he built freehand. Those comparisons are his."
+  excerpt: "microsoft tested a very simple setup called freehand"
+  original: true
+  confidence: high
+
+- id: S16
+  url: "https://x.com/wojakcodes/status/2129893295811920081"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says an app builder is shutting down after a $100m valuation, 15 months later. He says Anything's editor goes off dec 11 and hosted apps go offline jan 4, and that people who vibecoded on it should export the zip, push it to their own GitHub, and learn to deploy without them. Those figures and dates are his. He does not say he built Anything."
+  excerpt: "$100m valuation. 15 months later, the app builder is shutting down."
+  original: true
+  confidence: high
+
+- id: S17
+  url: "https://x.com/wojakcodes/status/2129862846809035232"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says he wrote lots of code for the sake of writing it, not to make money, and that AI has made it 100x better. The 100x is his. The image was not read. Not a product and not a legal name."
+  excerpt: "I wrote lots of code just for the sake of writing it, not to make money."
+  original: true
+  confidence: high
+
+- id: S18
+  url: "https://x.com/wojakcodes/status/2129998183464161386"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says it is kinda risky and that he has heard Google randomly bans accounts over such things. The image was not read, so such things is not in the text. Not a procedure."
+  excerpt: "Google randomly bans accounts over such things"
+  original: true
+  confidence: high
+
+- id: S19
+  url: "https://x.com/wojakcodes/status/1828134683424760195"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2024-08-26"
+  researched: "2026-12-08"
+  type: x_post
+  description: "In 2024 he describes himself as an electronics engineer student. The image was not read. Not a legal name. Not a product he built. He stays partial."
+  excerpt: "As an electronics engineer student, this sounds so cool"
+  original: true
+  confidence: high
+
+- id: S20
+  url: "https://x.com/wojakcodes/status/1828039439395811592"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2024-08-26"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A 2024 reply says that if someone is doing simple and repetitive work, they will get easily replaced by AI. The parent was not fetched. Not a product he built."
+  excerpt: "if one is doing simple and repetitive work, then they'll get easily replaced by AI."
+  original: true
+  confidence: high
+
+- id: S21
+  url: "https://x.com/wojakcodes/status/1828354849370517780"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2024-08-27"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A 2024 reply says he will be 22 soon and that he wants to stay healthy, earn decent money, and live with his family. That age claim is his. Personal. Not a legal name."
+  excerpt: "I'll be 22 soon"
+  original: true
+  confidence: high
+
+- id: S22
+  url: "https://x.com/wojakcodes/status/2130001160350445927"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A reply says it is supported and links a post. The parent was not fetched, so what is supported is not in the text. Not a product he says he built."
+  excerpt: "it's supported"
+  original: true
+  confidence: high
+
+- id: S23
+  url: "https://x.com/wojakcodes/status/1828339773238296585"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2024-08-27"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A 2024 post says software is just a fad for people who can't do maths, physics, and electronics. The image was not read. Not a product he built and not a legal name."
+  excerpt: "Software is just a fad for people who can't do Maths, Physics, Electronics, etc."
+  original: true
+  confidence: high
+
+- id: S24
+  url: "https://x.com/wojakcodes/status/2129874210025824537"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He complains about LinkedIn's email-notification UX. The image was not read. Not a product he built."
+  excerpt: "linkedin has the most obnoxious and hideous UX for email notifications."
+  original: true
+  confidence: high
+
+- id: S25
+  url: "https://x.com/wojakcodes/status/2129997140743356471"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He points at a link for more results. The page was not fetched. He does not name a product he built."
+  excerpt: "You can find more results here:"
+  original: true
+  confidence: high

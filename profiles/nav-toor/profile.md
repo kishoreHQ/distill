@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/navtoor]
 website: https://linktr.ee/navtoor
 organization:
 role: AI content creator (self-described; sponsorships)
-research_date: 2026-12-06
+research_date: 2026-12-08
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -30,6 +30,7 @@ status: verified
 - No evidence of building products or technical systems.
 
 ## C. Core philosophy
+- **2026-12-08.** Four narrative posts. He says humans learn by imagining what happens next, and that Embo showed their robot brain does the same. He describes Cortex as a 35B parameter world model that simulates reality from a humanoid robot's perspective in real time [S35] (https://x.com/heynavtoor/status/2129997069817684389). The stored text cuts off at the robot practices skills in its own. The 35B is his description. He does not say he built Cortex or Embo. He says the bar has been emails and admin, and that Viktor Jobs flips it: you give him an outcome, not a task [S36] (https://x.com/heynavtoor/status/2129984625930100988). The stored text cuts off at the decisions that. He does not say he built Viktor Jobs. He says in 2011 Microsoft paid $8.5 billion for Skype, that it was the biggest deal in Microsoft's history, and that Microsoft switched it off in 2025 [S37] (https://x.com/heynavtoor/status/2129942767048778234). He names Niklas Zennström and Janus Friis. The stored text cuts off. The $8.5 billion is his account of Microsoft's deal, not a figure about him. Those figures are his. This repo did not check them. He says Apple's biggest acquisition nearly blew up because of a drunken video, names Dr. Dre, and says in May 2014 Apple was secretly talking about buying Beats [S38] (https://x.com/heynavtoor/status/2129923542280176097). The stored text cuts off at music boss Jimmy. No price is in the stored text. He does not say he built Beats. Not an opportunity. No new method. [observed statement]
 - **2026-12-06.** No tool list in this window. He says the spaghetti test is officially retired, that in 2023 AI Will Smith couldn't eat spaghetti without his face melting, that 2025 looked real and avatars could talk, and that in 2026 you can literally FaceTime him [S32] (https://x.com/heynavtoor/status/2129239738091769862). He ends with Pretty sure this is how we'll talk. The clip was not fetched. That is not a product recommendation. He retells Google buying DeepMind in 2014 for a reported $500 million or more, and says Mark Zuckerberg had reportedly offered more [S33] (https://x.com/heynavtoor/status/2129206680730886393). The stored text stops at Elon Musk and. He retells Microsoft offering a 28-year-old $160 million in 1997, the founder asking for $700 million, and Microsoft reportedly paying about $400 million, and he names Hotmail and Sabeer Bhatia [S34] (https://x.com/heynavtoor/status/2129187789120168017). Those amounts are his. This repo did not check them. He does not say he built DeepMind or Hotmail. Not an opportunity. [observed statement]
 - **2026-12-04.** Two more founder retellings, with his figures. He says a Cisco vice president quit in 2011 after Cisco said no, about 40 engineers followed, the app was Zoom, and the US turned down Eric Yuan's visa eight times [S30] (https://x.com/heynavtoor/status/2128460699454390680). The text stops at "He barely". He says the site after a Paul Graham rejection sold for $10 million and is worth about $18.8 billion, and that it was Reddit [S31] (https://x.com/heynavtoor/status/2128490432816685196). The stored text ends at Steve Huffman and Alexis Ohanian. Those amounts are his. This repo did not check them. Not an opportunity. Replies say the same kind of locks protect bank apps and chats [S27] (https://x.com/heynavtoor/status/2128459481352937915), that stablecoins are now the dollar's best customer [S28] (https://x.com/heynavtoor/status/2128459947956707469), and that this is the longest bear market ever [S29] (https://x.com/heynavtoor/status/2128460447611600937). The parents were not fetched. Those lines are his. [observed statement]
 - **2026-12-03.** He describes Anna as a family calendar AI [S25] (https://x.com/heynavtoor/status/2128141962184446368). He states Eon at $4B a year ago and $7B now, with ARR up 10x [S26] (https://x.com/heynavtoor/status/2128161801997275645). Those figures are his summary. The filing was not fetched. Not an opportunity. [observed statement]
@@ -43,6 +44,7 @@ status: verified
 - Only content strategy can be inferred (our interpretation): storytelling + practical free tools + consistency. One early prompting opinion: don't have AI write its own prompts [S7].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-08.** Skype and Beats retellings [S37][S38]. The $8.5 billion is his. Cortex 35B is his description of Embo's model [S35]. Viktor Jobs is his description of someone else's product [S36]. He does not say he built them. The stored text cuts off. Not a method.
 - **Voice, 2026-12-06.** A video observation [S32] and two acquisition retellings [S33][S34]. No tool list. The dollar figures are his. A mention in this window is not a recommendation.
 - **Voice, 2026-12-04.** Zoom and Reddit retellings [S30][S31]. The dollar figures are his. The crypto replies [S27][S28][S29] are not a method.
 - **Tools, 2026-12-03.** Anna and Eon, as he describes them [S25][S26]. Not verified.
@@ -72,6 +74,7 @@ status: verified
 - **Success metric:** median impressions/post, follower growth/week.
 
 ## F. Evidence summary
+- **2026-12-08 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 168 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. The dollar figure is his. The stored text cuts off.
 - **2026-12-06 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 164 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z. The acquisition figures are his retellings and were not checked. The DeepMind text stops at Elon Musk and. No tool list.
 - **2026-12-04 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 161 rows. Window 2026-12-02T22:20:09Z to 2026-12-04T00:20:09.324Z, collected 2026-12-04T00:20:09.324Z. The acquisition figures are his retellings and were not checked. The Zoom text stops early.
 - **2026-12-03 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 156 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
@@ -92,6 +95,7 @@ status: verified
 - **Conflicts:** paid partnerships — tool recommendations may be sponsored [S2].
 
 ## H. Practical applications for Kishore
+- **2026-12-08.** Do not repeat the $8.5 billion line [S37] (https://x.com/heynavtoor/status/2129942767048778234) as checked history. Those figures are his. Cortex [S35] and Viktor Jobs [S36] are not products he says he built. The stored text cuts off. Not an opportunity.
 - **2026-12-06.** Do not repeat the $500 million line [S33] or the $160 million, $700 million, and $400 million lines [S34] as checked history. The spaghetti post [S32] is not a product to adopt.
 - **2026-12-04.** Do not repeat the $10 million line or the $18.8 billion line [S31] as checked history. The Zoom visa count [S30] was not checked. The bear-market line [S29] is not a trade.
 - **2026-12-03.** The Eon valuation [S26] is his summary. It is not a market number and not an opportunity.
@@ -103,6 +107,7 @@ status: verified
 - **Board eligibility:** creator only (format case study). Not a source of technical or business advice.
 
 ## I. Profile evolution
+- **2026-12-08.** Before, DeepMind [S33] (https://x.com/heynavtoor/status/2129206680730886393) and Hotmail [S34] (https://x.com/heynavtoor/status/2129187789120168017) were the retellings, and the spaghetti post [S32] was an observation. After, Skype [S37] (https://x.com/heynavtoor/status/2129942767048778234) and Beats [S38] (https://x.com/heynavtoor/status/2129923542280176097) are two more retellings. Embo Cortex [S35] and Viktor Jobs [S36] are descriptions of other people's products. He does not say he built them. No new method. The $8.5 billion is his account of Microsoft's deal.
 - **2026-12-06.** Before, Zoom [S30] (https://x.com/heynavtoor/status/2128460699454390680) and Reddit [S31] (https://x.com/heynavtoor/status/2128490432816685196) were the retellings. After, DeepMind [S33] (https://x.com/heynavtoor/status/2129206680730886393) and Hotmail [S34] (https://x.com/heynavtoor/status/2129187789120168017) are two more, and the spaghetti post [S32] (https://x.com/heynavtoor/status/2129239738091769862) is an observation. No new method. No tool he argues for.
 - **2026-12-04.** Before, the feed was founder retellings and product mentions [S25][S26]. After, Zoom [S30] and Reddit [S31] are two more retellings. The Zoom text stops early. The new reply lines are locks on bank apps [S27], stablecoins as a dollar customer [S28], and a longest-bear-market label [S29]. No new method.
 - **2026-12-03.** Before, the profile was a story feed. After, Anna [S25] and the Eon figures [S26] are more of that feed. The figures were not checked.
@@ -120,6 +125,7 @@ status: verified
 - **2026-11-29.** No change to the audience-building lines already in the profile. The new material is a medical-model pointer [S14] and valuation stories [S15]. The dollar figures are not audited here.
 
 ## Changelog
+- **2026-12-08.** Skype $8.5 billion is his account of Microsoft's deal, not checked [S37]. Beats retelling, no price in the stored text, cuts off at Jimmy [S38]. Cortex 35B is his description of Embo's model [S35]. Viktor Jobs is someone else's product in his wording [S36]. Not an opportunity. No new method.
 - **2026-12-06.** Spaghetti-test observation, clip not fetched [S32]. DeepMind and Hotmail retellings, his figures, not checked [S33][S34]. No tool list. Not opportunities.
 - **2026-12-04.** Zoom and Reddit retellings, his figures, not checked [S30][S31]. Crypto replies are his [S27][S28][S29]. Not opportunities.
 - **2026-12-03.** Anna family AI [S25]. Eon $4B to $7B is his summary [S26]. Not an opportunity.

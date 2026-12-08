@@ -342,3 +342,46 @@
   excerpt: "Microsoft offered a 28-year-old $160 million for his startup."
   original: true
   confidence: high
+- id: S35
+  url: "https://x.com/heynavtoor/status/2129997069817684389"
+  author: "Nav Toor"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says humans learn by imagining what happens next before they act, and that Embo showed their robot brain does the same. He describes Cortex as a 35B parameter world model that simulates reality from a humanoid robot's perspective in real time. The stored text cuts off at the robot practices skills in its own. The 35B is his description. He does not say he built Cortex or Embo. Not a method."
+  excerpt: "Cortex is a 35B parameter world model"
+  original: true
+  confidence: high
+
+- id: S36
+  url: "https://x.com/heynavtoor/status/2129984625930100988"
+  author: "Nav Toor"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "He says the bar has been asking AI to manage emails and handle admin, and that Viktor Jobs flips it: you give him an outcome, not a task. He says Viktor Jobs figures out what needs to happen, works with your team, and builds his own tools. The stored text cuts off at the decisions that. He does not say he built Viktor Jobs. Not an opportunity."
+  excerpt: "Viktor Jobs flips it. you give him an outcome, not a task."
+  original: true
+  confidence: high
+
+- id: S37
+  url: "https://x.com/heynavtoor/status/2129942767048778234"
+  author: "Nav Toor"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A narrative. He says in 2011 Microsoft paid $8.5 billion for Skype, that it was the biggest deal in Microsoft's history, and that Microsoft switched it off in 2025. He names Niklas Zennström and Janus Friis. The stored text cuts off at They had. The $8.5 billion is his account of Microsoft's deal, not a figure about him. Those figures are his. Not checked. Not an opportunity."
+  excerpt: "In 2011, Microsoft paid $8.5 billion for Skype."
+  original: true
+  confidence: high
+
+- id: S38
+  url: "https://x.com/heynavtoor/status/2129923542280176097"
+  author: "Nav Toor"
+  published: "2026-12-07"
+  researched: "2026-12-08"
+  type: x_post
+  description: "A narrative. He says Apple's biggest acquisition nearly blew up because of a drunken video, names Dr. Dre, and says in May 2014 Apple was secretly talking about buying Beats. The stored text cuts off at music boss Jimmy. No price is in the stored text. He does not say he built Beats. Not checked. Not an opportunity."
+  excerpt: "In May 2014, Apple was secretly talking about buying Beats."
+  original: true
+  confidence: high
