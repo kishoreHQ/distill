@@ -533,3 +533,61 @@
   evidence:
   - profile: x-githubprojects
     source: S56
+
+- name: Perplexity for Security
+  note: "Srinivas says they are launching six pre-built Security Teammates and native connectors [aravind-srinivas S93]. Connector sessions grew 67x and incident tools 15.7x [aravind-srinivas S94]. Those figures are his. Employer product. Not a procedure."
+  evidence:
+  - profile: aravind-srinivas
+    source: S93
+  - profile: aravind-srinivas
+    source: S94
+- name: Nano Banana 3
+  note: "Saboo says Nano Banana 3 can split any image into editable layers inside Antigravity [shubham-saboo S67]. Employer product."
+  evidence:
+  - profile: shubham-saboo
+    source: S67
+- name: Pake menu bar
+  note: "Tw93 says Pake can put any site in the Mac menu bar or the Windows tray [tw93 S82]. That post states no price. The free CLI is not withdrawn."
+  evidence:
+  - profile: tw93
+    source: S82
+- name: executor
+  note: "Theo says he uses executor by Rhys Sullivan to connect Notion databases to T3 Code [theo-browne S108]. His setup. The collection was capped at 50."
+  evidence:
+  - profile: theo-browne
+    source: S108
+- name: Canva Cora
+  note: "Neo Kim says Cora is one agent over Canva's native format and that cost per task is down up to 95% since April [neo-kim S66]. That figure is his summary. He does not say he built it."
+  evidence:
+  - profile: neo-kim
+    source: S66
+- name: Rank OS
+  note: "Goldie says Claude does the thinking and Rank OS maps the site [julian-goldie S109]. Promotional. Not an opportunity. The collection was capped at 50."
+  evidence:
+  - profile: julian-goldie
+    source: S109
+- name: Homedroid
+  note: "An aggregator post says Homedroid installs one APK, no root, and runs Jellyfin [x-githubprojects S62]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: x-githubprojects
+    source: S62
+- name: Mountpoint for Amazon S3
+  note: "An aggregator post says Mountpoint mounts a bucket as a folder [x-githubprojects S63]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: x-githubprojects
+    source: S63
+- name: Aegis
+  note: "An aggregator post calls Aegis a free open-source Android 2FA app with encrypted backups [x-githubprojects S64]. The repo was not fetched. A feed item, not a procedure."
+  evidence:
+  - profile: x-githubprojects
+    source: S64
+- name: pi-freeflow
+  note: "An aggregator post names trefeon/pi-freeflow as a way to connect Pi to free models [gittrend S38]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: gittrend
+    source: S38
+- name: awesome-remote-job
+  note: "An aggregator day list leads with lukasz-madon/awesome-remote-job [gittrend S37]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: gittrend
+    source: S37

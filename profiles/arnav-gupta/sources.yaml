@@ -2282,3 +2282,93 @@
   excerpt: "Never once have my games glitched or crashed before 2023."
   original: true
   confidence: high
+- id: R-85
+  url: "https://x.com/championswimmer/status/2130350358035931531"
+  author: "Arnav Gupta"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says he gets about 2 messages a day offering $100 to $200 to post about an agent orchestrator or sandbox, calls that a bubble, and asks how sandbox startups expect that given his Railway badge. Those amounts are offers he says he receives, not his revenue. The badge does not state a job title. The Meta timeline is not retracted."
+  excerpt: "seeing my Railway badge how do sandbox startups expect me to do this?"
+  original: true
+  confidence: high
+- id: R-86
+  url: "https://x.com/championswimmer/status/2130414194541654111"
+  author: "Arnav Gupta"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A reply to a Railway mention says to open a template and share it, and that the other person will earn commission. He adds that we are generous like that. First person plural. He does not say I work at Railway. The Meta timeline is not retracted."
+  excerpt: "You will even earn commission from their usage. (Yes we are generous like that!)"
+  original: true
+  confidence: high
+- id: R-87
+  url: "https://x.com/championswimmer/status/2130419358312575214"
+  author: "Arnav Gupta"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says it is funny that Meta had internal chat and workplace management, and that some people pushed a move to Google Chat and then to Slack within this year. He does not say he currently works at Meta. The image was not read."
+  excerpt: "It is extremely funny that Meta had its internal chat and workplace management"
+  original: true
+  confidence: high
+- id: R-88
+  url: "https://x.com/championswimmer/status/2130426209406419167"
+  author: "Arnav Gupta"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A reply says that in recent SEVs which brought chat down, teams used the Mattermost server hosted outside of Meta. He does not say he was on those teams or name his current employer. Uncertain whether this is insider knowledge. The Meta timeline is not retracted."
+  excerpt: "In recent SEVs which brought chat down, teams have used the Mattermost server hosted outside of Meta."
+  original: true
+  confidence: medium
+- id: R-89
+  url: "https://x.com/championswimmer/status/2130445772957315388"
+  author: "Arnav Gupta"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A reply says that once you move from pets to cattle you invest in shepherds, and that the software factory is the shepherd. He does not name an employer. The e2e-only line is not restated."
+  excerpt: "The software factory is the shepherd/cowherd."
+  original: true
+  confidence: high
+- id: R-90
+  url: "https://x.com/championswimmer/status/2130453243733938584"
+  author: "Arnav Gupta"
+  published: "2026-12-09"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A reply says people who were overly enthusiastic about ralph loop or gas town have disappointed him, and that people who acknowledged its limitations are now doing it. The sentence cuts off. He does not name an employer."
+  excerpt: "every person I know whose first reaction to ralph loop / gas town back then was overly enthusiastic has disappointed me"
+  original: true
+  confidence: medium
+- id: R-91
+  url: "https://x.com/championswimmer/status/2130354792027562279"
+  author: "Arnav Gupta"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says Canva and Adobe are about to experience in 2027 what JetBrains and Visual Studio did when software engineers played with AI over a winter break. That prediction is his. The image was not read. Not an employer."
+  excerpt: "Canva and Adobe about to experience in 2027 what Jetbrains and Visual Studio did"
+  original: true
+  confidence: high
+- id: R-92
+  url: "https://x.com/championswimmer/status/1072514439394537473"
+  author: "Arnav Gupta"
+  published: "2018-12-11"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A deepen row from 2018-12-11 says he is about to live-code a Medium clone, Conduit, in VueJS, Vuex, and TypeScript. History. It does not mention Railway or Meta."
+  excerpt: "4th part of building the #Medium clone #Conduit, in #VueJS"
+  original: true
+  confidence: high
+- id: R-93
+  url: "https://x.com/championswimmer/status/1071861061811351552"
+  author: "Arnav Gupta"
+  published: "2018-12-09"
+  researched: "2026-12-09"
+  type: x_post
+  description: "Oldest row from the 2026-12-09 deepen pass. 2018-12-09. The text is mentions plus a link. No employer. end_time for the pass was 2018-12-14T13:05:30Z."
+  excerpt: ".@mikko @hackingdata @hannahkuchler @ellmcgirt @jackiesnow"
+  original: true
+  confidence: low

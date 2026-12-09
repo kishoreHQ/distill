@@ -609,3 +609,43 @@
   excerpt: "The Nginx Ultimate Bad Bot Blocker filters malicious bot and referrer traffic at the server level."
   original: true
   confidence: high
+- id: S62
+  url: "https://x.com/GithubProjects/status/2130341905737355761"
+  author: "GitHub Projects Community"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "Aggregator post. Homedroid installs one APK, no root, and runs Jellyfin, a NAS, and photo backup. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "Homedroid installs one APK, no root, and runs Jellyfin"
+  original: true
+  confidence: medium
+- id: S63
+  url: "https://x.com/GithubProjects/status/2130309428750713165"
+  author: "GitHub Projects Community"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "Aggregator post. Mountpoint for Amazon S3 mounts a bucket so open and read hit S3 objects. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "Mountpoint for Amazon S3 mounts a bucket as a folder"
+  original: true
+  confidence: medium
+- id: S64
+  url: "https://x.com/GithubProjects/status/2130135029485555945"
+  author: "GitHub Projects Community"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "Aggregator post. Aegis is described as a free open-source Android 2FA app with encrypted backups. The repo was not fetched. A feed item, not a procedure."
+  excerpt: "Aegis replaces Google Authenticator and adds encrypted backups"
+  original: true
+  confidence: medium
+- id: S65
+  url: "https://x.com/GithubProjects/status/2130177057183424632"
+  author: "GitHub Projects Community"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "Aggregator post. It says an open-source model turns a photo or diagram into an editable SVG on your own GPU. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "An open-source model that turns a photo or diagram into an editable SVG"
+  original: true
+  confidence: medium

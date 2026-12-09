@@ -479,3 +479,23 @@
   excerpt: "here's how I got my first 77 paying customers"
   original: true
   confidence: high
+- id: S49
+  url: "https://x.com/techie_piyush/status/2130309265118450104"
+  author: "Piyush Sachdeva"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says he has 7 more days to reach a personal milestone of $1k MRR. The product is not named. The image was not read, so a current MRR is not in the text. Self-reported and unverified. The send-it-yourself gate is not restated."
+  excerpt: "7 more days to reach the personal milestone of $1k MRR"
+  original: true
+  confidence: medium
+- id: S50
+  url: "https://x.com/techie_piyush/status/2130178227721396386"
+  author: "Piyush Sachdeva"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "The post is a caption over an image of distribution channels. The image was not read, so the channels and any counts are not stored. Not a new MRR."
+  excerpt: "How i see every distribution channel that got me paying customers"
+  original: true
+  confidence: medium

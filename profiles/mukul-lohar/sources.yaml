@@ -269,3 +269,13 @@
   excerpt: "May be its one sided only , hashing"
   original: true
   confidence: medium
+- id: S28
+  url: "https://x.com/ironfisto/status/2130347115427799411"
+  author: "Mukul Lohar"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A reply says yes, it is like mandatory. The parent was not fetched. No new principle. The bearer-token rule is not restated and is not withdrawn."
+  excerpt: "Yess bro its like mandatory"
+  original: true
+  confidence: low

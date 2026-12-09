@@ -259,3 +259,33 @@
   excerpt: "You can find more results here:"
   original: true
   confidence: high
+- id: S26
+  url: "https://x.com/wojakcodes/status/2130195797690265643"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says that with lower Claude limits, bug fixes in Antigravity, and Neon, it is time to switch to Antigravity for most of his tasks. His plan. He does not name a product he built or a legal name. Not promoted."
+  excerpt: "I guess it's time to switch to Antigravity for most of my tasks."
+  original: true
+  confidence: medium
+- id: S27
+  url: "https://x.com/wojakcodes/status/2130186911952368127"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says he has a Claude $200 plan and still hits the limit in 3 to 4 days, and that it seems Anthropic keeps lowering limits. The plan price and the timing are his. The lowering claim is his inference. No legal name. Not promoted."
+  excerpt: "I have Claude $200 plan and still hit my limit by 3-4 days."
+  original: true
+  confidence: medium
+- id: S28
+  url: "https://x.com/wojakcodes/status/2130234908559958201"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He attributes 208k jobs lost since 2023 to Goldman's count, and says Murthy says companies should move people rather than fire them. The 208k figure is not his count. No legal name and no product he built. Not promoted."
+  excerpt: "goldman's count 208k jobs lost due to AI since 2023"
+  original: true
+  confidence: medium

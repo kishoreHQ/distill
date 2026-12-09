@@ -1028,3 +1028,53 @@
   excerpt: "Latest nightly should feel a bit snappier"
   original: true
   confidence: high
+- id: S104
+  url: "https://x.com/theo/status/2130261204883165336"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says Antigravity is more popular than Codex in T3 Code right now. The chart was not read. His claim. That does not settle telemetry. The collection was capped at 50. He does not restate the no-computer-use line or the billion-token line."
+  excerpt: "Antigravity is more popular than Codex in T3 Code right now"
+  original: true
+  confidence: medium
+- id: S105
+  url: "https://x.com/theo/status/2130381125981966512"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says you do not need a beefy Linux machine and that he runs over 50 agents on a box with 16 threads and 32gb. Those counts are his. Capped at 50."
+  excerpt: "I run over 50 agents on a box with 16 threads and 32gb"
+  original: true
+  confidence: high
+- id: S106
+  url: "https://x.com/theo/status/2130393047116751165"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says they are actively making it easier not to use their services, and that he still needs to finish a Tailscale auto-discovery overhaul. He also says an update-all-machines button is helpful and that silent background updates are not there yet. Capped at 50."
+  excerpt: "We're actively making it easier to NOT use our services lol"
+  original: true
+  confidence: high
+- id: S107
+  url: "https://x.com/theo/status/2130380194573934923"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A reply says a ban is only for AGY and that you can ask employers to get unbanned. That does not settle the telemetry posts. Capped at 50."
+  excerpt: "If you somehow get banned, it's only for AGY"
+  original: true
+  confidence: medium
+- id: S108
+  url: "https://x.com/theo/status/2130443674798723368"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says he uses executor by Rhys Sullivan to connect Notion databases to T3 Code, and that T3 Code is eating into life and business management while he still does a lot with Grok Bot. Capped at 50."
+  excerpt: "I use executor by @RhysSullivan to connect my Notion DBs to T3 Code"
+  original: true
+  confidence: high

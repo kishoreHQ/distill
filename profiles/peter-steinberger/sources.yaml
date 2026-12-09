@@ -800,3 +800,23 @@
   excerpt: "Moving to Solid 2 as web framework really paid off."
   original: true
   confidence: high
+- id: S81
+  url: "https://x.com/steipete/status/2130455266932175177"
+  author: "Peter Steinberger"
+  published: "2026-12-09"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A reply says there will always be a niche for people who want more powerful agents, but most will opt for convenience. The parent was not fetched. CLI-first is not restated and is not withdrawn."
+  excerpt: "most will opt for convenience."
+  original: true
+  confidence: medium
+- id: S82
+  url: "https://x.com/steipete/status/2130447832192778669"
+  author: "Peter Steinberger"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A reply says something should be fixed and that their servers got hammered. He does not say what broke. The parent was not fetched."
+  excerpt: "our servers got hammered!"
+  original: true
+  confidence: medium

@@ -920,3 +920,53 @@
   excerpt: "Video generation models will soon be irrelevant, given how quickly models in a good harness are getting good at simulations with pure code."
   original: true
   confidence: high
+- id: S93
+  url: "https://x.com/AravSrinivas/status/2130376618745151913"
+  author: "Aravind Srinivas"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says they are launching Perplexity for Security: six pre-built Security Teammates and native connectors to tools security teams already run. Employer product. He does not restate the human-approval line or Bumblebee."
+  excerpt: "Today we are launching Perplexity for Security: six pre-built Security Teammates and native connectors to the tools security teams already run."
+  original: true
+  confidence: high
+- id: S94
+  url: "https://x.com/AravSrinivas/status/2130376628589175284"
+  author: "Aravind Srinivas"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says that from September to November, external sessions on dedicated security connectors grew 67x, and external sessions on incident and observability tools grew 15.7x. Those figures are his. Employer product. Not a procedure."
+  excerpt: "external sessions on dedicated security connectors (Cloudflare, Wiz, Vanta, Drata, VirusTotal, Okta) grew 67x"
+  original: true
+  confidence: high
+- id: S95
+  url: "https://x.com/AravSrinivas/status/2130376626928308278"
+  author: "Aravind Srinivas"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says Computer's share of cybersecurity usage on Perplexity quadrupled from May to November, and that security teams are moving from asking AI for explanations to handing it recurring operational work. Those are his. Employer product. Not a procedure."
+  excerpt: "Computer's share of all cybersecurity usage on Perplexity quadrupled from May to November."
+  original: true
+  confidence: high
+- id: S96
+  url: "https://x.com/AravSrinivas/status/2130413154673041810"
+  author: "Aravind Srinivas"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says ClickHouse Security now runs inside Perplexity's agents. The link was not fetched. Employer product."
+  excerpt: "ClickHouse Security now runs inside Perplexity's agents."
+  original: true
+  confidence: high
+- id: S97
+  url: "https://x.com/AravSrinivas/status/2130376623744840141"
+  author: "Aravind Srinivas"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says they do not want another standalone dashboard or a rip-and-replace pitch, and that they are launching native MCP connectors. The connector list cuts off. Not a procedure. Employer product. A separate responsibilities post also cuts off and is not stored as steps."
+  excerpt: "Today, we are launching native MCP connectors for CrowdStrike, Cyberhaven, ClickHouse Security, and"
+  original: true
+  confidence: medium

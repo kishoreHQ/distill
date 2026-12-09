@@ -449,3 +449,23 @@
   excerpt: "A well-coordinated SDLC pipeline with agents, workflows, human gates, guardrails"
   original: true
   confidence: high
+- id: S46
+  url: "https://x.com/Pavan_Belagatti/status/2130161791904977099"
+  author: "Pavan Belagatti"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says a software factory is a deterministic orchestrator, that steps are agent-driven, and that the pipeline is a structured version-controlled process integrating Jira and Confluence. The sentence cuts off. He does not restate the human on the merge. That line is not withdrawn."
+  excerpt: "A software factory is more than a \"pile of prompts\" because it functions as a deterministic orchestrator."
+  original: true
+  confidence: medium
+- id: S47
+  url: "https://x.com/Pavan_Belagatti/status/2130230010438975941"
+  author: "Pavan Belagatti"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says not to treat the factory as a black box, and to automate, observe, and improve stations from intake to release. He attributes the talk to Jan-Niklas Wortmann. The page was not fetched. The human-on-merge line is not restated and is not withdrawn."
+  excerpt: "Stop treating your AI software factory as a 'black box'."
+  original: true
+  confidence: medium

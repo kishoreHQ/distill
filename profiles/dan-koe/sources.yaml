@@ -260,3 +260,23 @@
   excerpt: "I think everyone should attempt to set aside a non-negotiable 30 minutes dedicated to learning."
   original: true
   confidence: high
+- id: S27
+  url: "https://x.com/thedankoe/status/2130301382867509615"
+  author: "Dan Koe"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says that to remember more of what you learn, start writing and posting, and treat the social account as a public notebook. No price. It does not withdraw the 99.9% line."
+  excerpt: "Treat your social media account as your public notebook."
+  original: true
+  confidence: high
+- id: S28
+  url: "https://x.com/thedankoe/status/2130350694678864380"
+  author: "Dan Koe"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says he wrote a free case study with that title, about personal branding, content, and monetization, and that he will send emails about Eden in exchange. Promotional. The $10 million is a title, not a verified revenue figure. It does not withdraw the 99.9% line."
+  excerpt: "I wrote a case study called The Anatomy of a $10 Million One Person Business"
+  original: true
+  confidence: medium

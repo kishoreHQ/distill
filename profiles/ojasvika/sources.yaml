@@ -274,3 +274,23 @@
   excerpt: "its real"
   original: true
   confidence: high
+- id: S28
+  url: "https://x.com/Ozacle23/status/2130170693048517063"
+  author: "Ojasvika (Oz)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "She says she got 5 sanitary napkins for ₹5 at a Jan Aushadhi store. A store price she reports, not revenue and not a minimi price. No surname. She is not promoted."
+  excerpt: "₹5 for 5 sanitary napkins"
+  original: true
+  confidence: high
+- id: S29
+  url: "https://x.com/Ozacle23/status/2130309102408794425"
+  author: "Ojasvika (Oz)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "She says that is $0.05 for 5 sanitary napkins and that women have been fooled by expensive products. Her conversion of the store price. Not revenue. The larger-screen minimi line is not restated. No surname. Not promoted."
+  excerpt: "that's $0.05 for 5 sanitary napkins"
+  original: true
+  confidence: high

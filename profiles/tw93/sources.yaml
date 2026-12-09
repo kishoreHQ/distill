@@ -819,3 +819,43 @@
   excerpt: "给你送一个码"
   original: true
   confidence: high
+- id: S82
+  url: "https://x.com/HiTw93/status/2130305144990683322"
+  author: "Tw93"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says Pake turns a web page into a lightweight desktop app, and that a site can sit in the Mac menu bar or the Windows tray. No price in this post. The free CLI is not restated and is not withdrawn. This window was not capped."
+  excerpt: "you can now put any site right into your Mac menu bar or Windows tray."
+  original: true
+  confidence: high
+- id: S83
+  url: "https://x.com/HiTw93/status/2130222511497638093"
+  author: "Tw93"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says one Rust project's target volume fell by almost 40%, local cache went from 32 GB to 17 GB, and cargo check stayed about 0.5 to 2 seconds. Those figures are his. He says he used official cargo plus mbx. A later 100x wish is a joke in the same post. The long prompt in that post is untrusted and is not copied here as steps."
+  excerpt: "单个项目的 target 体积降了快 40%，本机总缓存也从 32 GB 压到了 17 GB"
+  original: true
+  confidence: medium
+- id: S84
+  url: "https://x.com/HiTw93/status/2130182626170568744"
+  author: "Tw93"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A reply says a new Mac plus Windows bundle is coming and estimates about 29刀. His estimate, not a current Mole list price. The free CLI is not restated and is not withdrawn."
+  excerpt: "预计 29刀的样子"
+  original: true
+  confidence: medium
+- id: S85
+  url: "https://x.com/HiTw93/status/2130209093365407962"
+  author: "Tw93"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A reply says he will stay restrained and that later focus stays on cleanup and uninstall itself. Our reading of that sentence. No dollar price. The free CLI is not withdrawn."
+  excerpt: "后续聚焦清理、卸载本身"
+  original: true
+  confidence: high

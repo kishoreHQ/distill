@@ -385,3 +385,33 @@
   excerpt: "In May 2014, Apple was secretly talking about buying Beats."
   original: true
   confidence: high
+- id: S39
+  url: "https://x.com/heynavtoor/status/2130400070193578179"
+  author: "Nav Toor"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says prompt engineering is dead and that Canva figured out how to make AI work from existing context and plain English. That claim is his. The images were not read as proof."
+  excerpt: "Prompt engineering is dead."
+  original: true
+  confidence: medium
+- id: S40
+  url: "https://x.com/heynavtoor/status/2130355077999386807"
+  author: "Nav Toor"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says Gradium added 10 languages, 15 total, and that it is still the lowest-latency real-time model on a voice arena. He names a Finnish voice, Aino. Those claims are his. He does not say he built Gradium in this post. The audio was not fetched."
+  excerpt: "it's still the lowest latency real-time model on voice arena."
+  original: true
+  confidence: medium
+- id: S41
+  url: "https://x.com/heynavtoor/status/2130304324907696481"
+  author: "Nav Toor"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A long retelling of published accounts of Zuckerberg declining acquisition offers, including figures he attributes to Ballmer, Thiel, and Kirkpatrick. He writes that the numbers change each time Ballmer tells it. Those dollars are not his revenue. Not a playbook."
+  excerpt: "The numbers change each time Ballmer tells it."
+  original: true
+  confidence: medium

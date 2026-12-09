@@ -8,7 +8,7 @@ other_identities: [https://thedankoe.com, https://thedankoe.eden.so]
 website: https://thedankoe.com
 organization:            # not verified (promotes Eden; ownership not verified)
 role: Writer/creator; publisher of The Koe Letters newsletter (self-described)
-research_date: 2026-12-08
+research_date: 2026-12-09
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -33,6 +33,7 @@ status: verified
 - Communities: creator economy, "one-person business" audience.
 
 ## C. Core philosophy
+- **2026-12-09.** This window was not capped. Before, he said to set aside 30 minutes for learning [S26], and that did not withdraw the 99.9% line [S18]. After, he says start writing and posting, and treat the account as a public notebook [S27] (https://x.com/thedankoe/status/2130301382867509615). He also offers a free case study whose title says $10 million, in exchange for Eden emails [S28] (https://x.com/thedankoe/status/2130350694678864380). That title is not a verified revenue figure. Promotional. The 99.9% line is not restated and is not withdrawn. [observed statement]
 - **2026-12-08.** This window was not capped. He had no new rows on 2026-12-07. One post. He says life is better when he is learning a skill, a difficult subject, or a random interest, that he notices more opportunities, and that everyone should set aside a non-negotiable 30 minutes for learning [S26] (https://x.com/thedankoe/status/2130015396832940334). That sentence is his. The word opportunities in that post is not an opportunity score. He does not restate the 99.9% line [S18]. The line is not withdrawn. No price. [observed statement]
 - **2026-12-05.** He says it sounds simple, but you have to do something new if you want to grow, that repeating the same day will not produce good, and that you need to take on more than you can handle and become the person who can handle it [S25] (https://x.com/thedankoe/status/2128911886167023722). That does not withdraw the 99.9% line. No price. [observed statement]
 - **2026-12-03.** He says successful people move on after losing money or failing [S24] (https://x.com/thedankoe/status/2128164363651502519). That does not withdraw the 99.9% line. [observed statement]
@@ -49,6 +50,7 @@ status: verified
 - Monetization: Owns the funnel - free letters -> paid guides/books/software [S2].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-09.** The new sentences are a public notebook [S27] (https://x.com/thedankoe/status/2130301382867509615) and a free case study that funnels to Eden email [S28] (https://x.com/thedankoe/status/2130350694678864380). No new tool. The $10 million is a title. The 99.9% line is not withdrawn.
 - **Voice, 2026-12-08.** The new sentence is 30 minutes of learning [S26] (https://x.com/thedankoe/status/2130015396832940334). No new tool. The 99.9% line is not restated and is not withdrawn.
 - **Voice, 2026-12-05.** Short and absolute. The new sentence is do something new and take on more than you can handle [S25]. No new tool.
 - **Tools, 2026-12-03.** No new tool. The move-on line is an observation [S24].
@@ -88,6 +90,7 @@ status: verified
 - Success metric: email->paid conversion rate.
 
 ## F. Evidence summary
+- **2026-12-09 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 112 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. The 99.9% line is not in this window and is not withdrawn. The $10 million is a title.
 - **2026-12-08 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 110 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. This window was not capped. The 99.9% line is not in this window.
 - **2026-12-05 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 109 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z.
 - **2026-12-03 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 108 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
@@ -109,6 +112,7 @@ status: verified
 - Opinion differences: Writes without AI [S12] vs AI-content automation advocates; quality-over-volume vs high-frequency posting creators.
 
 ## H. Practical applications for Kishore
+- **2026-12-09.** The notebook line [S27] (https://x.com/thedankoe/status/2130301382867509615) is his. It is not a one-week income plan. Do not treat the case-study title [S28] (https://x.com/thedankoe/status/2130350694678864380) as revenue. The 99.9% line stands.
 - **2026-12-08.** The 30-minute line [S26] (https://x.com/thedankoe/status/2130015396832940334) is his. It is not a one-week income plan and it does not withdraw the 99.9% line. The word opportunities in that post is not an opportunity score.
 - **2026-12-05.** The new-work line [S25] is his. It is not a one-week income plan and it does not withdraw the 99.9% line.
 - **2026-12-03.** The move-on line [S24] is not a plan and does not withdraw the 99.9% line.
@@ -120,6 +124,7 @@ status: verified
 - Board eligibility: creator (core: positioning, writing, funnel), master (contrarian take on AI commoditization and quality over volume). Not ai-engineering/automation (no technical evidence).
 
 ## I. Profile evolution
+- **2026-12-09.** Before, 30 minutes of learning [S26] did not withdraw the 99.9% line. After, he says post in order to remember [S27] (https://x.com/thedankoe/status/2130301382867509615) and offers a free Eden-email case study [S28] (https://x.com/thedankoe/status/2130350694678864380). The 99.9% line is not withdrawn.
 - **2026-12-08.** Before, he said growth means doing something new [S25] (https://x.com/thedankoe/status/2128911886167023722), and that did not withdraw the 99.9% line. He had no new rows on 2026-12-07. After, this window was not capped. He says set aside 30 minutes to learn [S26] (https://x.com/thedankoe/status/2130015396832940334). The 99.9% line is not restated and is not withdrawn.
 - **2026-12-05.** Before, he said successful people move on [S24], and that did not withdraw the 99.9% line. After, he says growth means doing something new and taking on more than you can handle [S25]. The 99.9% line is not withdrawn.
 - **2026-12-03.** Before, he listed marketing, sales, persuasion, social media, and offer creation [S23]. After, he does not restate that list. The new line is to move on [S24]. The 99.9% line stands.
@@ -136,6 +141,7 @@ status: verified
 - **2026-11-29.** Before, the warning was that 99.9% of a guru's followers do not make money [S18]. After, this post does not repeat that percent. It says the right project is found by building the wrong ones [S21]. The 99.9% line is not withdrawn.
 
 ## Changelog
+- **2026-12-09.** Public notebook [S27] (https://x.com/thedankoe/status/2130301382867509615). Free case study titled with $10 million, Eden emails, not a verified figure [S28] (https://x.com/thedankoe/status/2130350694678864380). The 99.9% line is not withdrawn.
 - **2026-12-08.** Not capped. 30 minutes of learning [S26] (https://x.com/thedankoe/status/2130015396832940334). He says he notices more opportunities. That is not an opportunity score. The 99.9% line is not withdrawn. No price.
 - **2026-12-05.** Do something new, and take on more than you can handle [S25]. The 99.9% line is not withdrawn.
 - **2026-12-03.** Move on after a loss [S24]. The 99.9% line is not withdrawn.

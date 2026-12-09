@@ -8,7 +8,7 @@ other_identities: ["https://github.com/piyushsachdeva", "https://youtube.com/tec
 website: "https://www.reeldrop.io"
 organization: "Google (technical solutions, per X bio/GitHub); founder of ReelDrop"
 role: "Technical solutions at Google; founder ReelDrop + CannerAI (self-described)"
-research_date: 2026-12-08
+research_date: 2026-12-09
 confidence: "high"
 account_type: "person"
 primary_domain: "startup-building"
@@ -30,6 +30,7 @@ status: "verified"
 - **Products:** ReelDrop (IG scheduler, comment→DM automation, AI captions/carousels, MCP server) [S18]; CannerAI (earlier micro-SaaS, $219 MRR in May 2026) [S9]; free LinkedIn post generator (lead tool) [S10].
 
 ## C. Core philosophy
+- **2026-12-09.** Before, 77 paying customers did not name the product and were not an MRR [S48], and the send-it-yourself gate was not withdrawn. After, he says 7 more days to a personal $1k MRR milestone [S49] (https://x.com/techie_piyush/status/2130309265118450104). The product is not named. The image was not read, so a current number is not in the text. That milestone is his and unverified. A distribution-channel caption has an unread image [S50] (https://x.com/techie_piyush/status/2130178227721396386). The send-it-yourself gate is not restated and is not withdrawn. [observed statement]
 - **2026-12-08.** This window was not capped. He does not restate "$136 more for $1K MRR" [S46], $10k ARR done [S37], or around $850 mrr [S38]. Those lines are not restated and not withdrawn. He says here is how he got his first 77 paying customers and that you can get it too [S48] (https://x.com/techie_piyush/status/2129969740470985191). The product is unnamed. The link was not read. That count is his. It is not an MRR and not a forecast. The send-it-yourself gate is not withdrawn. [observed statement]
 - **2026-12-07.** He does not restate $10k ARR done [S37], around $850 mrr [S38], the unread numbers image [S42], or 2.6 million views [S43]. He writes "$136 more for $1K MRR" [S46] (https://x.com/techie_piyush/status/2129457056990265831). The product is unnamed. The links were not read. Those figures are his. This file does not compute another MRR from those words. It is not a forecast. A post says if you are serious about growing on instagram, you just need this [S47] (https://x.com/techie_piyush/status/2129693388966711361). The product is unnamed. The link was not read. The send-it-yourself gate is not withdrawn. [observed statement]
 - **2026-12-05.** He does not restate $10k ARR or about $850 MRR. He says talk is cheap, here are the numbers, and tags ReelDrop [S42] (https://x.com/techie_piyush/status/2128731408013389866). The image was not read, so the numbers are not in the text. He says a year of educational Instagram posts got no reach and one corporate satire got 2.6 million views [S43] (https://x.com/techie_piyush/status/2128757824172048458). That count is his. He says generative AI search performance can now be tracked in Google Search Console [S44] (https://x.com/techie_piyush/status/2128865895581913309). The page was not fetched. He calls a post his Instagram drop of 2026 [S45] (https://x.com/techie_piyush/status/2128900136851935246). The image was not read. The send-it-yourself gate is not withdrawn. [observed statement]
@@ -48,6 +49,7 @@ status: "verified"
 - **Distribution:** SEO as moat [S17]; transparent build-in-public numbers [S1][S18].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-09.** No new tool. Banana is back is a caption plus images that were not read. Not a stack change.
 - **Tools, 2026-12-08.** No new named tool. The 77-customer line does not name the product [S48] (https://x.com/techie_piyush/status/2129969740470985191). No new MRR. The send-it-yourself gate is not withdrawn.
 - **Tools, 2026-12-07.** No new named tool. The "$136 more for $1K MRR" line does not name the product [S46] (https://x.com/techie_piyush/status/2129457056990265831). The instagram line does not name the product [S47] (https://x.com/techie_piyush/status/2129693388966711361). No new email tool. The send-it-yourself gate is not withdrawn.
 - **Tools, 2026-12-05.** Google Search Console for generative AI search, in his words [S44]. The page was not fetched. No new email tool. The send-it-yourself gate is not withdrawn.
@@ -81,6 +83,7 @@ status: "verified"
 - **Steps:** use existing teaching audience (YouTube/GitHub repos) to seed first users; dogfood product on own content. **Metric:** % of first 50 customers from own audience.
 
 ## F. Evidence summary
+- **2026-12-09 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 196 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. The $1k line is a milestone he has not said he reached. The product is unnamed. The image was not read.
 - **2026-12-08 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 190 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. This window was not capped. The customer count does not name the product. The link was not read. No new MRR.
 - **2026-12-07 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 187 rows. Window 2026-12-05T22:11:58Z to 2026-12-07T00:11:58.485Z, collected 2026-12-07T00:11:58.485Z. The MRR line does not name the product. The links were not read.
 - **2026-12-05 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 185 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z. No new MRR is in the text. The images were not read.
@@ -103,6 +106,7 @@ status: "verified"
 - **Conflicts of interest:** promotes ReelDrop/CannerAI and his courses (Udemy with Hitesh) [S16].
 
 ## H. Practical applications for Kishore
+- **2026-12-09.** The $1k line [S49] (https://x.com/techie_piyush/status/2130309265118450104) is his milestone, not a forecast, and the product is unnamed. Do not quote it. The send-it-yourself gate [S26] is not withdrawn.
 - **2026-12-08.** The 77 paying customers [S48] (https://x.com/techie_piyush/status/2129969740470985191) are his count. The product is unnamed. It is not a planning number. No new dollar figure is in this window. The $136 line [S46] is not restated and is not withdrawn. The send-it-yourself gate is not withdrawn.
 - **2026-12-07.** The "$136 more for $1K MRR" line [S46] (https://x.com/techie_piyush/status/2129457056990265831) does not name the product. It is not a planning number. The instagram line [S47] (https://x.com/techie_piyush/status/2129693388966711361) does not name the product. The send-it-yourself gate is not withdrawn.
 - **2026-12-05.** The numbers caption [S42] does not put a figure in the text. The 2.6 million views [S43] are his reach line, not an MRR. Do not adopt them as a target.
@@ -118,6 +122,7 @@ status: "verified"
 - **Board eligibility:** startup (live micro-SaaS metrics), creator (YouTube/teaching + IG growth tooling), automation (DM automation product).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-09.** Before, 77 customers and no product name [S48]. After, seven days to $1k MRR, still no product name [S49] (https://x.com/techie_piyush/status/2130309265118450104). The image was not read. Send-it-yourself is not withdrawn.
 - **2026-12-08.** Before, he wrote "$136 more for $1K MRR" and did not name the product [S46] (https://x.com/techie_piyush/status/2129457056990265831), and the send-it-yourself gate was not withdrawn. After, this window was not capped. He does not restate that dollar line. He states a first 77 paying customers and does not name the product [S48] (https://x.com/techie_piyush/status/2129969740470985191). The link was not read. The send-it-yourself gate is not withdrawn.
 - **2026-12-07.** Before, he did not restate $10k ARR or about $850 MRR, an unread image held the numbers [S42] (https://x.com/techie_piyush/status/2128731408013389866), and the send-it-yourself gate was not withdrawn. After, he writes "$136 more for $1K MRR" and does not name the product [S46] (https://x.com/techie_piyush/status/2129457056990265831). The links were not read. He does not restate $10k ARR or about $850 MRR. The instagram post does not name a product [S47] (https://x.com/techie_piyush/status/2129693388966711361). The send-it-yourself gate is not withdrawn.
 - **2026-12-05.** Before, he wrote $10k ARR done and a reply said about $850 MRR, and neither named the product [S37][S38]. After, he does not restate those figures. The new lines are an unread numbers image [S42], 2.6 million views on one satire [S43], and Search Console tracking [S44]. The send-it-yourself gate is not withdrawn.
@@ -136,6 +141,7 @@ status: "verified"
 - **2026-11-29.** Before, he said the pricing model stays the same with the ChatGPT integration [S23]. After, the sale is extended one day [S24]. No new MRR. The day-104 figure [S1] is not updated.
 
 ## Changelog
+- **2026-12-09.** Seven days to a personal $1k MRR, product unnamed, image not read [S49] (https://x.com/techie_piyush/status/2130309265118450104). Self-reported. Not a current MRR in the text. Send-it-yourself gate not withdrawn.
 - **2026-12-08.** Not capped. First 77 paying customers, product unnamed, link not read [S48] (https://x.com/techie_piyush/status/2129969740470985191). That count is his. Not an MRR. No new dollar figure. The $136 line is not restated and not withdrawn. Send-it-yourself gate not withdrawn.
 - **2026-12-07.** "$136 more for $1K MRR", product unnamed, links not read [S46] (https://x.com/techie_piyush/status/2129457056990265831). Not a forecast. Instagram line, product unnamed [S47] (https://x.com/techie_piyush/status/2129693388966711361). Send-it-yourself gate not withdrawn.
 - **2026-12-05.** No new MRR in the text. Numbers image unread [S42]. 2.6 million views, his count [S43]. Search Console for generative AI search [S44]. Send-it-yourself gate not withdrawn.

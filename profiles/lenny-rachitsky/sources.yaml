@@ -408,3 +408,23 @@
   excerpt: "which is basically a forward deployed PM"
   original: true
   confidence: high
+- id: S42
+  url: "https://x.com/lennysan/status/2130362414013337750"
+  author: "Lenny Rachitsky"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says his tech-worker surveys found managers are the biggest lever for employee happiness, that fewer than a third rated their manager highly effective, and that almost half rated the manager ineffective. Those figures are his. He points at Johnathan and Melissa Nightingale of Raw Signal Group. The guest post was not fetched. The UXR line is not restated."
+  excerpt: "managers are the biggest lever for employee happiness."
+  original: true
+  confidence: medium
+- id: S43
+  url: "https://x.com/lennysan/status/2130414571899015184"
+  author: "Lenny Rachitsky"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He names the SBI framework for difficult feedback. The linked page was not fetched. Not a procedure in this file."
+  excerpt: "The SBI (Situation, Behavior, Impact) framework for delivering difficult feedback"
+  original: true
+  confidence: medium

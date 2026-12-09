@@ -574,3 +574,23 @@
   excerpt: "well said"
   original: true
   confidence: high
+- id: S58
+  url: "https://x.com/DavidOndrej1/status/2130397892527419753"
+  author: "David Ondrej"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says Gemini 4 Neon is becoming a first choice for the majority of Cloudroom power users because Claude models are too restrictive and people want the tool to do the job. That claim is his. Promotional for Cloudroom. The image was not read. The never-says-no ad is not restated."
+  excerpt: "Gemini 4 Neon is becoming a first-choice to the majority of Cloudroom power users"
+  original: true
+  confidence: medium
+- id: S59
+  url: "https://x.com/DavidOndrej1/status/2130319769081455059"
+  author: "David Ondrej"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says Qwen 4 35B is the most powerful uncensored model you can run locally, that they broke a quantization barrier, and that an obliterated version is on Hugging Face. Promotional. The video was not fetched. This file does not turn that claim into a procedure. The never-says-no ad is not withdrawn."
+  excerpt: "Qwen 4 35B is the most powerful uncensored model you can run locally"
+  original: true
+  confidence: medium

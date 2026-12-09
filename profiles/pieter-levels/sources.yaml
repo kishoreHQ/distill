@@ -873,3 +873,43 @@
   excerpt: "it's all crowdsourced and mostly true"
   original: true
   confidence: high
+- id: S88
+  url: "https://x.com/levelsio/status/2130376967275131101"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A reply says that if a system can evaluate what it makes and come up with ideas, you have a full loop that builds non-stop until something hits with humans. His opinion. No MRR. The collection was capped at 50."
+  excerpt: "you have a full loop that can then just build stuff non-stop at massive scale until something hits with humans"
+  original: true
+  confidence: high
+- id: S89
+  url: "https://x.com/levelsio/status/2130346788460904645"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says the first 100 check-ins get a free month of Manus Pro membership with 8,000 credits from a sponsor he names. Sponsored. Not his MRR. Capped at 50."
+  excerpt: "The first 100 check-ins tomorrow also get a free one month of"
+  original: true
+  confidence: medium
+- id: S90
+  url: "https://x.com/levelsio/status/2130305854050349109"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He describes a Bangkok Hospital visit after a barbell row. Not an MRR and not a handoff receipt. Capped at 50."
+  excerpt: "Today I went to @BangkokHospital for a check up"
+  original: true
+  confidence: high
+- id: S91
+  url: "https://x.com/levelsio/status/2130320353369210979"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says the average wage in Bangkok is $738 a month, about one fifth, and that he uses private care as a foreigner. That wage is his figure, not his revenue. Not an MRR."
+  excerpt: "avg wage in Bangkok is $738/mo so about 1/5th"
+  original: true
+  confidence: medium

@@ -278,3 +278,13 @@
   excerpt: "I love chicken pudding (tasted it first with Hafeez Mustafa, then a grandma’s eatery style cafe)"
   original: true
   confidence: high
+- id: S29
+  url: "https://x.com/_swanand/status/2130336315929657422"
+  author: "Swanand"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A reply asks whether Neon is gatekept and says he can access Neon just fine. The parent was not fetched. This does not name an employer and does not supply a surname. The other rows are personal. He is not promoted."
+  excerpt: "I can access Neon just fine"
+  original: true
+  confidence: medium

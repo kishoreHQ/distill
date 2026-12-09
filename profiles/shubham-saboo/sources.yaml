@@ -649,3 +649,43 @@
   excerpt: "Currently we are running"
   original: true
   confidence: high
+- id: S66
+  url: "https://x.com/Saboo_Shubham_/status/2130422140193419433"
+  author: "Shubham Saboo"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says software is now solved, that Gemini 4 Neon in Antigravity recreated an OpenAI capture plugin in a few hours, and that he made it 100% open source. Promotional. The repo was not fetched. He works on the product. The /swarms line is not restated."
+  excerpt: "Software is now Solved."
+  original: true
+  confidence: medium
+- id: S67
+  url: "https://x.com/Saboo_Shubham_/status/2130349940593574217"
+  author: "Shubham Saboo"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says Nano Banana 3 can split any image into editable layers and to try it in Antigravity. Employer product. A reply says text comes out as its own layer and to request SVG for live editable text."
+  excerpt: "Nano Banana 3 can split any image into editable layers."
+  original: true
+  confidence: high
+- id: S68
+  url: "https://x.com/Saboo_Shubham_/status/2130199678285492722"
+  author: "Shubham Saboo"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He summarizes Google DeepMind research: a swarm of 100 agents caught and expelled every cheater with no human in the loop, and he says when you build swarms, add a referee, not just more workers. His summary. The paper was not fetched. This does not withdraw a human gate on a merge."
+  excerpt: "100 agents caught and expelled every cheater, with no human in the loop."
+  original: true
+  confidence: medium
+- id: S69
+  url: "https://x.com/Saboo_Shubham_/status/2130425820892312012"
+  author: "Shubham Saboo"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A reply says he used the consumer Antigravity app and that nothing special comes from being a Google employee. He already works on the product."
+  excerpt: "Nothing special being a google emp lol."
+  original: true
+  confidence: high

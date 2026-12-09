@@ -7,7 +7,7 @@
       "id": "infra-cost-audit",
       "title": "Agent-assisted infra and vendor cost audit for a small SaaS",
       "file": "opportunities/infra-cost-audit.yaml",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -107,6 +107,12 @@
           "source": "S86",
           "url": "https://x.com/levelsio/status/2129906138275864638",
           "note": "A Thai bank question. Not an MRR and not an audit. The score stays 8."
+        },
+        {
+          "profile": "pieter-levels",
+          "source": "S90",
+          "url": "https://x.com/levelsio/status/2130305854050349109",
+          "note": "A hospital visit. Not an MRR and not an audit. The score stays 8."
         }
       ],
       "non_claims": [
@@ -128,7 +134,7 @@
       "id": "agentic-devops-pipeline",
       "title": "Issue-to-PR pipeline with a human gate and owner-attributable identity",
       "file": "opportunities/agentic-devops-pipeline.yaml",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -384,6 +390,12 @@
           "source": "S87",
           "url": "https://x.com/AravSrinivas/status/2130061558688653511",
           "note": "Employer security operations, with human approval for consequential actions. Not a procedure and not Kishore's offer. The score stays 8."
+        },
+        {
+          "profile": "pavan-belagatti",
+          "source": "S46",
+          "url": "https://x.com/Pavan_Belagatti/status/2130161791904977099",
+          "note": "Deterministic orchestrator. The human-on-merge line is not restated and is not withdrawn. The score stays 8."
         }
       ],
       "non_claims": [
@@ -403,7 +415,7 @@
       "id": "open-core-cli",
       "title": "Free DevOps CLI with a paid desktop app, shipped slowly",
       "file": "opportunities/open-core-cli.yaml",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "status": "hypothesis",
       "domains": [
         "developer-tools-oss",
@@ -581,6 +593,12 @@
           "source": "S74",
           "url": "https://x.com/HiTw93/status/2129881152039309598",
           "note": "Five Mole updates and no dollar price. The free CLI is not restated and is not withdrawn. The score stays 8."
+        },
+        {
+          "profile": "tw93",
+          "source": "S84",
+          "url": "https://x.com/HiTw93/status/2130182626170568744",
+          "note": "About 29刀 for a coming Mac and Windows bundle. His estimate. Not a current Mole list price. The free CLI is not withdrawn. The score stays 8."
         }
       ],
       "non_claims": [
@@ -600,7 +618,7 @@
       "id": "cited-runbook-answers",
       "title": "Cited answers over a team's own Linux and incident notes",
       "file": "opportunities/cited-runbook-answers.yaml",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "status": "hypothesis",
       "domains": [
         "ai-engineering-agents",
@@ -682,6 +700,12 @@
           "source": "S87",
           "url": "https://x.com/AravSrinivas/status/2130061558688653511",
           "note": "Day-to-day security operations with human approval. Employer program, not a cited runbook. Not a procedure. The score stays 7."
+        },
+        {
+          "profile": "aravind-srinivas",
+          "source": "S93",
+          "url": "https://x.com/AravSrinivas/status/2130376618745151913",
+          "note": "Perplexity for Security. Employer product. Not a cited-answer helper. The score stays 7."
         }
       ],
       "non_claims": [
@@ -701,7 +725,7 @@
       "id": "narrow-workflow-saas",
       "title": "One narrow workflow tool, kept beside a day job",
       "file": "opportunities/narrow-workflow-saas.yaml",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "status": "hypothesis",
       "domains": [
         "indie-hacking",
@@ -897,6 +921,12 @@
           "source": "S86",
           "url": "https://x.com/levelsio/status/2129906138275864638",
           "note": "A Thai bank question. Not an MRR. The score stays 6."
+        },
+        {
+          "profile": "piyush-sachdeva",
+          "source": "S49",
+          "url": "https://x.com/techie_piyush/status/2130309265118450104",
+          "note": "Seven days to a personal $1k MRR. Product unnamed. Image not read. Not a current MRR in the text. The score stays 6."
         }
       ],
       "non_claims": [

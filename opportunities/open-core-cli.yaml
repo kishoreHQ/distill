@@ -1,6 +1,6 @@
 id: open-core-cli
 title: Free DevOps CLI with a paid desktop app, shipped slowly
-as_of: '2026-12-08'
+as_of: '2026-12-09'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'Keep a small DevOps or agent utility as a free open-source CLI, and charge once for a desktop app for people who do not live in the terminal. Tw93 describes that split for Mole and for Pake. He also says he answered support by hand and automated a reply only after the question repeated. That is a slow path. It fits low capital. It does not fit a wish for fast revenue.
@@ -15,7 +15,7 @@ dimensions:
     note: Two of his products use the free-CLI / paid-app split. Star counts in the ledger are not purchase counts.
   evidence_strength:
     score: 8
-    note: First-party launch post and a first-party essay. The refund-rate line is in the ledger description and is self-reported. On 2026-12-07 Kaku is free and open source. That free line is Kaku, not the Mole CLI. No Mole dollar price is restated. The free CLI is not withdrawn. The score stays 8. On 2026-12-08 no fetched post states a Mole dollar price. Five Mole updates are not a new price [tw93 S74]. yado is a name only [tw93 S77]. The free CLI is not restated and is not withdrawn. The score stays 8.
+    note: First-party launch post and a first-party essay. The refund-rate line is in the ledger description and is self-reported. On 2026-12-07 Kaku is free and open source. That free line is Kaku, not the Mole CLI. No Mole dollar price is restated. The free CLI is not withdrawn. The score stays 8. On 2026-12-08 no fetched post states a Mole dollar price. Five Mole updates are not a new price [tw93 S74]. yado is a name only [tw93 S77]. The free CLI is not restated and is not withdrawn. The score stays 8. On 2026-12-09 Pake's menu-bar post states no price [tw93 S82]. A coming Mac and Windows bundle is estimated at about 29刀 [tw93 S84]. That estimate is his. It is not a current Mole list price. The free CLI is not restated and is not withdrawn. The score stays 8.
   fit_with_kishore_skills:
     score: 8
     note: A CLI is close to the spec's Linux/DevOps skills. A native desktop app is extra scope he has not been shown doing.
@@ -120,6 +120,10 @@ evidence:
   source: S74
   url: https://x.com/HiTw93/status/2129881152039309598
   note: Five Mole updates and no dollar price. The free CLI is not restated and is not withdrawn. The score stays 8.
+- profile: tw93
+  source: S84
+  url: https://x.com/HiTw93/status/2130182626170568744
+  note: About 29刀 for a coming Mac and Windows bundle. His estimate. Not a current Mole list price. The free CLI is not withdrawn. The score stays 8.
 risks:
 - Star counts are not revenue. The ledger does not disclose his sales total.
 - Copying the shape without a painful workflow of one's own is how this becomes a wrapper.

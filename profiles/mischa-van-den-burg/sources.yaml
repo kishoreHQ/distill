@@ -341,3 +341,13 @@
   excerpt: "A separate cluster for monitoring is not overkill."
   original: true
   confidence: high
+- id: S35
+  url: "https://x.com/mischavdburg/status/2130331663771034015"
+  author: "Mischa van den Burg"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says homelab speed is not company speed. A new enterprise cluster is an epic, a product owner, a CNI ticket, a network-policy ticket, and one to four days each. The slow version is the job. He does not restate kagent or the monitoring line."
+  excerpt: "Homelab speed is not company speed."
+  original: true
+  confidence: high

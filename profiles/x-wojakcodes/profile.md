@@ -8,7 +8,7 @@ other_identities: [https://github.com/wojakcodes]
 website:
 organization:
 role:
-research_date: 2026-12-08
+research_date: 2026-12-09
 confidence: low
 account_type: person
 primary_domain: ai-engineering
@@ -20,6 +20,7 @@ status: partial
 # Wojak Codes (@wojakcodes) - pseudonymous account
 
 ## A. Identity
+- **2026-12-09.** No deepen pass. He still does not state a legal name or a product he built. Not promoted. [observed statement]
 - X @wojakcodes (id 1621489864540852224, since 2023-02), ~52.9k followers; bio "building and breaking stuff in AI and web3" [S1].
 - Pseudonymous: no real name, employer or website verified. GitHub account of the same name links back to the X handle but has 0 public repos; blog domain returned no content [S2].
 - account_type set to person (posts read as one individual's first-person voice) but identity is unverified. Confidence: low.
@@ -30,6 +31,7 @@ status: partial
 - Content mix: majority lifestyle, India-society commentary, provocative/insulting language and bait posts; minority technical [S7].
 
 ## C. Core philosophy
+- **2026-12-09.** He says he will switch to Antigravity for most tasks because Claude limits are lower and Neon is strong [S26] (https://x.com/wojakcodes/status/2130195797690265643). He says a Claude $200 plan still runs out in 3 to 4 days [S27] (https://x.com/wojakcodes/status/2130186911952368127). That price is his. He attributes 208k jobs to Goldman [S28] (https://x.com/wojakcodes/status/2130234908559958201). That count is not his. A Google-is-back line is an image that was not read. No legal name. Not promoted. [observed statement]
 - **2026-12-08.** He is not promoted. He stays partial. Nine daily posts and 25 deepen posts back to 2024-08-26. No post names a product he built. No post states a legal name. He says that when a task might hit his usage limit he asks Claude for a milestones-based plan in an md file, updates the plan when a milestone succeeds, and switches to another agent with that file if it fails [S14] (https://x.com/wojakcodes/status/2129974256826270115). The image was not read. That is a workflow he states. He says Microsoft tested a setup called freehand, with one bash tool, a 200-word prompt, and a model with it's own notes, in his spelling, and that it did better than the official Claude Code, Codex, and Gemini CLI setups and cost about half [S15] (https://x.com/wojakcodes/status/2129997136024756245). The stored text cuts off at you can't use it for your average. He does not say he built freehand. Those comparisons are his. He says an app builder is shutting down after a $100m valuation, 15 months later, that Anything's editor goes off dec 11 and hosted apps go offline jan 4, and that people who vibecoded on it should export the zip, push it to their own GitHub, and learn to deploy without them [S16] (https://x.com/wojakcodes/status/2129893295811920081). Those figures and dates are his. He does not say he built Anything. He says he wrote lots of code for the sake of writing it, not to make money, and that AI has made it 100x better [S17] (https://x.com/wojakcodes/status/2129862846809035232). The 100x is his. The image was not read. He says he has heard Google randomly bans accounts over such things [S18] (https://x.com/wojakcodes/status/2129998183464161386). The image was not read, so such things is not in the text. A reply says it is supported [S22] (https://x.com/wojakcodes/status/2130001160350445927). The parent was not fetched. Another row points at more results [S25] (https://x.com/wojakcodes/status/2129997140743356471). The page was not fetched. He complains about LinkedIn email-notification UX [S24] (https://x.com/wojakcodes/status/2129874210025824537). The image was not read. In 2024 he describes himself as an electronics engineer student [S19] (https://x.com/wojakcodes/status/1828134683424760195). The image was not read. That is not a legal name. A 2024 reply says simple and repetitive work gets replaced by AI [S20] (https://x.com/wojakcodes/status/1828039439395811592). The parent was not fetched. A 2024 reply says he will be 22 soon [S21] (https://x.com/wojakcodes/status/1828354849370517780). That age claim is his. A 2024 post says software is just a fad for people who can't do maths, physics, and electronics [S23] (https://x.com/wojakcodes/status/1828339773238296585). The image was not read. The other deepen rows are replies and commentary. They do not name a product he built and they do not state a legal name. Research status stays partial. [observed statement]
 - **2026-12-06.** He is not promoted. A reply says an agent deleted all validation logic and replaced abstraction layers with a single utils file [S12] (https://x.com/wojakcodes/status/2129182034140799344). The parent was not fetched. Another reply says game development at this scale is not profitable for indie developers and small companies [S13] (https://x.com/wojakcodes/status/2129121202866393541). The parent was not fetched. No product and no legal name. [observed statement]
 - **2026-12-05.** A deepen pass returned no older posts. The only new row congratulates someone [S11] (https://x.com/wojakcodes/status/2128729892426821832). It does not add a product or a name. He is not promoted. [observed statement]
@@ -40,6 +42,7 @@ status: partial
 - Monetization: freelancing/agency (2024) [S6]. Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-09.** Antigravity and Claude are tools he says he uses [S26] (https://x.com/wojakcodes/status/2130195797690265643). He does not say he built them.
 - **Tools, 2026-12-08.** A milestone markdown file passed between agents [S14]. Not a product he says he built. Freehand, which he says Microsoft tested [S15]. Anything, which he says is shutting down [S16]. Those figures are his. He does not say he built either. The image on the Google-ban post was not read [S18]. Not promoted.
 - **Voice, 2026-12-06.** A complaint about an agent flattening validation [S12] and a profitability remark [S13]. Not a product. Not promoted.
 - **Tools, 2026-12-05.** No new tool [S11]. Not a promotion.
@@ -58,6 +61,7 @@ status: partial
 - Note: this is a common practice; the account is one of many sources for it, not an authority.
 
 ## F. Evidence summary
+- **2026-12-09 refresh.** Appended 18 posts (18 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 139 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. Not promoted. No legal name and no product he says he built. No deepen pass.
 - **2026-12-08 refresh.** Appended 34 posts (9 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 121 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. Deepen rows go back to 2024-08-26. Not promoted.
 - **2026-12-06 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 87 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z. No deepen pass today. Not promoted.
 - **2026-12-05 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 85 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z. A deepen pass until id 1828755619710718418 returned no older posts. Not promoted.
@@ -73,6 +77,7 @@ status: partial
 - Popularity ≠ expertise.
 
 ## H. Practical applications for Kishore
+- **2026-12-09.** The $200 plan [S27] (https://x.com/wojakcodes/status/2130186911952368127) is his bill, not a price to copy. He stays partial. No legal name.
 - **2026-12-08.** The milestone file [S14] (https://x.com/wojakcodes/status/2129974256826270115) is a habit he states. It does not name a product he built. The freehand comparison [S15] and the $100m line [S16] are his accounts of other people's products. The electronics-student line [S19] is not a legal name. He stays partial. Not promoted.
 - **2026-12-06.** The validation complaint [S12] is a reply, not a control to copy. He stays partial.
 - **2026-12-05.** The congratulations [S11] is not a biography. He stays partial.
@@ -82,6 +87,7 @@ status: partial
 - Board eligibility: none (unverified identity, insufficient technical evidence).
 
 ## I. Profile evolution
+- **2026-12-09.** Before, a deepen back to 2024-08-26 did not name a product or a legal name. After, no deepen. He plans to switch to Antigravity [S26] (https://x.com/wojakcodes/status/2130195797690265643). Not promoted.
 - **2026-12-08.** Before, a reply said an agent flattened validation [S12] and that game development at this scale is not profitable [S13]. After, he does not restate those. The new workflow is a milestone file handed to another agent [S14] (https://x.com/wojakcodes/status/2129974256826270115). He retells a Microsoft test called freehand [S15] and a shutdown of Anything [S16]. He does not say he built either. Deepen rows back to 2024-08-26 call him an electronics engineer student [S19] and do not state a legal name. The plan-first line [S3] is not restated and is not withdrawn. Research status stays partial. Not promoted.
 - **2026-12-06.** Before, the only new row was a congratulations and a deepen pass had returned nothing [S11]. After, there is no deepen pass. The new rows are a validation complaint [S12] and a remark that game development at this scale is not profitable [S13]. Research status stays partial. Not promoted.
 - **2026-12-05.** Before, a deepen pass had returned no older posts. After, one daily row is a congratulations [S11] and another deepen pass returned nothing. Research status stays partial. Not promoted.
@@ -92,6 +98,7 @@ status: partial
 - **2026-11-28.** A deepen pass returned no posts older than the oldest stored row (until_id 1828755619710718418). No new rows. No section A–H change. Research status stays partial. Not promoted.
 
 ## Changelog
+- **2026-12-09.** Not promoted. Switch to Antigravity [S26] (https://x.com/wojakcodes/status/2130195797690265643). Claude $200 plan, limit in 3 to 4 days, his [S27] (https://x.com/wojakcodes/status/2130186911952368127). Goldman 208k is not his count [S28] (https://x.com/wojakcodes/status/2130234908559958201). No legal name.
 - **2026-12-08.** Not promoted. Appended 34 (9 daily, 25 deepen), back to 2024-08-26. No product he built. No legal name. Milestone file [S14]. Freehand is Microsoft's in his account [S15]. Anything shutdown, $100m is his [S16]. Electronics engineer student is not a legal name [S19]. He stays partial.
 - **2026-12-06.** Not promoted. An agent flattened validation, in a reply [S12]. Game development at this scale is not profitable, in a reply [S13]. No product.
 - **2026-12-05.** Not promoted. Deepen returned no older posts. A congratulations [S11].

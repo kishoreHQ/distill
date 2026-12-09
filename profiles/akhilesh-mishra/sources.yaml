@@ -462,3 +462,33 @@
   excerpt: "Safe context shaing across agents and workflows"
   original: true
   confidence: high
+- id: S47
+  url: "https://x.com/livingdevops/status/2130213289846354003"
+  author: "Akhilesh Mishra"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says evals are CI for AI, that you would not ship code without tests, and that you should not ship agents without evals. The stored list names correctness and then cuts off at item 2. Not a complete method. He does not say he built Mira."
+  excerpt: "Evals are CI for AI."
+  original: true
+  confidence: medium
+- id: S48
+  url: "https://x.com/livingdevops/status/2130175792483352919"
+  author: "Akhilesh Mishra"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says AWS and GCP both offer managed Kubernetes and do many things differently. With EKS, AWS manages the control plane while you handle the rest. With GKE, Google manages most of the platform. The node list cuts off. Not a full comparison."
+  excerpt: "With EKS, AWS manages the control plane while you handle the rest."
+  original: true
+  confidence: medium
+- id: S49
+  url: "https://x.com/livingdevops/status/2130280291399090504"
+  author: "Akhilesh Mishra"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He defines an LLM as a model you call from Python that predicts the next token, chat as that model called again with history pasted back, and a context window as the max text in one call. The system-prompt line cuts off. Not a build guide."
+  excerpt: "LLM is just a model you call from Python that predicts the next token"
+  original: true
+  confidence: medium

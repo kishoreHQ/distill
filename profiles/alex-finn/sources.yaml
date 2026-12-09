@@ -448,3 +448,23 @@
   excerpt: "don't edit the same file at once"
   original: true
   confidence: high
+- id: S46
+  url: "https://x.com/AlexFinn/status/2130102026449322049"
+  author: "Alex Finn"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says the Meta Muse Charm improved his productivity a ton and that shouting commands at a cartoon zombie has been a blast. The video was not fetched. Promotional. No new ARR. He does not restate the /swarm ranking."
+  excerpt: "I got the Meta Muse Charm a week ago and I actually think it's awesome"
+  original: true
+  confidence: medium
+- id: S47
+  url: "https://x.com/AlexFinn/status/2130106531949761013"
+  author: "Alex Finn"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A reply says to block all AI replies from his posts. The parent was not fetched. No new ARR."
+  excerpt: "block all AI replies from my posts"
+  original: true
+  confidence: medium

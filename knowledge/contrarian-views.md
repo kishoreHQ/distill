@@ -178,3 +178,16 @@ Theo says T3 Code still has no built-in computer use [theo-browne S98]. Steinber
 Ondrej says he would not care if he lost access to OpenAI products [david-ondrej S53]. The never-says-no ad is not withdrawn. Goldie says one result is not a promise [julian-goldie S94], in the same capped window as a $39 a month sale [julian-goldie S93]. Those prompts are not opportunities.
 
 Neo Kim says DevOps will be the only engineering role AI will not replace [neo-kim S61]. That claim is his. The list is not a method.
+
+## 2026-12-09 additions
+
+Srinivas does not restate human approval for consequential security actions. The new line is a launch of six Security Teammates [aravind-srinivas S93]. Not a procedure.
+
+Saboo says software is now solved [shubham-saboo S66]. That is promotional. He also says a research swarm expelled cheaters with no human in the loop, and to add a referee [shubham-saboo S68]. The paper was not fetched. Pavan does not restate the human on the merge [pavan-belagatti S46]. That line is not withdrawn.
+
+Theo says Antigravity is more popular than Codex in T3 Code [theo-browne S104]. The chart was not read. Steinberger says most people will opt for convenience [peter-steinberger S81]. CLI-first is not withdrawn [peter-steinberger S5].
+
+Arnav says my Railway badge and we are generous about template commission [arnav-gupta R-85] [arnav-gupta R-86]. A Meta SEV reply does not state his job [arnav-gupta R-88]. The e2e-only line is not withdrawn [arnav-gupta R-56]. He stays partial.
+
+Goldie states 328 to 22,443 Google clicks a month [julian-goldie S108], in a capped window that does not repeat the no-promise line. That line is not withdrawn. Those prompts are not opportunities. Koe's $10 million is a case-study title, not a verified figure [dan-koe S28]. The 99.9% line is not withdrawn.
+

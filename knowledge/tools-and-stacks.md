@@ -186,3 +186,17 @@ Goldie says no rankings are guaranteed [julian-goldie S80]. The collection was c
 - **icm-architect.** An aggregator day list names RinDig/icm-architect [gittrend S36]. The repo was not fetched. A feed item, not a recommendation.
 
 Goldie says one result is not a promise [julian-goldie S94]. The collection was capped at 50. The $39 a month sale is not an opportunity [julian-goldie S93].
+
+## 2026-12-09 names
+
+- **Perplexity for Security.** Srinivas says they are launching six Security Teammates and native connectors [aravind-srinivas S93]. Connector sessions grew 67x and incident tools 15.7x [aravind-srinivas S94]. Those figures are his. Employer product. Not a procedure. He does not restate the human-approval line.
+- **Nano Banana 3.** Saboo says it splits an image into editable layers in Antigravity [shubham-saboo S67]. Employer product. A solved-software line is promotional [shubham-saboo S66]. The repo was not fetched.
+- **Pake menu bar.** Tw93 says a site can sit in the Mac menu bar or the Windows tray, and that post states no price [tw93 S82]. About 29刀 is an estimate for a coming Mac and Windows bundle [tw93 S84]. Not a current Mole list price. The free CLI is not withdrawn. This window was not capped.
+- **executor.** Theo uses it to connect Notion to T3 Code [theo-browne S108]. The collection was capped at 50.
+- **Canva Cora.** Neo Kim says cost per task is down up to 95% since April [neo-kim S66]. That figure is his summary. He does not say he built it.
+- **Rank OS.** Goldie says Claude does the thinking and Rank OS maps the site [julian-goldie S109]. Not an opportunity. The collection was capped at 50.
+- **Homedroid, Mountpoint, Aegis.** Aggregator blurbs [x-githubprojects S62] [x-githubprojects S63] [x-githubprojects S64]. The repos were not fetched. Feed items, not recommendations and not procedures.
+- **pi-freeflow and awesome-remote-job.** Aggregator names [gittrend S38] [gittrend S37]. The repos were not fetched.
+
+Goldie states 328 to 22,443 Google clicks a month [julian-goldie S108]. Those figures are his. Those prompts are not opportunities.
+

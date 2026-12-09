@@ -730,3 +730,43 @@
   excerpt: "AI Security (Step by Step) - What to focus?"
   original: true
   confidence: high
+- id: S73
+  url: "https://x.com/techyoutbe/status/2130405658289992172"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "Promotional post. He says 49 free copies of a DevSecOps for Beginners visual playbook, with a 14-week roadmap and project ideas. The page was not fetched. Not a method. The daily fetch was capped at 50. He is not promoted."
+  excerpt: "49 FREE COPIES!"
+  original: true
+  confidence: medium
+- id: S74
+  url: "https://x.com/techyoutbe/status/2130318554012766691"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says you can buy engagement but still have to earn trust, and that this $81.80 sale came through Gumroad recommendations. One self-reported sale, not MRR. The screenshot was not read as a ledger. He is not promoted."
+  excerpt: "This $81.80 sale came through Gumroad recommendations."
+  original: true
+  confidence: medium
+- id: S75
+  url: "https://x.com/techyoutbe/status/1959456882701250992"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2025-08-24"
+  researched: "2026-12-09"
+  type: x_post
+  description: "Oldest row from the 2026-12-09 deepen pass. 2025-08-24. An image post of cloud services. The image was not read. end_time for the pass was 2025-08-25T07:06:45Z. Mostly diagrams and link replies. He is not promoted."
+  excerpt: "Cloud Services (from Different CSPs)"
+  original: true
+  confidence: medium
+- id: S76
+  url: "https://x.com/techyoutbe/status/1959683711043338566"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2025-08-24"
+  researched: "2026-12-09"
+  type: x_post
+  description: "A deepen image post titled as a CI/CD pipeline lifecycle. The image was not read. Not a method. He is not promoted."
+  excerpt: "CI/CD pipeline lifecycle (Detailed breakdown)"
+  original: true
+  confidence: medium

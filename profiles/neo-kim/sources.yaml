@@ -658,3 +658,33 @@
   excerpt: "What else should make this list?"
   original: true
   confidence: high
+- id: S66
+  url: "https://x.com/systemdesignone/status/2130418563139731503"
+  author: "Neo Kim"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He describes Canva's Cora as one agent over Canva's native format, and says cost per task is down up to 95% since April. That figure is his summary. He does not say he built Cora. The DevOps-will-not-be-replaced line is not restated."
+  excerpt: "Cost per task down up to 95% since April"
+  original: true
+  confidence: medium
+- id: S67
+  url: "https://x.com/systemdesignone/status/2130296951904076266"
+  author: "Neo Kim"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He lists seven API gateway use cases: route, secure, limit spikes, cache, combine, translate protocols, and monitor. An educational list. Not a new claim that DevOps is the only role AI will not replace."
+  excerpt: "An API gateway sits between clients & backend services."
+  original: true
+  confidence: high
+- id: S68
+  url: "https://x.com/systemdesignone/status/2130343178968395964"
+  author: "Neo Kim"
+  published: "2026-12-08"
+  researched: "2026-12-09"
+  type: x_post
+  description: "He says SuperNori gives a family a phone, a computer, and a wallet, and that it can call businesses and book appointments. He does not say he built it. Promotional. A newsletter line states 250K+ engineers. That count is his."
+  excerpt: "SuperNori is bringing this to families"
+  original: true
+  confidence: medium
