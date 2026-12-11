@@ -913,3 +913,57 @@
   excerpt: "avg wage in Bangkok is $738/mo so about 1/5th"
   original: true
   confidence: medium
+- id: S92
+  url: "https://x.com/levelsio/status/2131046128653390260"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says he reached 1 million followers after 13 years and 184,494 tweets. He says Nomad List started as a spreadsheet on X, and that fake followers pushed a count from 995K toward 999K before X suspended them. Those counts are his. Not an audited follower total and not an MRR. The full note was read. Capped at 50."
+  excerpt: "It took me 13 years and posting 184,494 tweets!!"
+  original: true
+  confidence: high
+
+- id: S93
+  url: "https://x.com/levelsio/status/2131048571365712022"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says the way to a large audience is a radically honest opinion, because indifference does not follow. His advice. Not an MRR. Capped at 50."
+  excerpt: "post your radical honest opinion without filter"
+  original: true
+  confidence: high
+
+- id: S94
+  url: "https://x.com/levelsio/status/2131056881653387642"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says ChatGPT 3.5 in late 2022 told him to focus on distribution, and that the last few months made that prediction look true, including that software has been fully solved by AI. That reading is his. Not a proof and not an MRR. Capped at 50."
+  excerpt: "we've entered the singularity and software has been fully solved by AI"
+  original: true
+  confidence: high
+
+- id: S95
+  url: "https://x.com/levelsio/status/2131091147082915923"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says new Google models wipe out startups and that he wants to buy more Google stock. His investment wish. Not an MRR and not a recommendation in this file. Capped at 50."
+  excerpt: "all I want is buy more Google stock"
+  original: true
+  confidence: high
+
+- id: S96
+  url: "https://x.com/levelsio/status/2131028206920835542"
+  author: "@levelsio (Pieter Levels)"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He lists Thailand coffee prices from about $0.89 to $3.84. Those prices are his. Not an MRR. Capped at 50."
+  excerpt: "good coffee at any 7/11 or Lawson's from about 30 THB or $0.89"
+  original: true
+  confidence: high

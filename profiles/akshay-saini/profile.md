@@ -8,7 +8,7 @@ other_identities: ["https://namastedev.com", "https://github.com/akshaymarch7", 
 website: "http://namastedev.com"
 organization: "NamasteDev"
 role: "Founder / teacher"
-research_date: 2026-11-28
+research_date: 2026-12-11
 confidence: "high"
 account_type: "person"
 primary_domain: "content-creation"
@@ -30,6 +30,7 @@ status: "verified"
 - **Projects:** teaching repos (netflix-gpt, devTinder), recent RAG/video-AI repos [S17].
 
 ## C. Core philosophy
+- **2026-12-11.** Before, he had no new rows on 2026-12-09. After, he says advice to quit is easy when someone else carries the risk [S24] (https://x.com/akshaymarch7/status/2130658376300609557). A second post says colleges should be more embarrassed by useless skills than by placements. The quality-over-AI-commits line is not restated and is not withdrawn. [observed statement]
 - **2026-11-28.** He says measuring engineers by how much AI-generated code they commit is as useless as measuring lines typed. Keep a check on quality, whether they used AI or wrote by hand [S23] (https://x.com/akshaymarch7/status/2126227541518414052). [observed statement]
 - **2026-11-27.** He says if a junior using AI delivers better results, questioning whether the work counts will not help [S21] (https://x.com/akshaymarch7/status/2125847906620150238). He says some resistance to AI is about losing status when a task becomes widely available [S22] (https://x.com/akshaymarch7/status/2125985742098948359). His interpretation. A third post is a wedding congratulations and is not a stance. [observed statement]
 - **2026-11-26.** He says a company can be profitable while your career goes nowhere, and not to confuse their growth with yours [S19] (https://x.com/akshaymarch7/status/2125431056275017888). He also says you can disagree with where the industry is going and should still understand it well enough to decide [S20] (https://x.com/akshaymarch7/status/2125611095247528412). A third post says frustration that AI built in 10 minutes what took 3 years to learn will not make the technology disappear. That post is in `posts.jsonl`. [observed statement]
@@ -40,6 +41,7 @@ status: "verified"
 - **Monetization:** low-price, lifetime-access courses with seasonal discounts [S12].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-11.** No new tool. The salary line is advice [S24] (https://x.com/akshaymarch7/status/2130658376300609557).
 - **Tools, 2026-11-28.** No new stack. The new line is a metric: quality, not AI commit volume [S23].
 1. **Delegation spec for AI work:** what must happen, what context is missing, how will you check the result [S2]. [observed statement]
 2. **Stretch-task rule:** use AI to attempt something previously out of reach (a mobile app, a complex game, an unfamiliar codebase) [S4]. [observed statement]
@@ -61,6 +63,7 @@ status: "verified"
 - **Steps:** before each agent task write: outcome, constraints/context, verification; after, explain "why this design"; once a week, pick a stretch task. **Metric:** % tasks accepted without rework.
 
 ## F. Evidence summary
+- **2026-12-11 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 102 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped.
 - **2026-11-27 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 99 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 100 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
 - **2026-11-26 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 96 rows. Window 2026-11-24T22:19:55Z → 2026-11-26T00:20Z.
@@ -73,14 +76,19 @@ status: "verified"
 - **Conflicts of interest:** sells courses; career-anxiety posts can funnel to sales [S12][S13].
 
 ## H. Practical applications for Kishore
+- **2026-12-11.** The salary line [S24] (https://x.com/akshaymarch7/status/2130658376300609557) is a warning about other people's risk. Not a rate.
 1. **Content/income:** E1 is a proven Indian-market model; Kishore's angle = "DevOps + AI agents for Indian engineers" with a branded free series.
 2. **Team/agent practice:** adopt E2 for his own agent delegation and for evaluating collaborators.
 - **Board eligibility:** creator (education audience → product), startup (edtech business on audience). Not ai-engineering advisor (commentary > demonstrated AI systems).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-11.** Before, no new rows. After, a quit-your-job warning [S24] (https://x.com/akshaymarch7/status/2130658376300609557). The quality check is not withdrawn.
 - **2024:** student-life/career motivation, JS/React/Node teaching, 1M subs [S1][S13][S14].
 - **Dec 2025:** "Coding is dead, engineering is not", LLM mental models [S9][S10].
 - **Nov 2026:** AI-era engineering management themes (delegation, junior training, interviewing) and Namaste AI course [S2][S3][S5][S16].
 - **2026-11-26.** Same career-teaching voice. The new contrast is company growth versus the person's career [S19], next to the earlier line that interviews should ask why a system was built [S5].
 - **2026-11-27.** New lines are about status and about AI-assisted juniors [S21][S22]. No new course price in this window.
 - **2026-11-28.** Before, the profile's content notes did not state a hiring metric. After, the metric he states is quality of the work, not how much of the diff an AI wrote [S23].
+
+## Changelog
+- **2026-12-11.** Ask who depends on the salary [S24] (https://x.com/akshaymarch7/status/2130658376300609557). Quality check not withdrawn.

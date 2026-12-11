@@ -492,3 +492,35 @@
   excerpt: "LLM is just a model you call from Python that predicts the next token"
   original: true
   confidence: medium
+- id: S50
+  url: "https://x.com/livingdevops/status/2130646586183254424"
+  author: "Akhilesh Mishra"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "The full note lists ten eval kinds, from correctness through safety. The stored headline says evas. He says deterministic evals are perfect for CI. Not a rate. He does not say he built Mira. This file does not copy the safety item as a method."
+  excerpt: "Deterministic evals: rules and math"
+  original: true
+  confidence: high
+
+- id: S51
+  url: "https://x.com/livingdevops/status/2130938608504938520"
+  author: "Akhilesh Mishra"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "The full note walks an AWS EKS URL path: Route 53 to the ALB to a pod, and a separate in-cluster path through CoreDNS and kube-proxy. An interview explanation. Not a rate."
+  excerpt: "The request never touches the service IP."
+  original: true
+  confidence: high
+
+- id: S52
+  url: "https://x.com/livingdevops/status/2130908878909112484"
+  author: "Akhilesh Mishra"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He lists six processor types and states an 8B FP16 model is 16 GB and an H100 SXM reads 3.35 TB/s, so one user tops out at about 200 tokens per second. Those figures are his. Not a rate."
+  excerpt: "one user tops out at about 200 tokens per second on that GPU."
+  original: true
+  confidence: high

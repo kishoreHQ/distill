@@ -499,3 +499,46 @@
   excerpt: "How i see every distribution channel that got me paying customers"
   original: true
   confidence: medium
+- id: S51
+  url: "https://x.com/techie_piyush/status/2131037657614729565"
+  author: "Piyush Sachdeva"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says CannerAI converted 3 or 4 of about 1,100 waitlist users because the audience was not the customer. He says he pivoted to an Instagram scheduling and DM tool and states 1,700 users, 70+ paying customers, $11k+ ARR, $933 MRR, and $5000+ revenue, all organic. Those figures are his. The pivot URL was not fetched, so the product name is not in this post's text. The send-it-yourself gate is not in this post."
+  excerpt: "$11k+ ARR and $933 MRR as of today"
+  original: true
+  confidence: high
+
+- id: S52
+  url: "https://x.com/techie_piyush/status/2130553117523820894"
+  author: "Piyush Sachdeva"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says a 3-month-old SaaS crossed $5k in revenue, on the road to $10k. That figure is his. The product is not named in this post. The image was not read."
+  excerpt: "crossed $5k in revenue for my 3 month old saas"
+  original: true
+  confidence: high
+
+- id: S53
+  url: "https://x.com/techie_piyush/status/2131007987083006276"
+  author: "Piyush Sachdeva"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He names Reeldrop and states 600k autodms, 6300 reels scheduled, 1600+ users, on a VPS plus a few AWS Lambda functions. Those counts are his."
+  excerpt: "Reeldrop has delivered 600k autodms so far"
+  original: true
+  confidence: high
+
+- id: S54
+  url: "https://x.com/techie_piyush/status/2130938219592298965"
+  author: "Piyush Sachdeva"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says he is getting 2-3 customers per day and needs to break a plateau. That rate is his. The image was not read. The product is not named in the text."
+  excerpt: "I am getting 2-3 customers per day on average"
+  original: true
+  confidence: high

@@ -591,3 +591,41 @@
   evidence:
   - profile: gittrend
     source: S37
+- name: Perplexity headless browser
+  note: "Srinivas says they built a custom headless Chromium browser on the Agent API [aravind-srinivas S98]. Sandbox pricing is $0.03 per 20-minute block plus tokens, his price [aravind-srinivas S99]. Employer product. Not a procedure."
+  evidence:
+  - profile: aravind-srinivas
+    source: S98
+  - profile: aravind-srinivas
+    source: S99
+- name: Multiplayer Teammates
+  note: "Srinivas announces a shared channel for humans and agents [aravind-srinivas S100]. He says 93% of turns run autonomously [aravind-srinivas S102]. Those figures are his. Employer product. Not a procedure."
+  evidence:
+  - profile: aravind-srinivas
+    source: S100
+  - profile: aravind-srinivas
+    source: S102
+- name: Gemini Transcribe
+  note: "Saboo says Gemini Transcribe 1 takes up to 8 hours of audio [shubham-saboo S70]. A reply states about $0.19/hr and $0.38/hr [shubham-saboo S71]. Those prices are his. Employer product."
+  evidence:
+  - profile: shubham-saboo
+    source: S70
+  - profile: shubham-saboo
+    source: S71
+- name: Yado
+  note: "Tw93 says Yado is an early version for Mac cleanup of an iPhone [tw93 S86]. A reply names discount codes and no dollar price [tw93 S87]. The free CLI is not withdrawn. The collection was capped at 50."
+  evidence:
+  - profile: tw93
+    source: S86
+  - profile: tw93
+    source: S87
+- name: Director
+  note: "Ondrej says Director is free, open source, and supports any harness [david-ondrej S60]. The page was not fetched. A promo. The never-says-no ad is not withdrawn."
+  evidence:
+  - profile: david-ondrej
+    source: S60
+- name: Viktor
+  note: "Neo Kim says he hired Viktor, an AI employee, to build a cloud cost calculator and to delegate outcomes, not tasks [neo-kim S69]. The page was not fetched. Not an audit result."
+  evidence:
+  - profile: neo-kim
+    source: S69

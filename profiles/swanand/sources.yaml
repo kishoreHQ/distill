@@ -288,3 +288,13 @@
   excerpt: "I can access Neon just fine"
   original: true
   confidence: medium
+- id: S30
+  url: "https://x.com/_swanand/status/2130646452456353937"
+  author: "Swanand"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "A reply says he never asks AI to write on his behalf, and that generating contacts is different. The parent was not fetched. No surname."
+  excerpt: "I never ever ask AI to write on my behalf."
+  original: true
+  confidence: high

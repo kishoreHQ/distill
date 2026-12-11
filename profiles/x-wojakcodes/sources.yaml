@@ -289,3 +289,24 @@
   excerpt: "goldman's count 208k jobs lost due to AI since 2023"
   original: true
   confidence: medium
+- id: S29
+  url: "https://x.com/wojakcodes/status/2131069819810414763"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says an intern used Obvious to build a SaaS in 24 hours, with 200+ PRs and 50K lines, and that the process is open source. He does not say he is the intern or that he built it. The repo was not fetched. No legal name."
+  excerpt: "An intern just used @obvious to build an entire SaaS in 24 hours."
+  original: true
+  confidence: high
+
+- id: S30
+  url: "https://x.com/wojakcodes/status/2130598180769468567"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says if you use your real identity online, do not do this. He does not give a legal name. The parent was not fetched."
+  excerpt: "if you use your real identity online"
+  original: true
+  confidence: high

@@ -1078,3 +1078,46 @@
   excerpt: "I use executor by @RhysSullivan to connect my Notion DBs to T3 Code"
   original: true
   confidence: high
+- id: S109
+  url: "https://x.com/theo/status/2131135651471057027"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He lists things people think about too much, including memory systems, model routing, subagent roles, token efficiency, and harnesses. His opinion. He does not say T3 Code is not a harness. Capped at 50. This does not settle telemetry."
+  excerpt: "Subagent \"roles\" (these are just stupid)"
+  original: true
+  confidence: high
+
+- id: S110
+  url: "https://x.com/theo/status/2131151959315148970"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says using local models to code is stupid and a failure of resource allocation. His opinion. The parent was not fetched. Capped at 50."
+  excerpt: "Using local models to code is straight up stupid"
+  original: true
+  confidence: high
+
+- id: S111
+  url: "https://x.com/theo/status/2131121564796264820"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says Google lets people sign into OpenCode, Hermes Agent, OpenClaw, Pi and more with a Gemini Ultra subscription, and that there is a big catch. The catch is not in the stored text. The image was not read. Capped at 50."
+  excerpt: "Sadly, there's a big catch."
+  original: true
+  confidence: high
+
+- id: S112
+  url: "https://x.com/theo/status/2131132329758474496"
+  author: "Theo Browne (Theo - t3.gg)"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "A reply says native computer use is coming soon in T3 Code. He says Codex still beats them on computer use. Capped at 50. This does not settle telemetry."
+  excerpt: "Native computer use Coming soon!"
+  original: true
+  confidence: high

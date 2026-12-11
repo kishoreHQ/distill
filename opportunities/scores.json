@@ -7,7 +7,7 @@
       "id": "infra-cost-audit",
       "title": "Agent-assisted infra and vendor cost audit for a small SaaS",
       "file": "opportunities/infra-cost-audit.yaml",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-11",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -113,6 +113,18 @@
           "source": "S90",
           "url": "https://x.com/levelsio/status/2130305854050349109",
           "note": "A hospital visit. Not an MRR and not an audit. The score stays 8."
+        },
+        {
+          "profile": "pieter-levels",
+          "source": "S94",
+          "url": "https://x.com/levelsio/status/2131056881653387642",
+          "note": "Software solved, his reading. Not an audit and not an MRR. The score stays 8."
+        },
+        {
+          "profile": "neo-kim",
+          "source": "S69",
+          "url": "https://x.com/systemdesignone/status/2131071819524268042",
+          "note": "A cost calculator demo. Not a savings figure. The score stays 8."
         }
       ],
       "non_claims": [
@@ -134,7 +146,7 @@
       "id": "agentic-devops-pipeline",
       "title": "Issue-to-PR pipeline with a human gate and owner-attributable identity",
       "file": "opportunities/agentic-devops-pipeline.yaml",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-11",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -396,6 +408,18 @@
           "source": "S46",
           "url": "https://x.com/Pavan_Belagatti/status/2130161791904977099",
           "note": "Deterministic orchestrator. The human-on-merge line is not restated and is not withdrawn. The score stays 8."
+        },
+        {
+          "profile": "pavan-belagatti",
+          "source": "S49",
+          "url": "https://x.com/Pavan_Belagatti/status/2130703687400181871",
+          "note": "Humans at critical stages. CI/CD stays. No gate count. The score stays 8."
+        },
+        {
+          "profile": "akhilesh-mishra",
+          "source": "S50",
+          "url": "https://x.com/livingdevops/status/2130646586183254424",
+          "note": "Ten eval kinds in the full note. Not a rate. The score stays 8."
         }
       ],
       "non_claims": [
@@ -415,7 +439,7 @@
       "id": "open-core-cli",
       "title": "Free DevOps CLI with a paid desktop app, shipped slowly",
       "file": "opportunities/open-core-cli.yaml",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-11",
       "status": "hypothesis",
       "domains": [
         "developer-tools-oss",
@@ -599,6 +623,12 @@
           "source": "S84",
           "url": "https://x.com/HiTw93/status/2130182626170568744",
           "note": "About 29刀 for a coming Mac and Windows bundle. His estimate. Not a current Mole list price. The free CLI is not withdrawn. The score stays 8."
+        },
+        {
+          "profile": "tw93",
+          "source": "S86",
+          "url": "https://x.com/HiTw93/status/2131046375324606715",
+          "note": "Yado early version. No dollar price. The score stays 8."
         }
       ],
       "non_claims": [
@@ -618,7 +648,7 @@
       "id": "cited-runbook-answers",
       "title": "Cited answers over a team's own Linux and incident notes",
       "file": "opportunities/cited-runbook-answers.yaml",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-11",
       "status": "hypothesis",
       "domains": [
         "ai-engineering-agents",
@@ -706,6 +736,12 @@
           "source": "S93",
           "url": "https://x.com/AravSrinivas/status/2130376618745151913",
           "note": "Perplexity for Security. Employer product. Not a cited-answer helper. The score stays 7."
+        },
+        {
+          "profile": "aravind-srinivas",
+          "source": "S98",
+          "url": "https://x.com/AravSrinivas/status/2131109544562680080",
+          "note": "Headless browser on the Agent API. Employer product. Not a cited-answer helper. The score stays 7."
         }
       ],
       "non_claims": [
@@ -725,7 +761,7 @@
       "id": "narrow-workflow-saas",
       "title": "One narrow workflow tool, kept beside a day job",
       "file": "opportunities/narrow-workflow-saas.yaml",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-11",
       "status": "hypothesis",
       "domains": [
         "indie-hacking",
@@ -927,6 +963,12 @@
           "source": "S49",
           "url": "https://x.com/techie_piyush/status/2130309265118450104",
           "note": "Seven days to a personal $1k MRR. Product unnamed. Image not read. Not a current MRR in the text. The score stays 6."
+        },
+        {
+          "profile": "piyush-sachdeva",
+          "source": "S51",
+          "url": "https://x.com/techie_piyush/status/2131037657614729565",
+          "note": "Self-reported $933 MRR and $11k+ ARR. The product name is not in this post. The score stays 6."
         }
       ],
       "non_claims": [

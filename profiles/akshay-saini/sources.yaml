@@ -229,3 +229,13 @@
   excerpt: Measuring engineers by how much AI-generated code they commit is as stupid as measuring them by how many lines they type.
   original: true
   confidence: high
+- id: S24
+  url: "https://x.com/akshaymarch7/status/2130658376300609557"
+  author: "Akshay Saini"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says not to tell someone to quit and follow a passion before asking how many people depend on the salary. His advice. The commit-volume line is not restated."
+  excerpt: "ask how many people depend on their salary."
+  original: true
+  confidence: high

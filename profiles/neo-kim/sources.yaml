@@ -688,3 +688,24 @@
   excerpt: "SuperNori is bringing this to families"
   original: true
   confidence: medium
+- id: S69
+  url: "https://x.com/systemdesignone/status/2131071819524268042"
+  author: "Neo Kim"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says he hired Viktor, his AI employee, to build an interactive cloud cost calculator, and that he wants to delegate outcomes, not tasks. The calculator page was not fetched. The DevOps-only line is not restated."
+  excerpt: "Delegate outcomes, not tasks."
+  original: true
+  confidence: high
+
+- id: S70
+  url: "https://x.com/systemdesignone/status/2131059490355048671"
+  author: "Neo Kim"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says the cheapest engineer is Claude and the most expensive is a CI runner, and he relays WarpBuilds benchmarks of 1.6x to 4.8x. Those multiples are the vendor's, as he states them."
+  excerpt: "Your cheapest engineer is now Claude, and your most expensive one is a CI runner."
+  original: true
+  confidence: high

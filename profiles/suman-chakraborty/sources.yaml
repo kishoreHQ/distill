@@ -268,3 +268,24 @@
   excerpt: "minimize footprint on Cloud to reduce cost"
   original: true
   confidence: medium
+- id: S28
+  url: "https://x.com/itsmesumanc/status/2130570214614106528"
+  author: "Suman Chakraborty"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He links a headline about an Anthropic ban on using Claude to research vulnerabilities in widely used encryption. He does not say he wrote it. Not a procedure."
+  excerpt: "Anthropic bans use of Claude to research vulnerabilities in widely used encryption"
+  original: true
+  confidence: high
+
+- id: S29
+  url: "https://x.com/itsmesumanc/status/1870813210938614254"
+  author: "Suman Chakraborty"
+  published: "2024-12-22"
+  researched: "2026-12-11"
+  type: x_post
+  description: "Older link. Kine is an etcd shim to SQLite, Postgres, MySQL, and NATS. He does not say he built it. The deepen pass goes back to 2024-12-14 and is mostly links."
+  excerpt: "Kine is an etcdshim"
+  original: true
+  confidence: high

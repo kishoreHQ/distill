@@ -970,3 +970,68 @@
   excerpt: "Today, we are launching native MCP connectors for CrowdStrike, Cyberhaven, ClickHouse Security, and"
   original: true
   confidence: medium
+- id: S98
+  url: "https://x.com/AravSrinivas/status/2131109544562680080"
+  author: "Aravind Srinivas"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says Perplexity built a custom headless Chromium browser and added it as a tool on the Agent API, for pages search and fetch miss. Employer product. Not a procedure."
+  excerpt: "We built a custom headless browser on top of Chromium and added it as a tool to the Perplexity Agent API."
+  original: true
+  confidence: high
+
+- id: S99
+  url: "https://x.com/AravSrinivas/status/2131109550606729605"
+  author: "Aravind Srinivas"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He states there is no per-call browser fee. The price is sandbox pricing he names. Employer product."
+  excerpt: "There is no per-call browser fee; it is covered under sandbox pricing ($0.03 per 20-minute block plus model tokens)."
+  original: true
+  confidence: high
+
+- id: S100
+  url: "https://x.com/AravSrinivas/status/2130712408322896268"
+  author: "Aravind Srinivas"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He announces Multiplayer Teammates, a shared channel for humans and agents. Employer product."
+  excerpt: "We asked ourselves that question and built the solution for ourselves: Multiplayer Teammates."
+  original: true
+  confidence: high
+
+- id: S101
+  url: "https://x.com/AravSrinivas/status/2130807669728686251"
+  author: "Aravind Srinivas"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He states internal Multiplayer teammates are 17% of active teammates and drive 33% of internal tokens and 34% of agent-hours. Those figures are his."
+  excerpt: "Multiplayer teammates make up only 17% of our active teammates, yet they already drive 33% of all internal tokens"
+  original: true
+  confidence: high
+
+- id: S102
+  url: "https://x.com/AravSrinivas/status/2130807672060694590"
+  author: "Aravind Srinivas"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He states 93% of turns in multi-human multiplayer channels run autonomously, and 10+ teammate squads did 1,127 Git commits. Those figures are his. Not a procedure."
+  excerpt: "with 93% of turns running autonomously"
+  original: true
+  confidence: high
+
+- id: S103
+  url: "https://x.com/AravSrinivas/status/2130465093012107675"
+  author: "Aravind Srinivas"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says Computer cybersecurity usage is growing and automation runs 5.2xed in November. He says more internal security tools will be released. Those figures are his. Not a procedure. The six-teammate launch is not restated as the lead."
+  excerpt: "automation runs have 5.2xed in November alone. We will be soon releasing more of the security tools"
+  original: true
+  confidence: high

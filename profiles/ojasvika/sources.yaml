@@ -294,3 +294,24 @@
   excerpt: "that's $0.05 for 5 sanitary napkins"
   original: true
   confidence: high
+- id: S30
+  url: "https://x.com/Ozacle23/status/2131009352740082089"
+  author: "Ojasvika (Oz)"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "She says she made a video on how minimi handles privacy and data, and she says we. She links a download. The video was not fetched. No surname in the post."
+  excerpt: "how minimi handles your privacy and your data"
+  original: true
+  confidence: high
+
+- id: S31
+  url: "https://x.com/Ozacle23/status/1983243453111873899"
+  author: "Ojasvika (Oz)"
+  published: "2025-10-28"
+  researched: "2026-12-11"
+  type: x_post
+  description: "Older post. She is hiring an applied AI engineer for a product users love. No surname. The deepen pass goes back to 2025-10-10 and does not supply a surname."
+  excerpt: "Looking for a cracked applied AI engineer to join our team"
+  original: true
+  confidence: high

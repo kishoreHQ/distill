@@ -8,7 +8,7 @@ other_identities: [https://superlinear.tech]
 website: https://superlinear.tech
 organization: Superlinear (enterprise AI services) — linked from X bio and site names him
 role: CTO (self-described in X bio; exact title at Superlinear not stated on site)
-research_date: 2026-12-09
+research_date: 2026-12-11
 confidence: medium
 account_type: person
 primary_domain: automation
@@ -32,6 +32,7 @@ status: partial
 - **Case studies listed (company claims):** VC-firm AI OS, LegalTech inside MS Word, six-language emergency voice agent for Bangalore police, text-to-SQL for a family office [S2].
 
 ## C. Core philosophy
+- **2026-12-11.** He does not restate the 10x Neon line. A reply says he never asks AI to write on his behalf, and that generating contacts is different [S30] (https://x.com/_swanand/status/2130646452456353937). The parent was not fetched. Other rows are coffee and a joke. No surname. He is not promoted. [observed statement]
 - **2026-12-09.** He does not restate the 10x Neon-versus-Opus line. A reply says he can access Neon just fine [S29] (https://x.com/_swanand/status/2130336315929657422). The parent was not fetched. The other rows are personal, including a piano-hands note and a congratulations. Not promoted. Surname still a placeholder. [observed statement]
 - **2026-12-08.** One daily row. He is not promoted. He stays partial. A reply says he loves chicken pudding, tasted first with Hafeez Mustafa, then at a grandma's eatery style cafe [S28] (https://x.com/_swanand/status/2129862736091967917). The parent was not fetched. Hafeez Mustafa is the person he names in that sentence. It is not his surname. No post in this window states a surname. He does not restate the recruitment line [S22], the Baseten prediction [S18], or the Neon comparison [S13]. Those are not withdrawn. Research status stays partial. [observed statement]
 - **2026-12-07.** Five daily rows, separate from the deepen history. The daily rows are personal: a Birkin line, gifting, an F1 lap, a reply that says stop attacking me, and a live broadcast he times at 22 seconds behind the fireworks [S21] (https://x.com/_swanand/status/2129586623155413039). The 22 seconds is his. The deepen pass is the first non-empty one, 25 older posts from 2024-05-22 through 2024-05-24. He says there are enough employers, never work for exploitative companies, and that the recruitment process is a strong signal it will get worse once you join [S22] (https://x.com/_swanand/status/1793873351372312729). The link was not fetched. That post is the same day as the walk-away note already stored [S6]. He also writes that maybe they should have taught us to stay put and fix things [S23] (https://x.com/_swanand/status/1793519191389327610). The sentence does not name who they are or what to fix, so it is not a reversal of [S6]. A reply is the placeholder "Father's name" Jr. and calls that the most capitalist name [S24] (https://x.com/_swanand/status/1793342639485386830). The placeholder is not a surname. A car reply says the AC does not matter even here in UAE and that tinted glass makes a 10x difference [S25] (https://x.com/_swanand/status/1793550878269710834). The 10x is about tint, and the UAE line matches the location already in section A. A post says Sold and the link was not fetched, so the text has no price and no object [S26] (https://x.com/_swanand/status/1793618932089442407). A reply says that in 2021 everyone was forced to be in Indore [S27] (https://x.com/_swanand/status/1793545213727973802). That sentence is not stored as his residence. The other deepen rows are car colours, coffee, and cricket. No post names Superlinear or a title. He is not promoted. The surname is still unfound, the title is still unstated, the X sample is still mostly personal, and the principles are still the one framework plus short career lines. Research status stays partial. [observed statement]
@@ -49,6 +50,7 @@ status: partial
 - **Careers:** three paths (job ladder, free agent, equity owner); BATNA mindset [S5][S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-11.** No product he says he built. The writing line is a boundary [S30] (https://x.com/_swanand/status/2130646452456353937).
 - **Tools, 2026-12-09.** Neon access is a reply, not a product he says he built [S29] (https://x.com/_swanand/status/2130336315929657422).
 - **Voice, 2026-12-08.** A food reply [S28]. The parent was not fetched. No surname. Not a promotion.
 - **Tools, 2026-12-07.** No new tool. The daily number is a 22-second broadcast delay [S21]. The recruitment line [S22] sits beside the walk-away note [S6]. The stay-put sentence does not name a subject [S23]. The name in [S24] is a placeholder. The 10x in [S25] is car tint. Sold has no price [S26]. The Indore line is not a residence [S27]. Not a promotion.
@@ -76,6 +78,7 @@ status: partial
 - **Success metric:** cycle time before/after; pilot→production rate.
 
 ## F. Evidence summary
+- **2026-12-11 refresh.** Appended 15 posts (15 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 184 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. Not promoted. No surname.
 - **2026-12-09 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 169 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. Not promoted. The surname is still a placeholder.
 - **2026-12-08 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 164 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. Not promoted. Surname still absent.
 - **2026-12-07 refresh.** Added 30 (5 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 163 rows. Window 2026-12-05T22:11:58Z to 2026-12-07T00:11:58.485Z, collected 2026-12-07T00:11:58.485Z. This is the first non-empty deepen, back to 2024-05-22. Not promoted.
@@ -98,6 +101,7 @@ status: partial
 - **Conflict of interest:** runs/works at an AI services firm — recommendations favour bespoke enterprise builds.
 
 ## H. Practical applications for Kishore
+- **2026-12-11.** Do not promote him on a writing boundary [S30] (https://x.com/_swanand/status/2130646452456353937). No surname.
 - **2026-12-09.** Do not promote him on a Neon-access reply [S29] (https://x.com/_swanand/status/2130336315929657422). The surname is still a placeholder.
 - **2026-12-08.** The pudding line [S28] (https://x.com/_swanand/status/2129862736091967917) does not state a surname. He stays partial. Not promoted.
 - **2026-12-07.** The recruitment line [S22] is one more career sentence. The placeholder in [S24] is not a surname. The 22-second line [S21] is a broadcast. He stays partial.
@@ -111,6 +115,7 @@ status: partial
 - **Board eligibility:** automation (enterprise workflow automation perspective). Not others yet — too little first-party evidence; revisit after finding talks/blog.
 
 ## I. Profile evolution
+- **2026-12-11.** Before, no surname [S29]. After, fifteen rows, still no surname [S30] (https://x.com/_swanand/status/2130646452456353937). Not promoted.
 - **2026-12-09.** Before, one personal row and no surname. After, five rows, still no surname. Neon access [S29] (https://x.com/_swanand/status/2130336315929657422) is not an employer. Not promoted.
 - **2026-12-08.** Before, the first non-empty deepen reached 2024-05-22, the recruitment line sat beside the walk-away note [S22][S6], and the surname was still a placeholder [S24]. After, one daily row is a food reply [S28] (https://x.com/_swanand/status/2129862736091967917). He does not restate the recruitment line or the Baseten prediction [S18]. Those are not withdrawn. The surname is still absent. Research status stays partial. Not promoted.
 - **2026-12-07.** Before, a deepen pass returned no older posts, and a misread-tweet reply did not restate the Baseten line [S20]. After, the first non-empty deepen reaches 2024-05-22. Daily rows are personal, including a 22-second broadcast delay [S21]. The new career sentence is that a recruitment process signals what the job will be like [S22], beside the walk-away note from the same day [S6]. Stay put and fix things does not name a subject [S23], so it is not a reversal of [S6]. The surname is still absent: [S24] is a placeholder. No title appears. The Baseten line is not restated. Research status stays partial. Not promoted.
@@ -130,6 +135,7 @@ status: partial
 - **2026-11-29.** Before, the new lines were about direct speech to a model [S10]. After, these two replies do not add a principle. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-11.** Not promoted. No surname. He does not ask AI to write for him [S30] (https://x.com/_swanand/status/2130646452456353937).
 - **2026-12-09.** Not promoted. Neon access reply, parent not fetched [S29] (https://x.com/_swanand/status/2130336315929657422). Surname still a placeholder.
 - **2026-12-08.** Not promoted. One daily row. Chicken pudding with Hafeez Mustafa [S28]. That name is not his surname. Surname still absent. He stays partial.
 - **2026-12-07.** Not promoted. Added 30 (5 daily, 25 deepen). First non-empty deepen, back to 2024-05-22. Recruitment signal [S22] beside walk-away [S6]. Surname is still the placeholder [S24]. 22-second broadcast is his [S21]. Sold has no price [S26].

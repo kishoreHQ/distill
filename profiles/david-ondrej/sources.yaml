@@ -594,3 +594,24 @@
   excerpt: "Qwen 4 35B is the most powerful uncensored model you can run locally"
   original: true
   confidence: medium
+- id: S60
+  url: "https://x.com/DavidOndrej1/status/2130755835739386045"
+  author: "David Ondrej"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He promotes Director, an open-source agent that unblocks other agents, learns how you work, supports any harness, and is 100% free. The page was not fetched. A promo. The never-says-no ad is not in this window."
+  excerpt: "it's 100% free, try it here"
+  original: true
+  confidence: high
+
+- id: S61
+  url: "https://x.com/DavidOndrej1/status/2130788578263454146"
+  author: "David Ondrej"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says this is why Neon is winning. The parent was not fetched. The never-says-no ad is not withdrawn."
+  excerpt: "this is why Neon is winning"
+  original: true
+  confidence: high

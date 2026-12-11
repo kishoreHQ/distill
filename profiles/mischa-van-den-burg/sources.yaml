@@ -351,3 +351,24 @@
   excerpt: "Homelab speed is not company speed."
   original: true
   confidence: high
+- id: S36
+  url: "https://x.com/mischavdburg/status/2131056357788864686"
+  author: "Mischa van den Burg"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says Ansible is not legacy and that it runs hundreds of thousands of government servers. That count is his. The monitoring line is not restated."
+  excerpt: "Ansible isn't legacy."
+  original: true
+  confidence: high
+
+- id: S37
+  url: "https://x.com/mischavdburg/status/2130694166564782461"
+  author: "Mischa van den Burg"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says everything in a homelab can and will be used against you, so understand it or take it out. Not a procedure."
+  excerpt: "Everything you put in your homelab can and will be used against you."
+  original: true
+  confidence: high

@@ -468,3 +468,24 @@
   excerpt: "block all AI replies from my posts"
   original: true
   confidence: medium
+- id: S48
+  url: "https://x.com/AlexFinn/status/2130824076981870689"
+  author: "Alex Finn"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says to download top open models tonight and guarantees that right will be gone in 3 years. That guarantee is his prediction. No new ARR."
+  excerpt: "You will not have the right to do this 3 years from now. I guarantee it."
+  original: true
+  confidence: high
+
+- id: S49
+  url: "https://x.com/AlexFinn/status/2130539856229228654"
+  author: "Alex Finn"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says Dots is the most proactive agent he is using, good at creative work, weak in the UI, and not his main driver yet. His observation. No new ARR."
+  excerpt: "not my main driver yet"
+  original: true
+  confidence: high

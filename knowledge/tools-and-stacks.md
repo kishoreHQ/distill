@@ -200,3 +200,15 @@ Goldie says one result is not a promise [julian-goldie S94]. The collection was 
 
 Goldie states 328 to 22,443 Google clicks a month [julian-goldie S108]. Those figures are his. Those prompts are not opportunities.
 
+
+## 2026-12-11 names
+
+- **Headless Chromium on the Agent API.** Srinivas says Perplexity built it and states $0.03 per 20-minute sandbox block [aravind-srinivas S98] [aravind-srinivas S99]. Employer product. Not a procedure. He does not restate the six Security Teammates.
+- **Multiplayer Teammates.** A shared channel for humans and agents [aravind-srinivas S100]. 93% of turns autonomous, his figure [aravind-srinivas S102]. Not a procedure.
+- **Gemini Transcribe 1.** Up to 8 hours, and about $0.19/hr and $0.38/hr, his prices [shubham-saboo S70] [shubham-saboo S71]. Employer product. The solved-software line is not restated.
+- **Yado.** Early Mac cleanup of an iPhone, no dollar price [tw93 S86] [tw93 S87]. The free CLI is not withdrawn. The collection was capped at 50.
+- **Director.** Ondrej says it is free and supports any harness [david-ondrej S60]. The page was not fetched. A promo.
+- **Viktor.** Neo Kim's cost-calculator employee [neo-kim S69]. Not an audit result. The page was not fetched.
+- **Railway static sites.** Arnav says `railway up --website` is free and names 28 POPs [arnav-gupta R-94]. A company line, not a personal income figure. He stays partial.
+
+Goldie says Grok Bot can reach a first 1,000 subscribers [julian-goldie S111]. Those prompts are not opportunities. The collection was capped at 50.

@@ -428,3 +428,24 @@
   excerpt: "The SBI (Situation, Behavior, Impact) framework for delivering difficult feedback"
   original: true
   confidence: medium
+- id: S44
+  url: "https://x.com/lennysan/status/2131076383552213111"
+  author: "Lenny Rachitsky"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He points at three attributes of a great forward-deployed engineer. The image was not read, so the three attributes are not in the text."
+  excerpt: "The three attributes of a great FDE"
+  original: true
+  confidence: high
+
+- id: S45
+  url: "https://x.com/lennysan/status/2131145329563312579"
+  author: "Lenny Rachitsky"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says he cannot remember the last time he opened Yelp and that Google crushed them. His observation. Not a guest transcript."
+  excerpt: "Google crushed them."
+  original: true
+  confidence: high

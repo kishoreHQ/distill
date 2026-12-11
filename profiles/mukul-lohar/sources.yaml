@@ -279,3 +279,13 @@
   excerpt: "Yess bro its like mandatory"
   original: true
   confidence: low
+- id: S29
+  url: "https://x.com/ironfisto/status/2130582586217078968"
+  author: "Mukul Lohar"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "The only substantive new row says Earth premium subscription. The parent was not fetched. It reads as a joke. The bearer-token rule is not restated and is not withdrawn."
+  excerpt: "Earth premium subscription"
+  original: true
+  confidence: low

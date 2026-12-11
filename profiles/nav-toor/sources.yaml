@@ -415,3 +415,24 @@
   excerpt: "The numbers change each time Ballmer tells it."
   original: true
   confidence: medium
+- id: S42
+  url: "https://x.com/heynavtoor/status/2131058798995685382"
+  author: "Nav Toor"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says coding agents expose slow CI, and he relays WarpBuilds at 1.6x to 4.8x versus GitHub runners. Those multiples are the vendor's, as he states them."
+  excerpt: "Slow CI → slow agent."
+  original: true
+  confidence: high
+
+- id: S43
+  url: "https://x.com/heynavtoor/status/2130646948680216828"
+  author: "Nav Toor"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says scams used to have bad grammar and now AI writes them perfectly, so old warning signs do not work. His observation. Not a procedure."
+  excerpt: "scams used to have bad grammar"
+  original: true
+  confidence: high

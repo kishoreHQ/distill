@@ -770,3 +770,24 @@
   excerpt: "CI/CD pipeline lifecycle (Detailed breakdown)"
   original: true
   confidence: medium
+- id: S77
+  url: "https://x.com/techyoutbe/status/2130732361067401557"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He published a free Claude Certified Architect visual playbook and says 71 free copies. A promo. The collection was capped at 50 and this file has 49 daily rows. He is not promoted."
+  excerpt: "Grab your FREE copy (71 FREE copies)"
+  original: true
+  confidence: high
+
+- id: S78
+  url: "https://x.com/techyoutbe/status/2131041902778818572"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says Alan AI pilots keep memory in git. He does not say he built Alan. Capped at 50. Not promoted."
+  excerpt: "Pilots keep memory in git."
+  original: true
+  confidence: high

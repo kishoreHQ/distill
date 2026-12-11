@@ -372,3 +372,13 @@
   excerpt: "on and off situationships with claude, codex, hermes and grok bot"
   original: true
   confidence: medium
+- id: S38
+  url: "https://x.com/vatsal_sanghvi/status/2130576593311457696"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says recent incidents made him write a morality framework, and he names anekantavada. The post is personal. It does not name a product. He is not promoted."
+  excerpt: "my framework on morality"
+  original: true
+  confidence: high

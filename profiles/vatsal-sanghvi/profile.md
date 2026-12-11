@@ -8,7 +8,7 @@ other_identities: [https://ugcpulse.app]
 website: https://ugcpulse.app
 organization:            # self-described agent-led consumer app studio; name not verified
 role:                    # self-described "chief distribution officer" (bio wording); not verified
-research_date: 2026-12-09
+research_date: 2026-12-11
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -32,6 +32,7 @@ status: partial
 - Communities: Bengaluru startup scene; Gujarat manufacturing contacts (offers RL-data access) (see posts.jsonl 2026-11-15).
 
 ## C. Core philosophy
+- **2026-12-11.** Before, a wrong flight was not a product [S36]. After, he sketches a morality framework and names anekantavada [S38] (https://x.com/vatsal_sanghvi/status/2130576593311457696). Other rows are personal. No product. He is not promoted. [observed statement]
 - **2026-12-09.** He says an AI agent booked the wrong flight and he lost money [S36] (https://x.com/vatsal_sanghvi/status/2130282700477227324). The sentence cuts off. His experience. He jokes about situationships with Claude, Codex, Hermes, and Grok Bot [S37] (https://x.com/vatsal_sanghvi/status/2130286721678082243). Other rows are personal questions. Not promoted. [observed statement]
 - **2026-12-08.** He is not promoted. He stays partial. One daily row and 25 deepen rows, oldest 2026-03-14. The daily row says v deep [S31] (https://x.com/vatsal_sanghvi/status/2129975973554860155). The parent was not fetched. The deepen rows are personal or thin. He says an experienced friend thinks everything can be done with claude or some agent, in his spelling, and that they are kinda stupid, in his wording, spending so much time doing things in a hybrid manner, and that they extensively use AI and the team is on max plans [S32] (https://x.com/vatsal_sanghvi/status/2032888490493620725). The stored text cuts off. That is not a method. He says most of his dating-app matches are because he is a founder, and that almost 70% fall into job asks or journey questions [S33] (https://x.com/vatsal_sanghvi/status/2033126795571249506). The 70% is his. The stored text cuts off. That post is personal. He asks how people run ads at scale on Meta with the ads manager [S34] (https://x.com/vatsal_sanghvi/status/2033577408843182575). A question, not a method. He says most housing and rental startups are a big shit show and tags nobrokercom [S35] (https://x.com/vatsal_sanghvi/status/2033937812857528714). The image was not read. Not a product he built. The other deepen rows are personal: a Sunday detox, a friend rebuilding a circle, walks, and short replies. No product principle. Research status stays partial. [observed statement]
 - **2026-12-07.** He does not restate the Sanskrit verse [S27] or the line that happy people are attractive [S28]. One row says sunday motivation [S29] (https://x.com/vatsal_sanghvi/status/2129440679319458226). The link was not fetched. The other row is mentions only [S30] (https://x.com/vatsal_sanghvi/status/2129561843786285216). No product principle. He is not promoted. Research status stays partial. [observed statement]
@@ -53,6 +54,7 @@ status: partial
 - Large share of posts are personal/lifestyle (coffee, life reflections) - low signal.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-11.** No tool. The framework is personal [S38] (https://x.com/vatsal_sanghvi/status/2130576593311457696).
 - **Tools, 2026-12-09.** The flight line is a failure he reports, not a tool he shipped [S36] (https://x.com/vatsal_sanghvi/status/2130282700477227324).
 - **Voice, 2026-12-08.** v deep, parent not fetched [S31]. A hybrid-versus-agent complaint that cuts off [S32]. A dating note, 70% is his [S33]. An ads-manager question [S34]. A housing complaint [S35]. The image was not read. Personal or thin. Not promoted.
 - **Voice, 2026-12-07.** Sunday motivation, link not fetched [S29], and a mentions-only row [S30]. No product. Not promoted.
@@ -87,6 +89,7 @@ status: partial
 - Cost: AI video tools + small ad spend. Complexity: medium. Risks: platform policy on AI UGC; ad fatigue. Metric: CTR, install CPA.
 
 ## F. Evidence summary
+- **2026-12-11 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 197 rows. Not promoted.
 - **2026-12-09 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 191 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. Not promoted. No deepen pass.
 - **2026-12-08 refresh.** Appended 26 posts (1 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 186 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. Deepen rows go back to 2026-03-14. Not promoted.
 - **2026-12-07 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 160 rows. Window 2026-12-05T22:11:58Z to 2026-12-07T00:11:58.485Z, collected 2026-12-07T00:11:58.485Z. Not promoted.
@@ -110,6 +113,7 @@ status: partial
 - Conflicts: advice on UGC/distribution aligns with UGC Pulse product [S2].
 
 ## H. Practical applications for Kishore
+- **2026-12-11.** The morality note [S38] (https://x.com/vatsal_sanghvi/status/2130576593311457696) is not a product. Not promoted.
 - **2026-12-09.** The lost-money line [S36] (https://x.com/vatsal_sanghvi/status/2130282700477227324) is a reason not to hand a purchase to an agent. He stays partial.
 - **2026-12-08.** The deepen rows do not name a product to build. The 70% [S33] is his and is personal. The ads line [S34] is a question. The hybrid line [S32] cuts off. He stays partial. Not promoted.
 - **2026-12-07.** The motivation line [S29] and the mentions-only row [S30] are not a product method. He stays partial. Not promoted.
@@ -127,6 +131,7 @@ status: partial
 - Board eligibility: startup (distribution/app-factory), creator (UGC/hook workflows). Confidence medium.
 
 ## I. Profile evolution
+- **2026-12-11.** Before, personal or thin rows [S36]. After, a personal framework [S38] (https://x.com/vatsal_sanghvi/status/2130576593311457696). Not promoted.
 - **2026-12-09.** Before, a deepen back to 2026-03-14 was personal or thin and he was not promoted. After, no deepen. A wrong flight [S36] (https://x.com/vatsal_sanghvi/status/2130282700477227324) does not promote him.
 - **2026-12-08.** Before, the lines were sunday motivation and mentions only [S29][S30]. After, he does not restate them. The daily row is v deep [S31] (https://x.com/vatsal_sanghvi/status/2129975973554860155). The parent was not fetched. The deepen sample back to 2026-03-14 is personal or thin [S32][S33][S34][S35]. The automation rule [S3] is not restated and is not withdrawn. The chart counts [S16] are not restated and are not withdrawn. Research status stays partial. Not promoted.
 - **2026-12-07.** Before, the lines were a Sanskrit verse and a remark [S27][S28]. After, he does not restate them. The new rows are sunday motivation with an unfetched link [S29] and mentions only [S30]. Research status stays partial. Not promoted.
@@ -145,6 +150,7 @@ status: partial
 - **2026-11-29.** Before, good consumer products improve an existing behaviour [S12], and automation cannot replace finding what works [S3]. After, this window does not revise those lines. The new sentence is to take the takeover story less seriously [S14]. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-11.** Not promoted. Morality framework, personal [S38] (https://x.com/vatsal_sanghvi/status/2130576593311457696).
 - **2026-12-09.** Not promoted. Wrong flight, lost money, sentence cuts off [S36] (https://x.com/vatsal_sanghvi/status/2130282700477227324). No deepen pass.
 - **2026-12-08.** Not promoted. Appended 26 (1 daily, 25 deepen), oldest 2026-03-14. Personal or thin. Hybrid complaint cuts off [S32]. 70% is his [S33]. He stays partial.
 - **2026-12-07.** Not promoted. Sunday motivation, link not fetched [S29]. One row is mentions only [S30]. No product principle.

@@ -649,3 +649,24 @@
   excerpt: "An open-source model that turns a photo or diagram into an editable SVG"
   original: true
   confidence: medium
+- id: S66
+  url: "https://x.com/GithubProjects/status/2131056646508208222"
+  author: "GitHub Projects Community"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "Aggregator blurb. Floorplan turns a codebase into an interactive diagram. The repo was not fetched. Not a recommendation."
+  excerpt: "Floorplan turns your codebase into an interactive diagram"
+  original: true
+  confidence: high
+
+- id: S67
+  url: "https://x.com/GithubProjects/status/2130732993417555984"
+  author: "GitHub Projects Community"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "Aggregator promo. It states HappyWan at $0.048 per second on Dreamina and a $5 plan. Those prices are the feed's. Not a recommendation. This file does not copy the how-to steps."
+  excerpt: "at just $0.048 per second"
+  original: true
+  confidence: high

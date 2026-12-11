@@ -191,3 +191,17 @@ Arnav says my Railway badge and we are generous about template commission [arnav
 
 Goldie states 328 to 22,443 Google clicks a month [julian-goldie S108], in a capped window that does not repeat the no-promise line. That line is not withdrawn. Those prompts are not opportunities. Koe's $10 million is a case-study title, not a verified figure [dan-koe S28]. The 99.9% line is not withdrawn.
 
+
+## 2026-12-11 additions
+
+Srinivas does not restate the six Security Teammates. The new line is a headless browser and Multiplayer Teammates, with 93% of turns autonomous, his figure [aravind-srinivas S98] [aravind-srinivas S102]. Not a procedure.
+
+Theo lists harnesses, memory systems, and subagent roles as things people think about too much [theo-browne S109]. He does not withdraw the T3 Code harness label [theo-browne S30]. He says local models for code are stupid [theo-browne S110]. That is his. The collection was capped at 50. That does not settle telemetry.
+
+Levels says software has been fully solved by AI [pieter-levels S94]. That is his reading of a 2022 chat, not a proof. He states no MRR [pieter-levels S92].
+
+Pavan restates human oversight after a day that did not quote the merge gate [pavan-belagatti S48] [pavan-belagatti S49]. Saboo does not restate software is solved [shubham-saboo S66]. That line is not withdrawn.
+
+Arnav speaks as Railway and states upwards of $100M ARR for the company [arnav-gupta R-95]. A Meta sentence is not his job title [arnav-gupta R-97]. He stays partial. The e2e-only line is not withdrawn [arnav-gupta R-56].
+
+Goldie does not repeat the no-promise line in this capped window [julian-goldie S111]. That line is not withdrawn. Those prompts are not opportunities.

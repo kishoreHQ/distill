@@ -388,3 +388,13 @@
   excerpt: "Hermes"
   original: true
   confidence: medium
+- id: S40
+  url: "https://x.com/GitTrend0x/status/2130822366888427763"
+  author: "GitTrend"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "Aggregator day list. Names hindsightai/hindsight, PurpleDoubleD/locally-uncensored, and ethanplusai/sellbird. Star counts are the feed's. Repos were not fetched. Not recommendations. The feed says sellbird waits for a nod before sending. Not a procedure."
+  excerpt: "hindsightai/hindsight"
+  original: true
+  confidence: high

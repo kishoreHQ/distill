@@ -320,3 +320,24 @@
   excerpt: "Scans local networks using ARP and mDNS traffic to passively discover hosts"
   original: true
   confidence: high
+- id: S33
+  url: "https://x.com/tom_doerr/status/2131003665326440909"
+  author: "Tom Dörr"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He links a project that renders homelab-style network diagrams from a YAML inventory. He does not say he built it. Not a procedure."
+  excerpt: "Renders r/homelab-style network diagrams from a YAML inventory."
+  original: true
+  confidence: high
+
+- id: S34
+  url: "https://x.com/tom_doerr/status/2130712109671432692"
+  author: "Tom Dörr"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He links an MCP server that adds local video editing to Claude Code and Cursor. He does not say he built it. Not a procedure."
+  excerpt: "MCP server adding local video editing to Claude Code and Cursor"
+  original: true
+  confidence: high

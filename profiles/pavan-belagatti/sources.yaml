@@ -469,3 +469,35 @@
   excerpt: "Stop treating your AI software factory as a 'black box'."
   original: true
   confidence: medium
+- id: S48
+  url: "https://x.com/Pavan_Belagatti/status/2131028658576085067"
+  author: "Pavan Belagatti"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "The full note names six software-factory blocks, including governance and human oversight, and human supervision. He does not set a gate count. The guide page was not fetched."
+  excerpt: "5. Governance & Human Oversight"
+  original: true
+  confidence: high
+
+- id: S49
+  url: "https://x.com/Pavan_Belagatti/status/2130703687400181871"
+  author: "Pavan Belagatti"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "The full note says an AI software factory uses humans at critical stages, does not eliminate developer or DevOps tools, and can sit on assistants and CI/CD. He does not set a gate count."
+  excerpt: "with humans involved at critical stages"
+  original: true
+  confidence: high
+
+- id: S50
+  url: "https://x.com/Pavan_Belagatti/status/2130960680824209454"
+  author: "Pavan Belagatti"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He relays that Uber's assistant Minion handles 15% of monthly PRs. That figure is Uber's, as he states it. The talk was not fetched."
+  excerpt: "Minion, handling 15% of monthly PRs"
+  original: true
+  confidence: high

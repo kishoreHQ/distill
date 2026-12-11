@@ -8,7 +8,7 @@ other_identities: [https://kubecraft.dev, https://roadmap.kubecraft.dev/]
 website: https://kubecraft.dev
 organization: KubeCraft (founder)
 role: Founder, KubeCraft; DevOps/Kubernetes YouTuber (self-described 120K subs)
-research_date: 2026-12-09
+research_date: 2026-12-11
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -31,6 +31,7 @@ status: verified
 - Communities: career-switchers into DevOps, homelab community.
 
 ## C. Core philosophy
+- **2026-12-11.** Before, homelab speed is not company speed [S35]. After, he says Ansible is not legacy [S36] (https://x.com/mischavdburg/status/2131056357788864686). He says a homelab can be used against you [S37] (https://x.com/mischavdburg/status/2130694166564782461). Not a procedure. The monitoring line is not restated and is not withdrawn. [observed statement]
 - **2026-12-09.** Before, monitoring that goes down with production is a dashboard, not monitoring [S34], and the context-window line was not withdrawn. After, he does not restate those lines. He says homelab speed is not company speed, and that a new enterprise cluster is tickets and one to four days each [S35] (https://x.com/mischavdburg/status/2130331663771034015). The slow version is the job, in his words. [observed statement]
 - **2026-12-08.** He does not restate that the command line is a Bash script you have not saved yet [S32]. He does not restate that with kagent an agent is a Kubernetes resource [S30]. He does not restate the context-window line [S28]. Those lines are not withdrawn. He says a separate cluster for monitoring is not overkill, and that monitoring that goes down with production is a dashboard, not monitoring [S34] (https://x.com/mischavdburg/status/2129969234453164290). The other row is a congratulations and is not used. Not a rate. [observed statement]
 - **2026-12-07.** He does not restate that with kagent an agent is a Kubernetes resource, or that the YAML sets the prompt, the URLs, and the secrets [S30]. He does not restate the 4-engineer reply [S31]. The context-window line, that a model cannot hold the enterprise system [S28], is not restated and is not withdrawn. kagent is not withdrawn. He says the command line is a Bash script you haven't saved yet [S32] (https://x.com/mischavdburg/status/2129606845622861934). A reply says air quality is the only reason he has not moved his business there [S33] (https://x.com/mischavdburg/status/2129587658653380750). The parent was not fetched, so the place is not named. The other rows are personal and are not used. [observed statement]
@@ -51,6 +52,7 @@ status: verified
 - Infra: Self-host on cheap dedicated servers rather than cloud for his own business [S8].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-11.** Ansible, not legacy, his count of government servers [S36] (https://x.com/mischavdburg/status/2131056357788864686). Homelab warning [S37] (https://x.com/mischavdburg/status/2130694166564782461).
 - **Tools, 2026-12-09.** No new tool. The enterprise list is tickets, not a design [S35] (https://x.com/mischavdburg/status/2130331663771034015). kagent is not restated.
 - **Tools, 2026-12-08.** A separate monitoring cluster, in his words [S34]. Monitoring that goes down with production is a dashboard, not monitoring. kagent is not withdrawn. The context-window line is not withdrawn.
 - **Tools, 2026-12-07.** No new named product. The command line is an unsaved Bash script, in his words [S32]. kagent is not withdrawn. The context-window line is not restated.
@@ -90,6 +92,7 @@ status: verified
 - Risks: You own ops/on-call; backups essential. Metric: monthly infra cost, uptime.
 
 ## F. Evidence summary
+- **2026-12-11 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 195 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped.
 - **2026-12-09 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 186 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. The monitoring line is not restated and is not withdrawn.
 - **2026-12-08 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 178 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. The other row is a congratulations.
 - **2026-12-07 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 176 rows. Window 2026-12-05T22:11:58Z to 2026-12-07T00:11:58.485Z, collected 2026-12-07T00:11:58.485Z. The place in the business reply was not fetched.
@@ -114,6 +117,7 @@ status: verified
 - Risks: high-ticket coaching requires calls/coaching time - not low-maintenance.
 
 ## H. Practical applications for Kishore
+- **2026-12-11.** The homelab warning [S37] (https://x.com/mischavdburg/status/2130694166564782461) is not a build guide. The monitoring line is not withdrawn.
 - **2026-12-09.** The homelab line [S35] (https://x.com/mischavdburg/status/2130331663771034015) is a reason not to quote a lab demo as an enterprise timeline. It is not a bill audit. The monitoring line [S34] is not withdrawn.
 - **2026-12-08.** The new line is an operations test: monitoring that goes down with production is not monitoring [S34] (https://x.com/mischavdburg/status/2129969234453164290). It is not a claim that the context window now holds the system. kagent [S30] is not withdrawn. The context-window line [S28] is not withdrawn. Not a rate.
 - **2026-12-07.** The command-line line [S32] is a habit, not a claim that the context window now holds the system. kagent is not withdrawn. The air-quality reply [S33] does not name the place. Not a rate.
@@ -130,6 +134,7 @@ status: verified
 - Board eligibility: creator (YouTube + funnel), startup (productized education business). Not ai-engineering.
 
 ## I. Profile evolution
+- **2026-12-11.** Before, homelab speed is not company speed [S35]. After, Ansible is not legacy [S36] (https://x.com/mischavdburg/status/2131056357788864686). The monitoring line is not withdrawn.
 - **2026-12-09.** Before, monitoring that dies with production is not monitoring [S34]. After, he does not restate that. Homelab speed is not company speed [S35] (https://x.com/mischavdburg/status/2130331663771034015).
 - **2026-12-08.** Before, an unsaved command line was an unsaved Bash script [S32], and kagent [S30] and the context-window line [S28] were not withdrawn. After, he does not restate those lines. The new line is that a separate cluster for monitoring is not overkill, and that monitoring that goes down with production is a dashboard, not monitoring [S34] (https://x.com/mischavdburg/status/2129969234453164290). kagent is not withdrawn. The context-window line is not withdrawn.
 - **2026-12-07.** Before, kagent made an agent a Kubernetes resource and the YAML was the control [S30]. After, he does not restate that. The new line is that an unsaved command line is an unsaved Bash script [S32]. The context-window line [S28] is not withdrawn. kagent is not withdrawn.
@@ -148,6 +153,7 @@ status: verified
 - **2026-11-29.** Before, the isolation note was a rootless per-project container [S16]. After, the new line is that a homelab is the most relevant experience [S19]. That is a hiring slogan, not a measured placement result. The container line is not withdrawn.
 
 ## Changelog
+- **2026-12-11.** Ansible is not legacy [S36] (https://x.com/mischavdburg/status/2131056357788864686). Homelab can be used against you [S37] (https://x.com/mischavdburg/status/2130694166564782461).
 - **2026-12-09.** Homelab speed is not company speed [S35] (https://x.com/mischavdburg/status/2130331663771034015). Monitoring line not restated and not withdrawn.
 - **2026-12-08.** A separate cluster for monitoring is not overkill. Monitoring that goes down with production is a dashboard, not monitoring [S34]. The command-line line, kagent, and the context-window line are not restated and are not withdrawn.
 - **2026-12-07.** The command line is a Bash script you haven't saved yet [S32]. Air quality is why he has not moved the business; the place is not named [S33]. The context-window line and kagent are not withdrawn.

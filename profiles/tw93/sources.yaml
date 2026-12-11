@@ -859,3 +859,24 @@
   excerpt: "后续聚焦清理、卸载本身"
   original: true
   confidence: high
+- id: S86
+  url: "https://x.com/HiTw93/status/2131046375324606715"
+  author: "Tw93"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He thanks buyers and says Yado is an early version after 40-plus version numbers, with edge cases such as iPhone Duo, and asks for bug reports on Mac cleanup of an iPhone. No dollar price in this post. The free CLI is not restated. Capped at 50."
+  excerpt: "当前 Yado 处于初级版本"
+  original: true
+  confidence: high
+
+- id: S87
+  url: "https://x.com/HiTw93/status/2131021169906385398"
+  author: "Tw93"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "A reply says to use MOLE90 for Mole, then Yado on an early-bird 8折 plus YADOLOVE. Those codes are his. Not a dollar price. The free CLI is not restated and is not withdrawn. Capped at 50."
+  excerpt: "Mole 推荐先使用 MOLE90 然后 Yado"
+  original: true
+  confidence: high

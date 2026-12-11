@@ -689,3 +689,35 @@
   excerpt: "Nothing special being a google emp lol."
   original: true
   confidence: high
+- id: S70
+  url: "https://x.com/Saboo_Shubham_/status/2131084999625752891"
+  author: "Shubham Saboo"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says Google launched Gemini Transcribe 1 and Gemini Transcribe Live 1. Transcribe 1 takes up to 8 hours of audio. Employer product."
+  excerpt: "Just launched Gemini Transcribe 1 + Gemini Transcribe Live 1"
+  original: true
+  confidence: high
+
+- id: S71
+  url: "https://x.com/Saboo_Shubham_/status/2131085947525853262"
+  author: "Shubham Saboo"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "A reply states about $0.19/hr for Transcribe 1 and $0.38/hr for Live. Those prices are his. The parent price page was not fetched."
+  excerpt: "about $0.19/hr for Transcribe 1 and $0.38/hr for Live"
+  original: true
+  confidence: high
+
+- id: S72
+  url: "https://x.com/Saboo_Shubham_/status/2131094832621687023"
+  author: "Shubham Saboo"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "A reply says the Gemini agent comes built into Workspace, and Team plans include the Gemini agent with Antigravity coming soon. Employer product. The solved-software line is not restated."
+  excerpt: "the Gemini agent comes built into Workspace"
+  original: true
+  confidence: high

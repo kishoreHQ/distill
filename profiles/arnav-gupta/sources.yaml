@@ -2372,3 +2372,57 @@
   excerpt: ".@mikko @hackingdata @hannahkuchler @ellmcgirt @jackiesnow"
   original: true
   confidence: low
+- id: R-94
+  url: "https://x.com/championswimmer/status/2131054365985186186"
+  author: "Arnav Gupta"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says Railway now hosts static sites, that railway up --website is free including builds, and that Railway runs a CDN with 28 POPs. He says at Railway we. Those claims are his. Not a personal income figure. Capped at 50. The Meta gap stays open."
+  excerpt: "At Railway we run our own CDN with 28 global POPs"
+  original: true
+  confidence: high
+
+- id: R-95
+  url: "https://x.com/championswimmer/status/2130718386649018836"
+  author: "Arnav Gupta"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says we are just 50 people, upwards of $100M ARR, and run our own datacenters, including swapping SSDs. Those company figures are his. Not his personal income. Not a job title. Capped at 50."
+  excerpt: "Yes we are just 50 people. Yes we are upwards of $100M ARR"
+  original: true
+  confidence: high
+
+- id: R-96
+  url: "https://x.com/championswimmer/status/2130798208762642490"
+  author: "Arnav Gupta"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says we are fully remote and the only office spaces are datacenter halls. Not a job title. Capped at 50."
+  excerpt: "yes we are fully remote"
+  original: true
+  confidence: high
+
+- id: R-97
+  url: "https://x.com/championswimmer/status/2130861029202813353"
+  author: "Arnav Gupta"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says Meta has access to better video models than the one in the parent, and that internal teams can fix video the old way. That is not a statement of his job title. The parent was not fetched. Capped at 50."
+  excerpt: "Meta has access to better video models than this"
+  original: true
+  confidence: high
+
+- id: R-98
+  url: "https://x.com/championswimmer/status/2130852281977327856"
+  author: "Arnav Gupta"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He describes an OTEL and Datadog-agent compatible dashboard for tiny side projects, DuckDB plus Parquet, and says he wants users before launching. He does not say it has launched. Capped at 50."
+  excerpt: "before properly launching it"
+  original: true
+  confidence: high

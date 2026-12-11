@@ -820,3 +820,57 @@
   excerpt: "our servers got hammered!"
   original: true
   confidence: medium
+- id: S83
+  url: "https://x.com/steipete/status/2130803316179484681"
+  author: "Peter Steinberger"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He thanks Google AI for opening a subscription. The terms page was not fetched. CLI-first is not withdrawn."
+  excerpt: "Kudos to the Google AI folks for opening up their sub!!"
+  original: true
+  confidence: high
+
+- id: S84
+  url: "https://x.com/steipete/status/2130723997281403093"
+  author: "Peter Steinberger"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He says his agent usually finds a different vendor and gets it done. The parent was not fetched. Not an MRR."
+  excerpt: "My agent usually finds and recommends a different vendor and just gets it done."
+  original: true
+  confidence: high
+
+- id: S85
+  url: "https://x.com/steipete/status/2130700586794545567"
+  author: "Peter Steinberger"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "A reply says most companies build their help center in house and there is no moat in that. The parent was not fetched."
+  excerpt: "there's no moat in that."
+  original: true
+  confidence: high
+
+- id: S86
+  url: "https://x.com/steipete/status/2130804769379995941"
+  author: "Peter Steinberger"
+  published: "2026-12-09"
+  researched: "2026-12-11"
+  type: x_post
+  description: "He writes that every AI must be registered with the Turing Registry. The parent was not fetched. It may be a joke. Uncertain. CLI-first is not withdrawn."
+  excerpt: "every AI must be registered with the Turing Registry"
+  original: true
+  confidence: low
+
+- id: S87
+  url: "https://x.com/steipete/status/2130881733902127333"
+  author: "Peter Steinberger"
+  published: "2026-12-10"
+  researched: "2026-12-11"
+  type: x_post
+  description: "A reply says claw for infinite power and customizability, and dots for easy managed agent work. The parent was not fetched. CLI-first is not withdrawn."
+  excerpt: "claw for it’s infinite power and customizability, dots for easy managed agent work"
+  original: true
+  confidence: high
