@@ -8,7 +8,7 @@ other_identities: [https://github.com/davidondrej, https://www.youtube.com/@Davi
 website: https://www.cloudroom.dev
 organization: Cloudroom
 role: Founder (self-described "founder of Cloudroom" on GitHub)
-research_date: 2026-12-11
+research_date: 2026-12-12
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: verified
 - **Projects:** Cloudroom (~1.8K★), skills (~4.4K★), superbot (self-hosted assistant), autogit [S2][S3].
 
 ## C. Core philosophy
+- **2026-12-12.** Before, he said Neon is winning [S61]. After, he does not restate that line. He says open weight models are free speech [S62] (https://x.com/DavidOndrej1/status/2131424470564852040). He says the Opus 5.5 release was deadly for Codex [S63] (https://x.com/DavidOndrej1/status/2131325245529395249). The images were not read. A first-impressions post is a video link and the video was not fetched. The never-says-no ad is not restated and is not withdrawn. The other rows are short replies. [observed statement]
 - **2026-12-11.** Before, Neon was becoming the first choice because Claude is too restrictive [S58]. After, he says this is why Neon is winning [S61] (https://x.com/DavidOndrej1/status/2130788578263454146). The parent was not fetched. He promotes Director as free, open source, and any harness [S60] (https://x.com/DavidOndrej1/status/2130755835739386045). The page was not fetched. That is a promo. The never-says-no ad is not in this window and is not withdrawn. [observed statement]
 - **2026-12-09.** Before, he said he would not care if he lost access to OpenAI products [S53], and the never-says-no ad was not withdrawn. After, he does not restate that line. He says Gemini 4 Neon is becoming the first choice for most Cloudroom power users because Claude is too restrictive [S58] (https://x.com/DavidOndrej1/status/2130397892527419753). That is his. He says Qwen 4 35B is the most powerful uncensored local model [S59] (https://x.com/DavidOndrej1/status/2130319769081455059). Promotional. The video was not fetched. Not a procedure. The never-says-no ad is not restated and is not withdrawn. [observed statement]
 - **2026-12-08.** He does not restate that Anthropic needs a new model, and he does not restate the ellipsis sentence [S49]. He does not restate the Neon usage line [S50], the Cloudroom-versus-t3 line [S51], or the free-plan line [S52]. He does not restate Cloudroom. Cloudroom focus is not withdrawn. He says he does not think there has been a time he used OpenAI products so little, that he has been an OpenAI customer since the first ChatGPT paid plan, and that if he lost access to their products he would not care [S53] (https://x.com/DavidOndrej1/status/2129886722733298173). That is a stance about OpenAI dependence. Three posts are image reactions: terrible UI decision [S54] (https://x.com/DavidOndrej1/status/2129884541087256675), strongly agree [S55] (https://x.com/DavidOndrej1/status/2129894086228553765), and concerning [S56] (https://x.com/DavidOndrej1/status/2130057758670049540). The parent was not fetched. The image was not read. A reply says well said [S57] (https://x.com/DavidOndrej1/status/2130055284622024859). The parent was not fetched. The never-says-no ad [S16] is not in this window and is not withdrawn. The seven-day line [S33] is not restated. The decoupling warning [S27] is not restated and is not withdrawn. [observed statement]
@@ -96,6 +97,7 @@ status: verified
 - **Cost:** time. **Complexity:** low. **Risks:** slow feedback if channel is wrong; switch only after a set period. **Metric:** qualified conversations/week, paying users.
 
 ## F. Evidence summary
+- **2026-12-12 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 309 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 17 posts (17 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 302 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped. The never-says-no ad is not withdrawn.
 - **2026-12-09 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 285 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. The never-says-no ad is not in this window and is not withdrawn.
 - **2026-12-08 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 274 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. The parent was not fetched. The image was not read.
@@ -140,6 +142,7 @@ status: verified
 - **Board eligibility:** ai-engineering (harness tooling), creator (large YouTube education business, self-reported). Not startup (revenue unverified), not master.
 
 ## I. Profile evolution
+- **2026-12-12.** Before, Neon is winning [S61]. After, he does not restate it. Open weight models are free speech [S62] (https://x.com/DavidOndrej1/status/2131424470564852040). Opus 5.5 was deadly for Codex, his words [S63] (https://x.com/DavidOndrej1/status/2131325245529395249). The never-says-no ad is not withdrawn.
 - **2026-12-11.** Before, Neon was the first choice inside Cloudroom [S58]. After, Neon is winning, parent not fetched [S61] (https://x.com/DavidOndrej1/status/2130788578263454146). The never-says-no ad is not withdrawn.
 - **2026-12-09.** Before, losing OpenAI access would not matter to him [S53]. After, he does not restate that. Neon is the first choice inside Cloudroom, in his words [S58] (https://x.com/DavidOndrej1/status/2130397892527419753). The never-says-no ad stands.
 - **2026-12-08.** Before, he said Anthropic needs a new model, and the sentence ends in an ellipsis [S49] (https://x.com/DavidOndrej1/status/2129535711795675142), and a reply said the free plan gives cloud agents [S52] (https://x.com/DavidOndrej1/status/2129519184069759463). After, he does not restate those. He says if he lost access to OpenAI products he would not care [S53] (https://x.com/DavidOndrej1/status/2129886722733298173). Cloudroom focus is not restated and is not withdrawn. The never-says-no ad [S16] is not restated and is not withdrawn.
@@ -162,6 +165,7 @@ status: verified
 - **2026-11-29.** Before, he said frontier models are refusing [S20] and that he is focused on Cloudroom [S22], and the never-says-no ad [S16] was still up. After, the new claim is a 9x multi-account line and a verdict that OpenAI is losing [S23]. The sandbox line is repeated [S24]. The never-says-no ad is not withdrawn.
 
 ## Changelog
+- **2026-12-12.** Open weights are free speech [S62] (https://x.com/DavidOndrej1/status/2131424470564852040). Opus 5.5 versus Codex [S63] (https://x.com/DavidOndrej1/status/2131325245529395249). The never-says-no ad is not withdrawn. Neon-is-winning is not restated.
 - **2026-12-11.** Director, 100% free, page not fetched [S60] (https://x.com/DavidOndrej1/status/2130755835739386045). Neon is winning [S61] (https://x.com/DavidOndrej1/status/2130788578263454146). Never-says-no ad not withdrawn.
 - **2026-12-09.** Neon as first choice for Cloudroom power users [S58] (https://x.com/DavidOndrej1/status/2130397892527419753). Qwen 4 35B claim, video not fetched, not a procedure [S59] (https://x.com/DavidOndrej1/status/2130319769081455059). Never-says-no ad not withdrawn.
 - **2026-12-08.** OpenAI dependence: he would not care if he lost access [S53]. Image posts, parent not fetched, image not read [S54][S55][S56]. Well said, parent not fetched [S57]. Cloudroom focus not restated and not withdrawn. Never-says-no ad not restated and not withdrawn.

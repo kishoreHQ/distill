@@ -1,6 +1,6 @@
 id: narrow-workflow-saas
 title: One narrow workflow tool, kept beside a day job
-as_of: '2026-12-11'
+as_of: '2026-12-12'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'A single workflow tool with an official platform API, a small paid tier, and public metrics, built beside employment rather than instead of it. Piyush Sachdeva''s ReelDrop posts are the evidence for the shape: he states 56 paid users and $694 MRR on day 104, and he also states that a platform-dependent tool needs the platform''s approval. The opportunity is the shape. It is not "build another Instagram DM product", and his numbers are not a target to promise.
@@ -16,7 +16,7 @@ dimensions:
   evidence_strength:
     score: 6
     note: The day-104 numbers are in his own post and are self-reported. The post text in the ledger is truncated. The 2026-11-30 ARR line is also self-reported and does not name the product, so the score stays 6. On 2026-12-02 the $750 MRR line also omits the product name, and the ReelDrop free-plan counts are still his. On 2026-12-04 he writes $10k ARR done and a reply says about $850 MRR. Neither names the product. The score stays 6. On 2026-12-05 the numbers image was not read, so no new MRR is in the text. The score stays 6. On 2026-12-06 Piyush has no new rows. Levels does not restate an MRR. The score stays 6. On 2026-12-07 Piyush writes $136 more for $1K MRR and does not name the product [piyush-sachdeva S46]. Levels does not restate an MRR [pieter-levels S69]. The score stays 6. On 2026-12-08 Piyush says a first 77 paying customers and does not name the product [piyush-sachdeva S48]. That count is his. Not an MRR. Levels does not restate an MRR [pieter-levels S86]. The score stays
-      6. On 2026-12-09 Piyush says seven more days to a personal $1k MRR and does not name the product [piyush-sachdeva S49]. The image was not read, so a current MRR is not in the text. That figure is his. Levels states no MRR [pieter-levels S90]. The score stays 6. On 2026-12-11 Piyush states $933 MRR and $11k+ ARR, and 3 or 4 conversions out of about 1,100 [piyush-sachdeva S51]. Those figures are his and self-reported. A same-day post names Reeldrop [piyush-sachdeva S53]. Levels states no MRR [pieter-levels S92]. The score stays 6.
+      6. On 2026-12-09 Piyush says seven more days to a personal $1k MRR and does not name the product [piyush-sachdeva S49]. The image was not read, so a current MRR is not in the text. That figure is his. Levels states no MRR [pieter-levels S90]. The score stays 6. On 2026-12-11 Piyush states $933 MRR and $11k+ ARR, and 3 or 4 conversions out of about 1,100 [piyush-sachdeva S51]. Those figures are his and self-reported. A same-day post names Reeldrop [piyush-sachdeva S53]. Levels states no MRR [pieter-levels S92]. The score stays 6. On 2026-12-12 Piyush states no new MRR. He names Reeldrop and a domain block [piyush-sachdeva S55]. Levels states no MRR [pieter-levels S99]. The score stays 6.
   fit_with_kishore_skills:
     score: 7
     note: Shipping a small service fits the spec. ReelDrop's Instagram domain does not. Fit is for the operating shape, not for that market.

@@ -967,3 +967,43 @@
   excerpt: "good coffee at any 7/11 or Lawson's from about 30 THB or $0.89"
   original: true
   confidence: high
+- id: S97
+  url: https://x.com/levelsio/status/2131471380210450634
+  author: '@levelsio (Pieter Levels)'
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says software will need a completely different skillset to thrive in a post-AGI era. That is his. No MRR. The collection was capped at 50.
+  excerpt: you'll need a completely different skillset to thrive in a post-AGI era
+  original: true
+  confidence: high
+- id: S98
+  url: https://x.com/levelsio/status/2131462004338815264
+  author: '@levelsio (Pieter Levels)'
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says Stripe's data shows almost everybody below $5M ARR is shrinking, and that people he knows, including big businesses, are stagnant or shrinking. The Stripe page was not fetched. That is his reading. It is not his MRR.
+  excerpt: Stripe's data shows almost everybody below $5M ARR is shrinking revenue now
+  original: true
+  confidence: medium
+- id: S99
+  url: https://x.com/levelsio/status/2131455836811821415
+  author: '@levelsio (Pieter Levels)'
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says he loves creating but anyone can do that now, so he will still create for fun, and for work he thinks it will be more distribution and content. The project link was not fetched. No MRR. The parent was not fetched.
+  excerpt: for work I think it will be more distribution and content based
+  original: true
+  confidence: high
+- id: S100
+  url: https://x.com/levelsio/status/2131469812996202830
+  author: '@levelsio (Pieter Levels)'
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He summarizes an article that says attention is short and that people should put long attention into making beautiful things instead of shipping fast. The article was not fetched. Whether he adopts that as his own method is uncertain. The note is his summary.
+  excerpt: we should put long attention in effort again to make beautiful things instead of shipping fast
+  original: true
+  confidence: medium

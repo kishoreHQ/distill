@@ -212,3 +212,18 @@ Goldie states 328 to 22,443 Google clicks a month [julian-goldie S108]. Those fi
 - **Railway static sites.** Arnav says `railway up --website` is free and names 28 POPs [arnav-gupta R-94]. A company line, not a personal income figure. He stays partial.
 
 Goldie says Grok Bot can reach a first 1,000 subscribers [julian-goldie S111]. Those prompts are not opportunities. The collection was capped at 50.
+
+## 2026-12-12 names
+
+- **Multiagent Neon, Opus, and Sol.** Srinivas says watching them work together in Perplexity is a dopamine hit [aravind-srinivas S104]. Employer product. Not a procedure. He does not restate the headless browser.
+- **Google Sites from Drive HTML.** Saboo says HTML files open in place [shubham-saboo S73]. Employer product. Transcribe prices are not restated.
+- **Factory Lines.** Pavan says Port's feature enforces stages and guardrails, and that the plan needs a human gate [pavan-belagatti S51]. He works at Port. No gate count. The page was not fetched.
+- **Yado, day and a half.** Tw93 states no dollar price [tw93 S88]. A small model classifies photos. An organizing agent is not built [tw93 S89]. YADO90 is not a price [tw93 S90]. The free CLI is not withdrawn. The collection was capped at 50.
+- **duckparq.** Arnav calls it a Datadog-or-Signoz-at-home collector [arnav-gupta R-100]. Not an MRR. The link was not fetched.
+- **Bulletin.** Internal Railway artifacts for Pi users. The note cuts off. No title [arnav-gupta R-101].
+- **Slopwater.** Theo's browser game. No ARR [theo-browne S115]. The collection was capped at 50.
+- **Hindsight, LibreDesk, LTX Desktop, Projections.** Aggregator names [x-githubprojects S68] [x-githubprojects S70] [x-githubprojects S72] [x-githubprojects S73]. The repos were not fetched. Feed items, not recommendations.
+- **HackBrowserData.** An aggregator blurb about decrypting browser stores [x-githubprojects S69]. The repo was not fetched. A link is not a procedure.
+- **Jev day list.** An aggregator names jevline and a pre-command check [gittrend S41]. This file does not copy those steps. Not a procedure.
+
+Goldie's stages are not opportunities [julian-goldie S114]. The collection was capped at 50. The no-promise line is not in this window and is not withdrawn.

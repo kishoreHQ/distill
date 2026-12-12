@@ -8,7 +8,7 @@ other_identities: [https://ko-fi.com/githubprojects]
 website: https://ko-fi.com/githubprojects
 organization:            # unofficial; operator not identified
 role:
-research_date: 2026-12-11
+research_date: 2026-12-12
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: verified
 - No first-party expertise, philosophy or products evidenced.
 
 ## C. Core philosophy
+- **2026-12-12.** The feed names Hindsight as agent memory [S68] (https://x.com/GithubProjects/status/2131282859356996077), LibreDesk as a single-binary support desk [S70] (https://x.com/GithubProjects/status/2131228988811133411), LTX Desktop as local AI video [S72] (https://x.com/GithubProjects/status/2131441394778825174), and Projections as structural diffs [S73] (https://x.com/GithubProjects/status/2131381769626910813). Linger links a task back to a recording, and the outbound sentence cuts off [S71] (https://x.com/GithubProjects/status/2131417482988810282). HackBrowserData is described as decrypting browser passwords, cookies, and history [S69] (https://x.com/GithubProjects/status/2131234319993815111). The repos were not fetched. A link is not a procedure. An aggregator, not a person. [observed statement]
 - **2026-12-11.** Still an aggregator. New blurbs name Floorplan [S66] (https://x.com/GithubProjects/status/2131056646508208222) and a HappyWan price of $0.048 per second [S67] (https://x.com/GithubProjects/status/2130732993417555984). Those prices are the feed's. The repos were not fetched. Not recommendations and not procedures. [observed statement]
 - **2026-12-09.** Still an aggregator. New blurbs name Homedroid [S62] (https://x.com/GithubProjects/status/2130341905737355761), Mountpoint for Amazon S3 [S63] (https://x.com/GithubProjects/status/2130309428750713165), Aegis [S64] (https://x.com/GithubProjects/status/2130135029485555945), and an unnamed SVG model [S65] (https://x.com/GithubProjects/status/2130177057183424632). The repos were not fetched. Feed items, not recommendations and not procedures. [observed statement]
 - **2026-12-08.** The feed does not restate LLPlayer [S35], Strata [S36], It's a Plan [S38], OpenUI [S39], ArtexPot [S40], osint_stuff_tool_collection [S48], Oh My Bash [S31], the pentest line [S32], CybeDefend [S33], or Heretic [S34]. Three rows are only an explore link. The newest substantive item is HedgeDoc, open-source markdown notes edited with other people in real time [S56] (https://x.com/GithubProjects/status/2130011717421965385). AGPL-3.0 is the feed's license line. The feed's claim about an open-source skill is that a coding agent audits a codebase and returns verified vulnerability findings, and that the agent that checks a finding is never the one that found it [S57] (https://x.com/GithubProjects/status/2129979756133417215). The post does not name the repository. That blurb is not a procedure. Manifest LLM Gateway is one OpenAI-compatible endpoint for API keys, subscriptions, and local models, with fallback [S58] (https://x.com/GithubProjects/status/2129949307541610760). Don't Be Michael is an open-source desktop app that runs a small office of Claude Code agents [S59] (https://x.com/GithubProjects/status/2129907278086344845). V is a small compiled language that also translates C code to V [S60] (https://x.com/GithubProjects/status/2129873807020286382). The speed line is the feed's. The Nginx Ultimate Bad Bot Blocker is claimed to block 699 bad user-agents and 7,116 spam referrers [S61] (https://x.com/GithubProjects/status/2129771383953719636). Those counts are the feed's. That blurb is not a procedure. Aggregator feed. The account does not say it built these repos. The repos were not fetched. A feed item, not a recommendation. Not a person's philosophy. The security blurbs are not procedures. [observed statement]
@@ -49,6 +50,7 @@ status: verified
 - No evidence found (aggregator). Implicit editorial stance: "open-source alternative to paid tool" [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-12.** Names only. Repos not fetched. Not recommendations. HackBrowserData is not a procedure [S69] (https://x.com/GithubProjects/status/2131234319993815111).
 - **Tools, 2026-12-11.** Names from the feed only. Floorplan [S66] (https://x.com/GithubProjects/status/2131056646508208222). HappyWan price claim [S67] (https://x.com/GithubProjects/status/2130732993417555984).
 - **Tools, 2026-12-09.** Names from the feed only. Homedroid [S62] (https://x.com/GithubProjects/status/2130341905737355761). Mountpoint [S63] (https://x.com/GithubProjects/status/2130309428750713165). Aegis [S64] (https://x.com/GithubProjects/status/2130135029485555945). Not recommendations.
 - **Tools, 2026-12-08.** Feed names only: HedgeDoc [S56], an audit skill the post does not name [S57], Manifest LLM Gateway [S58], Don't Be Michael [S59], V [S60], and the Nginx Ultimate Bad Bot Blocker [S61]. A mention is not a recommendation. The audit blurb and the bot-blocker blurb are not procedures. Repos not fetched. The account does not say it built them.
@@ -79,6 +81,7 @@ status: verified
 - Success metric: % of surfaced tools Kishore actually trials.
 
 ## F. Evidence summary
+- **2026-12-12 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 287 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 25 posts (25 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 275 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. Aggregator. Repos were not fetched.
 - **2026-12-09 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 250 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. Aggregator. Repos were not fetched.
 - **2026-12-08 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 241 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. Aggregator. Repos not fetched. Security blurbs are not procedures.
@@ -118,6 +121,7 @@ status: verified
 - Board eligibility: none (aggregator; not an expert). Signal-feed only.
 
 ## I. Profile evolution
+- **2026-12-12.** Feed items, repos not fetched. HackBrowserData is not a procedure [S69] (https://x.com/GithubProjects/status/2131234319993815111). Linger cuts off [S71] (https://x.com/GithubProjects/status/2131417482988810282).
 - **2026-12-11.** Still an aggregator. New names include Floorplan [S66] (https://x.com/GithubProjects/status/2131056646508208222).
 - **2026-12-09.** Still an aggregator. New names are Homedroid, Mountpoint, and Aegis [S62] (https://x.com/GithubProjects/status/2130341905737355761) [S63] (https://x.com/GithubProjects/status/2130309428750713165) [S64] (https://x.com/GithubProjects/status/2130135029485555945).
 - **2026-12-08.** Before, the newest substantive item was LLPlayer [S35] (https://x.com/GithubProjects/status/2129646573076586907), with Strata, It's a Plan, and ArtexPot. After, those are not restated. The newest substantive item is HedgeDoc [S56] (https://x.com/GithubProjects/status/2130011717421965385). The new security blurbs are an unnamed audit skill [S57] (https://x.com/GithubProjects/status/2129979756133417215) and the Nginx Ultimate Bad Bot Blocker [S61] (https://x.com/GithubProjects/status/2129771383953719636). Still an aggregator.
@@ -137,6 +141,7 @@ status: verified
 - **2026-11-29.** Still an aggregator. No person to put on a board. The new names do not change that.
 
 ## Changelog
+- **2026-12-12.** Hindsight [S68] (https://x.com/GithubProjects/status/2131282859356996077). LibreDesk [S70] (https://x.com/GithubProjects/status/2131228988811133411). LTX Desktop [S72] (https://x.com/GithubProjects/status/2131441394778825174). Projections [S73] (https://x.com/GithubProjects/status/2131381769626910813). Linger cuts off [S71] (https://x.com/GithubProjects/status/2131417482988810282). HackBrowserData is not a procedure [S69] (https://x.com/GithubProjects/status/2131234319993815111).
 - **2026-12-11.** Aggregator. Floorplan [S66] (https://x.com/GithubProjects/status/2131056646508208222). HappyWan $0.048 per second, the feed's price [S67] (https://x.com/GithubProjects/status/2130732993417555984).
 - **2026-12-09.** Aggregator. Homedroid [S62] (https://x.com/GithubProjects/status/2130341905737355761). Mountpoint [S63] (https://x.com/GithubProjects/status/2130309428750713165). Aegis [S64] (https://x.com/GithubProjects/status/2130135029485555945). SVG model, repo not fetched [S65] (https://x.com/GithubProjects/status/2130177057183424632). Not recommendations.
 - **2026-12-08.** HedgeDoc [S56]. Unnamed audit skill, not a procedure [S57]. Manifest LLM Gateway [S58]. Don't Be Michael [S59]. V [S60]. Nginx Ultimate Bad Bot Blocker, not a procedure [S61]. The 699 and 7,116 counts are the feed's. Feed items. The account does not say it built them. Repos not fetched.

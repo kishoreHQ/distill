@@ -489,3 +489,23 @@
   excerpt: "not my main driver yet"
   original: true
   confidence: high
+- id: S50
+  url: https://x.com/AlexFinn/status/2131512618900996403
+  author: Alex Finn
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He calls ChatGPT 6.3 Astra the greatest AI model ever made because it is, in his words, the smartest, the most creative, the best to talk to, and it burns so few tokens. That ranking is his. No new ARR.
+  excerpt: ChatGPT 6.3 Astra is the greatest AI model ever made
+  original: true
+  confidence: high
+- id: S51
+  url: https://x.com/AlexFinn/status/2131489665664664023
+  author: Alex Finn
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says one prompt built a 3D top-down extraction shooter and a 40-page roadmap, and that the model generated its own images. The note cuts off at a link. The images were not read. That demo is his. No new ARR.
+  excerpt: With one prompt it built this INCREDIBLE 3D top down extraction shooter
+  original: true
+  confidence: medium

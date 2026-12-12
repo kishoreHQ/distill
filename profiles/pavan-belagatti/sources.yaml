@@ -501,3 +501,23 @@
   excerpt: "Minion, handling 15% of monthly PRs"
   original: true
   confidence: high
+- id: S51
+  url: https://x.com/Pavan_Belagatti/status/2131424328906645599
+  author: Pavan Belagatti
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: The full note walks a factory from Jira idea to triage, plan, build, review, and ship. He says the plan needs human approval and that a human gate is important. A developer can take over in the IDE with the execution history. He names Port Factory Lines as enforcing stages, checkpoints, and guardrails while agents work inside a stage. He works at Port. The guide pages were not fetched. No gate count.
+  excerpt: Yes, a human gate is important here.
+  original: true
+  confidence: high
+- id: S53
+  url: https://x.com/Pavan_Belagatti/status/2131263624597704914
+  author: Pavan Belagatti
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says he does not think of agentic engineering as handing everything to AI. Humans define intent and boundaries. Agents take assigned responsibilities across coding, testing, and deployment. The image was not read.
+  excerpt: humans defining the intent and boundaries, while agents take on clearly assigned responsibilities
+  original: true
+  confidence: high

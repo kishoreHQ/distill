@@ -615,3 +615,23 @@
   excerpt: "this is why Neon is winning"
   original: true
   confidence: high
+- id: S62
+  url: https://x.com/DavidOndrej1/status/2131424470564852040
+  author: David Ondrej
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says open weight models are free speech. The image was not read. The never-says-no ad is not restated and is not withdrawn.
+  excerpt: Open weight models are free speech
+  original: true
+  confidence: high
+- id: S63
+  url: https://x.com/DavidOndrej1/status/2131325245529395249
+  author: David Ondrej
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says the Opus 5.5 release was deadly for Codex. The image was not read. That is his. The never-says-no ad is not withdrawn.
+  excerpt: the Opus 5.5 release was deadly for Codex
+  original: true
+  confidence: high

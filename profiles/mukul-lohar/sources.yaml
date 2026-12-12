@@ -289,3 +289,13 @@
   excerpt: "Earth premium subscription"
   original: true
   confidence: low
+- id: S30
+  url: https://x.com/ironfisto/status/2131471732355837992
+  author: Mukul Lohar
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: The only new row is a reply that says Wow. The parent was not fetched. The bearer-token rule is not restated and is not withdrawn.
+  excerpt: Wow
+  original: true
+  confidence: low

@@ -524,3 +524,13 @@
   excerpt: "one user tops out at about 200 tokens per second on that GPU."
   original: true
   confidence: high
+- id: S53
+  url: https://x.com/livingdevops/status/2131351288617062716
+  author: Akhilesh Mishra
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: 'The full note lists 15 Linux commands in the order he uses them: network, then the server, then deeper checks, ending at strace. He says guessing wastes time. Those 15 are his count. Not a rate. This file does not copy the commands as a runbook.'
+  excerpt: Guessing wastes time. A clear order finds the problem.
+  original: true
+  confidence: high

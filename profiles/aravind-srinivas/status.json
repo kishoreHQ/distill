@@ -4,7 +4,7 @@
  "x_user_id": "759894532649545732",
  "display_name": "Aravind Srinivas",
  "research_status": "verified",
- "posts_read": 305,
+ "posts_read": 309,
  "posts_by_band": {
   "0-6mo": 48,
   "6-24mo": 50,
@@ -40,11 +40,13 @@
   "refresh_2026_12_09_daily": 12,
   "refresh_2026_12_09_deepen": 0,
   "refresh_2026_12_11_daily": 18,
-  "refresh_2026_12_11_deepen": 0
+  "refresh_2026_12_11_deepen": 0,
+  "refresh_2026_12_12_daily": 4,
+  "refresh_2026_12_12_deepen": 0
  },
  "longform_fetched": 3,
- "sources_count": 103,
- "last_post_id": "2131156569400451407",
+ "sources_count": 106,
+ "last_post_id": "2131483851398828504",
  "researched_at": "2026-11-24T14:45:00+05:30",
  "x_calls_used": 9,
  "x_calls_used_note": "batch A follow-up (replacement for @aravind); see batch-A-summary.md",
@@ -71,7 +73,8 @@
   "2026-12-07 append is a date window, not a full timeline. Added 3 (3 daily, 0 deepen); 0 collected ids were already in the file.",
   "2026-12-08 append is a date window, not a full timeline. Added 10 (10 daily, 0 deepen); 0 collected ids were already in the file.",
   "2026-12-09 append is a date window, not a full timeline. Added 12 (12 daily, 0 deepen); 0 collected ids were already in the file.",
-  "2026-12-11 append is a date window, not a full timeline. Added 18 (18 daily, 0 deepen); 0 collected ids were already in the file."
+  "2026-12-11 append is a date window, not a full timeline. Added 18 (18 daily, 0 deepen); 0 collected ids were already in the file.",
+  "2026-12-12 append is a date window, not a full timeline. Added 4 (4 daily, 0 deepen); 0 collected ids were already in the file."
  ],
  "completeness": {
   "identity": {
@@ -80,7 +83,7 @@
   },
   "source_coverage": {
    "score": 2,
-   "reason": "130 posts + Lex #434 transcript + 2 institutional profiles"
+   "reason": "130 posts + Lex #434 transcript + 2 institutional profiles. posts_read is 309 after the 2026-12-12 window."
   },
   "expertise": {
    "score": 2,
@@ -113,6 +116,10 @@
  },
  "completeness_total": 18,
  "completeness_max": 18,
- "last_refresh": "2026-12-11T00:27:14.435Z",
- "last_refresh_note": "Official public X read supplied for 2026-12-11. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 691 rows in the supplied archive across 28 profiles; duplicates already in the repo were skipped. No handles failed. arnav-gupta, julian-goldie, kushal-gangil, pieter-levels, theo-browne, and tw93 were capped at 50 fetched posts, so older posts in those windows are missing. Deepen passes added older posts for ojasvika (back to 2025-10-10) and suman-chakraborty (back to 2024-12-14). Promotion is not decided in this note. x-aravind stays excluded. Not in this window: dan-koe, harkirat-singh, jyotsna-gupta, mckay-wrigley. This profile added 18 (18 daily, 0 deepen); 0 collected ids were already in the file."
+ "last_refresh": "2026-12-12T00:23:28.237Z",
+ "last_refresh_note": "Official public X read supplied for 2026-12-12. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 437 rows in the supplied archive across 28 profiles; duplicates already in the repo were skipped. No handles failed. julian-goldie, pieter-levels, theo-browne, and tw93 were capped at 50 fetched posts, so older posts in those windows are missing. Deepen passes added older posts for swanand (back to 2024-05-22) and vatsal-sanghvi (back to 2026-03-08). Promotion is not decided in this note. x-aravind stays excluded. Not in this window: harkirat-singh, jyotsna-gupta, mckay-wrigley, tom-dorr. This profile added 4 (4 daily, 0 deepen); 0 collected ids were already in the file.",
+ "posts_date_range": [
+  "2023-02-15",
+  "2026-12-11"
+ ]
 }

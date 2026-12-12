@@ -8,7 +8,7 @@ other_identities: ["https://github.com/ironfisto", "https://lohar.me", "https://
 website: "https://lohar.me"
 organization: "closed (founder); LiveShortly (building); ex-ServiceNow"
 role: "Product security engineer / indie builder"
-research_date: 2026-12-11
+research_date: 2026-12-12
 confidence: "medium"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -31,6 +31,7 @@ status: "verified"
 - **Evidence:** CVE-2025-66021 (high severity) credited to ironfisto [S8].
 
 ## C. Core philosophy (inferred from products and long post)
+- **2026-12-12.** Before, the only new line was a joke [S29]. After, the only new row is a reply that says Wow [S30] (https://x.com/ironfisto/status/2131471732355837992). The parent was not fetched. The bearer-token rule is not restated and stands. [observed statement]
 - **2026-12-11.** The new row is a joke line, Earth premium subscription [S29] (https://x.com/ironfisto/status/2130582586217078968). The parent was not fetched. Uncertain. The bearer-token rule is not restated and is not withdrawn. [observed statement]
 - **2026-12-09.** One reply. He says yes, it is like mandatory [S28] (https://x.com/ironfisto/status/2130347115427799411). The parent was not fetched, so what is mandatory is not in this file. Uncertain. The bearer-token rule is not restated and is not withdrawn. [observed statement]
 - **2026-12-07.** He does not restate that he is a .5x engineer or that his advice should not be taken seriously [S26]. A caption says it may be one sided only, and he names hashing [S27] (https://x.com/ironfisto/status/2129651020213219334). The link was not fetched. No count is stated. The other rows are short replies and a question. The bearer-token rule [S2] is not restated and is not withdrawn. The fc-guard repo was not fetched. [observed statement]
@@ -80,6 +81,7 @@ status: "verified"
 - **Steps:** stream/record coding-agent sessions for team review and client demos; add notifications for permission prompts. **Cost:** free tier. **Risk:** leaking secrets in streamed terminals.
 
 ## F. Evidence summary
+- **2026-12-12 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 129 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 128 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. The bearer-token rule stands.
 - **2026-12-09 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 124 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. One reply. The parent was not fetched. The bearer-token rule is not withdrawn.
 - **2026-12-07 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 123 rows. Window 2026-12-05T22:11:58Z to 2026-12-07T00:11:58.485Z, collected 2026-12-07T00:11:58.485Z. The hashing link was not fetched. The fc-guard repo was not fetched.
@@ -118,6 +120,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (security-minded agent design). Not creator/startup — products unproven, audience small.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-12.** Before, a joke [S29]. After, a reply with no parent [S30] (https://x.com/ironfisto/status/2131471732355837992). The bearer-token rule stands.
 - **2026-12-11.** Before, a reply had no parent [S28]. After, one joke line [S29] (https://x.com/ironfisto/status/2130582586217078968). The bearer-token rule stands.
 - **2026-12-09.** He was not in the 2026-12-08 window. This window has one reply with no parent [S28] (https://x.com/ironfisto/status/2130347115427799411). The bearer-token rule is not withdrawn.
 - **2026-12-07.** Before, he said he is a .5x engineer and not to take his advice seriously [S26] (https://x.com/ironfisto/status/2129173577014649339). After, he does not restate that line. The new caption names hashing and the link was not fetched [S27] (https://x.com/ironfisto/status/2129651020213219334). No count is stated. The bearer-token rule is not withdrawn. [observed statement]
@@ -137,6 +140,7 @@ status: "verified"
 - **2026-11-29.** Before, the identity line was that an agent should not identify with a bearer token [S2]. After, this window does not mention tokens. The new line is code plus DSA [S14], and a Firecracker boot [S15]. [S2] is not withdrawn.
 
 ## Changelog
+- **2026-12-12.** One reply, parent not fetched [S30] (https://x.com/ironfisto/status/2131471732355837992). The bearer-token rule stands.
 - **2026-12-11.** Joke line, parent not fetched [S29] (https://x.com/ironfisto/status/2130582586217078968). Bearer-token rule stands.
 - **2026-12-09.** One reply, parent not fetched [S28] (https://x.com/ironfisto/status/2130347115427799411). No new principle. Bearer-token rule not withdrawn.
 - **2026-12-07.** Hashing caption, link not fetched, no count [S27] (https://x.com/ironfisto/status/2129651020213219334). Bearer-token rule not restated and not withdrawn. fc-guard repo was not fetched.

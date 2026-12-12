@@ -791,3 +791,13 @@
   excerpt: "Pilots keep memory in git."
   original: true
   confidence: high
+- id: S79
+  url: https://x.com/techyoutbe/status/2131451774775222659
+  author: Kushal Gangil (Tech Fusionist)
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says he created an AI Infrastructure Engineer Visual Playbook and is giving 49 free copies. The list names GPUs, CUDA, Kubernetes, distributed training, model serving, observability, FinOps, a 17-week roadmap, and 10 project ideas. The page was not fetched. A free-copy promo, not an MRR. Not promoted.
+  excerpt: 49 FREE COPIES for my community!
+  original: true
+  confidence: high

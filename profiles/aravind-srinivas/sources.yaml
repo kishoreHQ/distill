@@ -1035,3 +1035,33 @@
   excerpt: "automation runs have 5.2xed in November alone. We will be soon releasing more of the security tools"
   original: true
   confidence: high
+- id: S104
+  url: https://x.com/AravSrinivas/status/2131207202199556535
+  author: Aravind Srinivas
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says there is a special dopamine hit from watching Neon, Opus, and Sol work together on multiagent mode in Perplexity. That is his. Employer product. Not a procedure. He does not restate the headless browser or the 93% line.
+  excerpt: watching neon, opus and sol work together on multiagent mode in perplexity
+  original: true
+  confidence: high
+- id: S105
+  url: https://x.com/AravSrinivas/status/2131451835529752822
+  author: Aravind Srinivas
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says multi agent on Perplexity is insane. The link was not fetched. Employer product. Not a procedure.
+  excerpt: Multi agent on Perplexity is insane
+  original: true
+  confidence: high
+- id: S106
+  url: https://x.com/AravSrinivas/status/2131275275619143991
+  author: Aravind Srinivas
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He points at a talk on designing an LLM training framework from scratch and says Perplexity is using it internally right now. The talk was not fetched. Employer product.
+  excerpt: We're using this internally right now at Perplexity
+  original: true
+  confidence: high

@@ -1121,3 +1121,43 @@
   excerpt: "Native computer use Coming soon!"
   original: true
   confidence: high
+- id: S113
+  url: https://x.com/theo/status/2131475057386127556
+  author: Theo Browne (Theo - t3.gg)
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says he does not care what the benchmarks say anymore and that GPT-6.3 Astra is borderline AGI to him. That is his reading, not a proof. The post is blunt. It does not settle telemetry. The collection was capped at 50. He does not withdraw the T3 Code harness label.
+  excerpt: I do not give a single flying fuck what the benchmarks say anymore.
+  original: true
+  confidence: high
+- id: S114
+  url: https://x.com/theo/status/2131490172814627134
+  author: Theo Browne (Theo - t3.gg)
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: 'He says he had to 3x his compute fleet: 3 new MacBooks, 3 new gaming PCs, and 4 more Linux boxes, 15 machines in the office and another 6 in the network closet. Those counts are his. The images were not read.'
+  excerpt: I ended up having to 3x my compute fleet
+  original: true
+  confidence: high
+- id: S115
+  url: https://x.com/theo/status/2131472985521607127
+  author: Theo Browne (Theo - t3.gg)
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says Fishslop was too easy for GPT-6.3 Astra, so he made Slopwater, a browser game he has spent hours playing. That is his. No ARR.
+  excerpt: Introducing Slopwater, a genuinely good game I have spent hours playing.
+  original: true
+  confidence: high
+- id: S116
+  url: https://x.com/theo/status/2131544821567566130
+  author: Theo Browne (Theo - t3.gg)
+  published: '2026-12-12'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says there was a huge model drop and T3 Code is still like 30% of his timeline. That percent is his. It does not settle telemetry.
+  excerpt: T3 Code is still like 30% of my timeline
+  original: true
+  confidence: high

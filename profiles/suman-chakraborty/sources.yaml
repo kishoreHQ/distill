@@ -289,3 +289,13 @@
   excerpt: "Kine is an etcdshim"
   original: true
   confidence: high
+- id: S30
+  url: https://x.com/itsmesumanc/status/2131461076231536665
+  author: Suman Chakraborty
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: His prediction for 2027 is that it works on my machine becomes it worked on the agent's sandbox. A prediction, not a playbook. The other row says learning Linux is a must. Not promoted.
+  excerpt: '"it works on my machine" becomes "it worked on the agent''s sandbox"'
+  original: true
+  confidence: high

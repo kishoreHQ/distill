@@ -670,3 +670,63 @@
   excerpt: "at just $0.048 per second"
   original: true
   confidence: high
+- id: S68
+  url: https://x.com/GithubProjects/status/2131282859356996077
+  author: GitHub Projects Community
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: The feed says Hindsight is open-source agent memory that learns from past sessions and replaces RAG, started with one docker run. The repo was not fetched. A feed item, not a recommendation.
+  excerpt: Open-source agent memory that learns from past sessions
+  original: true
+  confidence: medium
+- id: S69
+  url: https://x.com/GithubProjects/status/2131234319993815111
+  author: GitHub Projects Community
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: The feed says HackBrowserData decrypts and exports saved passwords, cookies, and history from 20 browsers. The repo was not fetched. A link is not a procedure.
+  excerpt: decrypts and exports saved passwords, cookies and history from 20 browsers.
+  original: true
+  confidence: medium
+- id: S70
+  url: https://x.com/GithubProjects/status/2131228988811133411
+  author: GitHub Projects Community
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: The feed says LibreDesk is an open-source support desk for email, live chat, and WhatsApp, shipped as a single binary. The repo was not fetched. A feed item, not a recommendation.
+  excerpt: LibreDesk is an open-source support desk shipped as a single binary
+  original: true
+  confidence: medium
+- id: S71
+  url: https://x.com/GithubProjects/status/2131417482988810282
+  author: GitHub Projects Community
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: The full note says Linger links every task back to the recording, transcript, or spec it came from, and that you can follow up with a Linger agent over iMessage. The outbound-message sentence cuts off. Do not invent the rest. The repo was not fetched.
+  excerpt: every task links back to the recording, transcript, or spec it came from
+  original: true
+  confidence: medium
+- id: S72
+  url: https://x.com/GithubProjects/status/2131441394778825174
+  author: GitHub Projects Community
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: The feed says LTX Desktop is an open-source app that makes and edits AI video locally from text, images, or audio. The repo was not fetched. A feed item, not a recommendation.
+  excerpt: LTX Desktop is an open-source app that makes and edits AI video locally
+  original: true
+  confidence: medium
+- id: S73
+  url: https://x.com/GithubProjects/status/2131381769626910813
+  author: GitHub Projects Community
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: The feed says Projections visualizes structural diffs so you can see which public API changes will break callers before merging. The repo was not fetched. A feed item, not a recommendation.
+  excerpt: Projections visualizes structural diffs
+  original: true
+  confidence: medium

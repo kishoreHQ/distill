@@ -8,7 +8,7 @@ other_identities: ["https://newsletter.systemdesign.one", "https://linkedin.com/
 website: "https://newsletter.systemdesign.one"
 organization: "System Design One"
 role: "Founder / newsletter author"
-research_date: 2026-12-11
+research_date: 2026-12-12
 confidence: "medium"
 account_type: "person"
 primary_domain: "content-creation"
@@ -30,6 +30,7 @@ status: "verified"
 - **Products:** The System Design Newsletter (#205 issues by Nov 2026, guest co-authors) [S17]; free playbooks as lead magnets [S9].
 
 ## C. Core philosophy (supported)
+- **2026-12-12.** Before, he did not restate the DevOps-only line [S69]. After, he still does not restate it. The new note is a software-architecture roadmap and says to learn decisions that survive change, teams, and scale [S71] (https://x.com/systemdesignone/status/2131387224625131741). The list is not copied here as a method. The other rows are short replies, including a Kafka link whose page was not fetched. [observed statement]
 - **2026-12-11.** Before, DevOps will be the only engineering role AI will not replace [S61]. After, he does not restate that line. It is not withdrawn. He says he hired Viktor to build a cloud cost calculator and to delegate outcomes, not tasks [S69] (https://x.com/systemdesignone/status/2131071819524268042). He says Claude is the cheapest engineer and a CI runner is the most expensive [S70] (https://x.com/systemdesignone/status/2131059490355048671). The 1.6x to 4.8x line is WarpBuilds', as he relays it. A system-design roadmap is a list, not a method. [observed statement]
 - **2026-12-09.** Before, he said DevOps will be the only engineering role AI will not replace [S61]. After, he does not restate that and does not withdraw it. He says Canva's Cora keeps designs editable and that cost per task is down up to 95% since April [S66] (https://x.com/systemdesignone/status/2130418563139731503). That figure is his summary. He does not say he built Cora. He lists seven API gateway jobs [S67] (https://x.com/systemdesignone/status/2130296951904076266). He describes SuperNori and does not say he built it [S68] (https://x.com/systemdesignone/status/2130343178968395964). [observed statement]
 - **2026-12-08.** He does not restate the 12-step DSA list [S59], the ship-systems line [S50], or the 250K+ newsletter line [S51]. Those are not withdrawn. He says DevOps will be the only engineering role AI won't replace, and to learn 15 concepts to get started [S61] (https://x.com/systemdesignone/status/2129932329262997856). That claim is his. The numbered posts are titles, from Docker through Lambda, each with a one-line gloss and a link. The pages were not fetched. A list, not a new method. He asks what else should make this list and says the account will help people master DevOps [S65] (https://x.com/systemdesignone/status/2129932377879105573). A call to action. He says he thinks you need an AI boss, not another AI assistant, and that someone built an AI boss called Color, with its own computer, a face, and a voice [S62] (https://x.com/systemdesignone/status/2129985230761009514). He does not say he built Color. A reply says an AI that keeps track of things he has forgotten is useful [S63] (https://x.com/systemdesignone/status/2129984967543488607). The parent was not fetched. He does not say he built Color. He says system scalability was hard until he learned 11 techniques [S64] (https://x.com/systemdesignone/status/2130014922389983578). The page was not fetched, so the 11 techniques are not in the text. The other rows are short replies. [observed statement]
@@ -82,6 +83,7 @@ status: "verified"
 - **Steps:** paid tier with deep-dives; publish a "send this to your manager" template; target engineers at companies with L&D budgets. **Metric:** paid conversion %.
 
 ## F. Evidence summary
+- **2026-12-12 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 402 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 29 posts (29 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 395 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped. The DevOps-only line is not withdrawn.
 - **2026-12-09 refresh.** Appended 19 posts (19 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 366 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. The DevOps-only line is not restated and is not withdrawn. The 95% figure is his summary.
 - **2026-12-08 refresh.** Appended 24 posts (24 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 347 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. The pages were not fetched. The 15-concept thread is a list.
@@ -125,6 +127,7 @@ status: "verified"
 - **Board eligibility:** creator only (distribution + newsletter business). Not ai-engineering advisor: mostly curated/explanatory content.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-12.** Before, the DevOps-only line was not restated [S69]. After, an architecture roadmap [S71] (https://x.com/systemdesignone/status/2131387224625131741). That line is still not withdrawn.
 - **2026-12-11.** Before, DevOps was the only role AI would not replace [S61]. After, that line is not restated and is not withdrawn. The new line is delegate outcomes [S69] (https://x.com/systemdesignone/status/2131071819524268042).
 - **2026-12-09.** Before, DevOps was the only engineering role AI would not replace, in his words [S61]. After, he does not restate that. The new note is Cora and a 95% cost line [S66] (https://x.com/systemdesignone/status/2130418563139731503).
 - **2026-12-08.** Before, the explicit line was a 12-step DSA interview framework and more mock interviews [S59] (https://x.com/systemdesignone/status/2129569242601107542). After, he does not restate that list. The new claim is that DevOps will be the only engineering role AI won't replace [S61] (https://x.com/systemdesignone/status/2129932329262997856). The 15 concepts are a list, not a new method. Color is someone else's product in his wording [S62]. He does not say he built it. The job-replacement question [S25] was a question. This sentence is a claim. No biography. No repo.
@@ -146,6 +149,7 @@ status: "verified"
 - **2026-11-29.** The checklist format was already his teaching shape. This window adds an explicit job-replacement question [S25] and a latency-to-shard list [S26]. Neither is a new claim that AI has replaced no jobs.
 
 ## Changelog
+- **2026-12-12.** Architecture roadmap, decisions that survive change [S71] (https://x.com/systemdesignone/status/2131387224625131741). The DevOps-only line is not restated and is not withdrawn.
 - **2026-12-11.** Viktor cost calculator, delegate outcomes [S69] (https://x.com/systemdesignone/status/2131071819524268042). Claude versus CI runner [S70] (https://x.com/systemdesignone/status/2131059490355048671). DevOps-only line not withdrawn.
 - **2026-12-09.** Cora, up to 95% lower cost per task, his summary [S66] (https://x.com/systemdesignone/status/2130418563139731503). Seven gateway uses [S67] (https://x.com/systemdesignone/status/2130296951904076266). SuperNori, he does not say he built it [S68] (https://x.com/systemdesignone/status/2130343178968395964). DevOps-only line not withdrawn.
 - **2026-12-08.** DevOps will be the only engineering role AI won't replace, his claim [S61]. 15 concepts are a list, pages not fetched. Color is someone else's product in his wording [S62]. 11 techniques, page not fetched [S64]. DSA list not restated.

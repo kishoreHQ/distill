@@ -4,9 +4,9 @@
  "x_user_id": "63066473",
  "display_name": "Arnav Gupta",
  "research_status": "partial",
- "posts_read": 493,
- "posts_read_note": "state/sync.json in the extra bundle reports 200 X posts read. The archive did not include those posts. posts.jsonl keeps those evidence-quote rows (null metrics) and now also holds official public X rows appended on 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-29, and 2026-11-30. posts_read is the number of rows in this file, not that missing 200. A 2026-11-28 official read added later rows. A deepen pass that day returned no older posts. He is not promoted on that basis. A 2026-12-02 official read added daily rows and 25 older posts back to 2018-12-14. posts_read is the number of rows in this file, not that missing 200. He is not promoted. The Meta-versus-Railway gap stays open. A 2026-12-08 official read added 4 rows (4 daily, 0 deepen). A 2026-12-09 official read added 63 rows (38 daily, 25 deepen). A 2026-12-11 official read added 50 rows (50 daily, 0 deepen).",
- "posts_in_repo": 493,
+ "posts_read": 520,
+ "posts_read_note": "state/sync.json in the extra bundle reports 200 X posts read. The archive did not include those posts. posts.jsonl keeps those evidence-quote rows (null metrics) and now also holds official public X rows appended on 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-29, and 2026-11-30. posts_read is the number of rows in this file, not that missing 200. A 2026-11-28 official read added later rows. A deepen pass that day returned no older posts. He is not promoted on that basis. A 2026-12-02 official read added daily rows and 25 older posts back to 2018-12-14. posts_read is the number of rows in this file, not that missing 200. He is not promoted. The Meta-versus-Railway gap stays open. A 2026-12-08 official read added 4 rows (4 daily, 0 deepen). A 2026-12-09 official read added 63 rows (38 daily, 25 deepen). A 2026-12-11 official read added 50 rows (50 daily, 0 deepen). A 2026-12-12 official read added 27 rows (27 daily, 0 deepen). posts_read is the number of rows in this file, not that missing 200. He is not promoted. The Meta-versus-Railway gap stays open.",
+ "posts_in_repo": 520,
  "posts_by_band": {
   "0-6mo": 100,
   "6-24mo": 50,
@@ -44,11 +44,13 @@
   "refresh_2026_12_09_daily": 38,
   "refresh_2026_12_09_deepen": 25,
   "refresh_2026_12_11_daily": 50,
-  "refresh_2026_12_11_deepen": 0
+  "refresh_2026_12_11_deepen": 0,
+  "refresh_2026_12_12_daily": 27,
+  "refresh_2026_12_12_deepen": 0
  },
  "longform_fetched": 49,
- "sources_count": 242,
- "last_post_id": "2131095036733325443",
+ "sources_count": 246,
+ "last_post_id": "2131544182657524154",
  "researched_at": "2026-11-22T10:53:00Z",
  "limitations": [
   "Full post metadata was not in extra/arnav-gupta. posts.jsonl holds short evidence quotes only, and metrics are null.",
@@ -72,7 +74,8 @@
   "2026-12-07 append is a date window, not a full timeline. Added 18 (18 daily, 0 deepen); 0 collected ids were already in the file.",
   "2026-12-08 append is a date window, not a full timeline. Added 4 (4 daily, 0 deepen); 0 collected ids were already in the file.",
   "2026-12-09 append is a date window, not a full timeline. Added 63 (38 daily, 25 deepen); 0 collected ids were already in the file.",
-  "2026-12-11 append is a date window, not a full timeline. Added 50 (50 daily, 0 deepen); 0 collected ids were already in the file."
+  "2026-12-11 append is a date window, not a full timeline. Added 50 (50 daily, 0 deepen); 0 collected ids were already in the file.",
+  "2026-12-12 append is a date window, not a full timeline. Added 27 (27 daily, 0 deepen); 0 collected ids were already in the file."
  ],
  "completeness": {
   "identity": {
@@ -81,7 +84,7 @@
   },
   "source_coverage": {
    "score": 1,
-   "reason": "2026-11-25 added a real post sample. The original 200-post file is still absent, and YouTube lines still lack speaker labels."
+   "reason": "2026-11-25 added a real post sample. The original 200-post file is still absent, and YouTube lines still lack speaker labels. posts_read is 520 after the 2026-12-12 window."
   },
   "expertise": {
    "score": 2,
@@ -114,6 +117,10 @@
  },
  "converted_from": "extra/arnav-gupta",
  "companion_agent_id_in_source": "65a2e109-1c74-48c6-9800-5d094624c125",
- "last_refresh": "2026-12-11T00:27:14.435Z",
- "last_refresh_note": "Official public X read supplied for 2026-12-11. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 691 rows in the supplied archive across 28 profiles; duplicates already in the repo were skipped. No handles failed. arnav-gupta, julian-goldie, kushal-gangil, pieter-levels, theo-browne, and tw93 were capped at 50 fetched posts, so older posts in those windows are missing. Deepen passes added older posts for ojasvika (back to 2025-10-10) and suman-chakraborty (back to 2024-12-14). Promotion is not decided in this note. x-aravind stays excluded. Not in this window: dan-koe, harkirat-singh, jyotsna-gupta, mckay-wrigley. This profile added 50 (50 daily, 0 deepen); 0 collected ids were already in the file."
+ "last_refresh": "2026-12-12T00:23:28.237Z",
+ "last_refresh_note": "Official public X read supplied for 2026-12-12. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 437 rows in the supplied archive across 28 profiles; duplicates already in the repo were skipped. No handles failed. julian-goldie, pieter-levels, theo-browne, and tw93 were capped at 50 fetched posts, so older posts in those windows are missing. Deepen passes added older posts for swanand (back to 2024-05-22) and vatsal-sanghvi (back to 2026-03-08). Promotion is not decided in this note. x-aravind stays excluded. Not in this window: harkirat-singh, jyotsna-gupta, mckay-wrigley, tom-dorr. This profile added 27 (27 daily, 0 deepen); 0 collected ids were already in the file.",
+ "posts_date_range": [
+  "2018-12-09",
+  "2026-12-12"
+ ]
 }

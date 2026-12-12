@@ -382,3 +382,33 @@
   excerpt: "my framework on morality"
   original: true
   confidence: high
+- id: S39
+  url: https://x.com/vatsal_sanghvi/status/2032358597930467702
+  author: Vatsal Sanghvi
+  published: '2026-03-13'
+  researched: '2026-12-12'
+  type: x_post
+  description: A deepen post says he built a central command center for Audionotes, pulling SEO, ads, UGC, competitor downloads, and his own app and revenue data. The note cuts off at RevenueCat. Those tool names are his. Not a new MRR. Not promoted.
+  excerpt: built a central command center for @AudionotesApp
+  original: true
+  confidence: high
+- id: S40
+  url: https://x.com/vatsal_sanghvi/status/2031014843697057982
+  author: Vatsal Sanghvi
+  published: '2026-03-09'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says there is no better feeling for a consumer founder than seeing product and marketing interventions lead to revenue growth. He states no figure. Not an MRR. Not promoted.
+  excerpt: no better feeling for a consumer founder to see product and marketing interventions clearly leading to revenue growth
+  original: true
+  confidence: medium
+- id: S41
+  url: https://x.com/vatsal_sanghvi/status/2032364148504559621
+  author: Vatsal Sanghvi
+  published: '2026-03-13'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says a budding app and game studio ecosystem, government support, product quality, and UA financing make it very hard to compete with Turkish studios. His reading. Not a product he says he built in this post.
+  excerpt: very hard to compete with turkish app and game studios
+  original: true
+  confidence: medium

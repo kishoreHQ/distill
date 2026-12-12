@@ -372,3 +372,13 @@
   excerpt: "Everything you put in your homelab can and will be used against you."
   original: true
   confidence: high
+- id: S38
+  url: https://x.com/mischavdburg/status/2131418748527501511
+  author: Mischa van den Burg
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: 'He says a container is not a small server. It is one process with a fence around it. Run with -it, that process is the shell, and exit ends the container. He says every why-did-it-stop question has the same answer: the process ended. The monitoring line is not restated and is not withdrawn.'
+  excerpt: A container is not a small server. It's one process with a fence around it.
+  original: true
+  confidence: high

@@ -709,3 +709,13 @@
   excerpt: "Your cheapest engineer is now Claude, and your most expensive one is a CI runner."
   original: true
   confidence: high
+- id: S71
+  url: https://x.com/systemdesignone/status/2131387224625131741
+  author: Neo Kim
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: The full note is a software-architecture learning roadmap from foundations through communication, and it ends by saying to learn decisions that survive change, teams, and scale. The DevOps-only line is not restated. The list is not a method this file copies as steps.
+  excerpt: Learn to make decisions that survive change, teams & scale.
+  original: true
+  confidence: high

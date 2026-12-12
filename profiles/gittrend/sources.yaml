@@ -398,3 +398,23 @@
   excerpt: "hindsightai/hindsight"
   original: true
   confidence: high
+- id: S41
+  url: https://x.com/GitTrend0x/status/2131381185901203889
+  author: GitTrend
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: The full note is a day list of five Jev-related repositories, including an intrusion-timeline experiment and a pre-command check for a coding agent. Star counts and the about-$0.03 line are the feed's. This file does not copy those steps. A feed item, not a recommendation and not a procedure.
+  excerpt: Agent 动手前，先让 Jev 看一眼
+  original: true
+  confidence: medium
+- id: S42
+  url: https://x.com/GitTrend0x/status/2131350926535348542
+  author: GitTrend
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: The full note is a day list of agent-skill repositories, including stringers, vork, and go-anything. Star counts and the speed range are the feed's. The repos were not fetched. A feed item, not a recommendation.
+  excerpt: 代码越来越便宜，设计判断才是稀缺货
+  original: true
+  confidence: medium

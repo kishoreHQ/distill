@@ -8,7 +8,7 @@ other_identities: [https://superlinear.tech]
 website: https://superlinear.tech
 organization: Superlinear (enterprise AI services) — linked from X bio and site names him
 role: CTO (self-described in X bio; exact title at Superlinear not stated on site)
-research_date: 2026-12-11
+research_date: 2026-12-12
 confidence: medium
 account_type: person
 primary_domain: automation
@@ -32,6 +32,7 @@ status: partial
 - **Case studies listed (company claims):** VC-firm AI OS, LegalTech inside MS Word, six-language emergency voice agent for Bangalore police, text-to-SQL for a family office [S2].
 
 ## C. Core philosophy
+- **2026-12-12.** Before, the rows did not supply a surname [S30]. After, four daily replies still do not. One compares a service to custody of funds and transaction control [S31] (https://x.com/_swanand/status/2131410921738346772). The parent was not fetched. A deepen pass added 25 older posts, back to 2024-05-22. He says unit tests are not the sole metric [S32] (https://x.com/_swanand/status/1793257855266500957). An index tip is not a product [S33] (https://x.com/_swanand/status/1793277048032469041). A reply states personal corpus figures and that he lives in the UAE [S34] (https://x.com/_swanand/status/1793272703341703447). Those figures are his. They are not a business result. No surname. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-11.** He does not restate the 10x Neon line. A reply says he never asks AI to write on his behalf, and that generating contacts is different [S30] (https://x.com/_swanand/status/2130646452456353937). The parent was not fetched. Other rows are coffee and a joke. No surname. He is not promoted. [observed statement]
 - **2026-12-09.** He does not restate the 10x Neon-versus-Opus line. A reply says he can access Neon just fine [S29] (https://x.com/_swanand/status/2130336315929657422). The parent was not fetched. The other rows are personal, including a piano-hands note and a congratulations. Not promoted. Surname still a placeholder. [observed statement]
 - **2026-12-08.** One daily row. He is not promoted. He stays partial. A reply says he loves chicken pudding, tasted first with Hafeez Mustafa, then at a grandma's eatery style cafe [S28] (https://x.com/_swanand/status/2129862736091967917). The parent was not fetched. Hafeez Mustafa is the person he names in that sentence. It is not his surname. No post in this window states a surname. He does not restate the recruitment line [S22], the Baseten prediction [S18], or the Neon comparison [S13]. Those are not withdrawn. Research status stays partial. [observed statement]
@@ -78,6 +79,7 @@ status: partial
 - **Success metric:** cycle time before/after; pilot→production rate.
 
 ## F. Evidence summary
+- **2026-12-12 refresh.** Appended 29 posts (4 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 213 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z. A deepen pass added 25 older posts, back to 2024-05-22.
 - **2026-12-11 refresh.** Appended 15 posts (15 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 184 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. Not promoted. No surname.
 - **2026-12-09 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 169 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. Not promoted. The surname is still a placeholder.
 - **2026-12-08 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 164 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. Not promoted. Surname still absent.
@@ -115,6 +117,7 @@ status: partial
 - **Board eligibility:** automation (enterprise workflow automation perspective). Not others yet — too little first-party evidence; revisit after finding talks/blog.
 
 ## I. Profile evolution
+- **2026-12-12.** Before, no surname [S30]. After, still no surname. Deepen back to 2024-05-22. Unit tests are not the sole metric [S32] (https://x.com/_swanand/status/1793257855266500957). Personal corpus figures are his, not a business [S34] (https://x.com/_swanand/status/1793272703341703447). Not promoted.
 - **2026-12-11.** Before, no surname [S29]. After, fifteen rows, still no surname [S30] (https://x.com/_swanand/status/2130646452456353937). Not promoted.
 - **2026-12-09.** Before, one personal row and no surname. After, five rows, still no surname. Neon access [S29] (https://x.com/_swanand/status/2130336315929657422) is not an employer. Not promoted.
 - **2026-12-08.** Before, the first non-empty deepen reached 2024-05-22, the recruitment line sat beside the walk-away note [S22][S6], and the surname was still a placeholder [S24]. After, one daily row is a food reply [S28] (https://x.com/_swanand/status/2129862736091967917). He does not restate the recruitment line or the Baseten prediction [S18]. Those are not withdrawn. The surname is still absent. Research status stays partial. Not promoted.
@@ -135,6 +138,7 @@ status: partial
 - **2026-11-29.** Before, the new lines were about direct speech to a model [S10]. After, these two replies do not add a principle. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-12.** No surname. Not promoted. Custody reply [S31] (https://x.com/_swanand/status/2131410921738346772). Unit tests are not the sole metric [S32] (https://x.com/_swanand/status/1793257855266500957). Index tip [S33] (https://x.com/_swanand/status/1793277048032469041). UAE corpus figures are his, not a business [S34] (https://x.com/_swanand/status/1793272703341703447).
 - **2026-12-11.** Not promoted. No surname. He does not ask AI to write for him [S30] (https://x.com/_swanand/status/2130646452456353937).
 - **2026-12-09.** Not promoted. Neon access reply, parent not fetched [S29] (https://x.com/_swanand/status/2130336315929657422). Surname still a placeholder.
 - **2026-12-08.** Not promoted. One daily row. Chicken pudding with Hafeez Mustafa [S28]. That name is not his surname. Surname still absent. He stays partial.

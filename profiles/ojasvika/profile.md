@@ -8,7 +8,7 @@ other_identities: [https://projectminimi.com]
 website: https://projectminimi.com
 organization: minimi (@minimi_ai / @project_minimi)
 role: Founder (self-described)
-research_date: 2026-12-11
+research_date: 2026-12-12
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -32,6 +32,7 @@ status: partial
 - **Community:** Bangalore founder scene (hosts in-person sessions) [S5].
 
 ## C. Core philosophy
+- **2026-12-12.** Before, a privacy video stated no surname [S30]. After, she asks for work agents people built and use daily, beyond inbox triage [S32] (https://x.com/Ozacle23/status/2131260979258462488). No surname. The other rows are short reactions and questions. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-11.** Before, she stated a store price and no surname [S28]. After, she says she made an honest video on how minimi handles privacy and data [S30] (https://x.com/Ozacle23/status/2131009352740082089). The video was not fetched. A deepen pass added 25 older posts, back to 2025-10-10. One of them is a hiring post [S31] (https://x.com/Ozacle23/status/1983243453111873899). Another says apps for everything become companions. None states a surname. She is not promoted. [observed statement]
 - **2026-12-09.** She says 5 sanitary napkins were ₹5 at a government generic store [S28] (https://x.com/Ozacle23/status/2130170693048517063) and that this is $0.05 [S29] (https://x.com/Ozacle23/status/2130309102408794425). A store price she reports, not product revenue. No surname. The minimi line is not restated. Not promoted. [observed statement]
 - **2026-12-08.** She is not promoted. She stays partial. No surname is in these posts. She says she just launched a larger screen for minimi [S22] (https://x.com/Ozacle23/status/2129904956211945558). That is a product mention because the post says she launched it. The image was not read. A separate post says she is breaking her silence on what is up and tags minimi_ai [S23] (https://x.com/Ozacle23/status/2129889909330608345). The image was not read. That post does not say she launched a screen. A reply says its real and tags minimi_ai [S27] (https://x.com/Ozacle23/status/2129892447031566667). The parent was not fetched. She posts a personal compass: do what you would want your daughter to do [S24] (https://x.com/Ozacle23/status/2129766252235333942). That is personal. It is not a product principle. She says she is trying to get her retired dad a job as a voice actor [S25] (https://x.com/Ozacle23/status/2129938478314168740), and that he kept that dream aside to educate her and her brother [S26] (https://x.com/Ozacle23/status/2129943826416697663). The image was not read. Those posts do not state a surname. The other rows are short replies and thanks. Several tag minimi_ai. The parents were not fetched. Research status stays partial. [observed statement]
@@ -79,6 +80,7 @@ status: partial
 - **Success metric:** onboarding completion rate; % "very disappointed" answers.
 
 ## F. Evidence summary
+- **2026-12-12 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 208 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 51 posts (26 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 200 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z for daily rows. Deepen oldest 2025-10-10. Not promoted. No surname.
 - **2026-12-09 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 149 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. Not promoted. No surname. The minimi line is not restated.
 - **2026-12-08 refresh.** Appended 22 posts (22 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 140 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. Not promoted. No surname in these posts.
@@ -119,6 +121,7 @@ status: partial
 - **Board eligibility:** startup (early-stage, Indian consumer-AI founder perspective) — low weight. Not others.
 
 ## I. Profile evolution
+- **2026-12-12.** Before, no surname [S30]. After, a question about work agents and still no surname [S32] (https://x.com/Ozacle23/status/2131260979258462488). Not promoted.
 - **2026-12-11.** Before, no surname [S28]. After, a minimi privacy video and a 2025 hiring post still state no surname [S30] (https://x.com/Ozacle23/status/2131009352740082089) [S31] (https://x.com/Ozacle23/status/1983243453111873899). Not promoted.
 - **2026-12-09.** Before, she said she launched a larger screen for minimi and stated no surname [S22]. After, she does not restate minimi. The new lines are a store price [S28] (https://x.com/Ozacle23/status/2130170693048517063). Not promoted.
 - **2026-12-08.** Before, a music reply and a nap did not add a product principle [S20][S21]. After, she says she just launched a larger screen for minimi [S22] (https://x.com/Ozacle23/status/2129904956211945558). She does not restate the session ratings [S16] or the hiring line [S13]. Those are not withdrawn. The surname is still absent. Research status stays partial. Not promoted.
@@ -140,6 +143,7 @@ status: partial
 - **2026-11-29.** Before, the in-person session was already the method [S5][S12]. After, she repeats it [S14] and adds a hiring line against free work [S13]. A deepen pass with until_id 1983392670157549588 returned no older posts. She is not promoted. The surname is still not in the sources. Research status stays partial.
 
 ## Changelog
+- **2026-12-12.** Work-agent question, no surname [S32] (https://x.com/Ozacle23/status/2131260979258462488). Not promoted.
 - **2026-12-11.** Not promoted. No surname. minimi privacy video [S30] (https://x.com/Ozacle23/status/2131009352740082089). Deepen back to 2025-10-10 includes a hiring post [S31] (https://x.com/Ozacle23/status/1983243453111873899).
 - **2026-12-09.** Not promoted. ₹5 for 5 napkins at Jan Aushadhi [S28] (https://x.com/Ozacle23/status/2130170693048517063). She also writes $0.05 [S29] (https://x.com/Ozacle23/status/2130309102408794425). Not revenue. No surname. minimi line not restated.
 - **2026-12-08.** Not promoted. Larger screen for minimi, she says she just launched it [S22]. Breaking silence, image not read [S23]. Surname still absent [S25][S26]. Personal compass [S24]. She stays partial.

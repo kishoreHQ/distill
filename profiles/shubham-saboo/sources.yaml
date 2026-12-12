@@ -721,3 +721,23 @@
   excerpt: "the Gemini agent comes built into Workspace"
   original: true
   confidence: high
+- id: S73
+  url: https://x.com/Saboo_Shubham_/status/2131457322757357616
+  author: Shubham Saboo
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says HTML files in Google Drive now open directly in Google Sites without converting the file or losing formatting. Employer product. He does not restate that software is solved or the Transcribe prices.
+  excerpt: HTML files in Google Drive now open directly in Google Sites
+  original: true
+  confidence: high
+- id: S74
+  url: https://x.com/Saboo_Shubham_/status/2131459214795280635
+  author: Shubham Saboo
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: A reply says yes, soon with Gemini Agent. The parent was not fetched. Employer product.
+  excerpt: yes. soon with Gemini Agent.
+  original: true
+  confidence: medium

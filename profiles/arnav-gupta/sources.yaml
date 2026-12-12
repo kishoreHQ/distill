@@ -2426,3 +2426,43 @@
   excerpt: "before properly launching it"
   original: true
   confidence: high
+- id: R-99
+  url: https://x.com/championswimmer/status/2131514987659350103
+  author: Arnav Gupta
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: 'He calls Codex CLI a hot pile of trash and lists failures: cannot open config while the model is thinking, cannot log in to MCPs from the session, no meaningful status, and a sidebar animation. He says every other harness is better. That is his.'
+  excerpt: Every other harness is better than this.
+  original: true
+  confidence: high
+- id: R-100
+  url: https://x.com/championswimmer/status/2131543340864733336
+  author: Arnav Gupta
+  published: '2026-12-12'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says duckparq is starting to come along and calls it the we-have-Datadog-or-Signoz-at-home version of trace, log, and metric collection. The link was not fetched. His project. Not an MRR.
+  excerpt: the "we have datadog/signoz at home" version of trace+log+metric collections.
+  original: true
+  confidence: high
+- id: R-101
+  url: https://x.com/championswimmer/status/2131336670419067284
+  author: Arnav Gupta
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: The full note says he built an internal artifacts system called Bulletin at Railway for people who use Pi instead of a first-party harness. He says it can host more than static HTML, and the note cuts off. He does not state a job title. The Meta gap stays open.
+  excerpt: At Railway for everyone who uses Pi instead of first party harnessed I had built an internal artifacts system called "Bulletin".
+  original: true
+  confidence: high
+- id: R-102
+  url: https://x.com/championswimmer/status/2131363207507841321
+  author: Arnav Gupta
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: 'He says he is experimenting with AI help for writing without letting the AI write: rough notes, then AI marks typos and suggests phrasing, then he accepts or rejects. The note cuts off at a link. His method.'
+  excerpt: how ai can help in writing (without letting the ai write)
+  original: true
+  confidence: high

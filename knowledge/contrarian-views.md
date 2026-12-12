@@ -205,3 +205,15 @@ Pavan restates human oversight after a day that did not quote the merge gate [pa
 Arnav speaks as Railway and states upwards of $100M ARR for the company [arnav-gupta R-95]. A Meta sentence is not his job title [arnav-gupta R-97]. He stays partial. The e2e-only line is not withdrawn [arnav-gupta R-56].
 
 Goldie does not repeat the no-promise line in this capped window [julian-goldie S111]. That line is not withdrawn. Those prompts are not opportunities.
+
+## 2026-12-12 additions
+
+Theo says he does not care what the benchmarks say and that GPT-6.3 Astra is borderline AGI to him [theo-browne S113]. That is his reading, not a proof. He does not withdraw the T3 Code harness label [theo-browne S30]. The collection was capped at 50. That does not settle telemetry.
+
+Levels says anyone can build now, so work becomes distribution and content [pieter-levels S99]. He states no MRR. A below-$5M shrinking line is his reading of Stripe data that was not fetched [pieter-levels S98]. Not his MRR. The solved-software line is not withdrawn [pieter-levels S94].
+
+Arnav says every other harness is better than Codex CLI [arnav-gupta R-99]. Bulletin at Railway cuts off and states no title [arnav-gupta R-101]. He stays partial. The Meta gap stays open. The e2e-only line is not withdrawn [arnav-gupta R-56].
+
+Pavan restates a human gate on the plan [pavan-belagatti S51]. Saboo does not restate that software is solved [shubham-saboo S66]. That line is not withdrawn.
+
+Goldie does not repeat the no-promise line in this capped window [julian-goldie S114]. That line is not withdrawn. Those prompts are not opportunities. Koe says writing will not go out of style [dan-koe S29]. The 99.9% line is not withdrawn.

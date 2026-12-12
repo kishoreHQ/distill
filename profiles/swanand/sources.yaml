@@ -298,3 +298,43 @@
   excerpt: "I never ever ask AI to write on my behalf."
   original: true
   confidence: high
+- id: S31
+  url: https://x.com/_swanand/status/2131410921738346772
+  author: Swanand
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: A reply compares a service to a banking relationship where the service has custody of funds, however small, and transaction control. The parent was not fetched. No surname. Not promoted.
+  excerpt: the service has custody of funds (however small) and transaction control
+  original: true
+  confidence: medium
+- id: S32
+  url: https://x.com/_swanand/status/1793257855266500957
+  author: Swanand
+  published: '2024-05-22'
+  researched: '2026-12-12'
+  type: x_post
+  description: A deepen reply says he does not agree that unit tests are the sole metric, and that taste and good code exist. He names a book by someone else. Not a surname.
+  excerpt: I actually don't agree about the unit tests being the sole metric.
+  original: true
+  confidence: high
+- id: S33
+  url: https://x.com/_swanand/status/1793277048032469041
+  author: Swanand
+  published: '2024-05-22'
+  researched: '2026-12-12'
+  type: x_post
+  description: A deepen reply says an index on article_id then created_at fits that ordered query, with a caveat if article_id has very low cardinality. A tip, not a product. Not a surname.
+  excerpt: Index on [article_id, created_at] (in that order)
+  original: true
+  confidence: high
+- id: S34
+  url: https://x.com/_swanand/status/1793272703341703447
+  author: Swanand
+  published: '2024-05-22'
+  researched: '2026-12-12'
+  type: x_post
+  description: A deepen reply says an 8% fixed deposit is not ambitious enough for him and states personal corpus figures in crores, and that he lives in the UAE. Those figures are his. They are not a business result and not an MRR. No surname.
+  excerpt: I kept about 1cr per year for 2 years ('cause I live in UAE.
+  original: true
+  confidence: medium

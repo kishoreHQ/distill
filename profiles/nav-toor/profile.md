@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/navtoor]
 website: https://linktr.ee/navtoor
 organization:
 role: AI content creator (self-described; sponsorships)
-research_date: 2026-12-11
+research_date: 2026-12-12
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -30,6 +30,7 @@ status: verified
 - No evidence of building products or technical systems.
 
 ## C. Core philosophy
+- **2026-12-12.** He says WHOOP charges up to $359 a year and that someone built NOOP, a free app for a WHOOP band, and the note cuts off [S44] (https://x.com/heynavtoor/status/2131422516350734615). He does not say he built NOOP. The $359 is his statement of their price. The other long rows retell Jobs, Bezos, and Intel stories, and those articles were not fetched. The figures in them are his retelling. [observed statement]
 - **2026-12-11.** Before, he said prompt engineering is dead [S39]. After, he does not restate that line. He says slow CI makes a slow agent [S42] (https://x.com/heynavtoor/status/2131058798995685382). He says AI-written scams no longer show bad grammar [S43] (https://x.com/heynavtoor/status/2130646948680216828). Not a procedure. Other rows retell other companies' deals. They are not his products. [observed statement]
 - **2026-12-09.** He says prompt engineering is dead because Canva uses existing context and plain English [S39] (https://x.com/heynavtoor/status/2130400070193578179). That is his. The images were not read. He says Gradium added languages and is still the lowest-latency real-time model on a voice arena [S40] (https://x.com/heynavtoor/status/2130355077999386807). Those claims are his. He does not say he built it in this post. A long post retells acquisition offers and says the numbers change each time Ballmer tells it [S41] (https://x.com/heynavtoor/status/2130304324907696481). Those dollars are not his. [observed statement]
 - **2026-12-08.** Four narrative posts. He says humans learn by imagining what happens next, and that Embo showed their robot brain does the same. He describes Cortex as a 35B parameter world model that simulates reality from a humanoid robot's perspective in real time [S35] (https://x.com/heynavtoor/status/2129997069817684389). The stored text cuts off at the robot practices skills in its own. The 35B is his description. He does not say he built Cortex or Embo. He says the bar has been emails and admin, and that Viktor Jobs flips it: you give him an outcome, not a task [S36] (https://x.com/heynavtoor/status/2129984625930100988). The stored text cuts off at the decisions that. He does not say he built Viktor Jobs. He says in 2011 Microsoft paid $8.5 billion for Skype, that it was the biggest deal in Microsoft's history, and that Microsoft switched it off in 2025 [S37] (https://x.com/heynavtoor/status/2129942767048778234). He names Niklas Zennström and Janus Friis. The stored text cuts off. The $8.5 billion is his account of Microsoft's deal, not a figure about him. Those figures are his. This repo did not check them. He says Apple's biggest acquisition nearly blew up because of a drunken video, names Dr. Dre, and says in May 2014 Apple was secretly talking about buying Beats [S38] (https://x.com/heynavtoor/status/2129923542280176097). The stored text cuts off at music boss Jimmy. No price is in the stored text. He does not say he built Beats. Not an opportunity. No new method. [observed statement]
@@ -78,6 +79,7 @@ status: verified
 - **Success metric:** median impressions/post, follower growth/week.
 
 ## F. Evidence summary
+- **2026-12-12 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 198 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 17 posts (17 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 191 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped. Company histories in this window are retellings.
 - **2026-12-09 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 174 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. The acquisition figures are a retelling. He says the numbers change.
 - **2026-12-08 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 168 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. The dollar figure is his. The stored text cuts off.
@@ -115,6 +117,7 @@ status: verified
 - **Board eligibility:** creator only (format case study). Not a source of technical or business advice.
 
 ## I. Profile evolution
+- **2026-12-12.** NOOP is someone else's free app, in his words, and the note cuts off [S44] (https://x.com/heynavtoor/status/2131422516350734615). He does not say he built it.
 - **2026-12-11.** Before, prompt engineering is dead [S39]. After, that line is not restated. The new line is slow CI, slow agent [S42] (https://x.com/heynavtoor/status/2131058798995685382).
 - **2026-12-09.** New lines are a Canva claim [S39] (https://x.com/heynavtoor/status/2130400070193578179) and a Gradium latency claim [S40] (https://x.com/heynavtoor/status/2130355077999386807). The acquisition retelling is not his revenue [S41] (https://x.com/heynavtoor/status/2130304324907696481).
 - **2026-12-08.** Before, DeepMind [S33] (https://x.com/heynavtoor/status/2129206680730886393) and Hotmail [S34] (https://x.com/heynavtoor/status/2129187789120168017) were the retellings, and the spaghetti post [S32] was an observation. After, Skype [S37] (https://x.com/heynavtoor/status/2129942767048778234) and Beats [S38] (https://x.com/heynavtoor/status/2129923542280176097) are two more retellings. Embo Cortex [S35] and Viktor Jobs [S36] are descriptions of other people's products. He does not say he built them. No new method. The $8.5 billion is his account of Microsoft's deal.
@@ -135,6 +138,7 @@ status: verified
 - **2026-11-29.** No change to the audience-building lines already in the profile. The new material is a medical-model pointer [S14] and valuation stories [S15]. The dollar figures are not audited here.
 
 ## Changelog
+- **2026-12-12.** NOOP, he does not say he built it, note cuts off [S44] (https://x.com/heynavtoor/status/2131422516350734615). Historical threads were not checked against the articles.
 - **2026-12-11.** Slow CI, slow agent [S42] (https://x.com/heynavtoor/status/2131058798995685382). Scam grammar [S43] (https://x.com/heynavtoor/status/2130646948680216828). Deal posts are retellings, not his companies.
 - **2026-12-09.** Prompt engineering is dead, his claim [S39] (https://x.com/heynavtoor/status/2130400070193578179). Gradium latency, his claim [S40] (https://x.com/heynavtoor/status/2130355077999386807). Acquisition retelling, numbers change [S41] (https://x.com/heynavtoor/status/2130304324907696481). Not his revenue.
 - **2026-12-08.** Skype $8.5 billion is his account of Microsoft's deal, not checked [S37]. Beats retelling, no price in the stored text, cuts off at Jimmy [S38]. Cortex 35B is his description of Embo's model [S35]. Viktor Jobs is someone else's product in his wording [S36]. Not an opportunity. No new method.

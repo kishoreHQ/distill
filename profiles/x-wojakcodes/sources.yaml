@@ -310,3 +310,13 @@
   excerpt: "if you use your real identity online"
   original: true
   confidence: high
+- id: S31
+  url: https://x.com/wojakcodes/status/2131329271151095891
+  author: Wojak Codes (pseudonymous)
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says there is a reason vibe coders do not read their code. The image was not read. He states no legal name and does not say he built a product in this post. Not promoted.
+  excerpt: there's a reason why vibe coders don't read their code.
+  original: true
+  confidence: medium

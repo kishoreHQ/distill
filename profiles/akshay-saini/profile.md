@@ -8,7 +8,7 @@ other_identities: ["https://namastedev.com", "https://github.com/akshaymarch7", 
 website: "http://namastedev.com"
 organization: "NamasteDev"
 role: "Founder / teacher"
-research_date: 2026-12-11
+research_date: 2026-12-12
 confidence: "high"
 account_type: "person"
 primary_domain: "content-creation"
@@ -30,6 +30,7 @@ status: "verified"
 - **Projects:** teaching repos (netflix-gpt, devTinder), recent RAG/video-AI repos [S17].
 
 ## C. Core philosophy
+- **2026-12-12.** Before, he said to ask who depends on the salary [S24]. After, he does not restate that line. He says people will eventually find it strange that the people using software could not change it [S25] (https://x.com/akshaymarch7/status/2131311359312925062). The salary line is not withdrawn. [observed statement]
 - **2026-12-11.** Before, he had no new rows on 2026-12-09. After, he says advice to quit is easy when someone else carries the risk [S24] (https://x.com/akshaymarch7/status/2130658376300609557). A second post says colleges should be more embarrassed by useless skills than by placements. The quality-over-AI-commits line is not restated and is not withdrawn. [observed statement]
 - **2026-11-28.** He says measuring engineers by how much AI-generated code they commit is as useless as measuring lines typed. Keep a check on quality, whether they used AI or wrote by hand [S23] (https://x.com/akshaymarch7/status/2126227541518414052). [observed statement]
 - **2026-11-27.** He says if a junior using AI delivers better results, questioning whether the work counts will not help [S21] (https://x.com/akshaymarch7/status/2125847906620150238). He says some resistance to AI is about losing status when a task becomes widely available [S22] (https://x.com/akshaymarch7/status/2125985742098948359). His interpretation. A third post is a wedding congratulations and is not a stance. [observed statement]
@@ -63,6 +64,7 @@ status: "verified"
 - **Steps:** before each agent task write: outcome, constraints/context, verification; after, explain "why this design"; once a week, pick a stretch task. **Metric:** % tasks accepted without rework.
 
 ## F. Evidence summary
+- **2026-12-12 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 103 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 102 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped.
 - **2026-11-27 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 99 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
 - **2026-11-28 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 100 rows. Window 2026-11-26T22:17:25Z to 2026-11-28T00:17:25.371Z, collected 2026-11-28T00:17:25.371Z.
@@ -82,6 +84,7 @@ status: "verified"
 - **Board eligibility:** creator (education audience → product), startup (edtech business on audience). Not ai-engineering advisor (commentary > demonstrated AI systems).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-12.** Before, ask who depends on the salary [S24]. After, software that users cannot change will come to seem strange [S25] (https://x.com/akshaymarch7/status/2131311359312925062). The salary line is not withdrawn.
 - **2026-12-11.** Before, no new rows. After, a quit-your-job warning [S24] (https://x.com/akshaymarch7/status/2130658376300609557). The quality check is not withdrawn.
 - **2024:** student-life/career motivation, JS/React/Node teaching, 1M subs [S1][S13][S14].
 - **Dec 2025:** "Coding is dead, engineering is not", LLM mental models [S9][S10].
@@ -91,4 +94,5 @@ status: "verified"
 - **2026-11-28.** Before, the profile's content notes did not state a hiring metric. After, the metric he states is quality of the work, not how much of the diff an AI wrote [S23].
 
 ## Changelog
+- **2026-12-12.** Users changing the software they use [S25] (https://x.com/akshaymarch7/status/2131311359312925062). The salary line [S24] is not restated and is not withdrawn.
 - **2026-12-11.** Ask who depends on the salary [S24] (https://x.com/akshaymarch7/status/2130658376300609557). Quality check not withdrawn.

@@ -542,3 +542,23 @@
   excerpt: "I am getting 2-3 customers per day on average"
   original: true
   confidence: high
+- id: S55
+  url: https://x.com/techie_piyush/status/2131436619286929667
+  author: Piyush Sachdeva
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says someone created 10 free users on Reeldrop and the system flagged it and blocked the domain. The insult in the post is not repeated here. No new MRR. The send-it-yourself gate is not restated and is not withdrawn.
+  excerpt: some mf created 10 free users on reeldrop
+  original: true
+  confidence: high
+- id: S56
+  url: https://x.com/techie_piyush/status/2131461890748666245
+  author: Piyush Sachdeva
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says he is going to hand this over to Claude to pass it on to Claude Duet. The image was not read. That is not a new MRR. It does not restate the send-it-yourself email gate and does not withdraw it.
+  excerpt: I'm going to hand this over to claude to pass this on to claude duet
+  original: true
+  confidence: medium

@@ -239,3 +239,13 @@
   excerpt: "ask how many people depend on their salary."
   original: true
   confidence: high
+- id: S25
+  url: https://x.com/akshaymarch7/status/2131311359312925062
+  author: Akshay Saini
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says people will eventually find it strange that software could not be changed by the people using it. The salary line is not restated.
+  excerpt: software couldn't be changed by the people using it.
+  original: true
+  confidence: high

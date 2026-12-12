@@ -436,3 +436,13 @@
   excerpt: "scams used to have bad grammar"
   original: true
   confidence: high
+- id: S44
+  url: https://x.com/heynavtoor/status/2131422516350734615
+  author: Nav Toor
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says WHOOP charges up to $359 a year and that someone built a free app called NOOP that connects to a WHOOP band with no subscription. He does not say he built it. The note cuts off at Blood. The $359 is his statement of their price. The other long rows are historical retellings and the articles were not fetched.
+  excerpt: So someone built a free app that connects straight to your WHOOP band.
+  original: true
+  confidence: medium

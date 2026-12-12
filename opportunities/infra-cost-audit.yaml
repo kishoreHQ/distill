@@ -1,6 +1,6 @@
 id: infra-cost-audit
 title: Agent-assisted infra and vendor cost audit for a small SaaS
-as_of: '2026-12-11'
+as_of: '2026-12-12'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'A Linux/DevOps operator could offer a short, cited audit of cloud and vendor spend for a small SaaS team: read the bills, propose routing and lifecycle changes, and show the commands. The shape comes from one public write-up by Pieter Levels, not from a market study. The first version can be a fixed-scope service before it is a product.
@@ -16,7 +16,7 @@ dimensions:
   evidence_strength:
     score: 8
     note: First-party blog. The ledger description itemises the savings and marks them self-reported. The excerpt confirms he used Claude Code to find cost cuts. On 2026-12-05 he calls web hosting a commodity at $5 a month and says to use ML-KEM. Neither is a new audit method. The score stays 8. On 2026-12-06 he does not restate an MRR or the $100 versus $5,000 line. Hotelist is not an audit. The score stays 8. On 2026-12-07 he does not restate an MRR. A $1 anti-spam line is not an audit [pieter-levels S69]. Suman's older reply says minimize cloud footprint to reduce cost and states no dollar figure [suman-chakraborty S27]. The score stays 8. On 2026-12-08 Levels does not restate an MRR. A Thai bank question is not an audit [pieter-levels S86]. Mischa's monitoring line is not a bill review [mischa-van-den-burg S34]. The score stays 8. On 2026-12-09 Levels states no MRR. A hospital visit is not an audit [pieter-levels S90]. A sponsored Manus month is not a bill review [pieter-levels S89].
-      Mischa says homelab speed is not company speed [mischa-van-den-burg S35]. That is not an audit. The score stays 8. On 2026-12-11 Levels states no MRR. A 1 million follower count and a solved-software reading are not an audit [pieter-levels S92] [pieter-levels S94]. Coffee prices are not a bill review [pieter-levels S96]. Neo Kim's calculator is a demo, not a new savings figure [neo-kim S69]. The score stays 8.
+      Mischa says homelab speed is not company speed [mischa-van-den-burg S35]. That is not an audit. The score stays 8. On 2026-12-11 Levels states no MRR. A 1 million follower count and a solved-software reading are not an audit [pieter-levels S92] [pieter-levels S94]. Coffee prices are not a bill review [pieter-levels S96]. Neo Kim's calculator is a demo, not a new savings figure [neo-kim S69]. The score stays 8. On 2026-12-12 Levels states no MRR. A below-$5M line is his reading of Stripe data that was not fetched, not a bill review [pieter-levels S98]. Mishra's command list is not an audit [akhilesh-mishra S53]. The score stays 8.
   fit_with_kishore_skills:
     score: 9
     note: Matches the spec's Linux/DevOps context and the low-capital constraint. It uses skills the spec already names.

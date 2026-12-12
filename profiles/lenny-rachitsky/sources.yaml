@@ -449,3 +449,33 @@
   excerpt: "Google crushed them."
   original: true
   confidence: high
+- id: S46
+  url: https://x.com/lennysan/status/2131482989649621344
+  author: Lenny Rachitsky
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says he built a tool for podcast hosts to track rankings on Apple Podcasts and Spotify, see neighboring shows, and see international standing. The name is not in the post. The page was not fetched.
+  excerpt: 'Podcast hosts: I built something for you.'
+  original: true
+  confidence: high
+- id: S47
+  url: https://x.com/lennysan/status/2131483301970116773
+  author: Lenny Rachitsky
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: A follow-up says this is 100% free. That price is his. It is not a revenue figure.
+  excerpt: This is 100% free.
+  original: true
+  confidence: high
+- id: S48
+  url: https://x.com/lennysan/status/2131445209859002370
+  author: Lenny Rachitsky
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says he vibe coded his own Linktree. The page was not fetched. No guest is named.
+  excerpt: Vibe coded my own Linktree
+  original: true
+  confidence: high

@@ -1128,3 +1128,73 @@
   excerpt: "1 in 4 owners who thought AI already named them showed up in zero answers."
   original: true
   confidence: high
+- id: S113
+  url: https://x.com/JulianGoldieSEO/status/2131515620529442993
+  author: Julian Goldie
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says if you learn to build AI agents for small businesses you will never struggle to find clients, and that he would do it in 6 stages. A marketing hook. The collection was capped at 50. Not an opportunity.
+  excerpt: If you learn to build AI agents for small businesses, you'll never struggle to find clients.
+  original: true
+  confidence: high
+- id: S114
+  url: https://x.com/JulianGoldieSEO/status/2131515621208945092
+  author: Julian Goldie
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: Stage 3 of that thread says to build the agent from the steps and the best answers, and that anything unsure goes to a person. A marketing step. Not an opportunity. The no-promise line is not in this window and is not withdrawn.
+  excerpt: Anything unsure goes to a person.
+  original: true
+  confidence: high
+- id: S115
+  url: https://x.com/JulianGoldieSEO/status/2131470322037875195
+  author: Julian Goldie
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says Claude can take a beginner from zero clients to a first 5 paying ones and offers 6 prompts to copy. A marketing hook. Not an opportunity. The no-promise line is not in this window and is not withdrawn.
+  excerpt: Claude can now take a beginner from zero clients to their first 5 paying ones.
+  original: true
+  confidence: high
+- id: S116
+  url: https://x.com/JulianGoldieSEO/status/2131383069462704595
+  author: Julian Goldie
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He names Rank OS as the connector Kasra Dash built for Claude, in a prompt that maps a site against competitors. He does not say he built Rank OS. Not an opportunity.
+  excerpt: Rank OS is the connector @Kasra_Dash built for Claude.
+  original: true
+  confidence: high
+- id: S117
+  url: https://x.com/JulianGoldieSEO/status/2131383073283641515
+  author: Julian Goldie
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: A later prompt in that thread says to check every fact yourself before the page goes live. A marketing step. Not an opportunity.
+  excerpt: Then check every fact yourself before it goes live.
+  original: true
+  confidence: high
+- id: S118
+  url: https://x.com/JulianGoldieSEO/status/2131379725616443830
+  author: Julian Goldie
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says if you learn to build AI automations for ecom brands you will never struggle to find clients, in 6 stages. A marketing hook. Not an opportunity. The no-promise line is not in this window and is not withdrawn.
+  excerpt: If you learn to build AI automations for ecom brands, you'll never struggle to find clients.
+  original: true
+  confidence: high
+- id: S119
+  url: https://x.com/JulianGoldieSEO/status/2131515621947146464
+  author: Julian Goldie
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: Stage 6 says charge monthly, keep the agent sharp, and send a short report. A marketing step. Not an opportunity and not his revenue.
+  excerpt: Charge monthly.
+  original: true
+  confidence: high

@@ -4,7 +4,7 @@
  "x_user_id": "1275333333724000257",
  "display_name": "Shubham Saboo",
  "research_status": "verified",
- "posts_read": 392,
+ "posts_read": 401,
  "posts_by_band": {
   "0-6mo": 51,
   "6-24mo": 20,
@@ -40,11 +40,13 @@
   "refresh_2026_12_09_daily": 34,
   "refresh_2026_12_09_deepen": 0,
   "refresh_2026_12_11_daily": 25,
-  "refresh_2026_12_11_deepen": 0
+  "refresh_2026_12_11_deepen": 0,
+  "refresh_2026_12_12_daily": 9,
+  "refresh_2026_12_12_deepen": 0
  },
  "longform_fetched": 3,
- "sources_count": 72,
- "last_post_id": "2131144327686672664",
+ "sources_count": 74,
+ "last_post_id": "2131487321665233078",
  "researched_at": "2026-11-24T14:25:00+05:30",
  "x_calls_used_note": "batch A shared budget; see batch-A-summary.md",
  "limitations": [
@@ -67,7 +69,8 @@
   "2026-12-07 append is a date window, not a full timeline. Added 12 (12 daily, 0 deepen); 0 collected ids were already in the file.",
   "2026-12-08 append is a date window, not a full timeline. Added 28 (28 daily, 0 deepen); 0 collected ids were already in the file.",
   "2026-12-09 append is a date window, not a full timeline. Added 34 (34 daily, 0 deepen); 0 collected ids were already in the file.",
-  "2026-12-11 append is a date window, not a full timeline. Added 25 (25 daily, 0 deepen); 0 collected ids were already in the file."
+  "2026-12-11 append is a date window, not a full timeline. Added 25 (25 daily, 0 deepen); 0 collected ids were already in the file.",
+  "2026-12-12 append is a date window, not a full timeline. Added 9 (9 daily, 0 deepen); 0 collected ids were already in the file."
  ],
  "completeness": {
   "identity": {
@@ -76,7 +79,7 @@
   },
   "source_coverage": {
    "score": 1,
-   "reason": "86 posts + repo + newsletter index; no deep long-form read"
+   "reason": "86 posts + repo + newsletter index; no deep long-form read. posts_read is 401 after the 2026-12-12 window."
   },
   "expertise": {
    "score": 2,
@@ -109,6 +112,10 @@
  },
  "completeness_total": 16,
  "completeness_max": 18,
- "last_refresh": "2026-12-11T00:27:14.435Z",
- "last_refresh_note": "Official public X read supplied for 2026-12-11. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 691 rows in the supplied archive across 28 profiles; duplicates already in the repo were skipped. No handles failed. arnav-gupta, julian-goldie, kushal-gangil, pieter-levels, theo-browne, and tw93 were capped at 50 fetched posts, so older posts in those windows are missing. Deepen passes added older posts for ojasvika (back to 2025-10-10) and suman-chakraborty (back to 2024-12-14). Promotion is not decided in this note. x-aravind stays excluded. Not in this window: dan-koe, harkirat-singh, jyotsna-gupta, mckay-wrigley. This profile added 25 (25 daily, 0 deepen); 0 collected ids were already in the file."
+ "last_refresh": "2026-12-12T00:23:28.237Z",
+ "last_refresh_note": "Official public X read supplied for 2026-12-12. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 437 rows in the supplied archive across 28 profiles; duplicates already in the repo were skipped. No handles failed. julian-goldie, pieter-levels, theo-browne, and tw93 were capped at 50 fetched posts, so older posts in those windows are missing. Deepen passes added older posts for swanand (back to 2024-05-22) and vatsal-sanghvi (back to 2026-03-08). Promotion is not decided in this note. x-aravind stays excluded. Not in this window: harkirat-singh, jyotsna-gupta, mckay-wrigley, tom-dorr. This profile added 9 (9 daily, 0 deepen); 0 collected ids were already in the file.",
+ "posts_date_range": [
+  "2024-06-17",
+  "2026-12-11"
+ ]
 }

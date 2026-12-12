@@ -874,3 +874,23 @@
   excerpt: "claw for it’s infinite power and customizability, dots for easy managed agent work"
   original: true
   confidence: high
+- id: S88
+  url: https://x.com/steipete/status/2131510053069087090
+  author: Peter Steinberger
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says persistent reasoning is way better than /goal. The link was not fetched. CLI-first is not restated and is not withdrawn.
+  excerpt: persistent reasoning is way better than /goal
+  original: true
+  confidence: high
+- id: S89
+  url: https://x.com/steipete/status/2131220746634695036
+  author: Peter Steinberger
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He says pushing releases while ignoring security reports is pretty wild, and he states 238 million downloads per month. The link was not fetched. He does not say that project is his. Not a procedure. The 238 million is his statement, not an audited count.
+  excerpt: 238 million downloads per month.
+  original: true
+  confidence: medium

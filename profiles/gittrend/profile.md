@@ -8,7 +8,7 @@ other_identities: [https://github.com/kingskuan]
 website: https://github.com/kingskuan/Claudebot-vibe
 organization:
 role: Aggregator account (operated by @0xKingsKuan per bio)
-research_date: 2026-12-11
+research_date: 2026-12-12
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -30,6 +30,7 @@ status: verified
 - No evidence of original expertise, products with traction, or first-party methods. Linked bot repo is small (~178★) [S5].
 
 ## C. Core philosophy
+- **2026-12-12.** Two long posts are day lists. One names five Jev-related repos, including an intrusion timeline and a pre-command check [S41] (https://x.com/GitTrend0x/status/2131381185901203889). This file does not copy those steps. Star counts are the feed's. Another names agent skills, including stringers and vork [S42] (https://x.com/GitTrend0x/status/2131350926535348542). The repos were not fetched. A feed, not a person and not a recommendation. The other two long posts are roundups. Their copied routines are not procedures and are not repeated here. [observed statement]
 - **2026-12-11.** This account is still an aggregator. The day list leads with hindsight, a local uncensored app, and sellbird [S40] (https://x.com/GitTrend0x/status/2130822366888427763). Star counts are the feed's. The repos were not fetched. Not recommendations. [observed statement]
 - **2026-12-09.** This account is still an aggregator. The day list leads with awesome-remote-job [S37] (https://x.com/GitTrend0x/status/2130097549633536414). A Pi-plugin roundup names pi-freeflow [S38] (https://x.com/GitTrend0x/status/2130195885929669104). A Hermes roundup names a bounty-skill pack [S39] (https://x.com/GitTrend0x/status/2130150500964139141). The repos were not fetched. Feed items, not a philosophy and not a procedure. [observed statement]
 - **2026-12-08.** This window does not restate the Jev applications list [S24], the agent-skills list [S25], the Grok Bot list [S26], the Pi list [S27], the Hermes list [S28], the 8000 万美元 line [S29], or VoltAgent/awesome-design-md [S30]. Six day lists. The stored text of each one cuts off. The newest is still a Jev circle [S31] (https://x.com/GitTrend0x/status/2129931623193805293). It names salismt, cntryl, mbergo, jerryfane, and aatirar. Our reading of the mbergo clause is a Jev guard in a Kong gateway. Our reading of the cutoff slogan includes an API checkpoint. Those lines are not procedures. An agent-skills list names erkamyaman, Aaryan1524, sidharthrajaram, 喂鱼, and kevin-2023-code, and the numbered items are not in the stored text [S32] (https://x.com/GitTrend0x/status/2129901418966368625). A Grok Bot list names RyDawg42, Jaytel, toddeuler, Frank_SI_Lab, and marygrace, and it cuts off [S33] (https://x.com/GitTrend0x/status/2129863727616823464). A Hermes list names Novada, LangerSword, ezzarw, Lil-Clanky, and khayyamsaleem, and it cuts off [S34] (https://x.com/GitTrend0x/status/2129788027383820672). Our reading of the khayyamsaleem clause is a WASM sandbox terminal. Our reading of the slogan's last phrase is a security isolation cabin. Those lines are not procedures. The feed calls Lil-Clanky's pack free. That word is the feed's claim. It is not a price. An X roundup relays dvdhsu, kimmonismus, emollick, and bindureddy, and it cuts off [S35] (https://x.com/GitTrend0x/status/2129757876251967788). The half-year and 25-year line is the feed's retelling of emollick. The pages were not fetched. The star-surge list says five projects and the stored text names only RinDig/icm-architect before it cuts off [S36] (https://x.com/GitTrend0x/status/2129735664778289398). The other four names are not in the stored text. Aggregator feed. The account does not say it built these repos. The repos were not fetched. A feed item, not a recommendation. Not a person's philosophy. The security blurbs are not procedures. [observed statement]
@@ -47,6 +48,7 @@ status: verified
 - Not applicable — aggregator. No stable first-party beliefs extracted (posts are templated summaries).
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-12.** Names in the feed include jevline, jev-axi, jev-cli, stringers, and vork [S41] [S42]. The repos were not fetched. Not recommendations and not procedures.
 - **Tools, 2026-12-11.** Names only, from the feed [S40] (https://x.com/GitTrend0x/status/2130822366888427763). Not recommendations.
 - **Tools, 2026-12-09.** Names only, from the feed: awesome-remote-job [S37] (https://x.com/GitTrend0x/status/2130097549633536414), pi-freeflow [S38] (https://x.com/GitTrend0x/status/2130195885929669104). The bounty-skill clause is not a procedure [S39] (https://x.com/GitTrend0x/status/2130150500964139141).
 - **Tools, 2026-12-08.** Feed names only, and each stored text cuts off. Jev handles [S31], agent skills [S32], a Grok Bot roundup [S33], Hermes plugins including a WASM sandbox claim [S34], an X roundup [S35], and RinDig/icm-architect as the only star-surge name in the stored text [S36]. A mention is not a recommendation. The Kong-gateway line and the WASM line are not procedures. Repos not fetched. The account does not say it built them.
@@ -75,6 +77,7 @@ status: verified
 - **Success metric:** # tools adopted/month from digest; time saved scanning.
 
 ## F. Evidence summary
+- **2026-12-12 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 167 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 13 posts (13 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 163 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. Aggregator. Repos were not fetched.
 - **2026-12-09 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 150 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. Aggregator. Repos were not fetched.
 - **2026-12-08 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 143 rows. Window 2026-12-06T22:11:58Z to 2026-12-08T00:14:52.186Z, collected 2026-12-08T00:14:52.186Z. Aggregator. Repos not fetched. Stored texts cut off. Security blurbs are not procedures.
@@ -113,6 +116,7 @@ status: verified
 - **Board eligibility:** none (aggregator). Use only as an input feed for the intelligence pipeline.
 
 ## I. Profile evolution
+- **2026-12-12.** Jev day list, not a procedure [S41] (https://x.com/GitTrend0x/status/2131381185901203889). Agent-skill day list [S42] (https://x.com/GitTrend0x/status/2131350926535348542). Still an aggregator.
 - **2026-12-11.** Still an aggregator. New day-list names are hindsight, locally-uncensored, and sellbird [S40] (https://x.com/GitTrend0x/status/2130822366888427763).
 - **2026-12-09.** Still an aggregator. New feed names are awesome-remote-job [S37] (https://x.com/GitTrend0x/status/2130097549633536414) and pi-freeflow [S38] (https://x.com/GitTrend0x/status/2130195885929669104). No person was added.
 - **2026-12-08.** Before, the newest list was Jev applications and the stored text cut off [S24] (https://x.com/GitTrend0x/status/2129569182878503087), and the star-surge lead was VoltAgent/awesome-design-md [S30] (https://x.com/GitTrend0x/status/2129372773369655376). After, those names are not restated. The newest list is still a Jev circle and the stored text cuts off [S31] (https://x.com/GitTrend0x/status/2129931623193805293). The star-surge lead is RinDig/icm-architect and the stored text cuts off before naming the other four [S36] (https://x.com/GitTrend0x/status/2129735664778289398). Still an aggregator.
@@ -131,6 +135,7 @@ status: verified
 - **2026-11-29.** Still an aggregator operated by @0xKingsKuan per the bio [S1]. No new first-person stance. The security-audit mention [S8] is not build instructions.
 
 ## Changelog
+- **2026-12-12.** Jev list is not a procedure [S41] (https://x.com/GitTrend0x/status/2131381185901203889). Skills list is a feed [S42] (https://x.com/GitTrend0x/status/2131350926535348542).
 - **2026-12-11.** Aggregator. hindsight, locally-uncensored, sellbird [S40] (https://x.com/GitTrend0x/status/2130822366888427763). Not recommendations.
 - **2026-12-09.** Aggregator. awesome-remote-job [S37] (https://x.com/GitTrend0x/status/2130097549633536414). pi-freeflow [S38] (https://x.com/GitTrend0x/status/2130195885929669104). Hermes bounty-skill blurb is not a procedure [S39] (https://x.com/GitTrend0x/status/2130150500964139141).
 - **2026-12-08.** Newest list is a Jev circle and cuts off at an API-checkpoint phrase [S31]. That line is not a procedure. Skills, Grok Bot, and an X roundup cut off [S32][S33][S35]. Hermes names a WASM sandbox and cuts off [S34]. Not a procedure. Star-surge names RinDig/icm-architect and cuts off [S36]. Feed items. The account does not say it built them. Repos not fetched.

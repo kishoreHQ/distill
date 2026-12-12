@@ -880,3 +880,33 @@
   excerpt: "Mole 推荐先使用 MOLE90 然后 Yado"
   original: true
   confidence: high
+- id: S88
+  url: https://x.com/HiTw93/status/2131395200903999999
+  author: Tw93
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: He records Yado a day and a half after release, thanks people who ordered before using it, and says the iPhone and Mac version is still very early. The note cuts off. No dollar price is in the text. The free CLI is not restated and is not withdrawn. The collection was capped at 50.
+  excerpt: 记录 Yado 发布一天半
+  original: true
+  confidence: high
+- id: S89
+  url: https://x.com/HiTw93/status/2131344683200860188
+  author: Tw93
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: A reply says he uses a small model to classify pictures, has not built an agent to organize the desktop and album, and maybe later he can connect MCP. The MCP line is uncertain. No dollar price.
+  excerpt: 有用小模型来识别图片分类，还没有做 agent 整理桌面和相册
+  original: true
+  confidence: high
+- id: S90
+  url: https://x.com/HiTw93/status/2131395392285860222
+  author: Tw93
+  published: '2026-12-11'
+  researched: '2026-12-12'
+  type: x_post
+  description: A reply says to try YADO90. No dollar price is in the text. It is not a Mole list price.
+  excerpt: 可以试试 YADO90
+  original: true
+  confidence: medium
