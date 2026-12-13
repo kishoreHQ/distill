@@ -217,3 +217,17 @@ Arnav says every other harness is better than Codex CLI [arnav-gupta R-99]. Bull
 Pavan restates a human gate on the plan [pavan-belagatti S51]. Saboo does not restate that software is solved [shubham-saboo S66]. That line is not withdrawn.
 
 Goldie does not repeat the no-promise line in this capped window [julian-goldie S114]. That line is not withdrawn. Those prompts are not opportunities. Koe says writing will not go out of style [dan-koe S29]. The 99.9% line is not withdrawn.
+
+## 2026-12-13 additions
+
+Srinivas restates that video generation models will soon be irrelevant, next to a pure-code render with no Blender [aravind-srinivas S107]. That is his line, not a proof. Levels asks whether Astra 6.3 videos come from video models and says a Blender render shocked him [pieter-levels S102] [pieter-levels S103]. He states no MRR.
+
+Theo does not restate that GPT-6.3 Astra is borderline AGI [theo-browne S113]. He says he is down nearly $1m on T3 Code [theo-browne S118]. That loss is his, not revenue. Free and open source is at the core [theo-browne S119]. The collection was capped at 50. That does not settle telemetry.
+
+Pavan says autonomy should follow the risk of the action, and that production, security, and customer data need a human [pavan-belagatti S54]. Agents should not weaken the tests that grade them [pavan-belagatti S55]. No gate count.
+
+Arnav says harnesses are solved only until you open Codex CLI [arnav-gupta R-103]. He states no title [arnav-gupta R-106]. He stays partial. The Meta gap stays open. The e2e-only line is not withdrawn [arnav-gupta R-56].
+
+Goldie writes that no rankings or income are guaranteed [julian-goldie S120]. That line is in this capped window. Those prompts are not opportunities. A $39 a month sale is his price [julian-goldie S121].
+
+Mischa says skills you delegate leave [mischa-van-den-burg S39]. The monitoring line is not withdrawn.

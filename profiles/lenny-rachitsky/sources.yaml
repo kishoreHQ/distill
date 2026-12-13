@@ -479,3 +479,13 @@
   excerpt: Vibe coded my own Linktree
   original: true
   confidence: high
+- id: S49
+  url: https://x.com/lennysan/status/2131859028288606658
+  author: Lenny Rachitsky
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: Three rows are short replies. One says great feedback, on it. None names a guest. The 100 percent free line is not restated.
+  excerpt: Great feedback. On it.
+  original: true
+  confidence: low

@@ -8,7 +8,7 @@ other_identities: [https://www.lennysnewsletter.com, https://linktr.ee/lennyspod
 website: https://www.lennysnewsletter.com
 organization: Lenny's Newsletter / Lenny's Podcast
 role: Author and podcast host (newsletter + podcast)
-research_date: 2026-12-12
+research_date: 2026-12-13
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -31,6 +31,7 @@ status: verified
 - Note: Much of his content transmits guests' ideas (Atlassian, Google Labs, Linear). Those are labelled as guest statements.
 
 ## C. Core philosophy
+- **2026-12-13.** Before, a tool he built is 100 percent free [S47]. After, he does not restate that price. Three rows are short replies and name no guest [S49] (https://x.com/lennysan/status/2131859028288606658). [observed statement]
 - **2026-12-12.** Before, an FDE image was not read and no guest was named [S44]. After, he says he built a podcast-ranking tool for Apple Podcasts and Spotify, and a follow-up says it is 100% free [S46] (https://x.com/lennysan/status/2131482989649621344) [S47] (https://x.com/lennysan/status/2131483301970116773). The product name is not in the posts. The page was not fetched. The free line is his and is not a revenue figure. He says he vibe coded his own Linktree [S48] (https://x.com/lennysan/status/2131445209859002370). The other rows are replies about the tool. No guest is named. [observed statement]
 - **2026-12-11.** Before, a manager survey was his [S42]. After, he points at three attributes of a great FDE and the image was not read [S44] (https://x.com/lennysan/status/2131076383552213111). He says Google crushed Yelp [S45] (https://x.com/lennysan/status/2131145329563312579). That is his. A toddler-trick post is personal and is not a product note. [observed statement]
 - **2026-12-09.** Before, he said he does not believe the UXR role is disappearing [S35]. After, he does not restate that. He says managers are the biggest lever for happiness, that fewer than a third of people rated their manager highly effective, and that almost half rated the manager ineffective [S42] (https://x.com/lennysan/status/2130362414013337750). Those figures are his survey, as he states them. The guest is Johnathan and Melissa Nightingale. The post was not fetched beyond this text. He also names SBI for feedback [S43] (https://x.com/lennysan/status/2130414571899015184). The page was not fetched. [observed statement]
@@ -53,6 +54,7 @@ status: verified
 - Monetization: Paid subscription + bundled perks + workshops + jobs [S2][S9].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-13.** No new tool. No guest is named [S49] (https://x.com/lennysan/status/2131859028288606658).
 - **Tools, 2026-12-12.** A podcast ranking tracker, unnamed in the text, 100% free in his words [S46] [S47] (https://x.com/lennysan/status/2131483301970116773). The page was not fetched.
 - **Tools, 2026-12-11.** No new tool. The FDE image was not read [S44] (https://x.com/lennysan/status/2131076383552213111).
 - **Tools, 2026-12-09.** SBI is a name plus a link that was not fetched [S43] (https://x.com/lennysan/status/2130414571899015184). The manager figures are his survey summary [S42] (https://x.com/lennysan/status/2130362414013337750). Not a method.
@@ -92,6 +94,7 @@ status: verified
 - Steps: Vibe-code alpha alone -> test with 5-10 users -> only add effort/engineers when pull is measurable.
 
 ## F. Evidence summary
+- **2026-12-13 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 307 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 24 posts (24 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 304 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 38 posts (38 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 280 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped. The FDE image was not read.
 - **2026-12-09 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 242 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. The UXR line is not restated. The guest post was not fetched.
@@ -134,6 +137,7 @@ status: verified
 - Board eligibility: startup (frameworks), creator (proven newsletter/podcast business), master (synthesizes many operators; skeptic voice on hype).
 
 ## I. Profile evolution
+- **2026-12-13.** Before, 100 percent free [S47]. After, that price is not restated. No guest [S49] (https://x.com/lennysan/status/2131859028288606658).
 - **2026-12-12.** Before, the FDE image was not read [S44]. After, a podcast-rank tool he says he built, 100% free, his price, no name in the text [S46] [S47] (https://x.com/lennysan/status/2131483301970116773). Not a revenue figure.
 - **2026-12-11.** Before, managers are the lever [S42]. After, an FDE pointer whose image was not read [S44] (https://x.com/lennysan/status/2131076383552213111) and a Yelp line [S45] (https://x.com/lennysan/status/2131145329563312579).
 - **2026-12-09.** Before, he did not believe the UXR role is disappearing [S35]. After, he does not restate that. The new claim is that managers are the biggest lever [S42] (https://x.com/lennysan/status/2130362414013337750). Those figures are his.
@@ -154,6 +158,7 @@ status: verified
 - **2026-11-29.** No stance change. The reminder [S15] cannot be quoted as a lesson because the parent was not fetched.
 
 ## Changelog
+- **2026-12-13.** Three short replies. No guest [S49] (https://x.com/lennysan/status/2131859028288606658). The 100 percent free line is not restated.
 - **2026-12-12.** Podcast rankings he says he built, name not in the post [S46] (https://x.com/lennysan/status/2131482989649621344). 100% free is his price, not revenue [S47] (https://x.com/lennysan/status/2131483301970116773). Vibe-coded Linktree [S48] (https://x.com/lennysan/status/2131445209859002370).
 - **2026-12-11.** FDE attributes, image not read [S44] (https://x.com/lennysan/status/2131076383552213111). Google crushed Yelp, his line [S45] (https://x.com/lennysan/status/2131145329563312579).
 - **2026-12-09.** Managers as the biggest lever, his survey figures [S42] (https://x.com/lennysan/status/2130362414013337750). SBI named, page not fetched [S43] (https://x.com/lennysan/status/2130414571899015184). UXR line not restated.

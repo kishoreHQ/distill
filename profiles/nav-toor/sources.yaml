@@ -446,3 +446,13 @@
   excerpt: So someone built a free app that connects straight to your WHOOP band.
   original: true
   confidence: medium
+- id: S45
+  url: https://x.com/heynavtoor/status/2131766289387737378
+  author: Nav Toor
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He retells Ross Perot trying to buy Microsoft in 1979 and states that Microsoft is worth about $3.27 trillion today. That figure is his sentence. Two sibling posts retell Apple and Nvidia the same way. Not his revenue.
+  excerpt: Today, Microsoft is worth about $3.27 trillion.
+  original: true
+  confidence: medium

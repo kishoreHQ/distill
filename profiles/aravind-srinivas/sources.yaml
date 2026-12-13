@@ -1065,3 +1065,43 @@
   excerpt: We're using this internally right now at Perplexity
   original: true
   confidence: high
+- id: S107
+  url: https://x.com/AravSrinivas/status/2131794295946686700
+  author: Aravind Srinivas
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says Fable 5.2 orchestrated GPT 6.3 Astra subagents in Perplexity and rendered an Arctic town in pure code, Three.js and GLSL on cloud GPUs, with no Blender and no video model, plus music from the 11labs API. He says video generation models will soon be irrelevant. That restates an earlier line. Employer demo. Not a procedure.
+  excerpt: Video generation models are going to be irrelevant soon.
+  original: true
+  confidence: high
+- id: S108
+  url: https://x.com/AravSrinivas/status/2131847266097090683
+  author: Aravind Srinivas
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says to use GPT 6.3 Astra on Perplexity Computer, that the harness can pair it with other models and use it inside Teammates, that Astra 6.3 is a step up over 6.2 on performance and cost, and that OpenAI is back at the frontier. Those comparisons are his. No dollar price. Employer product.
+  excerpt: Astra 6.3 is a clear step up over the previous 6.2 generation both on performance and cost.
+  original: true
+  confidence: high
+- id: S109
+  url: https://x.com/AravSrinivas/status/2131877805571092747
+  author: Aravind Srinivas
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says Perplexity Multiagent can split work across parallel specialist agents, and he names Neon and Opus, doing the work of a team of analysts and scientists in one prompt. He does not restate the 93 percent line. Employer product. Not a procedure.
+  excerpt: It can divide computation into parallel specialist agents (Neon and Opus here)
+  original: true
+  confidence: high
+- id: S110
+  url: https://x.com/AravSrinivas/status/2131565293550092600
+  author: Aravind Srinivas
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says Perplexity Decider is on NVIDIA NIM for developers and enterprises. Employer product. The page was not fetched.
+  excerpt: Perplexity Decider on NVIDIA NIM for developers and enterprises
+  original: true
+  confidence: high

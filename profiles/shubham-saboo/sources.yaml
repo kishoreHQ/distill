@@ -741,3 +741,23 @@
   excerpt: yes. soon with Gemini Agent.
   original: true
   confidence: medium
+- id: S75
+  url: https://x.com/Saboo_Shubham_/status/2131838899165212864
+  author: Shubham Saboo
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He lists what Google shipped that week. Nano Banana 3 splits an image into editable layers. Gemini Agent is multiplayer with Gemini 4 Neon or Claude Opus 5.5, and OpenAI models are coming soon. Gemini Transcribe 1 plus Live 1 is named, and the sentence cuts off at and. Prices are not restated. The solved line is not restated. Employer product.
+  excerpt: Gemini Agent is now multiplayer (works with Gemini 4 Neon or Claude Opus 5.5, with OpenAI models coming soon)
+  original: true
+  confidence: high
+- id: S76
+  url: https://x.com/Saboo_Shubham_/status/2131840623846306044
+  author: Shubham Saboo
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says a free AI agent evals course with Kaggle is in January. Employer-adjacent promo. The page was not fetched. The solved line is not restated.
+  excerpt: We are doing a free AI Agent evals course with @kaggle in Jan.
+  original: true
+  confidence: high

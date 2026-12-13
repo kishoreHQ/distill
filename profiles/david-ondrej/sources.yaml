@@ -635,3 +635,13 @@
   excerpt: the Opus 5.5 release was deadly for Codex
   original: true
   confidence: high
+- id: S64
+  url: https://x.com/DavidOndrej1/status/2131678913776750932
+  author: David Ondrej
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: A reply says we were all lied to. The parent was not fetched, so what the lie is is uncertain. The other two rows are short agreements. The never-says-no ad is not restated and is not withdrawn. The free-speech line is not restated.
+  excerpt: we were all lied to
+  original: true
+  confidence: low

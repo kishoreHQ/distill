@@ -227,3 +227,14 @@ Goldie says Grok Bot can reach a first 1,000 subscribers [julian-goldie S111]. T
 - **Jev day list.** An aggregator names jevline and a pre-command check [gittrend S41]. This file does not copy those steps. Not a procedure.
 
 Goldie's stages are not opportunities [julian-goldie S114]. The collection was capped at 50. The no-promise line is not in this window and is not withdrawn.
+
+## 2026-12-13 names
+
+- **Mole 1.77.** No dollar price. 77.9K stars, his count. Cache cleanup leaves running apps and sign-ins alone [tw93 S91]. The free CLI is not withdrawn. Yado is still early, 48 versions [tw93 S94]. The collection was capped at 50.
+- **Perplexity Decider.** On NVIDIA NIM [aravind-srinivas S110]. Employer product. The page was not fetched.
+- **Gemini Agent multiplayer.** Neon or Opus 5.5, and the sentence cuts off [shubham-saboo S75]. Employer product. Transcribe prices are not restated.
+- **Bellmore.** An hourly cron that says more bells [theo-browne S121]. No ARR. The collection was capped at 50.
+- **Detect It Easy, llm.asm, Anubis, Gear.** Aggregator names [x-githubprojects S74] [x-githubprojects S75] [x-githubprojects S76] [x-githubprojects S77]. The repos were not fetched. Feed items, not procedures.
+- **pi-less-yolo.** An aggregator names a container wrapper for Pi [gittrend S44]. This file does not copy those steps.
+
+Goldie's $39 sale is not an opportunity [julian-goldie S121]. The no-income line is in this window [julian-goldie S120].

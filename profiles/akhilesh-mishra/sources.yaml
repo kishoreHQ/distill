@@ -534,3 +534,13 @@
   excerpt: Guessing wastes time. A clear order finds the problem.
   original: true
   confidence: high
+- id: S54
+  url: https://x.com/livingdevops/status/2131747146139627585
+  author: Akhilesh Mishra
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He reduces an agent to a Python loop. A model predicts the next word, chat pastes history back in, tools are functions the model asks to run, skills and persona are markdown, memory is text on disk, and thinking is more prediction before the answer. A teaching list. Not a rate and not a build guide.
+  excerpt: Agent is just that loop, running until the model stops asking for tools
+  original: true
+  confidence: high

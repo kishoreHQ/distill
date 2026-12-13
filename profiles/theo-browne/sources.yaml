@@ -1161,3 +1161,53 @@
   excerpt: T3 Code is still like 30% of my timeline
   original: true
   confidence: high
+- id: S117
+  url: https://x.com/theo/status/2131866365023965508
+  author: Theo Browne (Theo - t3.gg)
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says T3 Code 0.1.16 dropped, with 1,306 changes in 4 days and 143 contributors. Thread groups are beta, and the sentence cuts off at Group. Those counts are his. The collection was capped at 50. It does not settle telemetry.
+  excerpt: T3 Code 0.1.16 dropped last night. Contains 1,306 changes (in 4 days btw).
+  original: true
+  confidence: high
+- id: S118
+  url: https://x.com/theo/status/2131854663125434649
+  author: Theo Browne (Theo - t3.gg)
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He writes that he is down nearly $1m on T3 Code. The post spells the contraction with an extra n. That loss is his. It is not revenue. The collection was capped at 50.
+  excerpt: I'n down nearly $1m on T3 Code.
+  original: true
+  confidence: high
+- id: S119
+  url: https://x.com/theo/status/2131854453510910394
+  author: Theo Browne (Theo - t3.gg)
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says free and open source is at the core of making the best coding app, and that it would be easier if they did not, answering a parent that was not fetched. The priority sentence is his. The collection was capped at 50.
+  excerpt: Free and open source is at the core of that.
+  original: true
+  confidence: medium
+- id: S120
+  url: https://x.com/theo/status/2131704028816146645
+  author: Theo Browne (Theo - t3.gg)
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says he increasingly feels they need to remove the MCP server warnings because people will not fix broken auth. That complaint is his. It does not settle telemetry. The collection was capped at 50.
+  excerpt: we need to remove the damn mcp server warnings
+  original: true
+  confidence: medium
+- id: S121
+  url: https://x.com/theo/status/2131600272317468776
+  author: Theo Browne (Theo - t3.gg)
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says Astra kept putting bells in his games, so he set an hourly cron that says More bells, and he names the game Bellmore. A demo. No ARR. The collection was capped at 50.
+  excerpt: 'So I set up a cron to send a message to the thread every hour: "More bells."'
+  original: true
+  confidence: high

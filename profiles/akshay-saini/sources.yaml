@@ -249,3 +249,23 @@
   excerpt: software couldn't be changed by the people using it.
   original: true
   confidence: high
+- id: S26
+  url: https://x.com/akshaymarch7/status/2131662101404168209
+  author: Akshay Saini
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says candidates use AI to write a resume and companies use AI to reject it, that the traditional hiring system has broken, and that it is a billion-dollar idea if someone solves it. The billion-dollar line is a pitch, not a verified market figure. The salary line is not restated.
+  excerpt: Traditional Hiring System has broken and no one cares to fix it.
+  original: true
+  confidence: high
+- id: S27
+  url: https://x.com/akshaymarch7/status/2131664211629740525
+  author: Akshay Saini
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says a model is so good they should have called it GPT 7 Astra, that the delta is high, and that it is the best right now. That ranking is his. The image was not read.
+  excerpt: they should've called it GPT 7 Astra
+  original: true
+  confidence: high

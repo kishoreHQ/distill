@@ -730,3 +730,53 @@
   excerpt: Projections visualizes structural diffs
   original: true
   confidence: medium
+- id: S74
+  url: https://x.com/GithubProjects/status/2131562188364243330
+  author: GitHub Projects Community
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: The feed says Detect It Easy inspects a file's headers and structure without launching it. The repo was not fetched. A feed item, not a procedure.
+  excerpt: Detect It Easy inspects a file's headers and structure without launching it
+  original: true
+  confidence: medium
+- id: S75
+  url: https://x.com/GithubProjects/status/2131779615807164897
+  author: GitHub Projects Community
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: The feed describes llm.asm as a bare-metal AI OS that boots a 35B model from firmware. The repo was not fetched. A feed item, not a procedure.
+  excerpt: llm.asm is a bare-metal AI OS
+  original: true
+  confidence: medium
+- id: S76
+  url: https://x.com/GithubProjects/status/2131810570416640333
+  author: GitHub Projects Community
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: The feed says Anubis blocks AI scraper bots from a small self-hosted site and weighs connections with challenges. The repo was not fetched. A feed item, not a procedure.
+  excerpt: Anubis weighs incoming connections with challenges
+  original: true
+  confidence: medium
+- id: S77
+  url: https://x.com/GithubProjects/status/2131675463731081574
+  author: GitHub Projects Community
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: The feed says Gear runs optimization rounds against benchmark tasks to improve an agent's instructions, tools, and workflows. The repo was not fetched. A feed item, not a recommendation.
+  excerpt: Gear is an open-source framework that runs optimization rounds
+  original: true
+  confidence: medium
+- id: S78
+  url: https://x.com/GithubProjects/status/2131719469399773255
+  author: GitHub Projects Community
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: The feed says dsh-superagent is a proactive coding agent for one GitHub repo that replies with a pull request. The repo was not fetched. A feed item, not a recommendation to run an unattended agent.
+  excerpt: dsh-superagent is a proactive coding agent for one GitHub repo
+  original: true
+  confidence: medium

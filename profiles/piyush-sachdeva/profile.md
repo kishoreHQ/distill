@@ -8,7 +8,7 @@ other_identities: ["https://github.com/piyushsachdeva", "https://youtube.com/tec
 website: "https://www.reeldrop.io"
 organization: "Google (technical solutions, per X bio/GitHub); founder of ReelDrop"
 role: "Technical solutions at Google; founder ReelDrop + CannerAI (self-described)"
-research_date: 2026-12-12
+research_date: 2026-12-13
 confidence: "high"
 account_type: "person"
 primary_domain: "startup-building"
@@ -30,6 +30,7 @@ status: "verified"
 - **Products:** ReelDrop (IG scheduler, comment→DM automation, AI captions/carousels, MCP server) [S18]; CannerAI (earlier micro-SaaS, $219 MRR in May 2026) [S9]; free LinkedIn post generator (lead tool) [S10].
 
 ## C. Core philosophy
+- **2026-12-13.** Before, he named Reeldrop and stated no new MRR [S55]. After, he says a $1k MRR goal before 15 December was met three days early, and that $5k before 31 March is the next goal [S57] (https://x.com/techie_piyush/status/2131720723362361761). Those figures are his. The post does not name the product. The images were not read. The $5k line is a goal, not a result. The send-it-yourself gate is not restated and is not withdrawn. [observed statement]
 - **2026-12-12.** Before, he stated $933 MRR and $11k+ ARR, his figures, and a same-day post named Reeldrop [S51] [S53]. After, he does not restate those figures. He says someone created 10 free Reeldrop users and the system blocked the domain [S55] (https://x.com/techie_piyush/status/2131436619286929667). The insult in that post is not repeated here. He says he will hand something to Claude to pass to Claude Duet [S56] (https://x.com/techie_piyush/status/2131461890748666245). The image was not read. No new MRR. The send-it-yourself gate is not restated and is not withdrawn. [observed statement]
 - **2026-12-11.** Before, seven more days to a personal $1k MRR, product not named, image not read [S49]. After, he states $933 MRR, $11k+ ARR, 70+ paying customers, and $5000+ revenue, and says CannerAI converted 3 or 4 of about 1,100 [S51] (https://x.com/techie_piyush/status/2131037657614729565). Those figures are his. $933 times 12 is about $11,196, which matches the ARR line as his arithmetic, not a forecast. The same post does not type the new product's name. A same-day post names Reeldrop at 1600+ users and 600k autodms [S53] (https://x.com/techie_piyush/status/2131007987083006276). Reading them as one product is an interpretation. The pivot URL was not fetched. A separate post says crossed $5k revenue [S52] (https://x.com/techie_piyush/status/2130553117523820894). That is cumulative revenue in his words, not the ARR. He says 2-3 customers a day [S54] (https://x.com/techie_piyush/status/2130938219592298965). The send-it-yourself gate is not restated and is not withdrawn. [observed statement]
 - **2026-12-09.** Before, 77 paying customers did not name the product and were not an MRR [S48], and the send-it-yourself gate was not withdrawn. After, he says 7 more days to a personal $1k MRR milestone [S49] (https://x.com/techie_piyush/status/2130309265118450104). The product is not named. The image was not read, so a current number is not in the text. That milestone is his and unverified. A distribution-channel caption has an unread image [S50] (https://x.com/techie_piyush/status/2130178227721396386). The send-it-yourself gate is not restated and is not withdrawn. [observed statement]
@@ -51,6 +52,7 @@ status: "verified"
 - **Distribution:** SEO as moat [S17]; transparent build-in-public numbers [S1][S18].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-13.** No new named tool in the $1k post [S57] (https://x.com/techie_piyush/status/2131720723362361761). The images were not read.
 - **Tools, 2026-12-11.** Reeldrop, named, with MCP and API, on a VPS and a few Lambda functions [S53] (https://x.com/techie_piyush/status/2131007987083006276). CannerAI is the failed prior product, in his account [S51] (https://x.com/techie_piyush/status/2131037657614729565). No new price list.
 - **Tools, 2026-12-09.** No new tool. Banana is back is a caption plus images that were not read. Not a stack change.
 - **Tools, 2026-12-08.** No new named tool. The 77-customer line does not name the product [S48] (https://x.com/techie_piyush/status/2129969740470985191). No new MRR. The send-it-yourself gate is not withdrawn.
@@ -86,6 +88,7 @@ status: "verified"
 - **Steps:** use existing teaching audience (YouTube/GitHub repos) to seed first users; dogfood product on own content. **Metric:** % of first 50 customers from own audience.
 
 ## F. Evidence summary
+- **2026-12-13 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 253 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 244 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 38 posts (38 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 234 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped. The $933 MRR line is his. The send-it-yourself gate is not withdrawn.
 - **2026-12-09 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 196 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. The $1k line is a milestone he has not said he reached. The product is unnamed. The image was not read.
@@ -111,6 +114,7 @@ status: "verified"
 - **Conflicts of interest:** promotes ReelDrop/CannerAI and his courses (Udemy with Hitesh) [S16].
 
 ## H. Practical applications for Kishore
+- **2026-12-13.** The $1k MRR line is his and names no product [S57]. It is not a forecast. The send-it-yourself gate is not withdrawn.
 - **2026-12-11.** The audience-mismatch line [S51] (https://x.com/techie_piyush/status/2131037657614729565) is his lesson. Do not treat $933 MRR or $11k+ ARR as Kishore's number. The send-it-yourself gate is not withdrawn.
 - **2026-12-09.** The $1k line [S49] (https://x.com/techie_piyush/status/2130309265118450104) is his milestone, not a forecast, and the product is unnamed. Do not quote it. The send-it-yourself gate [S26] is not withdrawn.
 - **2026-12-08.** The 77 paying customers [S48] (https://x.com/techie_piyush/status/2129969740470985191) are his count. The product is unnamed. It is not a planning number. No new dollar figure is in this window. The $136 line [S46] is not restated and is not withdrawn. The send-it-yourself gate is not withdrawn.
@@ -128,6 +132,7 @@ status: "verified"
 - **Board eligibility:** startup (live micro-SaaS metrics), creator (YouTube/teaching + IG growth tooling), automation (DM automation product).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-13.** Before, no new MRR, and Reeldrop was named [S55]. After, $1k MRR, his figure, product not named in the text [S57] (https://x.com/techie_piyush/status/2131720723362361761). The $5k line is a goal. The send-it-yourself gate is not withdrawn.
 - **2026-12-12.** Before, $933 MRR and $11k+ ARR, his figures, product named the same day [S51] [S53]. After, no new MRR. Reeldrop blocked a domain after 10 free users [S55] (https://x.com/techie_piyush/status/2131436619286929667). The send-it-yourself gate is not withdrawn.
 - **2026-12-11.** Before, a $1k MRR milestone in seven days, product unnamed [S49]. After, he states $933 MRR and $11k+ ARR [S51] (https://x.com/techie_piyush/status/2131037657614729565) and names Reeldrop's volume [S53] (https://x.com/techie_piyush/status/2131007987083006276). The send-it-yourself gate is not withdrawn.
 - **2026-12-09.** Before, 77 customers and no product name [S48]. After, seven days to $1k MRR, still no product name [S49] (https://x.com/techie_piyush/status/2130309265118450104). The image was not read. Send-it-yourself is not withdrawn.
@@ -149,6 +154,7 @@ status: "verified"
 - **2026-11-29.** Before, he said the pricing model stays the same with the ChatGPT integration [S23]. After, the sale is extended one day [S24]. No new MRR. The day-104 figure [S1] is not updated.
 
 ## Changelog
+- **2026-12-13.** $1k MRR, his figure, product not named, images not read [S57] (https://x.com/techie_piyush/status/2131720723362361761). $5k by 31 March is a goal. The send-it-yourself gate is not withdrawn.
 - **2026-12-12.** No new MRR. Reeldrop domain block after 10 free users [S55] (https://x.com/techie_piyush/status/2131436619286929667). Hand-off to Claude Duet, image not read [S56] (https://x.com/techie_piyush/status/2131461890748666245). The send-it-yourself gate is not withdrawn.
 - **2026-12-11.** $933 MRR and $11k+ ARR, his figures, product name not in that post [S51] (https://x.com/techie_piyush/status/2131037657614729565). Reeldrop 1600+ users [S53] (https://x.com/techie_piyush/status/2131007987083006276). Crossed $5k revenue [S52] (https://x.com/techie_piyush/status/2130553117523820894). Send-it-yourself gate not withdrawn.
 - **2026-12-09.** Seven days to a personal $1k MRR, product unnamed, image not read [S49] (https://x.com/techie_piyush/status/2130309265118450104). Self-reported. Not a current MRR in the text. Send-it-yourself gate not withdrawn.

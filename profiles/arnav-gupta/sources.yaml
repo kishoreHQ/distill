@@ -2466,3 +2466,43 @@
   excerpt: how ai can help in writing (without letting the ai write)
   original: true
   confidence: high
+- id: R-103
+  url: https://x.com/championswimmer/status/2131740650546630995
+  author: Arnav Gupta
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: A reply says harnesses are solved only until you open Codex CLI and find it stuck in July 2026. The parent was not fetched. The sentence is his. It does not state a job title. The e2e-only line is not restated.
+  excerpt: harnesses are solved only till you open codex cli and find it stuck in time in July 2026.
+  original: true
+  confidence: medium
+- id: R-104
+  url: https://x.com/championswimmer/status/2131895560470991167
+  author: Arnav Gupta
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: A reply says he has not used Opus since Neon released. The parent was not fetched. That is his usage, not a title.
+  excerpt: Haven't used Opus since Neon released honestly.
+  original: true
+  confidence: medium
+- id: R-105
+  url: https://x.com/championswimmer/status/2131771514387144750
+  author: Arnav Gupta
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says Noahbench is more accurate than the Artificial Analysis index for the coding work he does, all the time, while AA covers more aspects. That alignment is his. The chart was not read. Not a title.
+  excerpt: Noahbench is more accurate than Artificial Analysis index for the kind of work I do.
+  original: true
+  confidence: medium
+- id: R-106
+  url: https://x.com/championswimmer/status/2131743307998900499
+  author: Arnav Gupta
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He jokes that the team will take his Twitter badge. That joke is not a job title. The Meta gap stays open.
+  excerpt: the team is gonna take me out back and snatch my twitter badge someday soon
+  original: true
+  confidence: low

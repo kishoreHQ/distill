@@ -680,3 +680,49 @@
   evidence:
   - profile: theo-browne
     source: S115
+
+- name: Mole 1.77
+  note: "Tw93 says Mole 1.77 is live, 77.9K stars, his count, and the post states no dollar price [tw93 S91]. It cleans Cursor, Codex, Notion, and Obsidian caches and leaves running apps and sign-ins alone. The free CLI is not restated and is not withdrawn. The collection was capped at 50."
+  evidence:
+  - profile: tw93
+    source: S91
+- name: Perplexity Decider
+  note: "Srinivas says Perplexity Decider is on NVIDIA NIM for developers and enterprises [aravind-srinivas S110]. Employer product. The page was not fetched."
+  evidence:
+  - profile: aravind-srinivas
+    source: S110
+- name: Gemini Agent multiplayer
+  note: "Saboo says Gemini Agent is multiplayer with Gemini 4 Neon or Claude Opus 5.5, and the ship list cuts off [shubham-saboo S75]. Employer product. Transcribe prices are not restated."
+  evidence:
+  - profile: shubham-saboo
+    source: S75
+- name: Bellmore
+  note: "Theo says an hourly cron tells a thread More bells, and he names the game Bellmore [theo-browne S121]. His demo. No ARR. The collection was capped at 50."
+  evidence:
+  - profile: theo-browne
+    source: S121
+- name: Detect It Easy
+  note: "An aggregator post says Detect It Easy inspects headers without launching the file [x-githubprojects S74]. The repo was not fetched. A feed item, not a procedure."
+  evidence:
+  - profile: x-githubprojects
+    source: S74
+- name: llm.asm
+  note: "An aggregator post describes llm.asm as a bare-metal AI OS [x-githubprojects S75]. The repo was not fetched. A feed item, not a procedure."
+  evidence:
+  - profile: x-githubprojects
+    source: S75
+- name: Anubis
+  note: "An aggregator post says Anubis weighs incoming connections to block scraper bots [x-githubprojects S76]. The repo was not fetched. A feed item, not a procedure."
+  evidence:
+  - profile: x-githubprojects
+    source: S76
+- name: Gear
+  note: "An aggregator post says Gear runs optimization rounds against benchmark tasks [x-githubprojects S77]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: x-githubprojects
+    source: S77
+- name: pi-less-yolo
+  note: "An aggregator day list names cjermain/pi-less-yolo as a way to run Pi in a container [gittrend S44]. The repo was not fetched. This file does not copy those steps."
+  evidence:
+  - profile: gittrend
+    source: S44

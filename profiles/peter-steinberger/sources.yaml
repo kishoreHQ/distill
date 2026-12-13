@@ -894,3 +894,33 @@
   excerpt: 238 million downloads per month.
   original: true
   confidence: medium
+- id: S90
+  url: https://x.com/steipete/status/2131557701092286643
+  author: Peter Steinberger
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: A reply says both Codex and Claude have cloud sessions, which scale pretty well. The question mark is his. The parent was not fetched. CLI-first is not withdrawn.
+  excerpt: both codex and claude have cloud sessions, which scale pretty well?
+  original: true
+  confidence: medium
+- id: S91
+  url: https://x.com/steipete/status/2131575522975232483
+  author: Peter Steinberger
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: A reply says he uses this daily and that it is hard to offer at scale. What this is is not in the text. The parent was not fetched. CLI-first is not withdrawn.
+  excerpt: Yeah I use this daily. Hard to offer at scale.
+  original: true
+  confidence: medium
+- id: S92
+  url: https://x.com/steipete/status/2131550650584666485
+  author: Peter Steinberger
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: A reply says we should bring this to Sol first. What this is is not in the text. The parent was not fetched. CLI-first is not withdrawn.
+  excerpt: we should bring this to Sol first and then
+  original: true
+  confidence: low

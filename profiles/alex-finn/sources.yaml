@@ -509,3 +509,23 @@
   excerpt: With one prompt it built this INCREDIBLE 3D top down extraction shooter
   original: true
   confidence: medium
+- id: S52
+  url: https://x.com/AlexFinn/status/2131627931994845506
+  author: Alex Finn
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says ChatGPT 6.3 Astra is the greatest AI model ever made, and he names intelligence, eagerness, and joy. The video was not fetched. That ranking is his. No new ARR. The token-burn reason from the day before is not restated.
+  excerpt: ChatGPT 6.3 Astra is simply the greatest AI model ever made
+  original: true
+  confidence: high
+- id: S53
+  url: https://x.com/AlexFinn/status/2131827237108486381
+  author: Alex Finn
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says the secret is 10xing ambition, that the model can build anything, and not to build the same wrappers. The prompt cuts off at a typo. No new ARR.
+  excerpt: The secret to getting WAY more out of ChatGPT 6.3 is 10xing your ambition
+  original: true
+  confidence: medium

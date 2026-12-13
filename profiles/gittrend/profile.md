@@ -8,7 +8,7 @@ other_identities: [https://github.com/kingskuan]
 website: https://github.com/kingskuan/Claudebot-vibe
 organization:
 role: Aggregator account (operated by @0xKingsKuan per bio)
-research_date: 2026-12-12
+research_date: 2026-12-13
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -30,6 +30,7 @@ status: verified
 - No evidence of original expertise, products with traction, or first-party methods. Linked bot repo is small (~178★) [S5].
 
 ## C. Core philosophy
+- **2026-12-13.** Eight posts are day lists. One names gpui and worldmonitor [S43] (https://x.com/GitTrend0x/status/2131547154220994762). One names Pi extensions, including a container wrapper [S44] (https://x.com/GitTrend0x/status/2131645360736977000). One names Jev community repos and a tool-call risk check, and says they are not official [S45] (https://x.com/GitTrend0x/status/2131743515868610744). This file does not copy those steps. The repos were not fetched. Star counts are the feed's. A feed, not a person and not a recommendation. [observed statement]
 - **2026-12-12.** Two long posts are day lists. One names five Jev-related repos, including an intrusion timeline and a pre-command check [S41] (https://x.com/GitTrend0x/status/2131381185901203889). This file does not copy those steps. Star counts are the feed's. Another names agent skills, including stringers and vork [S42] (https://x.com/GitTrend0x/status/2131350926535348542). The repos were not fetched. A feed, not a person and not a recommendation. The other two long posts are roundups. Their copied routines are not procedures and are not repeated here. [observed statement]
 - **2026-12-11.** This account is still an aggregator. The day list leads with hindsight, a local uncensored app, and sellbird [S40] (https://x.com/GitTrend0x/status/2130822366888427763). Star counts are the feed's. The repos were not fetched. Not recommendations. [observed statement]
 - **2026-12-09.** This account is still an aggregator. The day list leads with awesome-remote-job [S37] (https://x.com/GitTrend0x/status/2130097549633536414). A Pi-plugin roundup names pi-freeflow [S38] (https://x.com/GitTrend0x/status/2130195885929669104). A Hermes roundup names a bounty-skill pack [S39] (https://x.com/GitTrend0x/status/2130150500964139141). The repos were not fetched. Feed items, not a philosophy and not a procedure. [observed statement]
@@ -48,6 +49,7 @@ status: verified
 - Not applicable — aggregator. No stable first-party beliefs extracted (posts are templated summaries).
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-13.** Names in the feed include gpui, worldmonitor, pi-less-yolo, and dsh-jev-interceptor [S43] [S44] [S45]. The repos were not fetched. Not recommendations and not procedures.
 - **Tools, 2026-12-12.** Names in the feed include jevline, jev-axi, jev-cli, stringers, and vork [S41] [S42]. The repos were not fetched. Not recommendations and not procedures.
 - **Tools, 2026-12-11.** Names only, from the feed [S40] (https://x.com/GitTrend0x/status/2130822366888427763). Not recommendations.
 - **Tools, 2026-12-09.** Names only, from the feed: awesome-remote-job [S37] (https://x.com/GitTrend0x/status/2130097549633536414), pi-freeflow [S38] (https://x.com/GitTrend0x/status/2130195885929669104). The bounty-skill clause is not a procedure [S39] (https://x.com/GitTrend0x/status/2130150500964139141).
@@ -77,6 +79,7 @@ status: verified
 - **Success metric:** # tools adopted/month from digest; time saved scanning.
 
 ## F. Evidence summary
+- **2026-12-13 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 175 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 167 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 13 posts (13 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 163 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. Aggregator. Repos were not fetched.
 - **2026-12-09 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 150 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. Aggregator. Repos were not fetched.
@@ -116,6 +119,7 @@ status: verified
 - **Board eligibility:** none (aggregator). Use only as an input feed for the intelligence pipeline.
 
 ## I. Profile evolution
+- **2026-12-13.** Day lists, not procedures [S43] (https://x.com/GitTrend0x/status/2131547154220994762) [S44] (https://x.com/GitTrend0x/status/2131645360736977000) [S45] (https://x.com/GitTrend0x/status/2131743515868610744). Still an aggregator.
 - **2026-12-12.** Jev day list, not a procedure [S41] (https://x.com/GitTrend0x/status/2131381185901203889). Agent-skill day list [S42] (https://x.com/GitTrend0x/status/2131350926535348542). Still an aggregator.
 - **2026-12-11.** Still an aggregator. New day-list names are hindsight, locally-uncensored, and sellbird [S40] (https://x.com/GitTrend0x/status/2130822366888427763).
 - **2026-12-09.** Still an aggregator. New feed names are awesome-remote-job [S37] (https://x.com/GitTrend0x/status/2130097549633536414) and pi-freeflow [S38] (https://x.com/GitTrend0x/status/2130195885929669104). No person was added.
@@ -135,6 +139,7 @@ status: verified
 - **2026-11-29.** Still an aggregator operated by @0xKingsKuan per the bio [S1]. No new first-person stance. The security-audit mention [S8] is not build instructions.
 
 ## Changelog
+- **2026-12-13.** gpui list is a feed [S43] (https://x.com/GitTrend0x/status/2131547154220994762). Pi list is not a procedure [S44] (https://x.com/GitTrend0x/status/2131645360736977000). Jev list is not a procedure [S45] (https://x.com/GitTrend0x/status/2131743515868610744).
 - **2026-12-12.** Jev list is not a procedure [S41] (https://x.com/GitTrend0x/status/2131381185901203889). Skills list is a feed [S42] (https://x.com/GitTrend0x/status/2131350926535348542).
 - **2026-12-11.** Aggregator. hindsight, locally-uncensored, sellbird [S40] (https://x.com/GitTrend0x/status/2130822366888427763). Not recommendations.
 - **2026-12-09.** Aggregator. awesome-remote-job [S37] (https://x.com/GitTrend0x/status/2130097549633536414). pi-freeflow [S38] (https://x.com/GitTrend0x/status/2130195885929669104). Hermes bounty-skill blurb is not a procedure [S39] (https://x.com/GitTrend0x/status/2130150500964139141).

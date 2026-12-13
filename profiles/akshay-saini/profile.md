@@ -8,7 +8,7 @@ other_identities: ["https://namastedev.com", "https://github.com/akshaymarch7", 
 website: "http://namastedev.com"
 organization: "NamasteDev"
 role: "Founder / teacher"
-research_date: 2026-12-12
+research_date: 2026-12-13
 confidence: "high"
 account_type: "person"
 primary_domain: "content-creation"
@@ -30,6 +30,7 @@ status: "verified"
 - **Projects:** teaching repos (netflix-gpt, devTinder), recent RAG/video-AI repos [S17].
 
 ## C. Core philosophy
+- **2026-12-13.** Before, software that users cannot change would come to seem strange [S25]. After, he does not restate that line. He says AI writes the resume and AI rejects it, that hiring is broken, and that fixing it is a billion-dollar idea [S26] (https://x.com/akshaymarch7/status/2131662101404168209). That billion is a pitch, not a verified figure. He says they should have called a model GPT 7 Astra and that it is the best right now [S27] (https://x.com/akshaymarch7/status/2131664211629740525). That ranking is his. The salary line is not restated. [observed statement]
 - **2026-12-12.** Before, he said to ask who depends on the salary [S24]. After, he does not restate that line. He says people will eventually find it strange that the people using software could not change it [S25] (https://x.com/akshaymarch7/status/2131311359312925062). The salary line is not withdrawn. [observed statement]
 - **2026-12-11.** Before, he had no new rows on 2026-12-09. After, he says advice to quit is easy when someone else carries the risk [S24] (https://x.com/akshaymarch7/status/2130658376300609557). A second post says colleges should be more embarrassed by useless skills than by placements. The quality-over-AI-commits line is not restated and is not withdrawn. [observed statement]
 - **2026-11-28.** He says measuring engineers by how much AI-generated code they commit is as useless as measuring lines typed. Keep a check on quality, whether they used AI or wrote by hand [S23] (https://x.com/akshaymarch7/status/2126227541518414052). [observed statement]
@@ -42,6 +43,7 @@ status: "verified"
 - **Monetization:** low-price, lifetime-access courses with seasonal discounts [S12].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-13.** No new tool. GPT 7 Astra is his ranking [S27] (https://x.com/akshaymarch7/status/2131664211629740525). The image was not read.
 - **Tools, 2026-12-11.** No new tool. The salary line is advice [S24] (https://x.com/akshaymarch7/status/2130658376300609557).
 - **Tools, 2026-11-28.** No new stack. The new line is a metric: quality, not AI commit volume [S23].
 1. **Delegation spec for AI work:** what must happen, what context is missing, how will you check the result [S2]. [observed statement]
@@ -64,6 +66,7 @@ status: "verified"
 - **Steps:** before each agent task write: outcome, constraints/context, verification; after, explain "why this design"; once a week, pick a stretch task. **Metric:** % tasks accepted without rework.
 
 ## F. Evidence summary
+- **2026-12-13 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 110 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 103 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 102 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped.
 - **2026-11-27 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 99 rows. Window since 2026-11-25T22:16:21Z, collected 2026-11-27T00:19:13Z.
@@ -84,6 +87,7 @@ status: "verified"
 - **Board eligibility:** creator (education audience → product), startup (edtech business on audience). Not ai-engineering advisor (commentary > demonstrated AI systems).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-13.** Before, software users cannot change would seem strange [S25]. After, hiring is broken, his pitch [S26] (https://x.com/akshaymarch7/status/2131662101404168209). The salary line is not withdrawn.
 - **2026-12-12.** Before, ask who depends on the salary [S24]. After, software that users cannot change will come to seem strange [S25] (https://x.com/akshaymarch7/status/2131311359312925062). The salary line is not withdrawn.
 - **2026-12-11.** Before, no new rows. After, a quit-your-job warning [S24] (https://x.com/akshaymarch7/status/2130658376300609557). The quality check is not withdrawn.
 - **2024:** student-life/career motivation, JS/React/Node teaching, 1M subs [S1][S13][S14].
@@ -94,5 +98,6 @@ status: "verified"
 - **2026-11-28.** Before, the profile's content notes did not state a hiring metric. After, the metric he states is quality of the work, not how much of the diff an AI wrote [S23].
 
 ## Changelog
+- **2026-12-13.** Hiring is broken, and the billion-dollar line is a pitch [S26] (https://x.com/akshaymarch7/status/2131662101404168209). GPT 7 Astra is his ranking [S27] (https://x.com/akshaymarch7/status/2131664211629740525).
 - **2026-12-12.** Users changing the software they use [S25] (https://x.com/akshaymarch7/status/2131311359312925062). The salary line [S24] is not restated and is not withdrawn.
 - **2026-12-11.** Ask who depends on the salary [S24] (https://x.com/akshaymarch7/status/2130658376300609557). Quality check not withdrawn.

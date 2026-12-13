@@ -8,7 +8,7 @@ other_identities: [https://ko-fi.com/githubprojects]
 website: https://ko-fi.com/githubprojects
 organization:            # unofficial; operator not identified
 role:
-research_date: 2026-12-12
+research_date: 2026-12-13
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: verified
 - No first-party expertise, philosophy or products evidenced.
 
 ## C. Core philosophy
+- **2026-12-13.** Nine posts are a feed. Detect It Easy inspects headers without launching the file [S74] (https://x.com/GithubProjects/status/2131562188364243330). llm.asm is described as a bare-metal AI OS [S75] (https://x.com/GithubProjects/status/2131779615807164897). Anubis weighs connections [S76] (https://x.com/GithubProjects/status/2131810570416640333). Gear optimizes agent instructions [S77] (https://x.com/GithubProjects/status/2131675463731081574). dsh-superagent replies with a pull request [S78] (https://x.com/GithubProjects/status/2131719469399773255). The repos were not fetched. This file does not copy steps. A feed, not a person and not a recommendation. [observed statement]
 - **2026-12-12.** The feed names Hindsight as agent memory [S68] (https://x.com/GithubProjects/status/2131282859356996077), LibreDesk as a single-binary support desk [S70] (https://x.com/GithubProjects/status/2131228988811133411), LTX Desktop as local AI video [S72] (https://x.com/GithubProjects/status/2131441394778825174), and Projections as structural diffs [S73] (https://x.com/GithubProjects/status/2131381769626910813). Linger links a task back to a recording, and the outbound sentence cuts off [S71] (https://x.com/GithubProjects/status/2131417482988810282). HackBrowserData is described as decrypting browser passwords, cookies, and history [S69] (https://x.com/GithubProjects/status/2131234319993815111). The repos were not fetched. A link is not a procedure. An aggregator, not a person. [observed statement]
 - **2026-12-11.** Still an aggregator. New blurbs name Floorplan [S66] (https://x.com/GithubProjects/status/2131056646508208222) and a HappyWan price of $0.048 per second [S67] (https://x.com/GithubProjects/status/2130732993417555984). Those prices are the feed's. The repos were not fetched. Not recommendations and not procedures. [observed statement]
 - **2026-12-09.** Still an aggregator. New blurbs name Homedroid [S62] (https://x.com/GithubProjects/status/2130341905737355761), Mountpoint for Amazon S3 [S63] (https://x.com/GithubProjects/status/2130309428750713165), Aegis [S64] (https://x.com/GithubProjects/status/2130135029485555945), and an unnamed SVG model [S65] (https://x.com/GithubProjects/status/2130177057183424632). The repos were not fetched. Feed items, not recommendations and not procedures. [observed statement]
@@ -50,6 +51,7 @@ status: verified
 - No evidence found (aggregator). Implicit editorial stance: "open-source alternative to paid tool" [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-13.** Detect It Easy, llm.asm, Anubis, Gear, and dsh-superagent [S74] [S75] [S76] [S77] [S78]. The repos were not fetched. Not procedures and not recommendations.
 - **Tools, 2026-12-12.** Names only. Repos not fetched. Not recommendations. HackBrowserData is not a procedure [S69] (https://x.com/GithubProjects/status/2131234319993815111).
 - **Tools, 2026-12-11.** Names from the feed only. Floorplan [S66] (https://x.com/GithubProjects/status/2131056646508208222). HappyWan price claim [S67] (https://x.com/GithubProjects/status/2130732993417555984).
 - **Tools, 2026-12-09.** Names from the feed only. Homedroid [S62] (https://x.com/GithubProjects/status/2130341905737355761). Mountpoint [S63] (https://x.com/GithubProjects/status/2130309428750713165). Aegis [S64] (https://x.com/GithubProjects/status/2130135029485555945). Not recommendations.
@@ -81,6 +83,7 @@ status: verified
 - Success metric: % of surfaced tools Kishore actually trials.
 
 ## F. Evidence summary
+- **2026-12-13 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 296 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 287 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 25 posts (25 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 275 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. Aggregator. Repos were not fetched.
 - **2026-12-09 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 250 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. Aggregator. Repos were not fetched.
@@ -121,6 +124,7 @@ status: verified
 - Board eligibility: none (aggregator; not an expert). Signal-feed only.
 
 ## I. Profile evolution
+- **2026-12-13.** Feed items, not procedures [S74] (https://x.com/GithubProjects/status/2131562188364243330) [S75] (https://x.com/GithubProjects/status/2131779615807164897) [S76] (https://x.com/GithubProjects/status/2131810570416640333). Still an aggregator.
 - **2026-12-12.** Feed items, repos not fetched. HackBrowserData is not a procedure [S69] (https://x.com/GithubProjects/status/2131234319993815111). Linger cuts off [S71] (https://x.com/GithubProjects/status/2131417482988810282).
 - **2026-12-11.** Still an aggregator. New names include Floorplan [S66] (https://x.com/GithubProjects/status/2131056646508208222).
 - **2026-12-09.** Still an aggregator. New names are Homedroid, Mountpoint, and Aegis [S62] (https://x.com/GithubProjects/status/2130341905737355761) [S63] (https://x.com/GithubProjects/status/2130309428750713165) [S64] (https://x.com/GithubProjects/status/2130135029485555945).
@@ -141,6 +145,7 @@ status: verified
 - **2026-11-29.** Still an aggregator. No person to put on a board. The new names do not change that.
 
 ## Changelog
+- **2026-12-13.** Detect It Easy is a feed item, not a procedure [S74] (https://x.com/GithubProjects/status/2131562188364243330). llm.asm is not a procedure [S75] (https://x.com/GithubProjects/status/2131779615807164897). Anubis is not a procedure [S76] (https://x.com/GithubProjects/status/2131810570416640333). Gear [S77] (https://x.com/GithubProjects/status/2131675463731081574). dsh-superagent [S78] (https://x.com/GithubProjects/status/2131719469399773255).
 - **2026-12-12.** Hindsight [S68] (https://x.com/GithubProjects/status/2131282859356996077). LibreDesk [S70] (https://x.com/GithubProjects/status/2131228988811133411). LTX Desktop [S72] (https://x.com/GithubProjects/status/2131441394778825174). Projections [S73] (https://x.com/GithubProjects/status/2131381769626910813). Linger cuts off [S71] (https://x.com/GithubProjects/status/2131417482988810282). HackBrowserData is not a procedure [S69] (https://x.com/GithubProjects/status/2131234319993815111).
 - **2026-12-11.** Aggregator. Floorplan [S66] (https://x.com/GithubProjects/status/2131056646508208222). HappyWan $0.048 per second, the feed's price [S67] (https://x.com/GithubProjects/status/2130732993417555984).
 - **2026-12-09.** Aggregator. Homedroid [S62] (https://x.com/GithubProjects/status/2130341905737355761). Mountpoint [S63] (https://x.com/GithubProjects/status/2130309428750713165). Aegis [S64] (https://x.com/GithubProjects/status/2130135029485555945). SVG model, repo not fetched [S65] (https://x.com/GithubProjects/status/2130177057183424632). Not recommendations.

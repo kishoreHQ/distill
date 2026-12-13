@@ -521,3 +521,43 @@
   excerpt: humans defining the intent and boundaries, while agents take on clearly assigned responsibilities
   original: true
   confidence: high
+- id: S54
+  url: https://x.com/Pavan_Belagatti/status/2131625687794798612
+  author: Pavan Belagatti
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He would allow agents to execute low-risk reversible actions inside predefined guardrails. Anything that affects production availability, security, or customer data should require human approval. Autonomy should follow the risk of the action, not the capability of the agent. No gate count. He works at Port.
+  excerpt: Anything that impacts production availability, security, or customer data should require human approval.
+  original: true
+  confidence: high
+- id: S55
+  url: https://x.com/Pavan_Belagatti/status/2131626849130459615
+  author: Pavan Belagatti
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says the tricky part is stopping agents from modifying acceptance criteria or weakening tests so their implementation passes, and that independent validation matters. A same-day reply says passing tests alone should not authorize a high-risk change.
+  excerpt: ensuring agents don't modify the acceptance criteria or weaken the tests
+  original: true
+  confidence: high
+- id: S56
+  url: https://x.com/Pavan_Belagatti/status/2131799195485118701
+  author: Pavan Belagatti
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: A long post compares an AI coding assistant, CI/CD, and a software factory on one payment-API example. He says the assistant path still leaves work beyond the pull request and is not a complete SDLC cycle. The linked guide was not fetched as a separate page. The comparison is in the post. No gate count.
+  excerpt: It's not a complete cycle in itself in the SDLC.
+  original: true
+  confidence: high
+- id: S57
+  url: https://x.com/Pavan_Belagatti/status/2131626177467187627
+  author: Pavan Belagatti
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says a verification agent should use independent signals, such as synthetic health checks, error rates, and end-to-end transaction tests, rather than only the metrics the correlation agent used. Agreement between agents does not mean recovery.
+  excerpt: Agreement between agents doesn't necessarily mean recovery.
+  original: true
+  confidence: high

@@ -8,7 +8,7 @@ other_identities: ["https://newsletter.systemdesign.one", "https://linkedin.com/
 website: "https://newsletter.systemdesign.one"
 organization: "System Design One"
 role: "Founder / newsletter author"
-research_date: 2026-12-12
+research_date: 2026-12-13
 confidence: "medium"
 account_type: "person"
 primary_domain: "content-creation"
@@ -30,6 +30,7 @@ status: "verified"
 - **Products:** The System Design Newsletter (#205 issues by Nov 2026, guest co-authors) [S17]; free playbooks as lead magnets [S9].
 
 ## C. Core philosophy (supported)
+- **2026-12-13.** Before, he did not restate that DevOps will be the only engineering role AI will not replace [S71]. After, he still does not. He says microservices do not offer scalability and that they add complexity, and the sentence cuts off [S72] (https://x.com/systemdesignone/status/2131798816332316728). A newsletter line says 250K-plus readers. That count is his. [observed statement]
 - **2026-12-12.** Before, he did not restate the DevOps-only line [S69]. After, he still does not restate it. The new note is a software-architecture roadmap and says to learn decisions that survive change, teams, and scale [S71] (https://x.com/systemdesignone/status/2131387224625131741). The list is not copied here as a method. The other rows are short replies, including a Kafka link whose page was not fetched. [observed statement]
 - **2026-12-11.** Before, DevOps will be the only engineering role AI will not replace [S61]. After, he does not restate that line. It is not withdrawn. He says he hired Viktor to build a cloud cost calculator and to delegate outcomes, not tasks [S69] (https://x.com/systemdesignone/status/2131071819524268042). He says Claude is the cheapest engineer and a CI runner is the most expensive [S70] (https://x.com/systemdesignone/status/2131059490355048671). The 1.6x to 4.8x line is WarpBuilds', as he relays it. A system-design roadmap is a list, not a method. [observed statement]
 - **2026-12-09.** Before, he said DevOps will be the only engineering role AI will not replace [S61]. After, he does not restate that and does not withdraw it. He says Canva's Cora keeps designs editable and that cost per task is down up to 95% since April [S66] (https://x.com/systemdesignone/status/2130418563139731503). That figure is his summary. He does not say he built Cora. He lists seven API gateway jobs [S67] (https://x.com/systemdesignone/status/2130296951904076266). He describes SuperNori and does not say he built it [S68] (https://x.com/systemdesignone/status/2130343178968395964). [observed statement]
@@ -50,6 +51,7 @@ status: "verified"
 - **AI engineering:** AI-written code still needs systematic review/debugging; prompts as checklists [S3]; agents orchestrated around existing dev tooling (Sentry → agent → PR) [S15].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-13.** No new audit tool. The microservices sentence cuts off [S72] (https://x.com/systemdesignone/status/2131798816332316728).
 - **Tools, 2026-12-11.** Viktor, a cost calculator, page not fetched [S69] (https://x.com/systemdesignone/status/2131071819524268042). Persistent runners, vendor benchmark [S70] (https://x.com/systemdesignone/status/2131059490355048671).
 - **Tools, 2026-12-09.** Cora and SuperNori are products he describes, not ones he says he built [S66] (https://x.com/systemdesignone/status/2130418563139731503) [S68] (https://x.com/systemdesignone/status/2130343178968395964). The gateway list is a teaching post [S67] (https://x.com/systemdesignone/status/2130296951904076266).
 - **Tools, 2026-12-08.** Color, which he says someone else built [S62] (https://x.com/systemdesignone/status/2129985230761009514). Not his product in the text. A 15-title DevOps list [S61]. Not a new method. The pages were not fetched. An 11-techniques link [S64]. The page was not fetched. No new repo.
@@ -83,6 +85,7 @@ status: "verified"
 - **Steps:** paid tier with deep-dives; publish a "send this to your manager" template; target engineers at companies with L&D budgets. **Metric:** paid conversion %.
 
 ## F. Evidence summary
+- **2026-12-13 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 412 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 402 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 29 posts (29 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 395 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped. The DevOps-only line is not withdrawn.
 - **2026-12-09 refresh.** Appended 19 posts (19 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 366 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. The DevOps-only line is not restated and is not withdrawn. The 95% figure is his summary.
@@ -127,6 +130,7 @@ status: "verified"
 - **Board eligibility:** creator only (distribution + newsletter business). Not ai-engineering advisor: mostly curated/explanatory content.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-13.** Before, the DevOps-only line was not restated [S71]. After, still not restated. Microservices add complexity, sentence cuts off [S72] (https://x.com/systemdesignone/status/2131798816332316728).
 - **2026-12-12.** Before, the DevOps-only line was not restated [S69]. After, an architecture roadmap [S71] (https://x.com/systemdesignone/status/2131387224625131741). That line is still not withdrawn.
 - **2026-12-11.** Before, DevOps was the only role AI would not replace [S61]. After, that line is not restated and is not withdrawn. The new line is delegate outcomes [S69] (https://x.com/systemdesignone/status/2131071819524268042).
 - **2026-12-09.** Before, DevOps was the only engineering role AI would not replace, in his words [S61]. After, he does not restate that. The new note is Cora and a 95% cost line [S66] (https://x.com/systemdesignone/status/2130418563139731503).
@@ -149,6 +153,7 @@ status: "verified"
 - **2026-11-29.** The checklist format was already his teaching shape. This window adds an explicit job-replacement question [S25] and a latency-to-shard list [S26]. Neither is a new claim that AI has replaced no jobs.
 
 ## Changelog
+- **2026-12-13.** Microservices add complexity, sentence cuts off [S72] (https://x.com/systemdesignone/status/2131798816332316728). The DevOps-only line is not restated.
 - **2026-12-12.** Architecture roadmap, decisions that survive change [S71] (https://x.com/systemdesignone/status/2131387224625131741). The DevOps-only line is not restated and is not withdrawn.
 - **2026-12-11.** Viktor cost calculator, delegate outcomes [S69] (https://x.com/systemdesignone/status/2131071819524268042). Claude versus CI runner [S70] (https://x.com/systemdesignone/status/2131059490355048671). DevOps-only line not withdrawn.
 - **2026-12-09.** Cora, up to 95% lower cost per task, his summary [S66] (https://x.com/systemdesignone/status/2130418563139731503). Seven gateway uses [S67] (https://x.com/systemdesignone/status/2130296951904076266). SuperNori, he does not say he built it [S68] (https://x.com/systemdesignone/status/2130343178968395964). DevOps-only line not withdrawn.

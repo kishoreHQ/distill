@@ -801,3 +801,43 @@
   excerpt: 49 FREE COPIES for my community!
   original: true
   confidence: high
+- id: S80
+  url: https://x.com/techyoutbe/status/2131735047883669761
+  author: Kushal Gangil (Tech Fusionist)
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He offers 36 free copies of a CI/CD visual playbook, 36 pages, 10 weeks, 4 projects. A promo. Not an MRR. The collection was capped at 50. He is not promoted.
+  excerpt: You don't need hundreds of hours of tutorials to understand CI/CD fundamentals. (FREE 36 copies)
+  original: true
+  confidence: high
+- id: S81
+  url: https://x.com/techyoutbe/status/2131810589328740428
+  author: Kushal Gangil (Tech Fusionist)
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He offers an AWS hands-on visual guide, 12 projects and 120 pages, at 55 percent off. That discount is his. Not an MRR. He is not promoted.
+  excerpt: Grab Your Copy at 55% OFF
+  original: true
+  confidence: high
+- id: S82
+  url: https://x.com/techyoutbe/status/2131738742734176664
+  author: Kushal Gangil (Tech Fusionist)
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says 95 percent of his followers are not premium and are there to learn, so he gets impressions rather than engagement, and that real impression numbers are not visible. That percent is his. Not a follower audit.
+  excerpt: 95% followers are not premium they are here just for learning from the content
+  original: true
+  confidence: medium
+- id: S83
+  url: https://x.com/techyoutbe/status/2131800482230456340
+  author: Kushal Gangil (Tech Fusionist)
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: A Linux for DevOps visual syllabus lists foundations, files, users, and the stored text continues. A syllabus image, not a procedure copied here. He is not promoted. The collection was capped at 50.
+  excerpt: Linux for DevOps (One visual at a time)
+  original: true
+  confidence: medium

@@ -562,3 +562,13 @@
   excerpt: I'm going to hand this over to claude to pass this on to claude duet
   original: true
   confidence: medium
+- id: S57
+  url: https://x.com/techie_piyush/status/2131720723362361761
+  author: Piyush Sachdeva
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says he set a goal of $1k MRR before 15 December and reached it three days early, and that he is on the way to $5k before 31 March. Those figures are his. The post does not name the product. The images were not read. The $5k line is a goal, not a result. The send-it-yourself gate is not restated.
+  excerpt: did set a goal for $1k mrr before 15th dec, achieved it 3 days before
+  original: true
+  confidence: medium

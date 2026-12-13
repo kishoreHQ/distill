@@ -341,3 +341,13 @@
   excerpt: "MCP server adding local video editing to Claude Code and Cursor"
   original: true
   confidence: high
+- id: S35
+  url: https://x.com/tom_doerr/status/2131799074688901218
+  author: Tom D\u00f6rr
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says Claude voice input makes him wonder if learning a split ortholinear Colemak layout was a waste of 10 months. A personal note. Not a procedure and not a tool he says he built.
+  excerpt: Claude voice input makes me wonder if learning to type on a split ortholinear Colemak layout might have been a waste of 10 months
+  original: true
+  confidence: high

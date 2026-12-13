@@ -8,7 +8,7 @@ other_identities: [https://livingdevops.com, https://github.com/akhileshmishrabi
 website: https://livingdevops.com
 organization: Living Devops (founder, self-described)
 role: Founder/instructor, Living Devops; self-described AI Platform Engineer / DevOps lead (14+ yrs, self-reported)
-research_date: 2026-12-12
+research_date: 2026-12-13
 confidence: high
 account_type: person
 primary_domain: automation
@@ -33,6 +33,7 @@ status: verified
 - Products: Living Devops bootcamps, Discord community, GitHub learning repos (Devops-zero-to-hero ~404 stars), toffee-terraform-wrapper [S2][S3].
 
 ## C. Core philosophy
+- **2026-12-13.** Before, a Linux command list stated no rate [S53]. After, one post reduces the stack to a loop. An LLM predicts the next word, chat pastes history back, tools are functions, skills and persona are markdown, memory is text on disk, and thinking is more prediction [S54] (https://x.com/livingdevops/status/2131747146139627585). A teaching reduction. Not a rate. He still sells a bootcamp. [observed statement]
 - **2026-12-12.** Before, the full note listed ten eval kinds and said deterministic evals are perfect for CI [S50]. After, he does not restate evals. The new note lists 15 Linux commands in the order he uses them, from DNS through strace, and says guessing wastes time [S53] (https://x.com/livingdevops/status/2131351288617062716). Those 15 are his count. Not a rate. This file does not copy the commands as a runbook. He does not say he built Mira. [observed statement]
 - **2026-12-11.** Before, evals are CI for AI and the list cut off after correctness [S47]. After, the full note lists ten eval kinds and still says deterministic evals are perfect for CI [S50] (https://x.com/livingdevops/status/2130646586183254424). The headline says evas. A URL walkthrough now includes both the ALB path and the in-cluster path [S51] (https://x.com/livingdevops/status/2130938608504938520). A processor post states about 200 tokens per second on one GPU [S52] (https://x.com/livingdevops/status/2130908878909112484). Those figures are his. Not a rate. He does not say he built Mira. [observed statement]
 - **2026-12-09.** Before, he said he tried Mirasim and that a person is brought in when a decision needs approval [S40] (https://x.com/livingdevops/status/2130019902413287707). After, he does not restate Mira. He says evals are CI for AI and that you should not ship agents without evals [S47] (https://x.com/livingdevops/status/2130213289846354003). The list cuts off after correctness. He says EKS leaves the rest to you and GKE manages most of the platform [S48] (https://x.com/livingdevops/status/2130175792483352919). That node list cuts off. He does not say he built Mira. [observed statement]
@@ -56,6 +57,7 @@ status: verified
 - Monetization: Content -> community (Discord) -> paid live cohorts [S2].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-13.** No new product name. The loop list is a definition [S54] (https://x.com/livingdevops/status/2131747146139627585). Not a build guide.
 - **Tools, 2026-12-12.** The order names dig, nc, curl, tcpdump, ss, journalctl, vmstat, pidstat, iostat, df, du, lsof, dmesg, pstree, and strace [S53] (https://x.com/livingdevops/status/2131351288617062716). A teaching list. Not a rate and not a runbook copied here.
 - **Tools, 2026-12-11.** Ten eval kinds, deterministic ones for CI [S50] (https://x.com/livingdevops/status/2130646586183254424). EKS path, ALB versus kube-proxy [S51] (https://x.com/livingdevops/status/2130938608504938520). Not a rate.
 - **Tools, 2026-12-09.** No new tool he says he built. The eval list is truncated after correctness [S47] (https://x.com/livingdevops/status/2130213289846354003). The EKS-versus-GKE note cuts off [S48] (https://x.com/livingdevops/status/2130175792483352919). The system-prompt line cuts off [S49] (https://x.com/livingdevops/status/2130280291399090504). A Python-for-DevOps post is a question plus a link that was not fetched. Not a rate.
@@ -101,6 +103,7 @@ status: verified
 - Success metric: enrollments per cohort, completion, referrals.
 
 ## F. Evidence summary
+- **2026-12-13 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 165 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 164 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 163 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped. Not a rate.
 - **2026-12-09 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 157 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. He does not say he built Mira. The eval list and the EKS list are truncated.
@@ -128,6 +131,7 @@ status: verified
 - Risks: Live-cohort model is time-heavy; X engagement concentrated on fundamentals, not monetization proof.
 
 ## H. Practical applications for Kishore
+- **2026-12-13.** The loop list is a teaching reduction [S54]. It is not a build guide and not a rate.
 - **2026-12-11.** The eval list [S50] (https://x.com/livingdevops/status/2130646586183254424) is a teaching post. Not a rate. He still sells a bootcamp. He does not say he built Mira.
 - **2026-12-09.** The eval line [S47] (https://x.com/livingdevops/status/2130213289846354003) is his and the list is incomplete. Do not turn the cutoff into a ten-point program. The EKS and GKE contrast [S48] (https://x.com/livingdevops/status/2130175792483352919) is not a cluster design. He still sells a bootcamp. That is a conflict.
 - **2026-12-08.** The $15 credit line [S43] (https://x.com/livingdevops/status/2129954691610280159) is a promo, not a rate and not Kishore's income. The page was not fetched. He sells a DevOps bootcamp [S2]. That conflict stays. He does not say he built Mira [S40] (https://x.com/livingdevops/status/2130019902413287707). NAT is not a lesson [S44] (https://x.com/livingdevops/status/2130035276651372589). The image posts were not read. The senior-versus-junior line [S38] is not restated and is not withdrawn. Not a rate.
@@ -146,6 +150,7 @@ status: verified
 - Board eligibility: automation (infra orchestration practitioner), creator (DevOps content + education funnel in India). Not ai-engineering (insufficient evidence), not master.
 
 ## I. Profile evolution
+- **2026-12-13.** Before, 15 Linux commands and no rate [S53]. After, an agent is a loop and memory is text [S54] (https://x.com/livingdevops/status/2131747146139627585). Not a rate.
 - **2026-12-12.** Before, ten eval kinds were in the note [S50]. After, he does not restate them. Fifteen Linux commands, his count, in a fixed order [S53] (https://x.com/livingdevops/status/2131351288617062716). Not a rate.
 - **2026-12-11.** Before, the eval list cut off after correctness [S47]. After, ten kinds are in the note [S50] (https://x.com/livingdevops/status/2130646586183254424). Not a rate.
 - **2026-12-09.** Before, a person is brought in for a Mira decision and he does not say he built it [S40]. After, he does not restate Mira. Evals are CI for AI, and the list cuts off [S47] (https://x.com/livingdevops/status/2130213289846354003). The managed-Kubernetes contrast cuts off [S48] (https://x.com/livingdevops/status/2130175792483352919).
@@ -168,6 +173,7 @@ status: verified
 - **2026-11-29.** Before, the public line was that the 12-term list is fundamentals, not an agent guide [S23][S24]. After, the new line is how to explain a switch: impact, tradeoffs, and owned work [S25]. The hike range [S26] is a reply, not a placement statistic. The Jira-to-Claude warning [S17] is not withdrawn.
 
 ## Changelog
+- **2026-12-13.** Agent is a loop, memory is text on disk [S54] (https://x.com/livingdevops/status/2131747146139627585). Not a rate. Not a build guide.
 - **2026-12-12.** Fifteen Linux commands in his order, network then server then deeper [S53] (https://x.com/livingdevops/status/2131351288617062716). Not a rate. The command list is not copied as a runbook.
 - **2026-12-11.** Eval list is complete in the note, ten kinds [S50] (https://x.com/livingdevops/status/2130646586183254424). EKS two paths [S51] (https://x.com/livingdevops/status/2130938608504938520). About 200 tokens per second, his figure [S52] (https://x.com/livingdevops/status/2130908878909112484). Not a rate.
 - **2026-12-09.** Evals are CI for AI, list cuts off after correctness [S47] (https://x.com/livingdevops/status/2130213289846354003). EKS versus GKE cuts off [S48] (https://x.com/livingdevops/status/2130175792483352919). He does not say he built Mira.

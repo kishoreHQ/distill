@@ -320,3 +320,23 @@
   excerpt: there's a reason why vibe coders don't read their code.
   original: true
   confidence: medium
+- id: S32
+  url: https://x.com/wojakcodes/status/1827978835108720730
+  author: Wojak Codes (pseudonymous)
+  published: '2024-08-26'
+  researched: '2026-12-13'
+  type: x_post
+  description: A deepen reply says that for learning or a personal project, rent a cheap Linode, use new-account credits, and configure it yourself instead of a stack with too many abstraction layers. Advice, not a product he says he built. No legal name. Not promoted.
+  excerpt: rent a cheap server on Linode
+  original: true
+  confidence: medium
+- id: S33
+  url: https://x.com/wojakcodes/status/1827986583208747199
+  author: Wojak Codes (pseudonymous)
+  published: '2024-08-26'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says effective communication is the most underrated skill in most fields. No legal name and no product. Not promoted.
+  excerpt: Effective communication is the most underrated skill in most fields.
+  original: true
+  confidence: medium

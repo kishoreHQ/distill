@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/techfusionist, http://t3pacademy.gumroad.co
 website: https://linktr.ee/techfusionist
 organization:            # "Tech Fusionist" brand; no company verified
 role:                    # not verified
-research_date: 2026-12-12
+research_date: 2026-12-13
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -31,6 +31,7 @@ status: partial
 - Technical depth: not established from evidence; content is mostly summaries/visuals. 47 of 75 sampled posts have <80 characters of text (image/link posts).
 
 ## C. Core philosophy
+- **2026-12-13.** The collection was capped at 50 fetched posts. 42 new rows were stored. Before, 49 free copies did not promote him [S79]. After, 36 free copies of a CI/CD playbook [S80] (https://x.com/techyoutbe/status/2131735047883669761) and an AWS guide at 55 percent off [S81] (https://x.com/techyoutbe/status/2131810589328740428) still do not. He says 95 percent of followers are not premium [S82] (https://x.com/techyoutbe/status/2131738742734176664). That percent is his, not an audit. A Linux syllabus is a list, not a procedure [S83] (https://x.com/techyoutbe/status/2131800482230456340). Not promoted. Research status stays partial. [observed statement]
 - **2026-12-12.** Before, a free playbook did not promote him [S77]. After, he offers 49 free copies of an AI Infrastructure Engineer Visual Playbook he says he created, covering GPUs, CUDA, Kubernetes, training, serving, observability, FinOps, a 17-week roadmap, and 10 project ideas [S79] (https://x.com/techyoutbe/status/2131451774775222659). The page was not fetched. A free-copy promo, not an MRR. The other rows are short replies and congratulations. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-11.** The collection was capped at 50. This file has 49 daily rows. Before, a free-copy promo and an $81.80 sale did not promote him [S73] [S74]. After, another free visual playbook, 71 copies [S77] (https://x.com/techyoutbe/status/2130732361067401557), and a line about Alan pilots keeping memory in git [S78] (https://x.com/techyoutbe/status/2131041902778818572). He does not say he built Alan. He is not promoted. [observed statement]
 - **2026-12-09.** The daily fetch was capped at 50. 49 daily rows are in this archive. Before, the rows were roadmaps and a free-copy promo, and he was not promoted. After, he again offers 49 free copies of a DevSecOps playbook [S73] (https://x.com/techyoutbe/status/2130405658289992172). Promotional. The page was not fetched. He says an $81.80 Gumroad sale came through recommendations, and that you still have to earn trust [S74] (https://x.com/techyoutbe/status/2130318554012766691). That amount is one sale he states, not MRR. Not promoted. [observed statement]
@@ -53,6 +54,7 @@ status: partial
 - Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-13.** CI/CD visual playbook, free copies [S80]. AWS visual guide, 55 percent off [S81]. Linux syllabus [S83]. Not procedures and not an MRR.
 - **Tools, 2026-12-11.** Free exam playbooks [S77] (https://x.com/techyoutbe/status/2130732361067401557). Alan, not his build [S78] (https://x.com/techyoutbe/status/2131041902778818572).
 - **Tools, 2026-12-09.** No new tool he says he built. The DevSecOps playbook is a free-copy promo [S73] (https://x.com/techyoutbe/status/2130405658289992172). The deepen rows are image titles [S75] (https://x.com/techyoutbe/status/1959456882701250992). Not a method.
 - **Tools, 2026-12-08.** The AI Security Visual Playbook, offered as 41 free copies [S66]. A promo. The page was not fetched. The image was not read. An MLOps roadmap list [S67]. MCP security and the AI-security step-by-step line are captions [S68][S72]. The images were not read. Not procedures. The 1M line does not name a unit [S70]. The org in the free-from-org reply is not named [S71]. Not a promotion.
@@ -86,6 +88,7 @@ status: partial
 - Steps: Bundle existing guides/cheat sheets -> Gumroad -> discount events -> pin + reply links. Cost: platform fees. Risk: low price = needs volume. Metric: sales/week.
 
 ## F. Evidence summary
+- **2026-12-13 refresh.** Appended 42 posts (42 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 657 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z. Capped at 50 fetched; 42 new rows stored.
 - **2026-12-12 refresh.** Appended 32 posts (32 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 615 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 49 posts (49 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 583 rows. The collection was capped at 50 fetched posts. Not promoted.
 - **2026-12-09 refresh.** Appended 74 posts (49 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 534 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. The daily fetch was capped at 50. This archive holds 49 daily rows plus 25 deepen rows. Not promoted. Daily fetch capped at 50. Deepen added 25 older posts back to 2025-08-24. They are mostly diagrams.
@@ -128,6 +131,7 @@ status: partial
 - Board eligibility: creator (format and distribution evidence only). Not advisor-grade for engineering.
 
 ## I. Profile evolution
+- **2026-12-13.** Before, free copies did not promote him [S79]. After, still not promoted. Free CI/CD copies [S80] (https://x.com/techyoutbe/status/2131735047883669761). 55 percent off [S81] (https://x.com/techyoutbe/status/2131810589328740428). Capped at 50.
 - **2026-12-12.** Before, a free playbook [S77]. After, 49 free copies of a visual playbook, his promo [S79] (https://x.com/techyoutbe/status/2131451774775222659). Not an MRR. Not promoted.
 - **2026-12-11.** Before, free copies did not promote him [S73]. After, another free playbook [S77] (https://x.com/techyoutbe/status/2130732361067401557). Not promoted.
 - **2026-12-09.** Before, roadmaps and a free-copy promo did not promote him. After, another free-copy post [S73] (https://x.com/techyoutbe/status/2130405658289992172) and one $81.80 sale [S74] (https://x.com/techyoutbe/status/2130318554012766691). Deepen back to 2025-08-24 is diagrams [S75] (https://x.com/techyoutbe/status/1959456882701250992). Not promoted.
@@ -148,6 +152,7 @@ status: partial
 - **2026-11-29.** No stance change from the credit line [S14] or the Kubernetes slogans [S9][S10]. A deepen pass with until_id 1961450944572608780 returned no older posts. He is not promoted on that basis. Research status stays partial.
 
 ## Changelog
+- **2026-12-13.** Capped at 50. 42 stored. Not promoted. Free CI/CD copies [S80] (https://x.com/techyoutbe/status/2131735047883669761). AWS guide 55 percent off [S81] (https://x.com/techyoutbe/status/2131810589328740428). 95 percent not premium, his percent [S82] (https://x.com/techyoutbe/status/2131738742734176664). Linux syllabus is not a procedure [S83] (https://x.com/techyoutbe/status/2131800482230456340).
 - **2026-12-12.** 49 free copies, his promo, page not fetched [S79] (https://x.com/techyoutbe/status/2131451774775222659). Not promoted.
 - **2026-12-11.** Not promoted. Capped at 50, 49 rows in this file. Free architect playbook [S77] (https://x.com/techyoutbe/status/2130732361067401557). Alan memory-in-git, he does not say he built it [S78] (https://x.com/techyoutbe/status/2131041902778818572).
 - **2026-12-09.** Not promoted. Capped at 50 fetched. 49 free copies [S73] (https://x.com/techyoutbe/status/2130405658289992172). $81.80 Gumroad sale, his, not MRR [S74] (https://x.com/techyoutbe/status/2130318554012766691). Deepen back to 2025-08-24 [S75] (https://x.com/techyoutbe/status/1959456882701250992).

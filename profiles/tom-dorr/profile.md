@@ -8,7 +8,7 @@ other_identities: ["https://github.com/tom-doerr", "https://tom-doerr.github.io/
 website: "https://tom-doerr.github.io/repo_posts/"
 organization: ""
 role: ""
-research_date: 2026-12-11
+research_date: 2026-12-13
 confidence: "high"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -34,6 +34,7 @@ status: "verified"
 - **Communities:** AI developer X, DSPy users, self-hosters.
 
 ## C. Core philosophy (only where supported)
+- **2026-12-13.** Before, he was not in the window. After, one post says Claude voice input makes a 10-month Colemak practice feel wasted [S35] (https://x.com/tom_doerr/status/2131799074688901218). A personal note. Not a procedure. He does not say he built a tool in this post. [observed statement]
 - **2026-12-11.** Before, a local-network scanner link was not a procedure [S32]. After, he links a YAML diagram renderer [S33] (https://x.com/tom_doerr/status/2131003665326440909) and a local video-editing MCP [S34] (https://x.com/tom_doerr/status/2130712109671432692). He does not say he built them. Not procedures. [observed statement]
 - **2026-12-06.** He links a project that scans local networks using ARP and mDNS traffic to passively discover hosts, classify device types, and build live hierarchical topology graphs [S32] (https://x.com/tom_doerr/status/2129366055638241408). He does not say he built it. The repo was not fetched. A link is not a procedure. [observed statement]
 - **2026-12-03.** He links a project that turns a GitHub URL into an interactive architecture map [S31] (https://x.com/tom_doerr/status/2128278853046940103). He does not say he built it. The repo was not fetched. A link is not a procedure. [observed statement]
@@ -48,6 +49,7 @@ status: "verified"
 - **Monetization:** X subscriptions ("Subscribe for top posts") and priority DMs for subscribers (bio). Earlier asked publicly how to monetize a service with hundreds of daily requests [S12].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-13.** Claude voice input, his doubt about Colemak [S35] (https://x.com/tom_doerr/status/2131799074688901218). Not a procedure.
 - **Tools, 2026-12-11.** Names only. Diagrams from YAML [S33] (https://x.com/tom_doerr/status/2131003665326440909). Video-editing MCP [S34] (https://x.com/tom_doerr/status/2130712109671432692). He does not say he built them.
 - **Tools, 2026-12-06.** A local-network scanner described as ARP and mDNS discovery [S32]. He does not say he built it. Not a procedure.
 - **Tools, 2026-12-03.** The architecture map, as a link only [S31].
@@ -80,6 +82,7 @@ status: "verified"
 - **Cost:** ~0. **Risk:** survivorship/hype bias; dual-use tools. **Metric:** trials that become part of Kishore's stack.
 
 ## F. Evidence summary
+- **2026-12-13 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 142 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-11 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 141 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped. Links are not procedures.
 - **2026-12-06 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 136 rows. Window 2026-12-04T22:12:34Z to 2026-12-06T00:12:34.519Z, collected 2026-12-06T00:12:34.519Z. One link. The repo was not fetched.
 - **2026-12-03 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 135 rows. Window 2026-12-01T22:15:37Z to 2026-12-03T00:15:37.113Z, collected 2026-12-03T00:15:37.113Z.
@@ -111,6 +114,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (tool scouting, DSPy, agent orchestration observations), automation (demonstrated automated publishing pipeline). Not master/startup/creator-advisor: insufficient first-party reasoning.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-13.** One row. Voice input versus a Colemak layout [S35] (https://x.com/tom_doerr/status/2131799074688901218). Not a procedure.
 - **2026-12-11.** Before, the scanner was a link [S32]. After, more links, still not his builds [S33] (https://x.com/tom_doerr/status/2131003665326440909).
 - **2026-12-06.** Before, the architecture map was a link and not a procedure [S31]. After, the new row is another link, a passive local-network scanner [S32]. Same pattern. He does not say he built it.
 - **2026-12-03.** Before, the Three.js rebuild was a link and not a procedure [S30]. After, the new row is another link [S31]. Same pattern.
@@ -126,6 +130,7 @@ status: "verified"
 - **2026-11-29.** Before, he linked Ix [S21] and Council of High Intelligence [S22] without saying he built them. After, two more links [S24][S26] and a note that reasoning text is useful to read [S25]. Same pattern.
 
 ## Changelog
+- **2026-12-13.** Voice input makes Colemak practice feel wasted [S35] (https://x.com/tom_doerr/status/2131799074688901218). Not a procedure.
 - **2026-12-11.** YAML diagram link [S33] (https://x.com/tom_doerr/status/2131003665326440909). Video MCP link [S34] (https://x.com/tom_doerr/status/2130712109671432692). He does not say he built them.
 - **2026-12-06.** Local-network scanner link, ARP and mDNS [S32]. He does not say he built it. Not a procedure.
 - **2026-12-03.** Architecture-map link [S31]. He does not say he built it. Not a procedure.

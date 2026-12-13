@@ -910,3 +910,43 @@
   excerpt: 可以试试 YADO90
   original: true
   confidence: medium
+- id: S91
+  url: https://x.com/HiTw93/status/2131746493791154662
+  author: Tw93
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says Mole 1.77 is live, a Mac cleaner that frees tens of GB, with 77.9K stars. The last three releases clean Cursor, Codex, Notion, and Obsidian caches, leave running apps and sign-ins alone, add mo uninstall --keep-data, and make mo analyze faster. No dollar price. The free CLI is not restated. The collection was capped at 50.
+  excerpt: Mole 1.77 is live. The Mac cleaner that frees tens of GB in one go, 77.9K stars.
+  original: true
+  confidence: high
+- id: S92
+  url: https://x.com/HiTw93/status/2131765063237411290
+  author: Tw93
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says a Claude Max 250刀 plan plus a Gemini 199刀 plan plus a gifted Copilot Max and Codex Plus is still not enough, and that he only uses Opus 5.5 high and Neon high. Those prices are his. They are not a Mole price. The collection was capped at 50.
+  excerpt: Claude Max 250 刀 加一个 Gemini 199 刀
+  original: true
+  confidence: high
+- id: S93
+  url: https://x.com/HiTw93/status/2131767911132058001
+  author: Tw93
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: A reply says he is a company of 1 person and 6 machines, cannot hire, and is waiting to keep selling Mole and Yado well. His model. No dollar price. The collection was capped at 50.
+  excerpt: 我属于1人+6机器公司
+  original: true
+  confidence: medium
+- id: S94
+  url: https://x.com/HiTw93/status/2131762983697281512
+  author: Tw93
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: A reply says Yado is still very early, that he has shipped 48 versions, 45 before release and 3 after, and that a lot of work remains. No dollar price. The free CLI is not restated. The collection was capped at 50.
+  excerpt: 当前 yado 还非常初级
+  original: true
+  confidence: medium

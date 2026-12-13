@@ -8,7 +8,7 @@ other_identities: [https://kubecraft.dev, https://roadmap.kubecraft.dev/]
 website: https://kubecraft.dev
 organization: KubeCraft (founder)
 role: Founder, KubeCraft; DevOps/Kubernetes YouTuber (self-described 120K subs)
-research_date: 2026-12-12
+research_date: 2026-12-13
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -31,6 +31,7 @@ status: verified
 - Communities: career-switchers into DevOps, homelab community.
 
 ## C. Core philosophy
+- **2026-12-13.** Before, a container line did not withdraw the monitoring line [S38]. After, he does not restate monitoring. He says two years of AI-written Python left him able to read it and likely to fail a live coding interview, because delegated skills leave [S39] (https://x.com/mischavdburg/status/2131781137802350755). The monitoring line is not withdrawn. [observed statement]
 - **2026-12-12.** Before, he said Ansible is not legacy, and the monitoring line was not withdrawn [S36]. After, he does not restate Ansible. He says a container is one process with a fence, and that the container stops because the process ended [S38] (https://x.com/mischavdburg/status/2131418748527501511). The monitoring line is not restated and is not withdrawn. [observed statement]
 - **2026-12-11.** Before, homelab speed is not company speed [S35]. After, he says Ansible is not legacy [S36] (https://x.com/mischavdburg/status/2131056357788864686). He says a homelab can be used against you [S37] (https://x.com/mischavdburg/status/2130694166564782461). Not a procedure. The monitoring line is not restated and is not withdrawn. [observed statement]
 - **2026-12-09.** Before, monitoring that goes down with production is a dashboard, not monitoring [S34], and the context-window line was not withdrawn. After, he does not restate those lines. He says homelab speed is not company speed, and that a new enterprise cluster is tickets and one to four days each [S35] (https://x.com/mischavdburg/status/2130331663771034015). The slow version is the job, in his words. [observed statement]
@@ -53,6 +54,7 @@ status: verified
 - Infra: Self-host on cheap dedicated servers rather than cloud for his own business [S8].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-13.** No new tool. The claim is about skill loss [S39] (https://x.com/mischavdburg/status/2131781137802350755).
 - **Tools, 2026-12-11.** Ansible, not legacy, his count of government servers [S36] (https://x.com/mischavdburg/status/2131056357788864686). Homelab warning [S37] (https://x.com/mischavdburg/status/2130694166564782461).
 - **Tools, 2026-12-09.** No new tool. The enterprise list is tickets, not a design [S35] (https://x.com/mischavdburg/status/2130331663771034015). kagent is not restated.
 - **Tools, 2026-12-08.** A separate monitoring cluster, in his words [S34]. Monitoring that goes down with production is a dashboard, not monitoring. kagent is not withdrawn. The context-window line is not withdrawn.
@@ -93,6 +95,7 @@ status: verified
 - Risks: You own ops/on-call; backups essential. Metric: monthly infra cost, uptime.
 
 ## F. Evidence summary
+- **2026-12-13 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 197 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 196 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 195 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped.
 - **2026-12-09 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 186 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. The monitoring line is not restated and is not withdrawn.
@@ -136,6 +139,7 @@ status: verified
 - Board eligibility: creator (YouTube + funnel), startup (productized education business). Not ai-engineering.
 
 ## I. Profile evolution
+- **2026-12-13.** Before, the monitoring line stood [S38]. After, it is not restated and not withdrawn. Delegated skills leave [S39] (https://x.com/mischavdburg/status/2131781137802350755).
 - **2026-12-12.** Before, Ansible is not legacy [S36]. After, a container is one process with a fence [S38] (https://x.com/mischavdburg/status/2131418748527501511). The monitoring line is not withdrawn.
 - **2026-12-11.** Before, homelab speed is not company speed [S35]. After, Ansible is not legacy [S36] (https://x.com/mischavdburg/status/2131056357788864686). The monitoring line is not withdrawn.
 - **2026-12-09.** Before, monitoring that dies with production is not monitoring [S34]. After, he does not restate that. Homelab speed is not company speed [S35] (https://x.com/mischavdburg/status/2130331663771034015).
@@ -156,6 +160,7 @@ status: verified
 - **2026-11-29.** Before, the isolation note was a rootless per-project container [S16]. After, the new line is that a homelab is the most relevant experience [S19]. That is a hiring slogan, not a measured placement result. The container line is not withdrawn.
 
 ## Changelog
+- **2026-12-13.** Skills you delegate leave [S39] (https://x.com/mischavdburg/status/2131781137802350755). The monitoring line is not withdrawn.
 - **2026-12-12.** A container is one process, and exit ends it [S38] (https://x.com/mischavdburg/status/2131418748527501511). The monitoring line is not withdrawn.
 - **2026-12-11.** Ansible is not legacy [S36] (https://x.com/mischavdburg/status/2131056357788864686). Homelab can be used against you [S37] (https://x.com/mischavdburg/status/2130694166564782461).
 - **2026-12-09.** Homelab speed is not company speed [S35] (https://x.com/mischavdburg/status/2130331663771034015). Monitoring line not restated and not withdrawn.

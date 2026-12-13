@@ -719,3 +719,13 @@
   excerpt: Learn to make decisions that survive change, teams & scale.
   original: true
   confidence: high
+- id: S72
+  url: https://x.com/systemdesignone/status/2131798816332316728
+  author: Neo Kim
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says he disagrees that microservices offer scalability, because they add complexity, and the sentence cuts off at scaling services. The DevOps-only line is not restated. A free playbook post states 250K-plus newsletter readers. That count is his.
+  excerpt: I think they add complexity
+  original: true
+  confidence: medium

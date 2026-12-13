@@ -8,7 +8,7 @@ other_identities: [https://github.com/steipete, https://steipete.me, https://git
 website: https://steipete.me
 organization: OpenAI; OpenClaw (open-source project, moving to a foundation)
 role: Works at OpenAI on agents (per his Feb 2026 post); creator of OpenClaw; previously founder of PSPDFKit
-research_date: 2026-12-12
+research_date: 2026-12-13
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -36,6 +36,7 @@ status: verified
 - Communities: iOS/macOS dev community (historic), AI-coding/agent builders, OpenClaw open-source community.
 
 ## C. Core philosophy
+- **2026-12-13.** Before, persistent reasoning was better than /goal, and CLI-first was not withdrawn [S88]. After, he does not restate /goal. A reply says Codex and Claude cloud sessions scale pretty well [S90] (https://x.com/steipete/status/2131557701092286643). A reply says he uses this daily and that it is hard to offer at scale [S91] (https://x.com/steipete/status/2131575522975232483). What this is is not in the text. A reply says bring this to Sol first [S92] (https://x.com/steipete/status/2131550650584666485). The parents were not fetched. CLI-first is not withdrawn. [observed statement]
 - **2026-12-12.** Before, he thanked Google for opening a subscription, and CLI-first was not withdrawn [S83]. After, he does not restate that line. He says persistent reasoning is way better than /goal [S88] (https://x.com/steipete/status/2131510053069087090). The link was not fetched. He says pushing releases while ignoring security reports is wild and states 238 million downloads a month [S89] (https://x.com/steipete/status/2131220746634695036). He does not say that project is his. The link was not fetched. Not a procedure. The 238 million is his statement, not an audited count. CLI-first is not restated and is not withdrawn. The other rows are short replies. [observed statement]
 - **2026-12-11.** Before, he said most people will opt for convenience [S81]. After, he thanks Google for opening a subscription [S83] (https://x.com/steipete/status/2130803316179484681). The terms page was not fetched. He says his agent finds a different vendor [S84] (https://x.com/steipete/status/2130723997281403093). A reply says a help center has no moat [S85] (https://x.com/steipete/status/2130700586794545567). A Turing Registry line has no parent and may be a joke [S86] (https://x.com/steipete/status/2130804769379995941). Uncertain. CLI-first is not withdrawn. [observed statement]
 - **2026-12-09.** Before, he said his OpenClaw can do anything because he can pick the model [S73], and CLI-first was not withdrawn. After, he does not restate that. A reply says most people will opt for convenience, and that a niche remains for more powerful agents [S81] (https://x.com/steipete/status/2130455266932175177). The parent was not fetched. Another reply says their servers got hammered [S82] (https://x.com/steipete/status/2130447832192778669). He does not say what broke. CLI-first is not restated and is not withdrawn. [observed statement]
@@ -58,6 +59,7 @@ status: verified
 - Monetization: No evidence of him selling courses; his public work is open source. Commercial incentive is employment at OpenAI [S4].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-13.** Cloud sessions for Codex and Claude, his question [S90] (https://x.com/steipete/status/2131557701092286643). Sol, object unnamed [S92] (https://x.com/steipete/status/2131550650584666485). CLI-first is not withdrawn.
 - **Tools, 2026-12-11.** No new CLI he says he shipped. A reply says claw for custom work and dots for managed agent work [S87] (https://x.com/steipete/status/2130881733902127333). The Google thanks [S83] (https://x.com/steipete/status/2130803316179484681) does not withdraw CLI-first.
 - **Tools, 2026-12-09.** No new tool. OpenClaw is not restated [S81] (https://x.com/steipete/status/2130455266932175177). The server line names no cause [S82] (https://x.com/steipete/status/2130447832192778669).
 - **Tools, 2026-12-08.** OpenClaw, which he says can do anything because he can pick the model, and dots, which he says comes with the full OpenAI security stack [S73]. Not a procedure. The independence line [S66] is not restated and is not withdrawn. Slides in HTML [S74]. wacli as a full client versus crawl, in his risk words [S79]. Not a procedure. Solid 2 [S80]. No new CLI price. CLI-first is not withdrawn.
@@ -114,6 +116,7 @@ status: verified
 - Risks: Missed regressions; complexity medium. Success metric: CI minutes and wait time down, escaped-bug count flat.
 
 ## F. Evidence summary
+- **2026-12-13 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 243 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 239 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 14 posts (14 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 234 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped. CLI-first is not withdrawn.
 - **2026-12-09 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 220 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. CLI-first is not restated and is not withdrawn.
@@ -158,6 +161,7 @@ status: verified
 - Board eligibility: ai-engineering (core agentic-engineering practitioner), automation (agent loops, CI automation), master (strong perspective on build-vs-company, ownership of tooling). Not creator/startup: no monetization or audience-growth playbooks in evidence.
 
 ## I. Profile evolution
+- **2026-12-13.** Before, /goal was the weaker option [S88]. After, that line is not restated. Hard to offer at scale [S91] (https://x.com/steipete/status/2131575522975232483). CLI-first is not withdrawn.
 - **2026-12-12.** Before, a vendor thank-you, CLI-first not withdrawn [S83]. After, persistent reasoning over /goal [S88] (https://x.com/steipete/status/2131510053069087090). CLI-first is not withdrawn.
 - **2026-12-11.** Before, convenience [S81]. After, a Google subscription thanks [S83] (https://x.com/steipete/status/2130803316179484681) and a vendor-switching agent [S84] (https://x.com/steipete/status/2130723997281403093). CLI-first is not withdrawn.
 - **2026-12-09.** Before, OpenClaw can do anything because he picks the model [S73]. After, he does not restate that. Most people will opt for convenience [S81] (https://x.com/steipete/status/2130455266932175177). CLI-first is not withdrawn.
@@ -180,6 +184,7 @@ status: verified
 - **2026-11-29.** Before, the standing lines were start with the model and a CLI [S5] and a platform that can restrict the CLI [S23]. After, this window does not change them. The new sentence is a viewport complaint [S29].
 
 ## Changelog
+- **2026-12-13.** Cloud sessions scale pretty well, his question [S90] (https://x.com/steipete/status/2131557701092286643). Hard to offer at scale [S91] (https://x.com/steipete/status/2131575522975232483). Sol first, object unnamed [S92] (https://x.com/steipete/status/2131550650584666485). CLI-first is not withdrawn.
 - **2026-12-12.** Persistent reasoning is better than /goal, his words [S88] (https://x.com/steipete/status/2131510053069087090). 238 million downloads is his statement about a project he does not claim, and the link was not fetched [S89] (https://x.com/steipete/status/2131220746634695036). Not a procedure. CLI-first is not withdrawn.
 - **2026-12-11.** Google subscription thanks [S83] (https://x.com/steipete/status/2130803316179484681). Agent finds another vendor [S84] (https://x.com/steipete/status/2130723997281403093). No moat in a help center [S85] (https://x.com/steipete/status/2130700586794545567). Turing Registry line is uncertain [S86] (https://x.com/steipete/status/2130804769379995941). CLI-first is not withdrawn.
 - **2026-12-09.** Most people opt for convenience [S81] (https://x.com/steipete/status/2130455266932175177). Servers got hammered, cause unstated [S82] (https://x.com/steipete/status/2130447832192778669). CLI-first not withdrawn.

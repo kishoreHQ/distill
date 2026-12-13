@@ -418,3 +418,33 @@
   excerpt: 代码越来越便宜，设计判断才是稀缺货
   original: true
   confidence: medium
+- id: S43
+  url: https://x.com/GitTrend0x/status/2131547154220994762
+  author: GitTrend
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: A Chinese day list leads with zed-industries/gpui and koala73/worldmonitor, and it states star counts. The repos were not fetched. A feed, not a person and not a recommendation.
+  excerpt: zed-industries/gpui
+  original: true
+  confidence: medium
+- id: S44
+  url: https://x.com/GitTrend0x/status/2131645360736977000
+  author: GitTrend
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: A Chinese day list names Pi extensions, including cjermain/pi-less-yolo, which it says runs Pi in a container. This file does not copy those steps. The repos were not fetched. A feed, not a recommendation.
+  excerpt: cjermain/pi-less-yolo
+  original: true
+  confidence: medium
+- id: S45
+  url: https://x.com/GitTrend0x/status/2131743515868610744
+  author: GitTrend
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: A Chinese day list names Jev community repos, including a tool-call risk check, and says they are third-party, not TypeSafe official. This file does not copy those steps. The repos were not fetched. A feed, not a procedure.
+  excerpt: dsh-jev-interceptor
+  original: true
+  confidence: medium

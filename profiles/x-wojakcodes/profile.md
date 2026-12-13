@@ -8,7 +8,7 @@ other_identities: [https://github.com/wojakcodes]
 website:
 organization:
 role:
-research_date: 2026-12-12
+research_date: 2026-12-13
 confidence: low
 account_type: person
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: partial
 - Content mix: majority lifestyle, India-society commentary, provocative/insulting language and bait posts; minority technical [S7].
 
 ## C. Core philosophy
+- **2026-12-13.** No daily rows. A deepen pass added 25 older posts from 2024-08-26. Before, he stated no legal name and no product he built. After, he still does not. A reply says to rent a cheap Linode and configure it yourself for learning [S32] (https://x.com/wojakcodes/status/1827978835108720730). He says communication is underrated [S33] (https://x.com/wojakcodes/status/1827986583208747199). The other rows are jokes and replies. No legal name. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-12.** Before, he described an intern using Obvious and did not say he built it, and he stated no legal name. After, he says there is a reason vibe coders do not read their code [S31] (https://x.com/wojakcodes/status/2131329271151095891). The image was not read. No legal name. He does not say he built a product. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-11.** Before, he said he would switch to Antigravity and stated no legal name [S26]. After, he describes an intern using Obvious [S29] (https://x.com/wojakcodes/status/2131069819810414763). He does not say he is the intern or that he built the product. The repo was not fetched. He still does not give a legal name [S30] (https://x.com/wojakcodes/status/2130598180769468567). He is not promoted. [observed statement]
 - **2026-12-09.** He says he will switch to Antigravity for most tasks because Claude limits are lower and Neon is strong [S26] (https://x.com/wojakcodes/status/2130195797690265643). He says a Claude $200 plan still runs out in 3 to 4 days [S27] (https://x.com/wojakcodes/status/2130186911952368127). That price is his. He attributes 208k jobs to Goldman [S28] (https://x.com/wojakcodes/status/2130234908559958201). That count is not his. A Google-is-back line is an image that was not read. No legal name. Not promoted. [observed statement]
@@ -44,6 +45,7 @@ status: partial
 - Monetization: freelancing/agency (2024) [S6]. Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-13.** Linode, as learning advice, not a product he claims [S32] (https://x.com/wojakcodes/status/1827978835108720730).
 - **Tools, 2026-12-11.** Obvious, someone else's, in his telling [S29] (https://x.com/wojakcodes/status/2131069819810414763). He does not say he built it.
 - **Tools, 2026-12-09.** Antigravity and Claude are tools he says he uses [S26] (https://x.com/wojakcodes/status/2130195797690265643). He does not say he built them.
 - **Tools, 2026-12-08.** A milestone markdown file passed between agents [S14]. Not a product he says he built. Freehand, which he says Microsoft tested [S15]. Anything, which he says is shutting down [S16]. Those figures are his. He does not say he built either. The image on the Google-ban post was not read [S18]. Not promoted.
@@ -64,6 +66,7 @@ status: partial
 - Note: this is a common practice; the account is one of many sources for it, not an authority.
 
 ## F. Evidence summary
+- **2026-12-13 refresh.** Appended 25 posts (0 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 169 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z. A deepen pass added 25 older posts from 2024-08-26. No daily rows.
 - **2026-12-12 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 144 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 143 rows. Not promoted. No legal name.
 - **2026-12-09 refresh.** Appended 18 posts (18 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 139 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. Not promoted. No legal name and no product he says he built. No deepen pass.
@@ -93,6 +96,7 @@ status: partial
 - Board eligibility: none (unverified identity, insufficient technical evidence).
 
 ## I. Profile evolution
+- **2026-12-13.** Before, no legal name and no product he built. After, a deepen on 2024-08-26 still has neither [S32] (https://x.com/wojakcodes/status/1827978835108720730). Not promoted.
 - **2026-12-12.** Before, no legal name and no product he said he built. After, vibe coders do not read their code, image not read [S31] (https://x.com/wojakcodes/status/2131329271151095891). Not promoted.
 - **2026-12-11.** Before, no legal name and no product he built [S26]. After, still no legal name [S30] (https://x.com/wojakcodes/status/2130598180769468567). Not promoted.
 - **2026-12-09.** Before, a deepen back to 2024-08-26 did not name a product or a legal name. After, no deepen. He plans to switch to Antigravity [S26] (https://x.com/wojakcodes/status/2130195797690265643). Not promoted.
@@ -106,6 +110,7 @@ status: partial
 - **2026-11-28.** A deepen pass returned no posts older than the oldest stored row (until_id 1828755619710718418). No new rows. No section A–H change. Research status stays partial. Not promoted.
 
 ## Changelog
+- **2026-12-13.** Deepen only, 25 posts from 2024-08-26. No legal name. Not promoted. Linode for learning [S32] (https://x.com/wojakcodes/status/1827978835108720730). Communication [S33] (https://x.com/wojakcodes/status/1827986583208747199).
 - **2026-12-12.** No legal name. Not promoted. Vibe-coder line, image not read [S31] (https://x.com/wojakcodes/status/2131329271151095891).
 - **2026-12-11.** Not promoted. Intern used Obvious, he does not say he built it [S29] (https://x.com/wojakcodes/status/2131069819810414763). No legal name [S30] (https://x.com/wojakcodes/status/2130598180769468567).
 - **2026-12-09.** Not promoted. Switch to Antigravity [S26] (https://x.com/wojakcodes/status/2130195797690265643). Claude $200 plan, limit in 3 to 4 days, his [S27] (https://x.com/wojakcodes/status/2130186911952368127). Goldman 208k is not his count [S28] (https://x.com/wojakcodes/status/2130234908559958201). No legal name.

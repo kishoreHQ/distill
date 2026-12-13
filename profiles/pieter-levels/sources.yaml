@@ -1007,3 +1007,33 @@
   excerpt: we should put long attention in effort again to make beautiful things instead of shipping fast
   original: true
   confidence: medium
+- id: S101
+  url: https://x.com/levelsio/status/2131681514052374773
+  author: '@levelsio (Pieter Levels)'
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: A reply says he is just summarizing the Stripe SaaS data from last month. The parent was not fetched. No new figure is in this sentence. Not his MRR. The collection was capped at 50.
+  excerpt: I'm just summarizing the Stripe SaaS data from last month
+  original: true
+  confidence: medium
+- id: S102
+  url: https://x.com/levelsio/status/2131642097451282885
+  author: '@levelsio (Pieter Levels)'
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He asks whether he is being trolled or how Astra 6.3 is producing videos, and whether it is generating with video models. A question. Not an MRR. The collection was capped at 50.
+  excerpt: how is Astra 6.3 producing videos? Is it generating with video models?
+  original: true
+  confidence: high
+- id: S103
+  url: https://x.com/levelsio/status/2131645948422238217
+  author: '@levelsio (Pieter Levels)'
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says he is shocked that Astra 6.3 generated a video in Blender. That is his reaction. Not an MRR. The collection was capped at 50.
+  excerpt: Astra 6.3 literally just generated a video in Blender
+  original: true
+  confidence: high

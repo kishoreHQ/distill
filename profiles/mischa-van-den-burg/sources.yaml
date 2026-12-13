@@ -382,3 +382,13 @@
   excerpt: A container is not a small server. It's one process with a fence around it.
   original: true
   confidence: high
+- id: S39
+  url: https://x.com/mischavdburg/status/2131781137802350755
+  author: Mischa van den Burg
+  published: '2026-12-12'
+  researched: '2026-12-13'
+  type: x_post
+  description: He says two years of letting AI write his Python left him able to read it, unable to face a blank algorithm, and likely to fail a live coding interview, because skills you delegate leave. The monitoring line is not restated and is not withdrawn.
+  excerpt: Skills you delegate don't wait for you. They leave.
+  original: true
+  confidence: high
