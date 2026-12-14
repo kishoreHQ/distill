@@ -231,3 +231,17 @@ Arnav says harnesses are solved only until you open Codex CLI [arnav-gupta R-103
 Goldie writes that no rankings or income are guaranteed [julian-goldie S120]. That line is in this capped window. Those prompts are not opportunities. A $39 a month sale is his price [julian-goldie S121].
 
 Mischa says skills you delegate leave [mischa-van-den-burg S39]. The monitoring line is not withdrawn.
+
+## 2026-12-14 additions
+
+Wrigley says /goal is an anti-pattern and that a model of sufficient intelligence should keep working until done [mckay-wrigley S36]. Steinberger has no new rows. His 2026-12-12 line still prefers persistent reasoning to /goal [peter-steinberger S88]. Both are public.
+
+Arnav says SSH to a home box worked on a flight messaging plan when T3 did not, and that people want compatibility [arnav-gupta R-110]. Theo says a firewall bug is not just works, and that he built T3 Code's network layer after bad flight SSH [theo-browne S126]. Both sentences are theirs. The collection for Theo was capped at 50.
+
+Srinivas states 100B then 200B external Astra tokens [aravind-srinivas S111] [aravind-srinivas S112]. Those figures are his. Saboo does not restate a token count [shubham-saboo S77]. This file does not reconcile them with the earlier trillion lines.
+
+Levels says it is not the build part anymore [pieter-levels S104]. He states no MRR. Piyush points at lifetime deals and states no dollar MRR [piyush-sachdeva S58]. The image was not read.
+
+Goldie says no AI can promise income [julian-goldie S123] and, in the same capped window, tells people to start a faceless short-video page [julian-goldie S124]. Those prompts are not opportunities.
+
+Pavan says developers who do not understand an AI software factory might have a hard time in 2027 [pavan-belagatti S58]. The human gate is not restated and is not withdrawn. No gate count.

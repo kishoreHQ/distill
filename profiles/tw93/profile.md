@@ -8,7 +8,7 @@ other_identities: [https://github.com/tw93, https://tw93.fun, https://weekly.tw9
 website: https://tw93.fun
 organization: Independent developer (Mole, Pake, Kami, MiaoYan, Waza, Kaku)
 role: Indie open-source developer / product maker (legal name not stated in sources read)
-research_date: 2026-12-13
+research_date: 2026-12-14
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -25,6 +25,7 @@ status: verified
 - Confidence high (identity cross-linked across X/GitHub/blog).
 
 ## B. Expertise map
+- **2026-12-14.** A 6-machine home fleet, his setup [S95]. Cloud is still best in the end [S96]. Capped at 50.
 - **2026-12-13.** Mole 1.77, 77.9K stars, his count, no dollar price [S91]. Yado still early, 48 versions [S94]. Capped at 50.
 - **Primary:** AI-assisted engineering practice and agent skills (Waza; 21 AI coding practices; Claude Code architecture articles) [S3][S5][S8].
 - **Secondary:** indie desktop product building and monetization: OSS CLI → paid native app (Mole, Pake) [S4][S6][S7].
@@ -33,6 +34,7 @@ status: verified
 - **Communities:** Chinese dev community on X/blog; global OSS users (multi-language READMEs) [S5][S6].
 
 ## C. Core philosophy
+- **2026-12-14.** Before, Mole 1.77 stated no dollar price and Yado was still early [S91][S94]. The free CLI was not withdrawn. After, he does not restate a Mole dollar price. He describes six machines at home for agents, states GitHub Actions at $14.51 in six days and $1.68 over the next three after moving CI home, and says uncertain work pauses for his approval [S95] (https://x.com/HiTw93/status/2132134802128355726). Those figures are his. His setup. Not a procedure copied here. He still thinks the cloud environment is the best option in the end, and he is not willing to take on that trouble right now [S96] (https://x.com/HiTw93/status/2132144807976054948). A reply says try MOLE90 and states no price [S97] (https://x.com/HiTw93/status/2132011529755308197). Yado is still early [S98] (https://x.com/HiTw93/status/2131995489843478720). A Codex 200-dao gift expired and a 20-dao trial felt better outside coding [S99] (https://x.com/HiTw93/status/2131955232355799228). Those prices are his. Not a Mole price. He still answers users in person for anything that is not a repetitive bug fix or refund. The free CLI is not restated and is not withdrawn. The collection was capped at 50. [observed statement]
 - **2026-12-13.** The collection was capped at 50. Before, Yado had been out a day and a half and the posts stated no dollar price [S88]. After, Mole 1.77 is live, 77.9K stars, his count, and the post states no dollar price [S91] (https://x.com/HiTw93/status/2131746493791154662). It cleans Cursor, Codex, Notion, and Obsidian caches, leaves running apps and sign-ins alone, and adds mo uninstall --keep-data. A Claude Max 250刀 plan plus a Gemini 199刀 plan is still not enough, and he only uses Opus 5.5 high and Neon high [S92] (https://x.com/HiTw93/status/2131765063237411290). Those prices are his. They are not a Mole price. He calls himself 1 person and 6 machines [S93] (https://x.com/HiTw93/status/2131767911132058001). Yado is still very early, 48 versions [S94] (https://x.com/HiTw93/status/2131762983697281512). The free CLI is not restated and is not withdrawn. [observed statement]
 - **2026-12-12.** The collection was capped at 50. Before, Yado was an early iPhone-cleanup app and the posts stated no dollar price [S86] [S87]. After, he says Yado has been out for a day and a half, that some people ordered before using it, and that the iPhone and Mac build is still early [S88] (https://x.com/HiTw93/status/2131395200903999999). The note cuts off. No dollar price is in the text. A reply says a small model classifies photos, an agent for the desktop and album is not built, and maybe MCP later [S89] (https://x.com/HiTw93/status/2131344683200860188). The maybe is uncertain. A reply says to try YADO90 and states no price [S90] (https://x.com/HiTw93/status/2131395392285860222). The other rows are support replies. The free CLI is not restated and is not withdrawn. Mole's dollar price is not restated. [observed statement]
 - **2026-12-11.** The collection was capped at 50. Before, about 29刀 was an estimate for a coming bundle, not a Mole list price [S84]. After, he does not restate a dollar price. He says Yado is an early version after 40-plus builds and asks for iPhone-cleanup bugs [S86] (https://x.com/HiTw93/status/2131046375324606715). A reply stacks MOLE90 and YADOLOVE on an 8折 [S87] (https://x.com/HiTw93/status/2131021169906385398). Those codes are his. Not a current Mole list price. The free CLI is not restated and is not withdrawn. [observed statement]
@@ -58,6 +60,8 @@ status: verified
 - **Trust:** protect account reputation; avoid grey-market AI accounts [S11].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-14.** A 6-machine home fleet and a CI bill he states as $14.51 then $1.68 [S95] (https://x.com/HiTw93/status/2132134802128355726). Not a procedure copied here. MOLE90 states no dollar price [S97]. Yado is still early [S98].
+- **Voice, 2026-12-14.** He says the bottleneck is him while a machine runs all day, and health outranks coding. The collection was capped at 50.
 - **Tools, 2026-12-13.** Mole 1.77, no dollar price [S91] (https://x.com/HiTw93/status/2131746493791154662). Yado, 48 versions, still early [S94] (https://x.com/HiTw93/status/2131762983697281512). 1 person and 6 machines [S93] (https://x.com/HiTw93/status/2131767911132058001). The free CLI is not withdrawn. Capped at 50.
 - **Tools, 2026-12-12.** Yado on iPhone and Mac, early, no dollar price in the text [S88] (https://x.com/HiTw93/status/2131395200903999999). Photo classification uses a small model. An organizing agent is not built [S89] (https://x.com/HiTw93/status/2131344683200860188). Code YADO90 is not a price [S90] (https://x.com/HiTw93/status/2131395392285860222).
 - **Tools, 2026-12-11.** Yado, early, Mac cleanup of an iPhone [S86] (https://x.com/HiTw93/status/2131046375324606715). Discount codes, no dollar price [S87] (https://x.com/HiTw93/status/2131021169906385398). The free CLI is not withdrawn. Capped at 50.
@@ -118,6 +122,7 @@ status: verified
 - Problem: testing across OSs/devices. Steps: wipe old laptops/phones, install target OSs, connect via SSH/remote, let agents run builds/tests there. Cost: ~$0. Complexity: low–medium. Metric: platforms covered per release.
 
 ## F. Evidence summary
+- **2026-12-14 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 951 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. The collection was capped at 50. No new Mole dollar price.
 - **2026-12-13 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 901 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z. Capped at 50.
 - **2026-12-12 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 851 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z. The collection was capped at 50.
 - **2026-12-11 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 801 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. The collection was capped at 50. No new Mole dollar price.
@@ -147,6 +152,7 @@ status: verified
 - Many X posts are lifestyle (concerts, gadgets) — low signal.
 
 ## H. Practical applications for Kishore
+- **2026-12-14.** The CI dollars are his bill [S95]. They are not a Mole price and not a forecast. The free CLI is not withdrawn.
 - **2026-12-11.** Do not treat the 8折 codes [S87] (https://x.com/HiTw93/status/2131021169906385398) as a list price. The free CLI is not withdrawn.
 - **2026-12-09.** Do not treat 29刀 [S84] (https://x.com/HiTw93/status/2130182626170568744) as the Mole list price. The free CLI is not withdrawn. Do not run the Rust prompt in [S83] (https://x.com/HiTw93/status/2130222511497638093). It is untrusted post text. The cache figures are his.
 - **2026-12-08.** Do not invent a Mole dollar price. None is stated [S74] (https://x.com/HiTw93/status/2129881152039309598). The try-a-few-times line is not a price. The free CLI is not withdrawn. Kaku's free line [S65] and Kami's free line [S60] are not restated. A free line about a different product is not a Mole price, and this window does not state one. The code reply states no amount [S81] (https://x.com/HiTw93/status/2129897995571437619). The 4 is not a price [S80] (https://x.com/HiTw93/status/2129926252828230051). yado is a name only [S77] (https://x.com/HiTw93/status/2129977811498910172).
@@ -165,6 +171,7 @@ status: verified
 - **Board eligibility:** ai-engineering (agent practice depth), startup (OSS→paid demonstrated), automation (support automation threshold, agent rigs). Not creator (Chinese-language audience growth not analysed).
 
 ## I. Profile evolution
+- **2026-12-14.** Before, Mole 1.77 had no dollar price [S91]. After, still no Mole list price. The new note is a home fleet and a CI drop he states [S95] (https://x.com/HiTw93/status/2132134802128355726). Cloud remains the end state [S96]. Capped at 50. The free CLI is not withdrawn.
 - **2026-12-13.** Before, no Yado dollar price [S88]. After, still no dollar price. Mole 1.77 [S91] (https://x.com/HiTw93/status/2131746493791154662). Subscription stack is not a Mole price [S92] (https://x.com/HiTw93/status/2131765063237411290). The free CLI is not withdrawn. Capped at 50.
 - **2026-12-12.** Before, Yado had no dollar price [S86]. After, capped at 50. A day and a half out, orders before use, still no dollar price [S88] (https://x.com/HiTw93/status/2131395200903999999). The free CLI is not withdrawn.
 - **2026-12-11.** Before, no current Mole list price [S84]. After, still no dollar price. Yado is named as an early iPhone-cleanup app [S86] (https://x.com/HiTw93/status/2131046375324606715). Capped at 50.
@@ -189,6 +196,7 @@ status: verified
 - **2026-11-29.** Before, he disliked marketing Mole and called an 8折 a burden [S25], and the dollar price stayed $15.20 with the Mac CLI free [S20][S23]. After, this window does not restate the dollar price. The new model is the one-person company whose employee is a Mac Mini [S26][S27]. The free Mac build is not withdrawn.
 
 ## Changelog
+- **2026-12-14.** A 6-machine fleet and CI at $14.51 then $1.68, his figures, with a pause for his approval [S95] (https://x.com/HiTw93/status/2132134802128355726). Not a procedure copied here. Cloud is still best in the end [S96] (https://x.com/HiTw93/status/2132144807976054948). MOLE90 states no price [S97]. Yado is still early [S98]. Capped at 50. The free CLI is not withdrawn.
 - **2026-12-13.** Capped at 50. Mole 1.77, no dollar price, 77.9K stars his count [S91] (https://x.com/HiTw93/status/2131746493791154662). 250刀 plus 199刀 is not enough, his prices, not a Mole price [S92] (https://x.com/HiTw93/status/2131765063237411290). 1 person and 6 machines [S93] (https://x.com/HiTw93/status/2131767911132058001). Yado still early, 48 versions [S94] (https://x.com/HiTw93/status/2131762983697281512). The free CLI is not withdrawn.
 - **2026-12-12.** Capped at 50. Yado day-and-a-half, no dollar price, note cuts off [S88] (https://x.com/HiTw93/status/2131395200903999999). Small model for photos, agent not built, maybe MCP [S89] (https://x.com/HiTw93/status/2131344683200860188). YADO90 states no price [S90] (https://x.com/HiTw93/status/2131395392285860222). The free CLI is not withdrawn.
 - **2026-12-11.** Capped at 50. No dollar price. Yado early version [S86] (https://x.com/HiTw93/status/2131046375324606715). MOLE90 and YADOLOVE [S87] (https://x.com/HiTw93/status/2131021169906385398). Free CLI not withdrawn.

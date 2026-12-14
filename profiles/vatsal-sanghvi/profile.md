@@ -8,7 +8,7 @@ other_identities: [https://ugcpulse.app]
 website: https://ugcpulse.app
 organization:            # self-described agent-led consumer app studio; name not verified
 role:                    # self-described "chief distribution officer" (bio wording); not verified
-research_date: 2026-12-13
+research_date: 2026-12-14
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -32,6 +32,7 @@ status: partial
 - Communities: Bengaluru startup scene; Gujarat manufacturing contacts (offers RL-data access) (see posts.jsonl 2026-11-15).
 
 ## C. Core philosophy
+- **2026-12-14.** Before, a word list stated no revenue figure [S42]. After, he points at a repo of verified Claude Code and agent skills and does not say he built it [S43] (https://x.com/vatsal_sanghvi/status/2132019554255802678). No revenue figure. He stays partial. Not promoted. [observed statement]
 - **2026-12-13.** Before, an Audionotes command center stated no revenue figure, and he was not promoted [S39]. After, a list says growth, distribution, ugc, views, customers, revenue, and the circle of life [S42] (https://x.com/vatsal_sanghvi/status/2131719338348753237). The image was not read. No figure. The other rows are personal. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-12.** Before, a morality note was personal and he was not promoted [S38]. After, the daily rows are personal, including a chutney line and forgetting water. A deepen pass added 25 older posts, back to 2026-03-08. He says he built a command center for Audionotes and the note cuts off at RevenueCat [S39] (https://x.com/vatsal_sanghvi/status/2032358597930467702). He calls himself a consumer founder and states no revenue figure [S40] (https://x.com/vatsal_sanghvi/status/2031014843697057982). A Turkish-studios line is his reading [S41] (https://x.com/vatsal_sanghvi/status/2032364148504559621). The ugcpulse.app page still does not name him in this pass. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-11.** Before, a wrong flight was not a product [S36]. After, he sketches a morality framework and names anekantavada [S38] (https://x.com/vatsal_sanghvi/status/2130576593311457696). Other rows are personal. No product. He is not promoted. [observed statement]
@@ -56,6 +57,7 @@ status: partial
 - Large share of posts are personal/lifestyle (coffee, life reflections) - low signal.
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-14.** A thank-me-later repo link, and he does not say he built it [S43] (https://x.com/vatsal_sanghvi/status/2132019554255802678). Not promoted.
 - **Tools, 2026-12-13.** No new product price. The list names revenue and does not state one [S42] (https://x.com/vatsal_sanghvi/status/2131719338348753237).
 - **Tools, 2026-12-12.** The command-center note names Ahrefs, Similarweb, Astro, Search Console, Meta ads, TikTok ads, Sensor Tower, Appfigures, Supabase, and RevenueCat, and then cuts off [S39] (https://x.com/vatsal_sanghvi/status/2032358597930467702). His list. Not an MRR.
 - **Tools, 2026-12-11.** No tool. The framework is personal [S38] (https://x.com/vatsal_sanghvi/status/2130576593311457696).
@@ -93,6 +95,7 @@ status: partial
 - Cost: AI video tools + small ad spend. Complexity: medium. Risks: platform policy on AI UGC; ad fatigue. Metric: CTR, install CPA.
 
 ## F. Evidence summary
+- **2026-12-14 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 236 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. Not promoted.
 - **2026-12-13 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 235 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 31 posts (6 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 228 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z. A deepen pass added 25 older posts, back to 2026-03-08.
 - **2026-12-11 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 197 rows. Not promoted.
@@ -137,6 +140,7 @@ status: partial
 - Board eligibility: startup (distribution/app-factory), creator (UGC/hook workflows). Confidence medium.
 
 ## I. Profile evolution
+- **2026-12-14.** No revenue figure [S43]. Not promoted.
 - **2026-12-13.** Before, no revenue figure [S39]. After, still no figure. The image was not read [S42] (https://x.com/vatsal_sanghvi/status/2131719338348753237). Not promoted.
 - **2026-12-12.** Before, personal, not promoted [S38]. After, deepen back to 2026-03-08. A command center for Audionotes cuts off [S39] (https://x.com/vatsal_sanghvi/status/2032358597930467702). No revenue figure [S40] (https://x.com/vatsal_sanghvi/status/2031014843697057982). Not promoted.
 - **2026-12-11.** Before, personal or thin rows [S36]. After, a personal framework [S38] (https://x.com/vatsal_sanghvi/status/2130576593311457696). Not promoted.
@@ -158,6 +162,7 @@ status: partial
 - **2026-11-29.** Before, good consumer products improve an existing behaviour [S12], and automation cannot replace finding what works [S3]. After, this window does not revise those lines. The new sentence is to take the takeover story less seriously [S14]. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-14.** A verified-skills repo he does not say he built, and no revenue figure [S43] (https://x.com/vatsal_sanghvi/status/2132019554255802678). He stays partial. Not promoted.
 - **2026-12-13.** Not promoted. A word list, image not read, no figure [S42] (https://x.com/vatsal_sanghvi/status/2131719338348753237).
 - **2026-12-12.** Not promoted. Audionotes command center, note cuts off [S39] (https://x.com/vatsal_sanghvi/status/2032358597930467702). Consumer-founder line states no figure [S40] (https://x.com/vatsal_sanghvi/status/2031014843697057982). Turkish studios [S41] (https://x.com/vatsal_sanghvi/status/2032364148504559621).
 - **2026-12-11.** Not promoted. Morality framework, personal [S38] (https://x.com/vatsal_sanghvi/status/2130576593311457696).

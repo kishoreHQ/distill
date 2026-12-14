@@ -238,3 +238,11 @@ Goldie's stages are not opportunities [julian-goldie S114]. The collection was c
 - **pi-less-yolo.** An aggregator names a container wrapper for Pi [gittrend S44]. This file does not copy those steps.
 
 Goldie's $39 sale is not an opportunity [julian-goldie S121]. The no-income line is in this window [julian-goldie S120].
+
+## 2026-12-14 names
+
+- **Astra selector volume.** Srinivas states 100B then 200B external tokens, at 2.5x Opus 5.5 on manual picks [aravind-srinivas S111] [aravind-srinivas S112]. Those figures are his. Employer product.
+- **T3 Code loads.** Up to 137x on his long threads [theo-browne S122]. That multiple is his. Capped at 50. Not a telemetry settlement.
+- **Home fleet.** Tw93 states a CI drop from $14.51 to $1.68 and a pause for his approval [tw93 S95]. His setup. Not a procedure copied here. No Mole dollar price [tw93 S97].
+- **duckparq.** Ready for small projects, not for Prometheus users [arnav-gupta R-107] [arnav-gupta R-108]. Not an MRR.
+- **Feed items.** Argus [gittrend S46]. Serena, dontbemichael, strata, and Logfire [x-githubprojects S79] [x-githubprojects S80] [x-githubprojects S81] [x-githubprojects S82]. Repos were not fetched. Not procedures.

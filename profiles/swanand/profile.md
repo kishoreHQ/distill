@@ -8,7 +8,7 @@ other_identities: [https://superlinear.tech]
 website: https://superlinear.tech
 organization: Superlinear (enterprise AI services) — linked from X bio and site names him
 role: CTO (self-described in X bio; exact title at Superlinear not stated on site)
-research_date: 2026-12-13
+research_date: 2026-12-14
 confidence: medium
 account_type: person
 primary_domain: automation
@@ -32,6 +32,7 @@ status: partial
 - **Case studies listed (company claims):** VC-firm AI OS, LegalTech inside MS Word, six-language emergency voice agent for Bangalore police, text-to-SQL for a family office [S2].
 
 ## C. Core philosophy
+- **2026-12-14.** Before, the rows did not supply a surname [S35]. After, a Dune note and travel and lyric replies still do not supply a surname [S36] (https://x.com/_swanand/status/2132009109876781201). He stays partial. Not promoted. [observed statement]
 - **2026-12-13.** Before, a deepen did not supply a surname [S32]. After, nine daily rows still do not. He asks what people use Instinct, Muse, or Dots for [S35] (https://x.com/_swanand/status/2131635787196420163). He does not say he built them. No surname. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-12.** Before, the rows did not supply a surname [S30]. After, four daily replies still do not. One compares a service to custody of funds and transaction control [S31] (https://x.com/_swanand/status/2131410921738346772). The parent was not fetched. A deepen pass added 25 older posts, back to 2024-05-22. He says unit tests are not the sole metric [S32] (https://x.com/_swanand/status/1793257855266500957). An index tip is not a product [S33] (https://x.com/_swanand/status/1793277048032469041). A reply states personal corpus figures and that he lives in the UAE [S34] (https://x.com/_swanand/status/1793272703341703447). Those figures are his. They are not a business result. No surname. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-11.** He does not restate the 10x Neon line. A reply says he never asks AI to write on his behalf, and that generating contacts is different [S30] (https://x.com/_swanand/status/2130646452456353937). The parent was not fetched. Other rows are coffee and a joke. No surname. He is not promoted. [observed statement]
@@ -52,6 +53,7 @@ status: partial
 - **Careers:** three paths (job ladder, free agent, equity owner); BATNA mindset [S5][S6].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-14.** A film note [S36] (https://x.com/_swanand/status/2132009109876781201). No surname. Not promoted.
 - **Tools, 2026-12-13.** Instinct, Muse, and Dots are questions, not products he claims [S35] (https://x.com/_swanand/status/2131635787196420163).
 - **Tools, 2026-12-11.** No product he says he built. The writing line is a boundary [S30] (https://x.com/_swanand/status/2130646452456353937).
 - **Tools, 2026-12-09.** Neon access is a reply, not a product he says he built [S29] (https://x.com/_swanand/status/2130336315929657422).
@@ -81,6 +83,7 @@ status: partial
 - **Success metric:** cycle time before/after; pilot→production rate.
 
 ## F. Evidence summary
+- **2026-12-14 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 227 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. No surname. Not promoted.
 - **2026-12-13 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 222 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 29 posts (4 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 213 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z. A deepen pass added 25 older posts, back to 2024-05-22.
 - **2026-12-11 refresh.** Appended 15 posts (15 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 184 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. Not promoted. No surname.
@@ -120,6 +123,7 @@ status: partial
 - **Board eligibility:** automation (enterprise workflow automation perspective). Not others yet — too little first-party evidence; revisit after finding talks/blog.
 
 ## I. Profile evolution
+- **2026-12-14.** Still no surname [S36]. Not promoted.
 - **2026-12-13.** Before, no surname [S32]. After, still no surname. Instinct, Muse, or Dots [S35] (https://x.com/_swanand/status/2131635787196420163). Not promoted.
 - **2026-12-12.** Before, no surname [S30]. After, still no surname. Deepen back to 2024-05-22. Unit tests are not the sole metric [S32] (https://x.com/_swanand/status/1793257855266500957). Personal corpus figures are his, not a business [S34] (https://x.com/_swanand/status/1793272703341703447). Not promoted.
 - **2026-12-11.** Before, no surname [S29]. After, fifteen rows, still no surname [S30] (https://x.com/_swanand/status/2130646452456353937). Not promoted.
@@ -142,6 +146,7 @@ status: partial
 - **2026-11-29.** Before, the new lines were about direct speech to a model [S10]. After, these two replies do not add a principle. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-14.** A Dune note and no surname [S36] (https://x.com/_swanand/status/2132009109876781201). He stays partial. Not promoted.
 - **2026-12-13.** No surname. Not promoted. Instinct, Muse, or Dots, not claimed as his [S35] (https://x.com/_swanand/status/2131635787196420163).
 - **2026-12-12.** No surname. Not promoted. Custody reply [S31] (https://x.com/_swanand/status/2131410921738346772). Unit tests are not the sole metric [S32] (https://x.com/_swanand/status/1793257855266500957). Index tip [S33] (https://x.com/_swanand/status/1793277048032469041). UAE corpus figures are his, not a business [S34] (https://x.com/_swanand/status/1793272703341703447).
 - **2026-12-11.** Not promoted. No surname. He does not ask AI to write for him [S30] (https://x.com/_swanand/status/2130646452456353937).

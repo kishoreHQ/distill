@@ -8,7 +8,7 @@ other_identities: [https://levels.io, https://github.com/levelsio, https://readm
 website: https://levels.io
 organization: Solo founder (Nomads.com, Remote OK, Photo AI, Interior AI, Hoodmaps)
 role: Solo bootstrapped founder / developer
-research_date: 2026-12-13
+research_date: 2026-12-14
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -28,6 +28,7 @@ status: verified
 - Research date: 2026-11-24. Confidence: high (identity unambiguous, large first-party long-form archive).
 
 ## B. Expertise map
+- **2026-12-14.** Not the build anymore: audience, distribution, network effects, capital [S104]. No MRR.
 - **Primary:** bootstrapped solo SaaS / indie hacking — idea → ship → monetize with zero staff [S2][S4][S8].
 - **Secondary:** ops automation with LLM cron "robots" [S4]; agentic coding on servers (Claude Code on VPS) [S5][S9][S13]; infra cost minimisation [S3].
 - **Technical:** single-VPS deployments (Hetzner), Cloudflare (R2, tunnels, DNS via API), integrating third-party image/video models into consumer AI apps [S3][S15][S16].
@@ -36,6 +37,7 @@ status: verified
 - **Communities:** indie hackers / build-in-public X, digital nomads.
 
 ## C. Core philosophy
+- **2026-12-14.** Before, he was summarizing Stripe data and stated no MRR, and he did not restate that software has been fully solved [S101][S94]. After, he still states no MRR. He says it is not the build part anymore, and names audience, distribution, network effects, and capital [S104] (https://x.com/levelsio/status/2131999562726584710). He says it wiped them out and may be his most successful project ever [S105] (https://x.com/levelsio/status/2132146306668007567). The parent was not fetched. No product name and no dollar figure, so what was wiped is uncertain. He says you can use super intelligent agents for that [S106] (https://x.com/levelsio/status/2132055158024699970). The parent was not fetched. A $12,000 flight line is a complaint about a meal, not revenue. This window was not capped. The solved line is not restated and is not withdrawn. [observed statement]
 - **2026-12-13.** The collection was capped at 50, so missing older posts are not silence. Before, anyone can build so work becomes distribution, and a below-$5M line was his reading of Stripe data that was not fetched [S99] [S98]. After, he does not restate an MRR, the solved line, or the distribution line. A reply says he is summarizing last month's Stripe SaaS data [S101] (https://x.com/levelsio/status/2131681514052374773). The parent was not fetched. No new figure. Not his MRR. He asks whether Astra 6.3 videos come from video models [S102] (https://x.com/levelsio/status/2131642097451282885) and says a Blender video shocked him [S103] (https://x.com/levelsio/status/2131645948422238217). Hotel and meal prices in this window are not an MRR. No handoff receipt. [observed statement]
 - **2026-12-12.** The collection was capped at 50, so missing older posts are not silence. Before, he stated 1 million followers, his count, and said software has been fully solved by AI [S92] [S94]. After, he does not restate an MRR or that solved line. He says a post-AGI era needs a different software skillset [S97] (https://x.com/levelsio/status/2131471380210450634). He says Stripe's data shows almost everybody below $5M ARR is shrinking [S98] (https://x.com/levelsio/status/2131462004338815264). The Stripe page was not fetched. That is his reading, not his MRR. He says anyone can create now, so work becomes distribution and content, and he will still create for fun [S99] (https://x.com/levelsio/status/2131455836811821415). The project link was not fetched. He summarizes an article that prefers long attention and beautiful things over shipping fast [S100] (https://x.com/levelsio/status/2131469812996202830). The article was not fetched. Whether he adopts that method is uncertain. A gym post and a fertility reply are personal and are not used. A 1-million-views template image was not read and is not a method. No handoff receipt. No new MRR. [observed statement]
 - **2026-12-11.** The collection was capped at 50. Before, a hospital visit was not an MRR [S90]. After, he still states no MRR and no handoff receipt. He states 1 million followers [S92] (https://x.com/levelsio/status/2131046128653390260). He says to post a radically honest opinion [S93] (https://x.com/levelsio/status/2131048571365712022). He says a 2022 ChatGPT told him to focus on distribution, and that software has been fully solved by AI [S94] (https://x.com/levelsio/status/2131056881653387642). That reading is his. Not a proof. He wants to buy more Google stock [S95] (https://x.com/levelsio/status/2131091147082915923). That is his wish, not an MRR. A coffee price list is not an MRR [S96] (https://x.com/levelsio/status/2131028206920835542). [observed statement]
@@ -61,6 +63,7 @@ status: verified
 - **AI and markets (2026 view):** most SaaS cannot survive general AI from big labs; "riches in the niches" no longer a moat — and he says he is unsure even of survivors [S6].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-14.** Blunt and short. The build is no longer the hard part, in his words [S104] (https://x.com/levelsio/status/2131999562726584710). No new MRR.
 - **Tools, 2026-12-13.** No new audit tool. Stripe summary, page not fetched [S101] (https://x.com/levelsio/status/2131681514052374773). Astra in Blender is a reaction [S103] (https://x.com/levelsio/status/2131645948422238217). Capped at 50.
 - **Tools, 2026-12-11.** No new audit tool. The distribution line is a 2022 chat he recalls [S94] (https://x.com/levelsio/status/2131056881653387642). Coffee prices are not a product price [S96] (https://x.com/levelsio/status/2131028206920835542). Capped at 50.
 - **Tools, 2026-12-09.** No new audit tool. Manus Pro is a sponsorship [S89] (https://x.com/levelsio/status/2130346788460904645). Several replies are only a block-tag. Uncertain. Capped at 50.
@@ -127,6 +130,7 @@ status: verified
 - **Success metric:** monthly spend delta.
 
 ## F. Evidence summary
+- **2026-12-14 refresh.** Appended 22 posts (22 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 1067 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. This window was not capped. No new MRR.
 - **2026-12-13 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 1045 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z. Capped at 50.
 - **2026-12-12 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 995 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z. The collection was capped at 50.
 - **2026-12-11 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 945 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. The collection was capped at 50 fetched posts, so older posts in that window are missing. No new MRR. One long note_tweet was re-read in full.
@@ -158,6 +162,7 @@ status: verified
 - Large share of X output is non-business (politics/Europe, travel, fitness) — low signal for this project.
 
 ## H. Practical applications for Kishore
+- **2026-12-14.** Audience and distribution are his reading of what is left [S104]. No MRR is stated. That is not a forecast.
 - **2026-12-13.** Still no MRR. The Stripe sentence is a summary of data that was not fetched [S101]. Not a bill audit.
 - **2026-12-11.** Do not turn the solved-software line [S94] (https://x.com/levelsio/status/2131056881653387642) into a plan to stop building. No MRR in this window [S92] (https://x.com/levelsio/status/2131046128653390260). The Google stock line [S95] (https://x.com/levelsio/status/2131091147082915923) is his wish.
 - **2026-12-09.** Do not turn the loop line [S88] (https://x.com/levelsio/status/2130376967275131101) into an unattended business. No MRR in this window [S90] (https://x.com/levelsio/status/2130305854050349109). The Manus month is a sponsor gift [S89] (https://x.com/levelsio/status/2130346788460904645), not a price to copy.
@@ -178,6 +183,7 @@ status: verified
 - **Board eligibility:** master (long track record in solo leverage), startup (core expertise), automation (zero-employee ops). Not ai-engineering (uses AI tools but no AI-systems depth shown) nor creator (huge audience, but no teachable creator method was extracted here).
 
 ## I. Profile evolution
+- **2026-12-14.** Before, no MRR and a Stripe summary with no new figure [S101]. After, still no MRR. The hard part is audience, distribution, network effects, and capital [S104] (https://x.com/levelsio/status/2131999562726584710). The solved line is not restated.
 - **2026-12-13.** Before, distribution over building, and no MRR [S99]. After, capped at 50, still no MRR. The Stripe line names no new figure [S101] (https://x.com/levelsio/status/2131681514052374773). The solved line is not restated.
 - **2026-12-12.** Before, software solved, his reading, and no MRR [S94] [S92]. After, capped at 50. Anyone can build, so work is distribution and content [S99] (https://x.com/levelsio/status/2131455836811821415). The below-$5M line is his reading of unread Stripe data, not his MRR [S98] (https://x.com/levelsio/status/2131462004338815264). The solved line is not withdrawn.
 - **2026-12-11.** Before, no MRR [S90]. After, still no MRR. The new line is distribution over building, as he reads a 2022 chat [S94] (https://x.com/levelsio/status/2131056881653387642), next to a 1 million follower count that is his [S92] (https://x.com/levelsio/status/2131046128653390260). Capped at 50.
@@ -203,6 +209,7 @@ status: verified
 - **2026-11-29.** Before, the handoff to X had no receipt [S31], and the false-positive line was 4 on about 4000 [S26]. After, the count is 5 and the stated rate is 0.01% [S32], without a new denominator. He clarifies that he is not against automation [S33]. What "that" was in [S31] is still not defined by these posts. No receipt is in this window.
 
 ## Changelog
+- **2026-12-14.** Not the build anymore: audience, distribution, network effects, capital [S104] (https://x.com/levelsio/status/2131999562726584710). A wiped-them-out line names no product and no dollar [S105] (https://x.com/levelsio/status/2132146306668007567). No MRR. This window was not capped.
 - **2026-12-13.** Capped at 50. No MRR. Stripe summary, parent not fetched, not his MRR [S101] (https://x.com/levelsio/status/2131681514052374773). Astra video question [S102] (https://x.com/levelsio/status/2131642097451282885). Blender shock [S103] (https://x.com/levelsio/status/2131645948422238217). The solved line is not restated.
 - **2026-12-12.** Capped at 50. No MRR. Post-AGI skillset [S97] (https://x.com/levelsio/status/2131471380210450634). Stripe below $5M is his reading, page not fetched, not his MRR [S98] (https://x.com/levelsio/status/2131462004338815264). Work shifts to distribution [S99] (https://x.com/levelsio/status/2131455836811821415). The long-attention line is an article summary, adoption uncertain [S100] (https://x.com/levelsio/status/2131469812996202830).
 - **2026-12-11.** Capped at 50. No MRR. 1 million followers, his count [S92] (https://x.com/levelsio/status/2131046128653390260). Honest-opinion advice [S93] (https://x.com/levelsio/status/2131048571365712022). Software solved, his reading [S94] (https://x.com/levelsio/status/2131056881653387642).

@@ -8,7 +8,7 @@ other_identities: [https://github.com/davidondrej, https://www.youtube.com/@Davi
 website: https://www.cloudroom.dev
 organization: Cloudroom
 role: Founder (self-described "founder of Cloudroom" on GitHub)
-research_date: 2026-12-13
+research_date: 2026-12-14
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: verified
 - **Projects:** Cloudroom (~1.8K★), skills (~4.4K★), superbot (self-hosted assistant), autogit [S2][S3].
 
 ## C. Core philosophy
+- **2026-12-14.** Before, a reply said we were all lied to and the parent was not fetched [S64]. After, he says one of the worst frictions with Antigravity [S65] (https://x.com/DavidOndrej1/status/2132117926262300678). The image was not read. The never-says-no ad is not restated and is not withdrawn. [observed statement]
 - **2026-12-13.** Before, open weight models are free speech [S62]. After, he does not restate that line. A reply says we were all lied to [S64] (https://x.com/DavidOndrej1/status/2131678913776750932). The parent was not fetched. What the lie is is uncertain. The other rows are short agreements. The never-says-no ad is not restated and is not withdrawn. [observed statement]
 - **2026-12-12.** Before, he said Neon is winning [S61]. After, he does not restate that line. He says open weight models are free speech [S62] (https://x.com/DavidOndrej1/status/2131424470564852040). He says the Opus 5.5 release was deadly for Codex [S63] (https://x.com/DavidOndrej1/status/2131325245529395249). The images were not read. A first-impressions post is a video link and the video was not fetched. The never-says-no ad is not restated and is not withdrawn. The other rows are short replies. [observed statement]
 - **2026-12-11.** Before, Neon was becoming the first choice because Claude is too restrictive [S58]. After, he says this is why Neon is winning [S61] (https://x.com/DavidOndrej1/status/2130788578263454146). The parent was not fetched. He promotes Director as free, open source, and any harness [S60] (https://x.com/DavidOndrej1/status/2130755835739386045). The page was not fetched. That is a promo. The never-says-no ad is not in this window and is not withdrawn. [observed statement]
@@ -99,6 +100,7 @@ status: verified
 - **Cost:** time. **Complexity:** low. **Risks:** slow feedback if channel is wrong; switch only after a set period. **Metric:** qualified conversations/week, paying users.
 
 ## F. Evidence summary
+- **2026-12-14 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 314 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. The image was not read.
 - **2026-12-13 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 312 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 309 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 17 posts (17 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 302 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped. The never-says-no ad is not withdrawn.
@@ -145,6 +147,7 @@ status: verified
 - **Board eligibility:** ai-engineering (harness tooling), creator (large YouTube education business, self-reported). Not startup (revenue unverified), not master.
 
 ## I. Profile evolution
+- **2026-12-14.** An Antigravity friction line, image not read [S65] (https://x.com/DavidOndrej1/status/2132117926262300678). The never-says-no ad is not withdrawn.
 - **2026-12-13.** Before, open weights are free speech [S62]. After, he does not restate it. We were all lied to, parent not fetched, object uncertain [S64] (https://x.com/DavidOndrej1/status/2131678913776750932). The never-says-no ad is not withdrawn.
 - **2026-12-12.** Before, Neon is winning [S61]. After, he does not restate it. Open weight models are free speech [S62] (https://x.com/DavidOndrej1/status/2131424470564852040). Opus 5.5 was deadly for Codex, his words [S63] (https://x.com/DavidOndrej1/status/2131325245529395249). The never-says-no ad is not withdrawn.
 - **2026-12-11.** Before, Neon was the first choice inside Cloudroom [S58]. After, Neon is winning, parent not fetched [S61] (https://x.com/DavidOndrej1/status/2130788578263454146). The never-says-no ad is not withdrawn.
@@ -169,6 +172,7 @@ status: verified
 - **2026-11-29.** Before, he said frontier models are refusing [S20] and that he is focused on Cloudroom [S22], and the never-says-no ad [S16] was still up. After, the new claim is a 9x multi-account line and a verdict that OpenAI is losing [S23]. The sandbox line is repeated [S24]. The never-says-no ad is not withdrawn.
 
 ## Changelog
+- **2026-12-14.** One of the worst frictions with Antigravity, image not read [S65] (https://x.com/DavidOndrej1/status/2132117926262300678). The never-says-no ad is not withdrawn.
 - **2026-12-13.** We were all lied to, parent not fetched [S64] (https://x.com/DavidOndrej1/status/2131678913776750932). The never-says-no ad is not withdrawn. Open-weights-as-speech is not restated.
 - **2026-12-12.** Open weights are free speech [S62] (https://x.com/DavidOndrej1/status/2131424470564852040). Opus 5.5 versus Codex [S63] (https://x.com/DavidOndrej1/status/2131325245529395249). The never-says-no ad is not withdrawn. Neon-is-winning is not restated.
 - **2026-12-11.** Director, 100% free, page not fetched [S60] (https://x.com/DavidOndrej1/status/2130755835739386045). Neon is winning [S61] (https://x.com/DavidOndrej1/status/2130788578263454146). Never-says-no ad not withdrawn.

@@ -2506,3 +2506,63 @@
   excerpt: the team is gonna take me out back and snatch my twitter badge someday soon
   original: true
   confidence: low
+- id: R-107
+  url: https://x.com/championswimmer/status/2132134937172038057
+  author: "Arnav Gupta"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says duckparq is ready for getting started: logs, traces, metrics, and gauges for small side projects, one service plus one bucket, and an agent can install it on Railway, Fly, or elsewhere via Kubernetes or Docker Compose. His project. Not an MRR. Not a procedure copied here."
+  excerpt: "duckparq is ready for getting started"
+  original: true
+  confidence: high
+- id: R-108
+  url: https://x.com/championswimmer/status/2132135463766970670
+  author: "Arnav Gupta"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says if you know the words Prometheus and Grafana you should not use duckparq, and that it is for people who do not want to understand that infra. That audience split is his."
+  excerpt: "you should not! if you even know the words Prometheus and Grafana, this is probably not for you."
+  original: true
+  confidence: high
+- id: R-109
+  url: https://x.com/championswimmer/status/2132156120135262415
+  author: "Arnav Gupta"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says duckparq will not take billions of events per hour, that it can do millions per hour, and that a later move to Datadog or any OTEL setup is a URL change. Those rates are his. Not a title."
+  excerpt: "it can do millions/hr. it will not scale to hyperscale consumer apps. it is for small projects."
+  original: true
+  confidence: high
+- id: R-110
+  url: https://x.com/championswimmer/status/2132129135065514410
+  author: "Arnav Gupta"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "Replying to Theo, he says people want compatibility and it works, not the performance, and that he SSH'd into a home box from a flight messaging-only plan because port 22 was not blocked, while T3, Rex, Mosh, and ET did not connect. That account is his. No job title."
+  excerpt: "The performance is not why people want it. The compatibility and \"it works\""
+  original: true
+  confidence: high
+- id: R-111
+  url: https://x.com/championswimmer/status/1071438100121952256
+  author: "Arnav Gupta"
+  published: '2018-12-08'
+  researched: '2026-12-14'
+  type: x_post
+  description: "A deepen post from 2018-12-08 points at TypeScript and Vuex modules. It is history. It does not state a current title and does not close the Meta gap."
+  excerpt: "See the advantages (type safety, refactoring) that #Typescript provides, if you create your #Vuex modules using Typescript."
+  original: true
+  confidence: high
+- id: R-112
+  url: https://x.com/championswimmer/status/2132145032333287738
+  author: "Arnav Gupta"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "A reply calls this a glorious era of unscalable personal software. No job title. He stays partial."
+  excerpt: "glorious era of unscaleable \"personal software\""
+  original: true
+  confidence: high

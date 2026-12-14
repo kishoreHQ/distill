@@ -8,7 +8,7 @@ other_identities: ["https://juliangoldie.com", "https://www.skool.com/ai-seo-wit
 website: "https://juliangoldie.com"
 organization: "Goldie Agency Limited (self-described)"
 role: "Founder (self-described)"
-research_date: 2026-12-13
+research_date: 2026-12-14
 confidence: "medium"
 account_type: "person"
 primary_domain: "content-creation"
@@ -32,6 +32,7 @@ status: "verified"
 - **Products:** Polar Rank (AI SEO SaaS, $99/mo after trial) [S16], Backlink Gameplan service, paid communities, book "Link Building Mastery" [S17].
 
 ## C. Core philosophy (supported)
+- **2026-12-14.** Before, no rankings or income were guaranteed, and a $39 a month sale was his price [S120][S121]. After, he says no AI can promise you income [S123] (https://x.com/JulianGoldieSEO/status/2132134705751380124). He again tells people to start a faceless short-video page [S124] (https://x.com/JulianGoldieSEO/status/2132225296644690121). He says he is a millionaire [S125] (https://x.com/JulianGoldieSEO/status/2132179998458958131). Member figures in the thread, including a $2,000 sponsored video, a $5K training, a deal just over $4K, $15K, and a $4,000 website plus $30 a month hosting, are his reports of other people. They are not opportunities and not Kishore's revenue. The collection was capped at 50. [observed statement]
 - **2026-12-13.** The collection was capped at 50, so missing older posts are not silence. Before, the no-promise line was not in the window and was not withdrawn [S114]. After, the line is in this window. He writes that no rankings or income are guaranteed [S120] (https://x.com/JulianGoldieSEO/status/2131832711576944780). He also prices AI Profit Boardroom at $39 a month, 43 percent off, locked in for life [S121] (https://x.com/JulianGoldieSEO/status/2131752248757858788). Those prices are his. A stage says to check every page before it goes live [S122] (https://x.com/JulianGoldieSEO/status/2131878009418232203). Those prompts are not opportunities. [observed statement]
 - **2026-12-12.** The collection was capped at 50, so missing older posts are not silence. Before, a hook said Grok Bot can reach a first 1,000 subscribers, and the no-promise line was not in that window [S111]. After, he does not restate that hook. He lists 6 stages for building AI agents for small businesses, and a stage says anything unsure goes to a person [S113] (https://x.com/JulianGoldieSEO/status/2131515620529442993) [S114] (https://x.com/JulianGoldieSEO/status/2131515621208945092). Another thread says Claude can take a beginner to a first 5 paying clients [S115] (https://x.com/JulianGoldieSEO/status/2131470322037875195). He names Rank OS as a connector Kasra Dash built, and a later line says to check every fact yourself [S116] (https://x.com/JulianGoldieSEO/status/2131383069462704595) [S117] (https://x.com/JulianGoldieSEO/status/2131383073283641515). He does not say he built Rank OS. A stage says charge monthly [S119] (https://x.com/JulianGoldieSEO/status/2131515621947146464). An ecom thread repeats the never-struggle hook [S118] (https://x.com/JulianGoldieSEO/status/2131379725616443830). The no-promise line is not in this window and is not withdrawn. Those prompts are not opportunities. Voice is numbered stages plus a funnel link. [observed statement]
 - **2026-12-11.** The collection was capped at 50. Before, one result was not a promise [S94]. After, that line is not in this window and is not withdrawn. He says Grok Bot can take a channel to its first 1,000 subscribers [S111] (https://x.com/JulianGoldieSEO/status/2131107934189072407). He states 279 Polar Rank audits and 1 in 4 missing from answers [S112] (https://x.com/JulianGoldieSEO/status/2130995805570167032). Those figures are his. Those prompts are not opportunities. [observed statement]
@@ -55,6 +56,7 @@ status: "verified"
 - **AI agents:** human approval gate before agents build/publish [S9]; shared notes vault as agent context [S10].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-14.** Numbered hustles next to his own no-promise line [S123][S125] (https://x.com/JulianGoldieSEO/status/2132134705751380124). Capped at 50. Not opportunities.
 - **Tools, 2026-12-13.** Polar Rank and Claude are still the funnel. The human check is check every page [S122] (https://x.com/JulianGoldieSEO/status/2131878009418232203). The $39 price is his [S121]. Capped at 50. Not an opportunity.
 - **Tools, 2026-12-11.** Grok Bot subscriber prompts [S111] (https://x.com/JulianGoldieSEO/status/2131107934189072407). Polar Rank audit counts [S112] (https://x.com/JulianGoldieSEO/status/2130995805570167032). Not opportunities. Capped at 50.
 - **Tools, 2026-12-09.** Rank OS and Polar Rank MCP are named inside funnels [S109] (https://x.com/JulianGoldieSEO/status/2130313616977236043) [S110] (https://x.com/JulianGoldieSEO/status/2130292561663390120). The prompts are not a playbook for this repo. Capped at 50.
@@ -94,6 +96,7 @@ status: "verified"
 - **Risks:** thin/AI-spam content penalties; link schemes violating Google policies; unverified claims of 55x growth [S1]. **Success metric:** Search Console clicks & impressions vs a 90-day baseline.
 
 ## F. Evidence summary
+- **2026-12-14 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 1367 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. The collection was capped at 50. The prompts are not opportunities.
 - **2026-12-13 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 1317 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z. Capped at 50.
 - **2026-12-12 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 1267 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z. The collection was capped at 50.
 - **2026-12-11 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 1217 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. The collection was capped at 50. The no-promise line is not in this window and is not withdrawn.
@@ -122,6 +125,7 @@ status: "verified"
 - **Disagreement with others:** contrasts with evidence-first technical advisors (e.g., Pavan Belagatti, Neo Kim) who teach mechanisms rather than income claims.
 
 ## H. Practical applications for Kishore
+- **2026-12-14.** The no-promise line is in this capped window [S123]. The member dollar stories are not a plan.
 - **2026-12-13.** The no-income line is in this window [S120]. The $39 sale is his price [S121]. Those prompts are not opportunities.
 - **2026-12-11.** Do not follow the subscriber prompts [S111] (https://x.com/JulianGoldieSEO/status/2131107934189072407). They are not opportunities. The no-promise line is not withdrawn.
 - **2026-12-09.** Do not treat the click counts [S108] (https://x.com/JulianGoldieSEO/status/2130315426991321418) or the Rank OS prompt [S109] (https://x.com/JulianGoldieSEO/status/2130313616977236043) as a plan. The no-promise line is not in this window and is not withdrawn. Those prompts are not opportunities.
@@ -141,6 +145,7 @@ status: "verified"
 - **Board eligibility:** creator (distribution/funnel tactics), automation (agent-based SEO ops). Excluded from master/startup: business claims not independently verifiable.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-14.** Before, no rankings or income were guaranteed [S120]. After, no AI can promise income [S123] (https://x.com/JulianGoldieSEO/status/2132134705751380124), next to a faceless-page prompt [S124]. Not opportunities.
 - **2026-12-13.** Before, the no-promise line was absent and not withdrawn [S114]. After, capped at 50, the line is present [S120] (https://x.com/JulianGoldieSEO/status/2131832711576944780). $39 a month is his price [S121] (https://x.com/JulianGoldieSEO/status/2131752248757858788). Those prompts are not opportunities.
 - **2026-12-12.** Before, the 1,000-subscriber hook and no no-promise line in that window [S111]. After, capped at 50 again. Unsure answers go to a person [S114] (https://x.com/JulianGoldieSEO/status/2131515621208945092). Charge monthly is a stage, not his revenue [S119] (https://x.com/JulianGoldieSEO/status/2131515621947146464). The no-promise line is not withdrawn. Those prompts are not opportunities.
 - **2026-12-11.** Before, one result was not a promise [S94]. After, that line is absent and not withdrawn. New hooks are a first 1,000 subscribers [S111] (https://x.com/JulianGoldieSEO/status/2131107934189072407). Capped at 50.
@@ -164,6 +169,7 @@ status: "verified"
 - **2026-11-29.** Before, he listed faceless accounts as hype [S27] and also told people to skip SaaS and client work and build a faceless page [S28]. After, a reply says SaaS is not going anywhere [S32], a thread says Google cares about the best answer rather than the faceless setup [S33], and the income list still includes a faceless channel [S35]. The disclaimer is repeated [S34]. The conflict is not resolved. The 90-day claim [S36] sits next to that disclaimer.
 
 ## Changelog
+- **2026-12-14.** No AI can promise income [S123] (https://x.com/JulianGoldieSEO/status/2132134705751380124). A faceless short-video page is the prompt again [S124] (https://x.com/JulianGoldieSEO/status/2132225296644690121). A millionaire line is his claim [S125]. Capped at 50. Not opportunities.
 - **2026-12-13.** Capped at 50. No rankings or income are guaranteed [S120] (https://x.com/JulianGoldieSEO/status/2131832711576944780). $39 a month, 43 percent off, his price [S121] (https://x.com/JulianGoldieSEO/status/2131752248757858788). Check every page before it goes live [S122] (https://x.com/JulianGoldieSEO/status/2131878009418232203). Those prompts are not opportunities.
 - **2026-12-12.** Capped at 50. Agent stages, a person for unsure answers [S113] [S114] (https://x.com/JulianGoldieSEO/status/2131515621208945092). Claude-to-5-clients hook [S115] (https://x.com/JulianGoldieSEO/status/2131470322037875195). Rank OS is Kasra Dash's connector, in his words [S116] (https://x.com/JulianGoldieSEO/status/2131383069462704595). Check facts yourself [S117] (https://x.com/JulianGoldieSEO/status/2131383073283641515). Charge monthly is not revenue [S119] (https://x.com/JulianGoldieSEO/status/2131515621947146464). The no-promise line is not in this window and is not withdrawn.
 - **2026-12-11.** Capped at 50. No-promise line not in the window and not withdrawn. Grok Bot to 1,000 subscribers [S111] (https://x.com/JulianGoldieSEO/status/2131107934189072407). 279 audits, 1 in 4 [S112] (https://x.com/JulianGoldieSEO/status/2130995805570167032).

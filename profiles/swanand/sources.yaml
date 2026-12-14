@@ -348,3 +348,13 @@
   excerpt: What are you folks using Instinct or Muse or Dots for?
   original: true
   confidence: medium
+- id: S36
+  url: https://x.com/_swanand/status/2132009109876781201
+  author: "Swanand"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He thanks Hans Zimmer and says Dune 2 was even better. No surname. Not promoted."
+  excerpt: "Huge thanks in part to Hans Zimmer. Dune 2 was even better!"
+  original: true
+  confidence: high

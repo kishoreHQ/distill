@@ -8,7 +8,7 @@ other_identities: ["https://github.com/pavanbelagatti", "https://www.youtube.com
 website: "https://www.youtube.com/@pavanbelagatti"
 organization: "Port (port.io)"
 role: "Agentic Engineering Advocate / Developer Advocate"
-research_date: 2026-12-13
+research_date: 2026-12-14
 confidence: "high"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -25,12 +25,14 @@ status: "verified"
 - **Location:** Bengaluru (LinkedIn summary [S16]). **Confidence:** high.
 
 ## B. Expertise map
+- **2026-12-14.** A 2027 factory line, and the misconception text is not in the post [S58]. No gate count.
 - **Primary:** agentic engineering for the SDLC — harness engineering, AI software factories, spec-driven development [S1][S2][S5].
 - **Secondary:** RAG/vector DBs/LangChain/LangGraph tutorials (2024-25) [S12][S14]; DevOps/platform engineering; developer content (X Articles, DEV, DZone, YouTube) [S18].
 - **Projects:** 225 public tutorial repos [S15]; "AI Software Factory" reference build [S2].
 - **Communities:** Bengaluru AI meetups ("Build with AI"), DevRel/DevOps audiences.
 
 ## C. Core philosophy
+- **2026-12-14.** Before, production, security, and customer data needed a human, and autonomy should follow the risk [S54]. Agents should not weaken tests [S55]. After, he does not restate that gate. He says developers who do not understand an AI software factory might have a hard time in 2027, and that there is a huge misconception [S58] (https://x.com/Pavan_Belagatti/status/2132155076273955164). The misconception text is not in the post. No gate count. Humans-stay is not restated and is not withdrawn. He works at Port. [observed statement]
 - **2026-12-13.** Before, he restated a human gate on the plan and named Factory Lines, with no gate count [S51]. After, he says low-risk reversible actions can run inside guardrails, and that production availability, security, and customer data need a human [S54] (https://x.com/Pavan_Belagatti/status/2131625687794798612). Autonomy should follow the risk of the action, not the capability of the agent. Agents should not weaken tests or acceptance criteria [S55] (https://x.com/Pavan_Belagatti/status/2131626849130459615). A verification agent should use independent signals, and agreement is not recovery [S57] (https://x.com/Pavan_Belagatti/status/2131626177467187627). A 2027 comparison says an assistant pull request is not a complete SDLC cycle [S56] (https://x.com/Pavan_Belagatti/status/2131799195485118701). The guide page was not fetched. No gate count. Humans-stay is not withdrawn. He works at Port. [observed statement]
 - **2026-12-12.** Before, the full notes restated human oversight and humans at critical stages, and he did not set a gate count [S48] [S49]. After, the full note says the plan needs human approval, that a human gate is important, and that a developer can take over in the IDE with the execution history [S51] (https://x.com/Pavan_Belagatti/status/2131424328906645599). He names Port Factory Lines as the layer that enforces stages, checkpoints, and guardrails. He does not set a gate count. He says agentic engineering is humans defining intent and boundaries, not handing everything to AI [S53] (https://x.com/Pavan_Belagatti/status/2131263624597704914). He works at Port. The guide pages were not fetched. [observed statement]
 - **2026-12-11.** Before, he called a software factory a deterministic orchestrator and did not restate the human on the merge [S46]. After, the full notes restate human oversight. Six blocks include governance and human oversight [S48] (https://x.com/Pavan_Belagatti/status/2131028658576085067). A factory uses humans at critical stages and does not eliminate CI/CD [S49] (https://x.com/Pavan_Belagatti/status/2130703687400181871). He does not set a gate count. He relays Uber's Minion at 15% of monthly PRs [S50] (https://x.com/Pavan_Belagatti/status/2130960680824209454). That figure is theirs, as he states it. The merge sentence is not quoted again and is not withdrawn. [observed statement]
@@ -54,6 +56,7 @@ status: "verified"
 - **Careers:** devs should move to building agents/workflows, FDE-type roles [S9].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-14.** A question title, then a 2027 difficulty line, and the misconception is off-post [S58] (https://x.com/Pavan_Belagatti/status/2132155076273955164).
 - **Tools, 2026-12-13.** No new gate count. Independent verification signals [S57] (https://x.com/Pavan_Belagatti/status/2131626177467187627). Assistant versus CI/CD versus factory [S56] (https://x.com/Pavan_Belagatti/status/2131799195485118701). He says the Port platform can show one of the cases. The page was not fetched.
 - **Tools, 2026-12-12.** Port Factory Lines, his employer's feature, stages and guardrails with agents inside a stage [S51] (https://x.com/Pavan_Belagatti/status/2131424328906645599). The page was not fetched.
 - **Tools, 2026-12-11.** Six factory blocks, human oversight included [S48] (https://x.com/Pavan_Belagatti/status/2131028658576085067). Humans at critical stages [S49] (https://x.com/Pavan_Belagatti/status/2130703687400181871). No gate count.
@@ -92,6 +95,7 @@ status: "verified"
 - **Cost:** low. **Complexity:** medium. **Metric:** change-failure rate.
 
 ## F. Evidence summary
+- **2026-12-14 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 172 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. No gate count.
 - **2026-12-13 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 171 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 160 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 156 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped. Human oversight is restated. No gate count.
@@ -119,6 +123,7 @@ status: "verified"
 - **Provocative framings** ("DevOps is dead") [S6] are marketing hooks; his substantive position is "agentic DevOps augments DevOps" [S6][S7].
 
 ## H. Practical applications for Kishore
+- **2026-12-14.** The 2027 line is his [S58]. No gate count. It is not a rate.
 - **2026-12-13.** The usable gate is the risk of the action. Production, security, and customer data stay behind a human [S54]. Do not let the agent edit the tests that judge it [S55]. Not a rate.
 - **2026-12-11.** Keep a human at the critical stage [S49] (https://x.com/Pavan_Belagatti/status/2130703687400181871). The 15% line [S50] (https://x.com/Pavan_Belagatti/status/2130960680824209454) is Uber's, as he relays it. No gate count.
 - **2026-12-09.** The orchestrator sentence [S46] (https://x.com/Pavan_Belagatti/status/2130161791904977099) does not withdraw the human on the merge [S42]. Do not drop the gate because this post cuts off. He works at Port. That is a conflict.
@@ -136,6 +141,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (harness/factory/RAG), automation (SDLC automation with human gates). Not creator (low engagement) or startup (no venture evidence).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-14.** Before, the human gate was tied to risk [S54]. After, that gate is not restated and is not withdrawn. The new line is a 2027 factory difficulty [S58] (https://x.com/Pavan_Belagatti/status/2132155076273955164).
 - **2026-12-13.** Before, a human gate on the plan [S51]. After, the gate is tied to risk, not to capability [S54] (https://x.com/Pavan_Belagatti/status/2131625687794798612). Tests should not be weakened by the agent that is graded on them [S55] (https://x.com/Pavan_Belagatti/status/2131626849130459615). No gate count.
 - **2026-12-12.** Before, humans at critical stages [S49]. After, a human gate on the plan, and Factory Lines [S51] (https://x.com/Pavan_Belagatti/status/2131424328906645599). No gate count. Not withdrawn.
 - **2026-12-11.** Before, the human on the merge was not restated [S46]. After, human oversight and humans at critical stages are in the full notes [S48] (https://x.com/Pavan_Belagatti/status/2131028658576085067) [S49] (https://x.com/Pavan_Belagatti/status/2130703687400181871). Not withdrawn.
@@ -158,6 +164,7 @@ status: "verified"
 - **2026-11-29.** Before, the curve ended at guardrails and evaluations [S22], and a hiring line was truncated [S23]. After, the new sentence is agentic engineering reshaping the SDLC [S24]. The file names are missing, so this does not replace [S22].
 
 ## Changelog
+- **2026-12-14.** Developers who do not understand an AI software factory might have a hard time in 2027, his line [S58] (https://x.com/Pavan_Belagatti/status/2132155076273955164). The misconception text is not in the post. No gate count. Humans-stay is not withdrawn.
 - **2026-12-13.** Human approval for production, security, and customer data [S54] (https://x.com/Pavan_Belagatti/status/2131625687794798612). Do not weaken tests [S55] (https://x.com/Pavan_Belagatti/status/2131626849130459615). Agreement is not recovery [S57] (https://x.com/Pavan_Belagatti/status/2131626177467187627). An assistant is not a full SDLC cycle [S56] (https://x.com/Pavan_Belagatti/status/2131799195485118701). No gate count.
 - **2026-12-12.** Human gate on the plan, Factory Lines, no gate count [S51] (https://x.com/Pavan_Belagatti/status/2131424328906645599). Humans define intent [S53] (https://x.com/Pavan_Belagatti/status/2131263624597704914).
 - **2026-12-11.** Human oversight is a factory block [S48] (https://x.com/Pavan_Belagatti/status/2131028658576085067). Humans at critical stages, CI/CD stays [S49] (https://x.com/Pavan_Belagatti/status/2130703687400181871). Uber Minion 15%, his relay [S50] (https://x.com/Pavan_Belagatti/status/2130960680824209454).

@@ -338,3 +338,53 @@
   excerpt: "way too little data to be correlated ofc."
   original: true
   confidence: high
+- id: S35
+  url: https://x.com/mckaywrigley/status/2132146535282675872
+  author: "Mckay Wrigley"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says GPT 6.3 Astra has by far the strongest AGI smell of the models, and that working with it feels warm and human. That ranking is his. The smile benchmark is his phrase, not a published bench."
+  excerpt: "gpt 6.3 astra has *by far* the strongest agi smell of all the models."
+  original: true
+  confidence: high
+- id: S36
+  url: https://x.com/mckaywrigley/status/2132149054268494005
+  author: "Mckay Wrigley"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says he is not a fan of /goal and similar modes, that they are an anti-pattern, and that a model of sufficient intelligence should keep working until done without a special mode. That is his. Not a procedure."
+  excerpt: "i'm not a fan of anything along the lines of /goal, etc.  imo it's an anti-pattern."
+  original: true
+  confidence: high
+- id: S37
+  url: https://x.com/mckaywrigley/status/2132149888674890147
+  author: "Mckay Wrigley"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says he is using a hack, a single JSON value isProjectComplete=false that the model must check every turn, and that it feels silly with a model this smart. That is his workaround. Not a procedure copied here."
+  excerpt: "i have a single json value of isProjectComplete=false that the model has to check at every turn."
+  original: true
+  confidence: high
+- id: S38
+  url: https://x.com/mckaywrigley/status/2132157791662112942
+  author: "Mckay Wrigley"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says his Neon usage has not been replaced, same with Fable and Opus, and that Astra has been purely additive. That mix is his."
+  excerpt: "my neon usage has not been replaced at all. same with fable/opus.  astra as been purely additive."
+  original: true
+  confidence: high
+- id: S39
+  url: https://x.com/mckaywrigley/status/2132150284118012230
+  author: "Mckay Wrigley"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says Fable is still a tad more creative at a core level, Astra is more capable of using creative tools, mixing them is good, and Opus and Neon still cook. That mix is his."
+  excerpt: "fable is still a tad more creative at a core level while astra is more capable of using creative tools."
+  original: true
+  confidence: high

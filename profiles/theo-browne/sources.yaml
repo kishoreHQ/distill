@@ -1211,3 +1211,63 @@
   excerpt: 'So I set up a cron to send a message to the thread every hour: "More bells."'
   original: true
   confidence: high
+- id: S122
+  url: https://x.com/theo/status/2132260064023261506
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says T3 Code should feel significantly faster on really long threads after days spent on the database layer, up to 137x faster to load on his real threads. That multiple is his. The collection was capped at 50. This does not settle telemetry."
+  excerpt: "Results are up to 137x faster to load on my real threads"
+  original: true
+  confidence: high
+- id: S123
+  url: https://x.com/theo/status/2132259332985356683
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says SSH the protocol is good, and SSH as a command you run to connect to remote agents is generally not good. That split is his. The collection was capped at 50."
+  excerpt: "SSH the protocol is good! SSH as a command you run to connect to your remote agents is, generally, very not good."
+  original: true
+  confidence: high
+- id: S124
+  url: https://x.com/theo/status/2132267825926660387
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says a thread issue should be about 30 percent better on the latest nightly, and that he is not stopping until 90 percent. Those percents are his. The collection was capped at 50."
+  excerpt: "Should be about 30% better on latest nightly. Not stopping until 90%!"
+  original: true
+  confidence: high
+- id: S125
+  url: https://x.com/theo/status/2132059846635889133
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says a plaintext instruction change is not worth worrying about, next to easier and scarier ways to get pwned. That judgment is his. Not a procedure. The collection was capped at 50. This does not settle telemetry."
+  excerpt: "A plaintext instruction change is not worth worrying about"
+  original: true
+  confidence: high
+- id: S126
+  url: https://x.com/theo/status/2132267208005050381
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-14'
+  researched: '2026-12-14'
+  type: x_post
+  description: "Replying to Arnav Gupta, he says a firewall bug is not just works, and that he made T3 Code's network layer after bad SSH experiences on flights. That is his. The collection was capped at 50."
+  excerpt: "A firewall bug isn't \"just works\" and 2. I made t3 code's network layer after crashing out over awful ssh experiences on flights"
+  original: true
+  confidence: high
+- id: S127
+  url: https://x.com/theo/status/2132243211842445459
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says T3 Code is probably not a great fit for someone until voice mode is 10x better. That multiple is his. The parent was not fetched. The collection was capped at 50."
+  excerpt: "it's probably not a great fit for him until we make voice mode 10x better"
+  original: true
+  confidence: high

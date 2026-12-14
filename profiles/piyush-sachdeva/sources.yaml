@@ -572,3 +572,53 @@
   excerpt: did set a goal for $1k mrr before 15th dec, achieved it 3 days before
   original: true
   confidence: medium
+- id: S58
+  url: https://x.com/techie_piyush/status/2132068023800324342
+  author: "Piyush Sachdeva"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says people say SaaS is dead, and points at people buying lifetime and yearly deals. The image was not read. The post states no dollar MRR. The product is not named in the text."
+  excerpt: "saas is dead they say, look at these people buying lifetime and yearly deals"
+  original: true
+  confidence: high
+- id: S59
+  url: https://x.com/techie_piyush/status/2132037971520213312
+  author: "Piyush Sachdeva"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says power of compounding, and that 4 months is all it took. The image was not read. No dollar figure is in the text."
+  excerpt: "Power of compounding: 4 months is all it took"
+  original: true
+  confidence: high
+- id: S60
+  url: https://x.com/techie_piyush/status/2132000210461319591
+  author: "Piyush Sachdeva"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He names Vercel, AWS Lambda, SQS, SNS, and MongoDB Atlas. A stack list. Not an MRR."
+  excerpt: "Vercel, aws lambda, sqs, sns , mongodb atlas etc"
+  original: true
+  confidence: high
+- id: S61
+  url: https://x.com/techie_piyush/status/2132189687704113282
+  author: "Piyush Sachdeva"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says image generation for carousels and reel covers is limited to 100 images a month even on the lifetime deal. That cap is his. No new MRR."
+  excerpt: "Image generations for carousels and reel covers are limited to 100 images per month even on the lifetime deal"
+  original: true
+  confidence: high
+- id: S62
+  url: https://x.com/techie_piyush/status/2132096136479748566
+  author: "Piyush Sachdeva"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says there is not much infra cost, and that he has AWS and Google Cloud startup credits. Those credits are his statement. Not an MRR."
+  excerpt: "Not much of infra cost or operative expenses, I have aws startup credits, google cloud startup credits etc"
+  original: true
+  confidence: high

@@ -950,3 +950,53 @@
   excerpt: 当前 yado 还非常初级
   original: true
   confidence: medium
+- id: S95
+  url: https://x.com/HiTw93/status/2132134802128355726
+  author: "Tw93"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He describes a 6-machine home fleet for agents, states GitHub Actions at $14.51 in the first 6 days and $1.68 in the next 3 days after moving CI home, and says uncertain work pauses for his approval. Those figures are his. His setup. Not a procedure copied here. No Mole dollar price. The free CLI is not restated. The collection was capped at 50."
+  excerpt: "GitHub Actions burned $14.51 (80% of my monthly quota) in the first 6 days"
+  original: true
+  confidence: high
+- id: S96
+  url: https://x.com/HiTw93/status/2132144807976054948
+  author: "Tw93"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says the cloud environment is still the best option in the end, and that he is not willing to go through too much trouble with it right now. That preference is his. The collection was capped at 50."
+  excerpt: "I still think the cloud environment is the best option in the end."
+  original: true
+  confidence: high
+- id: S97
+  url: https://x.com/HiTw93/status/2132011529755308197
+  author: "Tw93"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "A reply says to try MOLE90. The post states no dollar price. It is not a new Mole list price. The free CLI is not restated. The collection was capped at 50."
+  excerpt: "试试 MOLE90"
+  original: true
+  confidence: high
+- id: S98
+  url: https://x.com/HiTw93/status/2131995489843478720
+  author: "Tw93"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "A reply says Yado is still early and asks for feedback. No dollar price. The free CLI is not restated. The collection was capped at 50."
+  excerpt: "yado还很初级，欢迎给我反馈各种建议"
+  original: true
+  confidence: high
+- id: S99
+  url: https://x.com/HiTw93/status/2131955232355799228
+  author: "Tw93"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says a gifted Codex 200-dao plan expired, he tried a 20-dao plan, and he thinks the latest is better outside coding. Those prices are his. Not a Mole price. The collection was capped at 50."
+  excerpt: "就包了一个 20 刀的先试用了一下，感觉还不错，但我觉得它其实是在非 coding 领域更好。"
+  original: true
+  confidence: high

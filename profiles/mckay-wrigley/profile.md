@@ -8,7 +8,7 @@ other_identities: ["https://github.com/mckaywrigley", "https://www.mckaywrigley.
 website: "https://www.mckaywrigley.com"
 organization: "Takeoff AI (renamed MagicLearn per third-party source)"
 role: "Founder"
-research_date: 2026-12-05
+research_date: 2026-12-14
 confidence: "high"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -27,6 +27,7 @@ status: "verified"
 - **Research date:** 2026-11-24. **Confidence:** high (identity cross-linked X↔GitHub↔site).
 
 ## B. Expertise map
+- **2026-12-14.** Astra has the strongest AGI smell, his ranking [S35]. /goal is an anti-pattern [S36]. Astra is additive to Neon, Fable, and Opus [S38].
 - **Primary:** AI-assisted software building and teaching it (Cursor, Claude Code, Codex, agent SDKs) [S5][S6][S7][S12].
 - **Secondary:** AI education business (paid courses) [S23][S24]; AI-product/open-source builder (Chatbot UI) [S3][S21]; AI trend commentary.
 - **Technical:** full-stack JS/Next.js templates (mckays-app-template, 1.9k stars) [S21]; chat UIs; multi-agent coding workflows [S13]; MCP [S14].
@@ -35,6 +36,7 @@ status: "verified"
 - **Communities:** AI builders/vibe-coders, Cursor/Claude Code users.
 
 ## C. Core philosophy
+- **2026-12-14.** Before, he had no new rows on 2026-12-13, and the standing caution was that there was too little data to correlate a chart [S34]. After, he says GPT 6.3 Astra has by far the strongest AGI smell, and that collaborating with it feels warm and human [S35] (https://x.com/mckaywrigley/status/2132146535282675872). That ranking is his. He says /goal and similar modes are an anti-pattern, and that a model of sufficient intelligence should keep working until done without a mode being turned on [S36] (https://x.com/mckaywrigley/status/2132149054268494005). He describes a JSON flag the model must check every turn, and says the trick feels silly [S37] (https://x.com/mckaywrigley/status/2132149888674890147). That hack is not copied here. He says Fable is a tad more creative and Astra is more capable with creative tools, and that mixing them is good, while Opus and Neon still cook [S39] (https://x.com/mckaywrigley/status/2132150284118012230). Neon usage is not replaced, and Astra is purely additive [S38] (https://x.com/mckaywrigley/status/2132157791662112942). The warning about competing with the labs is not restated and is not withdrawn. [observed statement]
 - **2026-12-05.** A reply says there is way too little data to be correlated, and that he thinks a chart captures the mood of the last 30 days and the mood headed into 2027 [S34] (https://x.com/mckaywrigley/status/2129004677236986105). The parent was not fetched, so the chart is not stored. He does not restate the Cursor and Grok lines. The warning about competing with the labs is not withdrawn. [observed statement]
 - **2026-12-01.** Before, Cursor was a tool he recommended [S5]. After, he says the Cursor and Grok pairing now seems like a mistake, that the product does not need Grok at all, and that he wanted a world-class model-agnostic company that stayed independent [S28] (https://x.com/mckaywrigley/status/2127481992514334902). He says SpaceX is explicitly out of the frontier-model game, so the "new lab" vision never panned out, and he would prefer Cursor still independent [S29] (https://x.com/mckaywrigley/status/2127491674112971209). He says they are selling compute to competitors, which he says you do not do if you are trying to make the best model, and that Elon has said the Grok bot will use the best model regardless of provider, and that it is not Grok itself [S30] (https://x.com/mckaywrigley/status/2127497758303297931). The reply does not name the company in the stored text, and this repo did not check those remarks. He says he is not criticizing the SpaceX acquisition, that it was a swing worth taking, and that as a consumer he still wanted Cursor independent [S31] (https://x.com/mckaywrigley/status/2127487390357045713). He says they are barred from using OpenAI models specifically because of the SpaceX affiliation [S32] (https://x.com/mckaywrigley/status/2127500450266329515). That bar was not checked. He says people at Cursor are some of the most earnest people he has encountered in tech [S33] (https://x.com/mckaywrigley/status/2127484512229839114). The Neon note [S25] is not in this window. [observed statement]
 - **2026-11-29.** He says Neon feels like google-flavored Claude, fast and inexpensive, and that Google is so back [S25] (https://x.com/mckaywrigley/status/2126712755575255524). A reply says that experience seems to be the outlier and that many people find Neon very good but slow [S26] (https://x.com/mckaywrigley/status/2126729420815897032). Another reply says his own app uses a derivation of Pi as the harness [S27] (https://x.com/mckaywrigley/status/2126740989545242875). The warning about competing with labs is not in this window. [observed statement]
@@ -44,6 +46,8 @@ status: "verified"
 - **Monetization:** education + open-source credibility; early-customer pre-sales (raised $20k from customers before building out) [S1].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-14.** Astra, Fable, Opus, and Neon in one mix [S38] (https://x.com/mckaywrigley/status/2132157791662112942). /goal is an anti-pattern, in his words [S36] (https://x.com/mckaywrigley/status/2132149054268494005).
+- **Voice, 2026-12-14.** Superlatives and a joke benchmark about smiling while the model works [S35]. The lab warning is not in this window.
 - **Tools, 2026-12-05.** No new tool [S34]. The chart was not fetched.
 - **Tools, 2026-12-01.** He still names Cursor, and he says he wanted it to stay model-agnostic and independent of Grok [S28]. He says an OpenAI-model bar follows the SpaceX affiliation [S32]. That bar was not checked. Pi [S27] is not restated.
 - **Tools, 2026-11-29.** A derivation of Pi as the harness of his own app [S27]. No repo in the stored text.
@@ -83,6 +87,7 @@ status: "verified"
 - **Risks:** merge conflicts, token cost, silent quality loss. **Success metric:** wall-clock time per feature at equal defect rate.
 
 ## F. Evidence summary
+- **2026-12-14 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 117 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. This window was not capped. The new lead is Astra and a /goal objection. The lab warning is not withdrawn.
 - **2026-12-05 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 111 rows. Window 2026-12-03T22:20:29Z to 2026-12-05T00:20:29.539Z, collected 2026-12-05T00:20:29.539Z.
 - **2026-12-01 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 110 rows. Window 2026-11-29T22:12:00Z to 2026-12-01T00:12:30.525Z, collected 2026-12-01T00:12:30.525Z. The independence preference is his. The OpenAI-model bar was not checked.
 - **2026-11-29 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 98 rows. Window 2026-11-27T22:17:25Z to 2026-11-29T00:13:27.068Z, collected 2026-11-29T00:13:27.068Z.
@@ -95,6 +100,7 @@ status: "verified"
 - **Differs from others:** more maximalist than pragmatic voices (e.g. Pavan Belagatti's governance-first "software factory" framing).
 
 ## H. Practical applications for Kishore
+- **2026-12-14.** The AGI-smell line and the /goal objection are his taste [S35][S36]. They do not withdraw the warning about competing with the labs, and they are not a forecast.
 - **2026-12-05.** The too-little-data reply [S34] is his caution about a chart that was not fetched. It does not withdraw the warning about competing with the labs.
 - **2026-12-01.** His wish that Cursor had stayed independent [S28] is not a runbook and not a forecast, and it does not change the human merge gate for a Linux/DevOps operator.
 1. **AI income (content → product):** copy E1 for an Indian DevOps/AI audience: "capability-day" demos applied to DevOps tasks (k8s, Terraform), funnel to a low-price course or template.
@@ -104,6 +110,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (hands-on AI coding practice), creator (demo-driven audience growth), startup (customer pre-sales, edu business), master (frontier-capability outlook; weight as optimistic outlier).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-14.** Before, the last new line was too little data to correlate [S34]. After, Astra is additive and has the strongest AGI smell, his ranking [S35][S38] (https://x.com/mckaywrigley/status/2132146535282675872). /goal is an anti-pattern [S36] (https://x.com/mckaywrigley/status/2132149054268494005). The lab warning is not withdrawn.
 - **2026-12-05.** Before, he had no new rows on 2026-12-04, and the Cursor lines from 2026-12-01 stood [S28][S31]. After, he says there is too little data to correlate and that the mood runs into 2027 [S34]. The parent was not fetched. The lab warning is not withdrawn.
 - **2026-12-01.** Before, he praised Neon [S25] and used a Pi-derived harness [S27], and the warning not to compete with the labs stood [S9]. After, this window is about Cursor. He says the Grok pairing seems like a mistake and that he wanted Cursor independent and model-agnostic [S28], while also saying the acquisition was a swing worth taking [S31]. [S9] is not withdrawn. The OpenAI-model bar [S32] is his claim and was not checked.
 - **2020:** non-coder → founder raising from customers [S1].
@@ -114,6 +121,7 @@ status: "verified"
 - **2026-11-29.** Before, the standing lines were not to compete with the labs [S9] and a joke about approving a diff unread [S17]. After, he praises Neon [S25] and records that others find it slow [S26]. Those taste notes do not withdraw [S9] or adopt the joke.
 
 ## Changelog
+- **2026-12-14.** Astra has the strongest AGI smell, his ranking, and is additive to Neon, Fable, and Opus [S35][S38] (https://x.com/mckaywrigley/status/2132146535282675872). /goal is an anti-pattern [S36] (https://x.com/mckaywrigley/status/2132149054268494005). The lab warning is not withdrawn.
 - **2026-12-05.** Too little data to correlate, and a mood into 2027 [S34]. Parent not fetched. Lab warning not withdrawn.
 - **2026-12-01.** The Cursor-Grok pairing seems like a mistake to him; he wanted an independent model-agnostic Cursor [S28]. He is not criticizing the acquisition itself [S31]. The OpenAI-model bar is his and unchecked [S32].
 - **2026-11-29.** Neon praise [S25], with a slow-outlier reply [S26]. Pi harness on his own app [S27]. The lab-competition warning [S9] stands.

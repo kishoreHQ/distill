@@ -726,3 +726,55 @@
   evidence:
   - profile: gittrend
     source: S44
+
+- name: Astra selector volume
+  note: "Srinivas says GPT 6.3 Astra crossed 100B external tokens in a little over 24 hours on Perplexity, then 200B, at 2.5x the manual selector rate of Opus 5.5 [aravind-srinivas S111] [aravind-srinivas S112]. Those figures are his. Employer product. Not a procedure."
+  evidence:
+  - profile: aravind-srinivas
+    source: S111
+  - profile: aravind-srinivas
+    source: S112
+- name: T3 Code thread load
+  note: "Theo says T3 Code long threads load up to 137x faster after a database-layer change, on his real threads [theo-browne S122]. That multiple is his. The collection was capped at 50. This does not settle telemetry."
+  evidence:
+  - profile: theo-browne
+    source: S122
+- name: Home agent fleet
+  note: "Tw93 describes a 6-machine home fleet and states GitHub Actions at $14.51 then $1.68, and says uncertain work pauses for his approval [tw93 S95]. Those figures are his. His setup. Not a procedure copied here. The free CLI is not withdrawn."
+  evidence:
+  - profile: tw93
+    source: S95
+- name: duckparq
+  note: "Arnav says duckparq is ready for small projects, one service and one bucket, and that people who know Prometheus should not use it [arnav-gupta R-107] [arnav-gupta R-108]. Millions an hour, not billions, his rate [arnav-gupta R-109]. Not an MRR. Not a title."
+  evidence:
+  - profile: arnav-gupta
+    source: R-107
+  - profile: arnav-gupta
+    source: R-108
+  - profile: arnav-gupta
+    source: R-109
+- name: Serena
+  note: "An aggregator post says Serena gives agents symbol tools over MCP [x-githubprojects S79]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: x-githubprojects
+    source: S79
+- name: Argus
+  note: "An aggregator day list leads with Ray-lea/Argus, a Rust Windows task manager [gittrend S46]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: gittrend
+    source: S46
+- name: dontbemichael
+  note: "An aggregator post calls dontbemichael a local multi-agent harness for an existing Claude Code subscription [x-githubprojects S80]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: x-githubprojects
+    source: S80
+- name: strata
+  note: "An aggregator post calls strata a desktop app for local models, with no account [x-githubprojects S81]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: x-githubprojects
+    source: S81
+- name: Logfire
+  note: "An aggregator post says Logfire traces a Python app and can be queried with SQL, on OpenTelemetry [x-githubprojects S82]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: x-githubprojects
+    source: S82

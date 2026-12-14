@@ -8,7 +8,7 @@ other_identities: [https://ko-fi.com/githubprojects]
 website: https://ko-fi.com/githubprojects
 organization:            # unofficial; operator not identified
 role:
-research_date: 2026-12-13
+research_date: 2026-12-14
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -27,6 +27,7 @@ status: verified
 - Confidence: medium (account nature is clear; ownership unknown).
 
 ## B. Expertise map
+- **2026-12-14.** Serena, dontbemichael, strata, Logfire, and LangBot are feed items [S79][S80][S81][S82][S83]. Not procedures.
 - Function: curation of open-source repositories, increasingly AI/agent tools (in a 75-post sample, ~30 mention AI/agents/LLM/MCP/Claude; others: self-hosting/homelab, dev tools, media tools) [S3][S4][S5].
 - No first-party expertise, philosophy or products evidenced.
 
@@ -51,6 +52,7 @@ status: verified
 - No evidence found (aggregator). Implicit editorial stance: "open-source alternative to paid tool" [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-14.** Serena over MCP [S79] (https://x.com/GithubProjects/status/2132145024397877470). dontbemichael [S80]. strata [S81]. Logfire [S82]. LangBot [S83]. An unnamed push server [S84]. Repos were not fetched. Not procedures.
 - **Tools, 2026-12-13.** Detect It Easy, llm.asm, Anubis, Gear, and dsh-superagent [S74] [S75] [S76] [S77] [S78]. The repos were not fetched. Not procedures and not recommendations.
 - **Tools, 2026-12-12.** Names only. Repos not fetched. Not recommendations. HackBrowserData is not a procedure [S69] (https://x.com/GithubProjects/status/2131234319993815111).
 - **Tools, 2026-12-11.** Names from the feed only. Floorplan [S66] (https://x.com/GithubProjects/status/2131056646508208222). HappyWan price claim [S67] (https://x.com/GithubProjects/status/2130732993417555984).
@@ -83,6 +85,7 @@ status: verified
 - Success metric: % of surfaced tools Kishore actually trials.
 
 ## F. Evidence summary
+- **2026-12-14 refresh.** Appended 16 posts (16 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 312 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. Feed items, not procedures.
 - **2026-12-13 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 296 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 287 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 25 posts (25 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 275 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. Aggregator. Repos were not fetched.
@@ -145,6 +148,7 @@ status: verified
 - **2026-11-29.** Still an aggregator. No person to put on a board. The new names do not change that.
 
 ## Changelog
+- **2026-12-14.** Serena, dontbemichael, strata, Logfire, and LangBot are feed items [S79][S80][S81][S82][S83] (https://x.com/GithubProjects/status/2132145024397877470). Not procedures.
 - **2026-12-13.** Detect It Easy is a feed item, not a procedure [S74] (https://x.com/GithubProjects/status/2131562188364243330). llm.asm is not a procedure [S75] (https://x.com/GithubProjects/status/2131779615807164897). Anubis is not a procedure [S76] (https://x.com/GithubProjects/status/2131810570416640333). Gear [S77] (https://x.com/GithubProjects/status/2131675463731081574). dsh-superagent [S78] (https://x.com/GithubProjects/status/2131719469399773255).
 - **2026-12-12.** Hindsight [S68] (https://x.com/GithubProjects/status/2131282859356996077). LibreDesk [S70] (https://x.com/GithubProjects/status/2131228988811133411). LTX Desktop [S72] (https://x.com/GithubProjects/status/2131441394778825174). Projections [S73] (https://x.com/GithubProjects/status/2131381769626910813). Linger cuts off [S71] (https://x.com/GithubProjects/status/2131417482988810282). HackBrowserData is not a procedure [S69] (https://x.com/GithubProjects/status/2131234319993815111).
 - **2026-12-11.** Aggregator. Floorplan [S66] (https://x.com/GithubProjects/status/2131056646508208222). HappyWan $0.048 per second, the feed's price [S67] (https://x.com/GithubProjects/status/2130732993417555984).

@@ -780,3 +780,63 @@
   excerpt: dsh-superagent is a proactive coding agent for one GitHub repo
   original: true
   confidence: medium
+- id: S79
+  url: https://x.com/GithubProjects/status/2132145024397877470
+  author: "GitHub Projects Community"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "An aggregator post says Serena gives agents IDE-level symbol tools over MCP so renames are safer. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "Serena gives agents IDE-level symbol tools over MCP, so cross-file renames and refactors happen safely."
+  original: true
+  confidence: high
+- id: S80
+  url: https://x.com/GithubProjects/status/2132059218039775596
+  author: "GitHub Projects Community"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "An aggregator post calls dontbemichael a local multi-agent harness that works with an existing Claude Code subscription, MIT licensed. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "dontbemichael:  A local multi-agent harness that works with your existing Claude Code subscription"
+  original: true
+  confidence: high
+- id: S81
+  url: https://x.com/GithubProjects/status/2132059261320700327
+  author: "GitHub Projects Community"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "An aggregator post calls strata a desktop app for running models locally, with no account. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "strata: A desktop app for running AI models on your own machine"
+  original: true
+  confidence: high
+- id: S82
+  url: https://x.com/GithubProjects/status/2132030016041165138
+  author: "GitHub Projects Community"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "An aggregator post says Logfire traces a Python app and can be queried with SQL, on OpenTelemetry. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "Logfire traces your Python app and lets you query the data with SQL, built on OpenTelemetry."
+  original: true
+  confidence: high
+- id: S83
+  url: https://x.com/GithubProjects/status/2131991520089874450
+  author: "GitHub Projects Community"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "An aggregator post says LangBot runs AI bots across Slack, Discord, and Telegram from one dashboard. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "LangBot is an open-source project that runs AI bots across Slack, Discord, Telegram and more"
+  original: true
+  confidence: high
+- id: S84
+  url: https://x.com/GithubProjects/status/2132176228786585618
+  author: "GitHub Projects Community"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "An aggregator post describes a self-hosted server that sends push notifications from your own scripts. The product name is not in the post. The repo was not fetched. A feed item, not a recommendation."
+  excerpt: "A self-hosted server for sending yourself push notifications from your own scripts and apps."
+  original: true
+  confidence: high

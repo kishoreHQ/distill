@@ -392,3 +392,13 @@
   excerpt: Skills you delegate don't wait for you. They leave.
   original: true
   confidence: high
+- id: S40
+  url: https://x.com/mischavdburg/status/2132143534295662798
+  author: "Mischa van den Burg"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says a tab character you cannot see will cost 20 minutes on the CKA, and that the failure is whitespace rather than Kubernetes. The monitoring line is not restated."
+  excerpt: "A tab character you can't see will cost you 20 minutes on the CKA."
+  original: true
+  confidence: high

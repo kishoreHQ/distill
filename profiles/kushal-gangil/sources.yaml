@@ -841,3 +841,33 @@
   excerpt: Linux for DevOps (One visual at a time)
   original: true
   confidence: medium
+- id: S84
+  url: https://x.com/techyoutbe/status/2132101237906817040
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says they have crossed 49K sales/downloads. The image was not read. The product is not named in the text. That count is his. Not an MRR. Not a promotion."
+  excerpt: "We have crossed 49K sales/downloads"
+  original: true
+  confidence: high
+- id: S85
+  url: https://x.com/techyoutbe/status/2132124486615085124
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says if he learned DevOps from scratch in 2027 he would focus on Linux, Docker, Kubernetes, CI/CD, DevOps with AI, and DevSecOps, and he bundled visual notes. A guide promo. Not a promotion of research status."
+  excerpt: "Learn DevOps from scratch in 2027, I'd focus on these 6 skills."
+  original: true
+  confidence: high
+- id: S86
+  url: https://x.com/techyoutbe/status/2132115009497174262
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "A reply says close to AGI if it does like this. The parent was not fetched. Not a promotion."
+  excerpt: "Close to AGI if it do like this"
+  original: true
+  confidence: high

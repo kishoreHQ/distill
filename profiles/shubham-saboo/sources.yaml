@@ -761,3 +761,23 @@
   excerpt: We are doing a free AI Agent evals course with @kaggle in Jan.
   original: true
   confidence: high
+- id: S77
+  url: https://x.com/Saboo_Shubham_/status/2132011642829603281
+  author: "Shubham Saboo"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says to be delusional with prompts, and that a Gemini 4 Neon orchestrator with agent /swarms in Antigravity is all you need. That ranking is his. Employer product. The solved-software line is not restated."
+  excerpt: "Gemini 4 Neon orchestrator with agent /swarms in Antigravity is all you need."
+  original: true
+  confidence: high
+- id: S78
+  url: https://x.com/Saboo_Shubham_/status/2132014868324888907
+  author: "Shubham Saboo"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He tells an agent to delete half the codebase without breaking anything, to keep the work on a branch, and not to push anything to GitHub. That instruction is his. It is not a method copied here. The parent product is not named in the stored text."
+  excerpt: "You do not have to push anything on GitHub. Keep it on the branch."
+  original: true
+  confidence: high

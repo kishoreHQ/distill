@@ -729,3 +729,23 @@
   excerpt: I think they add complexity
   original: true
   confidence: medium
+- id: S73
+  url: https://x.com/systemdesignone/status/2132149070424617393
+  author: "Neo Kim"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He posts an AI agent engineering roadmap that starts with what an agent is versus a chatbot, and names when not to use agents. The tree continues past the excerpt. This file does not copy it as a curriculum. The DevOps-only line is not restated."
+  excerpt: "What an AI Agent Actually Is (vs Chatbot/Workflow)"
+  original: true
+  confidence: high
+- id: S74
+  url: https://x.com/systemdesignone/status/2132107825035784366
+  author: "Neo Kim"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says if he learned system design from scratch in 2027 he would not start with complex distributed systems, and he would start with 17 concepts. The concept names are in the following post. Fundamentals stay, in his words. The DevOps-only line is not restated."
+  excerpt: "If I had to learn system design from scratch in 2027, I wouldn't start with complex distributed systems."
+  original: true
+  confidence: high

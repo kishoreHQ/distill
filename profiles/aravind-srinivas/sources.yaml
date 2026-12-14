@@ -1105,3 +1105,63 @@
   excerpt: Perplexity Decider on NVIDIA NIM for developers and enterprises
   original: true
   confidence: high
+- id: S111
+  url: https://x.com/AravSrinivas/status/2131988660384076176
+  author: "Aravind Srinivas"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says GPT 6.3 Astra crossed 100B tokens of external usage in a little over 24 hours on Perplexity, and that users are explicitly picking it on the model selector. Those figures are his. He does not restate the irrelevant-video-model line. Employer product."
+  excerpt: "GPT 6.3 Astra has crossed 100B tokens (external usage) in a little over 24 hours on Perplexity."
+  original: true
+  confidence: high
+- id: S112
+  url: https://x.com/AravSrinivas/status/2132239372766646735
+  author: "Aravind Srinivas"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says the same usage crossed 200B, at 2.5x the rate of Opus 5.5 for manual model-selector picks. Those figures are his. Employer product. Not a procedure."
+  excerpt: "Crossed 200B now. 2.5x the rate of Opus 5.5 in terms of manual model selector picks."
+  original: true
+  confidence: high
+- id: S113
+  url: https://x.com/AravSrinivas/status/2132208094113579080
+  author: "Aravind Srinivas"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says Perplexity orchestrates a full 3D Gaussian Splat reconstruction of a home from 645 frames. Employer demo. Not a procedure."
+  excerpt: "it orchestrates a full 3D Gaussian Splat reconstruction of a home from 645 frames."
+  original: true
+  confidence: high
+- id: S114
+  url: https://x.com/AravSrinivas/status/2131920785006903591
+  author: "Aravind Srinivas"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says Computer reviewed its own work on a domino video, wrote a skill file, and generated one more video. Employer product. Not a procedure."
+  excerpt: "We made Computer review its own way work that produced the domino video, write a skill file and do one more."
+  original: true
+  confidence: high
+- id: S115
+  url: https://x.com/AravSrinivas/status/2132196662814892131
+  author: "Aravind Srinivas"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says there is a strong correlation between getting the best out of AIs and intellectual humility. That correlation is his. Not a measurement."
+  excerpt: "There's a strong correlation between those who know how to get out the best out of AIs and those who have intellectual humility."
+  original: true
+  confidence: high
+- id: S116
+  url: https://x.com/AravSrinivas/status/2132011505818505692
+  author: "Aravind Srinivas"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "A reply says a comparison would not be fair because of the defaults they had for Opus, and that Neon had to grow organically. The parent was not fetched. Those defaults are his account."
+  excerpt: "Wouldn't be a fair comparison because of the defaults we had for Opus. Neon had to grow organically"
+  original: true
+  confidence: high

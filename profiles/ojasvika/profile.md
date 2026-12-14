@@ -8,7 +8,7 @@ other_identities: [https://projectminimi.com]
 website: https://projectminimi.com
 organization: minimi (@minimi_ai / @project_minimi)
 role: Founder (self-described)
-research_date: 2026-12-13
+research_date: 2026-12-14
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -32,6 +32,7 @@ status: partial
 - **Community:** Bangalore founder scene (hosts in-person sessions) [S5].
 
 ## C. Core philosophy
+- **2026-12-14.** Before, a hero-section line and an unnamed product stated no surname [S33]. After, a cake question and a government launch-video line [S37][S38] (https://x.com/Ozacle23/status/2131981547582669301). No surname. She stays partial. Not promoted. [observed statement]
 - **2026-12-13.** Before, a work-agent question stated no surname [S32]. After, six daily rows still do not. One asks for five non-engineers in Bangalore with a Mac, and the sentence cuts off [S33] (https://x.com/Ozacle23/status/2131609250199945436). A deepen pass added 25 older posts, back to 2025-09-25. Winning products put the aha in the hero section [S34] (https://x.com/Ozacle23/status/1971992524488429614). She wants to take on a life-changing product and names none [S36] (https://x.com/Ozacle23/status/1971993806716497945). A we-are-building line names no product [S35] (https://x.com/Ozacle23/status/1973269228976480747). A Magicball tag does not say she owns it. No surname. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-12.** Before, a privacy video stated no surname [S30]. After, she asks for work agents people built and use daily, beyond inbox triage [S32] (https://x.com/Ozacle23/status/2131260979258462488). No surname. The other rows are short reactions and questions. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-11.** Before, she stated a store price and no surname [S28]. After, she says she made an honest video on how minimi handles privacy and data [S30] (https://x.com/Ozacle23/status/2131009352740082089). The video was not fetched. A deepen pass added 25 older posts, back to 2025-10-10. One of them is a hiring post [S31] (https://x.com/Ozacle23/status/1983243453111873899). Another says apps for everything become companions. None states a surname. She is not promoted. [observed statement]
@@ -51,6 +52,7 @@ status: partial
 - **Startups:** viral fundraising stories aren't copyable playbooks [S11].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-14.** A cake question and a launch-video line [S37][S38] (https://x.com/Ozacle23/status/2131991371448037535). No surname. Not promoted.
 - **Tools, 2026-12-13.** No named shipped product in the new rows. Hero-section aha [S34] (https://x.com/Ozacle23/status/1971992524488429614). Early access, product unnamed [S35] (https://x.com/Ozacle23/status/1973269228976480747).
 - **Tools, 2026-12-11.** minimi, a privacy video, page not fetched [S30] (https://x.com/Ozacle23/status/2131009352740082089). No surname.
 - **Tools, 2026-12-09.** No new tool and no minimi screen note. The prices are a shop receipt she states [S28] (https://x.com/Ozacle23/status/2130170693048517063).
@@ -82,6 +84,7 @@ status: partial
 - **Success metric:** onboarding completion rate; % "very disappointed" answers.
 
 ## F. Evidence summary
+- **2026-12-14 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 243 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. No surname. Not promoted.
 - **2026-12-13 refresh.** Appended 31 posts (6 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 239 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z. A deepen pass added 25 older posts, back to 2025-09-25.
 - **2026-12-12 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 208 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 51 posts (26 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 200 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z for daily rows. Deepen oldest 2025-10-10. Not promoted. No surname.
@@ -124,6 +127,7 @@ status: partial
 - **Board eligibility:** startup (early-stage, Indian consumer-AI founder perspective) — low weight. Not others.
 
 ## I. Profile evolution
+- **2026-12-14.** No surname in the new rows [S37][S38]. Not promoted.
 - **2026-12-13.** Before, no surname [S32]. After, still no surname. Deepen back to 2025-09-25. Not promoted. Bangalore ask cuts off [S33] (https://x.com/Ozacle23/status/2131609250199945436).
 - **2026-12-12.** Before, no surname [S30]. After, a question about work agents and still no surname [S32] (https://x.com/Ozacle23/status/2131260979258462488). Not promoted.
 - **2026-12-11.** Before, no surname [S28]. After, a minimi privacy video and a 2025 hiring post still state no surname [S30] (https://x.com/Ozacle23/status/2131009352740082089) [S31] (https://x.com/Ozacle23/status/1983243453111873899). Not promoted.
@@ -147,6 +151,7 @@ status: partial
 - **2026-11-29.** Before, the in-person session was already the method [S5][S12]. After, she repeats it [S14] and adds a hiring line against free work [S13]. A deepen pass with until_id 1983392670157549588 returned no older posts. She is not promoted. The surname is still not in the sources. Research status stays partial.
 
 ## Changelog
+- **2026-12-14.** A cake question and a launch-video line, no surname [S37][S38] (https://x.com/Ozacle23/status/2131981547582669301). She stays partial. Not promoted.
 - **2026-12-13.** No surname. Not promoted. Bangalore ask cuts off [S33] (https://x.com/Ozacle23/status/2131609250199945436). Hero-section aha [S34] (https://x.com/Ozacle23/status/1971992524488429614). Life-changing product, unnamed [S36] (https://x.com/Ozacle23/status/1971993806716497945). Deepen back to 2025-09-25.
 - **2026-12-12.** Work-agent question, no surname [S32] (https://x.com/Ozacle23/status/2131260979258462488). Not promoted.
 - **2026-12-11.** Not promoted. No surname. minimi privacy video [S30] (https://x.com/Ozacle23/status/2131009352740082089). Deepen back to 2025-10-10 includes a hiring post [S31] (https://x.com/Ozacle23/status/1983243453111873899).

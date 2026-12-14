@@ -8,7 +8,7 @@ other_identities: [https://t3.gg, https://github.com/t3dotgg, https://github.com
 website: https://t3.gg
 organization: T3 (t3.codes / t3.chat), Ping.gg
 role: CEO (self-described "Full time CEO @t3dotcodes & @t3dotchat")
-research_date: 2026-12-13
+research_date: 2026-12-14
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -25,6 +25,7 @@ status: verified
 - Research date 2026-11-24. Confidence: high.
 
 ## B. Expertise map
+- **2026-12-14.** T3 Code long-thread loads, up to 137x on his threads [S122]. SSH-as-command is not the protocol [S123]. Capped at 50.
 - **2026-12-13.** T3 Code 0.1.16, thread groups beta, sentence cuts off [S117]. Bellmore, an hourly cron [S121]. Capped at 50.
 - **Primary:** AI coding tools and agent harnesses — builds T3 Code, a multi-harness UI for Claude Code, Codex, Antigravity, etc. [S3][S4].
 - **Secondary:** developer content (YouTube/X) and monetized audience [S1][S14]; TypeScript/web stack and SaaS plumbing [S6].
@@ -33,6 +34,7 @@ status: verified
 - **Projects:** T3 Code [S3], T3 Chat [S1], create-t3-app (linked on t3.gg), UploadThing (named in [S6]), tstack [S5].
 
 ## C. Core philosophy
+- **2026-12-14.** Before, he was down nearly $1m on T3 Code and said free and open source is the core, and he did not restate borderline AGI [S118][S119]. After, he does not restate the loss or the AGI line. He says T3 Code should feel significantly faster on really long threads, up to 137x faster to load on his real threads [S122] (https://x.com/theo/status/2132260064023261506). That multiple is his. He says SSH the protocol is good and SSH as a command to remote agents is not [S123] (https://x.com/theo/status/2132259332985356683). A nightly should be about 30 percent better, and he is not stopping until 90 percent [S124] (https://x.com/theo/status/2132267825926660387). Those percents are his. He says a plaintext instruction change is not worth worrying about [S125] (https://x.com/theo/status/2132059846635889133). That judgment is his. Not a procedure. Replying to Arnav, a firewall bug is not just works, and he made the T3 Code network layer after bad flight SSH [S126] (https://x.com/theo/status/2132267208005050381). Voice mode is not a great fit until it is 10x better [S127] (https://x.com/theo/status/2132243211842445459). The parent was not fetched. The collection was capped at 50. This does not settle telemetry. [observed statement]
 - **2026-12-13.** The collection was capped at 50. Before, benchmarks did not matter to him and GPT-6.3 Astra was borderline AGI, his reading [S113]. After, he does not restate that reading. He says T3 Code 0.1.16 has 1,306 changes in 4 days and 143 contributors, and thread groups are beta [S117] (https://x.com/theo/status/2131866365023965508). Those counts are his. The notes cut off. He writes that he is down nearly $1m on T3 Code [S118] (https://x.com/theo/status/2131854663125434649). That loss is his, not revenue. Free and open source is at the core [S119] (https://x.com/theo/status/2131854453510910394). The parent of that yes was not fetched. He wants MCP server warnings gone because people will not fix auth [S120] (https://x.com/theo/status/2131704028816146645). Bellmore is a bells game driven by an hourly cron [S121] (https://x.com/theo/status/2131600272317468776). No ARR. That does not settle telemetry. The harness label is not withdrawn. [observed statement]
 - **2026-12-12.** The collection was capped at 50. Before, he listed harnesses among things people think about too much and did not withdraw the T3 Code harness label [S109]. After, he does not restate that list. He says he does not care what the benchmarks say and that GPT-6.3 Astra is borderline AGI to him [S113] (https://x.com/theo/status/2131475057386127556). That is his reading, not a proof. The post is blunt. It does not settle telemetry. He says he 3x'd a compute fleet and states 3 MacBooks, 3 gaming PCs, 4 Linux boxes, 15 office machines, and 6 in a closet [S114] (https://x.com/theo/status/2131490172814627134). Those counts are his. He introduces Slopwater, a browser game [S115] (https://x.com/theo/status/2131472985521607127). He says T3 Code is still like 30% of his timeline [S116] (https://x.com/theo/status/2131544821567566130). That percent is his. The harness label is not withdrawn. [observed statement]
 - **2026-12-11.** The collection was capped at 50. Before, he said you can call T3 Code a harness [S30] and that bespoke memory systems are cope [S79]. After, he lists compaction, memory systems, model routing, subagent roles, token efficiency, and harnesses as things people think about too much [S109] (https://x.com/theo/status/2131135651471057027). He does not say T3 Code is not a harness. That label is not withdrawn. He says using local models to code is stupid [S110] (https://x.com/theo/status/2131151959315148970). That is his. He says Google sign-in to OpenCode, Hermes, OpenClaw, and Pi has a big catch, and the catch is not in the text [S111] (https://x.com/theo/status/2131121564796264820). Native computer use is coming soon [S112] (https://x.com/theo/status/2131132329758474496). That does not settle telemetry. [observed statement]
@@ -55,6 +57,8 @@ status: verified
 - **Careers:** provocative claim that stack-defined engineers are at risk [S9].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-14.** T3 Code database-layer loads, up to 137x on his threads [S122] (https://x.com/theo/status/2132260064023261506). SSH as a command to remote agents is not good, in his words [S123] (https://x.com/theo/status/2132259332985356683). Capped at 50.
+- **Voice, 2026-12-14.** He separates the SSH protocol from the SSH command [S123], and he puts a 10x bar on voice mode [S127]. Capped at 50.
 - **Tools, 2026-12-13.** T3 Code 0.1.16 [S117] (https://x.com/theo/status/2131866365023965508). Bellmore cron [S121] (https://x.com/theo/status/2131600272317468776). MCP warning complaint [S120] (https://x.com/theo/status/2131704028816146645). Capped at 50. Not a procedure.
 - **Tools, 2026-12-12.** Slopwater, a browser game he says he has played for hours [S115] (https://x.com/theo/status/2131472985521607127). T3 Code still on his timeline, his 30% [S116] (https://x.com/theo/status/2131544821567566130). No new ARR.
 - **Tools, 2026-12-11.** The too-much list names harnesses and memory systems [S109] (https://x.com/theo/status/2131135651471057027). Native computer use is coming soon [S112] (https://x.com/theo/status/2131132329758474496). The catch on Gemini Ultra sign-in is not in the text [S111] (https://x.com/theo/status/2131121564796264820). Capped at 50.
@@ -115,6 +119,7 @@ status: verified
 - **Cost/Time:** minutes per issue once set up. **Complexity:** low. **Risk:** merging unreviewed agent code. **Metric:** median time-to-fix.
 
 ## F. Evidence summary
+- **2026-12-14 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 939 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. The collection was capped at 50. The loss and the borderline-AGI line are not restated.
 - **2026-12-13 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 889 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z. Capped at 50.
 - **2026-12-12 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 839 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z. The collection was capped at 50.
 - **2026-12-11 refresh.** Appended 50 posts (50 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 789 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. The collection was capped at 50 fetched posts, so older posts in that window are missing. Telemetry posts are not settled.
@@ -146,6 +151,7 @@ status: verified
 - **Differs from others:** says open weights are falling behind [S17], opposite of Alex Finn's 2026 open-weights enthusiasm (this batch).
 
 ## H. Practical applications for Kishore
+- **2026-12-14.** The 137x load figure is his measurement on his threads [S122]. It is not a benchmark to copy and it does not settle telemetry.
 - **2026-12-13.** A stated loss of nearly $1m [S118] and a free-and-open-source priority [S119] are not a revenue template. Capped at 50.
 - **2026-12-11.** Do not treat the too-much list [S109] (https://x.com/theo/status/2131135651471057027) as a reason to drop a test gate. He does not withdraw the T3 Code harness label. The catch [S111] (https://x.com/theo/status/2131121564796264820) is not in the text.
 - **2026-12-09.** The popularity line [S104] (https://x.com/theo/status/2130261204883165336) does not settle telemetry. The 50-agent box [S105] (https://x.com/theo/status/2130381125981966512) is his machine, not a spec to copy. The AGY-only ban sentence [S107] (https://x.com/theo/status/2130380194573934923) is not a policy page.
@@ -164,6 +170,7 @@ status: verified
 - **Board eligibility:** ai-engineering (core), creator (proven developer-content distribution), master (product + distribution combo). Not automation-specialist nor startup (no disclosed business metrics).
 
 ## I. Profile evolution
+- **2026-12-14.** Before, a nearly $1m loss and a free-and-open-source line [S118][S119]. After, he does not restate them. Long threads load up to 137x faster, his figure [S122] (https://x.com/theo/status/2132260064023261506). SSH-as-command is the complaint [S123]. Capped at 50. Telemetry is not settled.
 - **2026-12-13.** Before, borderline AGI, his reading [S113]. After, that reading is not restated. Down nearly $1m on T3 Code, his loss [S118] (https://x.com/theo/status/2131854663125434649). Free and open source is the core [S119] (https://x.com/theo/status/2131854453510910394). Capped at 50. Telemetry is not settled.
 - **2026-12-12.** Before, harnesses were on a too-much list and the T3 Code label stood [S109]. After, capped at 50. Benchmarks do not matter to him, and he calls GPT-6.3 Astra borderline AGI [S113] (https://x.com/theo/status/2131475057386127556). That does not settle telemetry. The harness label is not withdrawn.
 - **2026-12-11.** Before, T3 Code could be called a harness [S30] and memory systems were cope [S79]. After, harnesses are on a too-much list [S109] (https://x.com/theo/status/2131135651471057027) and the harness label is not withdrawn. Capped at 50.
@@ -189,6 +196,7 @@ status: verified
 - **2026-11-29.** Before, the telemetry posts do not agree [S24][S26]. After, this reply [S27] does not settle them.
 
 ## Changelog
+- **2026-12-14.** T3 Code long threads up to 137x faster to load, his figure [S122] (https://x.com/theo/status/2132260064023261506). SSH the protocol is good and SSH as a command is not [S123] (https://x.com/theo/status/2132259332985356683). A firewall bug is not just works [S126] (https://x.com/theo/status/2132267208005050381). Capped at 50. The loss and the AGI line are not restated. Telemetry is not settled.
 - **2026-12-13.** Capped at 50. T3 Code 0.1.16, 1,306 changes, 143 contributors, his counts [S117] (https://x.com/theo/status/2131866365023965508). Down nearly $1m, his loss, not revenue [S118] (https://x.com/theo/status/2131854663125434649). Free and open source is the core [S119] (https://x.com/theo/status/2131854453510910394). MCP warnings [S120] (https://x.com/theo/status/2131704028816146645). Bellmore [S121] (https://x.com/theo/status/2131600272317468776). Borderline AGI is not restated. Telemetry is not settled.
 - **2026-12-12.** Capped at 50. Benchmarks, his dismissal, borderline AGI is his reading [S113] (https://x.com/theo/status/2131475057386127556). Fleet counts are his [S114] (https://x.com/theo/status/2131490172814627134). Slopwater [S115] (https://x.com/theo/status/2131472985521607127). T3 Code at 30% of his timeline, his percent [S116] (https://x.com/theo/status/2131544821567566130). Telemetry is not settled.
 - **2026-12-11.** Capped at 50. Too-much list includes harnesses and subagent roles [S109] (https://x.com/theo/status/2131135651471057027). Local models for code are stupid, his words [S110] (https://x.com/theo/status/2131151959315148970). Gemini Ultra sign-in has a catch not in the text [S111] (https://x.com/theo/status/2131121564796264820). Computer use coming soon [S112] (https://x.com/theo/status/2131132329758474496).

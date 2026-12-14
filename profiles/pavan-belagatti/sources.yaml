@@ -561,3 +561,13 @@
   excerpt: Agreement between agents doesn't necessarily mean recovery.
   original: true
   confidence: high
+- id: S58
+  url: https://x.com/Pavan_Belagatti/status/2132155076273955164
+  author: "Pavan Belagatti"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He asks whether AI software factories are the next opportunity, says developers who do not understand one might have a hard time in 2027, and says there is a huge misconception. The misconception text is not in the post. No gate count. He works at Port."
+  excerpt: "developers who don't understand how an AI Software Factory works might have a hard time in 2027."
+  original: true
+  confidence: high

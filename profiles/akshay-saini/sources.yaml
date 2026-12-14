@@ -269,3 +269,13 @@
   excerpt: they should've called it GPT 7 Astra
   original: true
   confidence: high
+- id: S28
+  url: https://x.com/akshaymarch7/status/2132022077431693510
+  author: "Akshay Saini"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He asks how you share passwords to AI agents securely. The post states no method. The hiring-is-broken line is not restated."
+  excerpt: "how do you share passwords to AI agents securely?"
+  original: true
+  confidence: high

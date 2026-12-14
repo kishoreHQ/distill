@@ -1228,3 +1228,33 @@
   excerpt: you check every page before it goes live
   original: true
   confidence: high
+- id: S123
+  url: https://x.com/JulianGoldieSEO/status/2132134705751380124
+  author: "Julian Goldie"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says no AI can promise you income, and that it can help pick one idea and test it. Those prompts are not opportunities. The collection was capped at 50."
+  excerpt: "No AI can promise you income."
+  original: true
+  confidence: high
+- id: S124
+  url: https://x.com/JulianGoldieSEO/status/2132225296644690121
+  author: "Julian Goldie"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says if you want passive income with AI, do not dropship, day trade, or start a podcast, and start a faceless short-video page. Those prompts are not opportunities. The collection was capped at 50."
+  excerpt: "Start a faceless short-video page and let AI do the posting for you."
+  original: true
+  confidence: high
+- id: S125
+  url: https://x.com/JulianGoldieSEO/status/2132179998458958131
+  author: "Julian Goldie"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says he is a millionaire and lists six AI side hustles if he had to start from zero. That claim is his. Member dollar stories in the thread are his reports of other people. They are not opportunities. The collection was capped at 50."
+  excerpt: "I'm a millionaire.  If I had to earn from zero with no skills, I'd pick one of these 6 AI side hustles:"
+  original: true
+  confidence: high

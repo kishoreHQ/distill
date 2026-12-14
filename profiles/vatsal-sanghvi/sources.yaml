@@ -422,3 +422,13 @@
   excerpt: growth, distribution, ugc, views, customers, revenue and circle of life
   original: true
   confidence: low
+- id: S43
+  url: https://x.com/vatsal_sanghvi/status/2132019554255802678
+  author: "Vatsal Sanghvi"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He calls a repo the best for verified Claude Code and agent skills across engineering, product, and marketing. He does not say he built it. No revenue figure. Not promoted."
+  excerpt: "the best repo for verified claude code / agent skills across engineering, product and marketing"
+  original: true
+  confidence: high

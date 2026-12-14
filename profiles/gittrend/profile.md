@@ -8,7 +8,7 @@ other_identities: [https://github.com/kingskuan]
 website: https://github.com/kingskuan/Claudebot-vibe
 organization:
 role: Aggregator account (operated by @0xKingsKuan per bio)
-research_date: 2026-12-13
+research_date: 2026-12-14
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -26,6 +26,7 @@ status: verified
 - Confidence medium (operator identity limited to handle). Account type: aggregator.
 
 ## B. Expertise map
+- **2026-12-14.** Day lists name Argus, Jev, Pi plugins, and Hermes plugins [S46][S47][S48][S49]. Feed items, not procedures.
 - Curation of trending GitHub repos (AI agents, skills, Claude Code/Pi/Hermes ecosystems), in templated Chinese threads [S2][S3].
 - No evidence of original expertise, products with traction, or first-party methods. Linked bot repo is small (~178★) [S5].
 
@@ -49,6 +50,7 @@ status: verified
 - Not applicable — aggregator. No stable first-party beliefs extracted (posts are templated summaries).
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-14.** Argus [S46] (https://x.com/GitTrend0x/status/2131909497148866800). Jev apps [S47] (https://x.com/GitTrend0x/status/2132105960273408305). Pi plugins [S48]. Hermes plugins [S49]. Repos were not fetched. Not procedures.
 - **Tools, 2026-12-13.** Names in the feed include gpui, worldmonitor, pi-less-yolo, and dsh-jev-interceptor [S43] [S44] [S45]. The repos were not fetched. Not recommendations and not procedures.
 - **Tools, 2026-12-12.** Names in the feed include jevline, jev-axi, jev-cli, stringers, and vork [S41] [S42]. The repos were not fetched. Not recommendations and not procedures.
 - **Tools, 2026-12-11.** Names only, from the feed [S40] (https://x.com/GitTrend0x/status/2130822366888427763). Not recommendations.
@@ -79,6 +81,7 @@ status: verified
 - **Success metric:** # tools adopted/month from digest; time saved scanning.
 
 ## F. Evidence summary
+- **2026-12-14 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 182 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. Feed items, not procedures.
 - **2026-12-13 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 175 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 167 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 13 posts (13 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 163 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. Aggregator. Repos were not fetched.
@@ -139,6 +142,7 @@ status: verified
 - **2026-11-29.** Still an aggregator operated by @0xKingsKuan per the bio [S1]. No new first-person stance. The security-audit mention [S8] is not build instructions.
 
 ## Changelog
+- **2026-12-14.** Argus, Jev, Pi plugins, and Hermes plugins are feed items [S46][S47][S48][S49] (https://x.com/GitTrend0x/status/2131909497148866800). Not procedures.
 - **2026-12-13.** gpui list is a feed [S43] (https://x.com/GitTrend0x/status/2131547154220994762). Pi list is not a procedure [S44] (https://x.com/GitTrend0x/status/2131645360736977000). Jev list is not a procedure [S45] (https://x.com/GitTrend0x/status/2131743515868610744).
 - **2026-12-12.** Jev list is not a procedure [S41] (https://x.com/GitTrend0x/status/2131381185901203889). Skills list is a feed [S42] (https://x.com/GitTrend0x/status/2131350926535348542).
 - **2026-12-11.** Aggregator. hindsight, locally-uncensored, sellbird [S40] (https://x.com/GitTrend0x/status/2130822366888427763). Not recommendations.

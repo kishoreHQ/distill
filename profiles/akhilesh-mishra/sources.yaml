@@ -544,3 +544,13 @@
   excerpt: Agent is just that loop, running until the model stops asking for tools
   original: true
   confidence: high
+- id: S55
+  url: https://x.com/livingdevops/status/2132123272854880424
+  author: "Akhilesh Mishra"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "A reply says X seems to disagree. The parent was not fetched. Not a rate. He still sells a bootcamp."
+  excerpt: "X seems to disagree"
+  original: true
+  confidence: high

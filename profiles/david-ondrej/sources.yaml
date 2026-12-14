@@ -645,3 +645,13 @@
   excerpt: we were all lied to
   original: true
   confidence: low
+- id: S65
+  url: https://x.com/DavidOndrej1/status/2132117926262300678
+  author: "David Ondrej"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says one of the worst frictions with Antigravity. The image was not read. The never-says-no ad is not restated and is not withdrawn."
+  excerpt: "one of the worst frictions with Antigravity"
+  original: true
+  confidence: high

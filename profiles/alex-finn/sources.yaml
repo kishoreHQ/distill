@@ -529,3 +529,13 @@
   excerpt: The secret to getting WAY more out of ChatGPT 6.3 is 10xing your ambition
   original: true
   confidence: medium
+- id: S54
+  url: https://x.com/AlexFinn/status/2131965093760172460
+  author: "Alex Finn"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "A reply says to open source the prompts and stop teasing. The parent was not fetched. No new ARR. The Astra ranking is not restated."
+  excerpt: "bro open source the prompts already stop teasing us"
+  original: true
+  confidence: high

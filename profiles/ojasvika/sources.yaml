@@ -365,3 +365,23 @@
   excerpt: It's tough to make a life changing product. I wanna take that challenge up.
   original: true
   confidence: high
+- id: S37
+  url: https://x.com/Ozacle23/status/2131991371448037535
+  author: "Ojasvika (Oz)"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "She asks where to get the best Christmas cake in Indiranagar. No surname. Not a product principle. Not promoted."
+  excerpt: "where can i get the best christmas cake in Indiranagar?"
+  original: true
+  confidence: high
+- id: S38
+  url: https://x.com/Ozacle23/status/2131981547582669301
+  author: "Ojasvika (Oz)"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "She says the launch videos we deserve from the Indian government. No product name and no surname. Not promoted."
+  excerpt: "the launch videos we deserve from the Indian Gov"
+  original: true
+  confidence: high

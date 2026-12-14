@@ -4,7 +4,7 @@
  "x_user_id": "1677266359636439040",
  "display_name": "Kushal Gangil (Tech Fusionist)",
  "research_status": "partial",
- "posts_read": 657,
+ "posts_read": 692,
  "posts_by_band": {
   "recent": 25,
   "old": 25,
@@ -44,15 +44,17 @@
   "refresh_2026_12_12_daily": 32,
   "refresh_2026_12_12_deepen": 0,
   "refresh_2026_12_13_daily": 42,
-  "refresh_2026_12_13_deepen": 0
+  "refresh_2026_12_13_deepen": 0,
+  "refresh_2026_12_14_daily": 35,
+  "refresh_2026_12_14_deepen": 0
  },
  "posts_date_range": [
   "2025-08-24",
-  "2026-12-12"
+  "2026-12-13"
  ],
  "longform_fetched": 2,
- "sources_count": 83,
- "last_post_id": "2131857454657093844",
+ "sources_count": 86,
+ "last_post_id": "2132217975277281465",
  "researched_at": "2026-11-24T14:45:00+05:30",
  "limitations": [
   "Real name only from X display name; role/employer unverified",
@@ -77,7 +79,8 @@
   "2026-12-09 append is a date window, not a full timeline. Added 74 (49 daily, 25 deepen); 0 collected ids were already in the file.",
   "2026-12-11 append is a date window, not a full timeline. Added 49 (49 daily, 0 deepen); 0 collected ids were already in the file.",
   "2026-12-12 append is a date window, not a full timeline. Added 32 (32 daily, 0 deepen); 0 collected ids were already in the file.",
-  "2026-12-13 append is a date window, not a full timeline. Added 42 (42 daily, 0 deepen); 0 collected ids were already in the file."
+  "2026-12-13 append is a date window, not a full timeline. Added 42 (42 daily, 0 deepen); 0 collected ids were already in the file.",
+  "2026-12-14 append is a date window, not a full timeline. Added 35 (35 daily, 0 deepen); 25 collected ids were already in the file."
  ],
  "completeness": {
   "identity": {
@@ -86,7 +89,7 @@
   },
   "source_coverage": {
    "score": 1,
-   "reason": "75 posts, little long-form. posts_read is 657 after the 2026-12-13 window."
+   "reason": "75 posts, little long-form. posts_read is 692 after the 2026-12-14 window."
   },
   "expertise": {
    "score": 1,
@@ -117,6 +120,6 @@
    "reason": "creator format only"
   }
  },
- "last_refresh": "2026-12-13T00:23:45.939Z",
- "last_refresh_note": "Official public X read supplied for 2026-12-13. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 428 rows in the supplied archive across 26 profiles; 0 collected ids were already in the file. No handles failed. julian-goldie, kushal-gangil, pieter-levels, theo-browne, and tw93 were capped at 50 fetched posts. Deepen passes added older posts for x-wojakcodes (back to 2024-08-26) and ojasvika (back to 2025-09-25). Promotion is not decided in this note. x-aravind stays excluded. Not in this window: dan-koe, harkirat-singh, jyotsna-gupta, mckay-wrigley, mukul-lohar, suman-chakraborty. This profile added 42 (42 daily, 0 deepen); 0 collected ids were already in the file."
+ "last_refresh": "2026-12-14T00:22:28.138Z",
+ "last_refresh_note": "Official public X read supplied for 2026-12-14. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 382 rows in the supplied archive across 23 profiles; 25 collected ids were already in the file. No handles failed. julian-goldie, theo-browne, and tw93 were capped at 50 fetched posts. A deepen pass added 25 older posts for arnav-gupta, back to 2018-12-03. Kushal Gangil's 25 deepen ids were already stored, so no new deepen row was appended for him. Promotion is not decided in this note. x-aravind stays excluded. Not in this window: harkirat-singh, jyotsna-gupta, lenny-rachitsky, mukul-lohar, nav-toor, peter-steinberger, suman-chakraborty, tom-dorr, x-wojakcodes. This profile added 35 (35 daily, 0 deepen); 25 collected ids were already in the file."
 }

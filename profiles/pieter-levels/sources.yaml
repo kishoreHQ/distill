@@ -1037,3 +1037,33 @@
   excerpt: Astra 6.3 literally just generated a video in Blender
   original: true
   confidence: high
+- id: S104
+  url: https://x.com/levelsio/status/2131999562726584710
+  author: "@levelsio (Pieter Levels)"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says the hard part is not the build anymore. He names audience, distribution, network effects, and capital. That reading is his. No MRR in the post. This window was not capped."
+  excerpt: "Not the build part anymore  Audience/distribution, network effects, capital"
+  original: true
+  confidence: high
+- id: S105
+  url: https://x.com/levelsio/status/2132146306668007567
+  author: "@levelsio (Pieter Levels)"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says it literally wiped them out and that it may be his most successful project ever. The parent was not fetched. The post names no product and no dollar figure. Not an MRR."
+  excerpt: "It literally wiped them out  Maybe my most successful project ever"
+  original: true
+  confidence: high
+- id: S106
+  url: https://x.com/levelsio/status/2132055158024699970
+  author: "@levelsio (Pieter Levels)"
+  published: '2026-12-13'
+  researched: '2026-12-14'
+  type: x_post
+  description: "He says you can just use super intelligent agents for that. The parent was not fetched. No MRR."
+  excerpt: "But you can just use super intelligent agents for that :D"
+  original: true
+  confidence: high
