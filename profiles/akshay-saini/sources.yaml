@@ -279,3 +279,33 @@
   excerpt: "how do you share passwords to AI agents securely?"
   original: true
   confidence: high
+- id: S29
+  url: https://x.com/akshaymarch7/status/2132590944193228880
+  author: "Akshay Saini"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says SkyDive is fast. The post is thin. It states no method. The hiring-system line and the password-sharing question are not restated."
+  excerpt: "Crazy how fast SkyDive is!"
+  original: true
+  confidence: high
+- id: S30
+  url: https://x.com/akshaymarch7/status/2132572574106477006
+  author: "Akshay Saini"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says Jarvis is here. The post is thin. It states no method. The hiring-system line and the password-sharing question are not restated."
+  excerpt: "Jarvis is here guys!"
+  original: true
+  confidence: high
+- id: S31
+  url: https://x.com/akshaymarch7/status/2132575032811667883
+  author: "Akshay Saini"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says we are getting closer. The post is thin. It states no method. The hiring-system line and the password-sharing question are not restated."
+  excerpt: "getting closer"
+  original: true
+  confidence: high

@@ -554,3 +554,33 @@
   excerpt: "X seems to disagree"
   original: true
   confidence: high
+- id: S56
+  url: https://x.com/livingdevops/status/2132332251853865092
+  author: Akhilesh Mishra
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says Azure Storage went down in 35+ regions and geo-redundancy did not save everyone. He says the outage started around 17:30 UTC on Sunday, Dec 13. Those figures are his. Not a rate. Not an outage procedure. He still sells a bootcamp."
+  excerpt: "Azure Storage went down in 35+ regions. And geo-redundancy didn't save everyone."
+  original: true
+  confidence: high
+- id: S57
+  url: https://x.com/livingdevops/status/2132361243738747308
+  author: Akhilesh Mishra
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says AI wrote the code, AI reviewed the code, AI deployed the code, and AI shipped the bug to production, and that some human are working to restore services. His wording. Not a rate. Not an outage procedure."
+  excerpt: "AI shipped the bug to production"
+  original: true
+  confidence: high
+- id: S58
+  url: https://x.com/livingdevops/status/2132321665162121471
+  author: Akhilesh Mishra
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says tech outages are the new normal in the AI-driven efficiency age. His line. Not a rate. Not an outage procedure."
+  excerpt: "Tech outages are new normal in the AI-driven efficiency age."
+  original: true
+  confidence: high

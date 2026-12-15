@@ -6,7 +6,7 @@
     "registry": 33,
     "active": 32,
     "excluded": 1,
-    "posts_imported": 11342,
+    "posts_imported": 11803,
     "arnav_evidence_sources": 144,
     "arnav_evidence_posts": 57
   },
@@ -40,7 +40,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 166,
+      "posts_imported": 174,
       "primary_domain": "careers-cloud-devops"
     },
     {
@@ -50,7 +50,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 112,
+      "posts_imported": 116,
       "primary_domain": "creator-economy"
     },
     {
@@ -60,7 +60,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 214,
+      "posts_imported": 229,
       "primary_domain": "creator-economy"
     },
     {
@@ -70,7 +70,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 330,
+      "posts_imported": 347,
       "primary_domain": "ai-engineering-agents"
     },
     {
@@ -80,7 +80,7 @@
       "registry_status": "active",
       "research_status": "partial",
       "account_type": "person",
-      "posts_imported": 573,
+      "posts_imported": 592,
       "primary_domain": "ai-engineering-agents"
     },
     {
@@ -90,7 +90,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 114,
+      "posts_imported": 115,
       "primary_domain": "creator-economy"
     },
     {
@@ -100,7 +100,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 314,
+      "posts_imported": 325,
       "primary_domain": "ai-engineering-agents"
     },
     {
@@ -110,7 +110,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "aggregator",
-      "posts_imported": 182,
+      "posts_imported": 189,
       "primary_domain": "ai-engineering-agents"
     },
     {
@@ -130,7 +130,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 1367,
+      "posts_imported": 1417,
       "primary_domain": "creator-economy"
     },
     {
@@ -150,7 +150,7 @@
       "registry_status": "active",
       "research_status": "partial",
       "account_type": "person",
-      "posts_imported": 692,
+      "posts_imported": 703,
       "primary_domain": "creator-economy"
     },
     {
@@ -160,7 +160,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 307,
+      "posts_imported": 330,
       "primary_domain": "indie-hacking"
     },
     {
@@ -170,7 +170,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 117,
+      "posts_imported": 124,
       "primary_domain": "ai-engineering-agents"
     },
     {
@@ -180,7 +180,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 198,
+      "posts_imported": 205,
       "primary_domain": "creator-economy"
     },
     {
@@ -190,7 +190,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 129,
+      "posts_imported": 134,
       "primary_domain": "ai-engineering-agents"
     },
     {
@@ -200,7 +200,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 201,
+      "posts_imported": 207,
       "primary_domain": "creator-economy"
     },
     {
@@ -210,7 +210,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 436,
+      "posts_imported": 446,
       "primary_domain": "creator-economy"
     },
     {
@@ -230,7 +230,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 172,
+      "posts_imported": 173,
       "primary_domain": "ai-engineering-agents"
     },
     {
@@ -240,7 +240,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 243,
+      "posts_imported": 254,
       "primary_domain": "ai-engineering-agents"
     },
     {
@@ -250,7 +250,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 1067,
+      "posts_imported": 1117,
       "primary_domain": "indie-hacking"
     },
     {
@@ -260,7 +260,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 265,
+      "posts_imported": 270,
       "primary_domain": "indie-hacking"
     },
     {
@@ -270,7 +270,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 428,
+      "posts_imported": 435,
       "primary_domain": "ai-engineering-agents"
     },
     {
@@ -280,7 +280,7 @@
       "registry_status": "active",
       "research_status": "partial",
       "account_type": "person",
-      "posts_imported": 227,
+      "posts_imported": 254,
       "primary_domain": "careers-cloud-devops"
     },
     {
@@ -290,7 +290,7 @@
       "registry_status": "active",
       "research_status": "partial",
       "account_type": "person",
-      "posts_imported": 227,
+      "posts_imported": 261,
       "primary_domain": "ai-engineering-agents"
     },
     {
@@ -300,7 +300,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 939,
+      "posts_imported": 989,
       "primary_domain": "ai-engineering-agents"
     },
     {
@@ -320,7 +320,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "person",
-      "posts_imported": 951,
+      "posts_imported": 1001,
       "primary_domain": "ai-engineering-agents"
     },
     {
@@ -330,7 +330,7 @@
       "registry_status": "active",
       "research_status": "partial",
       "account_type": "person",
-      "posts_imported": 236,
+      "posts_imported": 245,
       "primary_domain": "indie-hacking"
     },
     {
@@ -350,7 +350,7 @@
       "registry_status": "active",
       "research_status": "verified",
       "account_type": "aggregator",
-      "posts_imported": 312,
+      "posts_imported": 324,
       "primary_domain": "ai-engineering-agents"
     },
     {
@@ -360,7 +360,7 @@
       "registry_status": "active",
       "research_status": "partial",
       "account_type": "person",
-      "posts_imported": 169,
+      "posts_imported": 173,
       "primary_domain": "ai-engineering-agents"
     }
   ],

@@ -1271,3 +1271,43 @@
   excerpt: "it's probably not a great fit for him until we make voice mode 10x better"
   original: true
   confidence: high
+- id: S128
+  url: https://x.com/theo/status/2132359448148766784
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says GPT-6.3 Astra is better than Fable 5.2 and cheaper than Opus 5.5 for most real work, that the $10,474 goes further on Codex, and that the $500 plan feels practically infinite. Those prices are his comparison, not revenue. They do not settle telemetry. The collection was capped at 50."
+  excerpt: "the $500 plan feels practically infinite"
+  original: true
+  confidence: high
+- id: S129
+  url: https://x.com/theo/status/2132390573445451803
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says only the CLI is open source, and computer use is not part. The parent was not fetched. Not an install note. The collection was capped at 50."
+  excerpt: "Only the cli is open source, and the computer use is not part."
+  original: true
+  confidence: high
+- id: S130
+  url: https://x.com/theo/status/2132602566425125292
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says T3 Connect will use LAN and Tailscale when available, and will otherwise fall back to being an auth provider. The parent was not fetched. Not a setup recipe. The collection was capped at 50."
+  excerpt: "T3 Connect will use LAN (and tailscale) when available!"
+  original: true
+  confidence: high
+- id: S131
+  url: https://x.com/theo/status/2132394516120543426
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says he feels the speed differences in the latest T3 Code nightly. He does not state 137x. The collection was capped at 50."
+  excerpt: "feeling the speed differences in the latest T3 Code nightly."
+  original: true
+  confidence: high

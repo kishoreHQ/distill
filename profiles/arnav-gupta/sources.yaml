@@ -2566,3 +2566,53 @@
   excerpt: "glorious era of unscaleable \"personal software\""
   original: true
   confidence: high
+- id: R-113
+  url: https://x.com/championswimmer/status/2132337381529313559
+  author: "Arnav Gupta"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says people who try to split across places often end up worse, and that people buy insurance for the wrong single point of failure. The stored text does not name a parent. No job title. duckparq is not in this post."
+  excerpt: "buy insurance for the wrong thing."
+  original: true
+  confidence: high
+- id: R-114
+  url: https://x.com/championswimmer/status/2132488601258561725
+  author: "Arnav Gupta"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says a $200/month budget and a $10/month budget are different worlds, and that the nature of AI workflows depends a lot on token budget. Those amounts are his. The parent was not fetched. Not income. No job title."
+  excerpt: "where $10/month takes a lot of thought before spending"
+  original: true
+  confidence: high
+- id: R-115
+  url: https://x.com/championswimmer/status/2132330752423362893
+  author: "Arnav Gupta"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says people trying multi-region or multi-cloud often build a system more fragile than relying on the big three clouds. The stored text does not name a parent. No job title."
+  excerpt: "creating a system more fragile"
+  original: true
+  confidence: high
+- id: R-116
+  url: https://x.com/championswimmer/status/2132326407564853480
+  author: "Arnav Gupta"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says Revolut depends on GCP and that Coinbase was running in a single AWS region. Those examples are his. The parent was not fetched. Not a job title."
+  excerpt: "depends on just GCP."
+  original: true
+  confidence: high
+- id: R-117
+  url: https://x.com/championswimmer/status/2132557616442204319
+  author: "Arnav Gupta"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply compares Indigo, Coinbase, and Revolut by market cap and says all three have roughly 100M users. Those comparisons are his and are not a job title. The parent was not fetched."
+  excerpt: "All 3 of them have roughly 100M users."
+  original: true
+  confidence: high

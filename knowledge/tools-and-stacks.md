@@ -246,3 +246,13 @@ Goldie's $39 sale is not an opportunity [julian-goldie S121]. The no-income line
 - **Home fleet.** Tw93 states a CI drop from $14.51 to $1.68 and a pause for his approval [tw93 S95]. His setup. Not a procedure copied here. No Mole dollar price [tw93 S97].
 - **duckparq.** Ready for small projects, not for Prometheus users [arnav-gupta R-107] [arnav-gupta R-108]. Not an MRR.
 - **Feed items.** Argus [gittrend S46]. Serena, dontbemichael, strata, and Logfire [x-githubprojects S79] [x-githubprojects S80] [x-githubprojects S81] [x-githubprojects S82]. Repos were not fetched. Not procedures.
+
+## 2026-12-15 names
+
+- **Multi-agent routing.** Srinivas says Neon plus DeepSeek matched Neon at a fraction of the cost, and that a harness should sit back [aravind-srinivas S120] [aravind-srinivas S121]. Those claims are his. Employer product. Not a procedure.
+- **Year-end Perplexity figures.** 4.5X revenue, burn down 47%, enterprise 48% of revenue, his figures [aravind-srinivas S117] [aravind-srinivas S118]. Not a forecast.
+- **T3 Connect.** Uses LAN and Tailscale when available [theo-browne S130]. Only the CLI is open source [theo-browne S129]. Capped at 50. Not a telemetry settlement.
+- **Mole, fewer apps.** No dollar price [tw93 S100]. Yado is still early [tw93 S101]. The free CLI is not withdrawn.
+- **ReelDrop.** $1k MRR on day 129 and 90 paying customers, his figures [piyush-sachdeva S63]. Not a forecast.
+- **Self-healing CI.** The agent must not touch production [pavan-belagatti S59]. The guide was not fetched. Not a procedure.
+- **Feed items.** Jev and Pi plugins [gittrend S50] [gittrend S51]. Manina, Argus, and Komodo [x-githubprojects S85] [x-githubprojects S86] [x-githubprojects S87]. Repos were not fetched. Not procedures.

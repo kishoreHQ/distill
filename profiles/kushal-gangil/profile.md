@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/techfusionist, http://t3pacademy.gumroad.co
 website: https://linktr.ee/techfusionist
 organization:            # "Tech Fusionist" brand; no company verified
 role:                    # not verified
-research_date: 2026-12-14
+research_date: 2026-12-15
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -32,6 +32,7 @@ status: partial
 - Technical depth: not established from evidence; content is mostly summaries/visuals. 47 of 75 sampled posts have <80 characters of text (image/link posts).
 
 ## C. Core philosophy
+- **2026-12-15.** Before, a 49K sales/downloads line was not an MRR and did not promote him [S84]. After, he says he created a 48-page Cybersecurity from Scratch Visual Playbook, with real incidents, real lessons, and hands-on labs [S87] (https://x.com/techyoutbe/status/2132427002129092740). A promo. The labs and incident steps are not copied here. Not an MRR. A quip says it is Claude's turn and that he was expecting a much bigger launch [S88] (https://x.com/techyoutbe/status/2132535144179536165). The free-copy line is not restated and is not withdrawn. This window does not repeat a price. He stays partial. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-14.** Before, a free playbook and a 55 percent off line did not promote him, and the collection was capped at 50 [S80][S81]. After, this window was not capped. He says they crossed 49K sales/downloads [S84] (https://x.com/techyoutbe/status/2132101237906817040). The image was not read. The product is not named. That count is his, not an MRR. A 2027 list is Linux, Docker, Kubernetes, CI/CD, DevOps with AI, and DevSecOps [S85] (https://x.com/techyoutbe/status/2132124486615085124). A reply says close to AGI if it does like this [S86] (https://x.com/techyoutbe/status/2132115009497174262). The parent was not fetched. A deepen pass returned 25 ids that were already stored, so no new older row was appended. He stays partial. Not promoted. [observed statement]
 - **2026-12-13.** The collection was capped at 50 fetched posts. 42 new rows were stored. Before, 49 free copies did not promote him [S79]. After, 36 free copies of a CI/CD playbook [S80] (https://x.com/techyoutbe/status/2131735047883669761) and an AWS guide at 55 percent off [S81] (https://x.com/techyoutbe/status/2131810589328740428) still do not. He says 95 percent of followers are not premium [S82] (https://x.com/techyoutbe/status/2131738742734176664). That percent is his, not an audit. A Linux syllabus is a list, not a procedure [S83] (https://x.com/techyoutbe/status/2131800482230456340). Not promoted. Research status stays partial. [observed statement]
 - **2026-12-12.** Before, a free playbook did not promote him [S77]. After, he offers 49 free copies of an AI Infrastructure Engineer Visual Playbook he says he created, covering GPUs, CUDA, Kubernetes, training, serving, observability, FinOps, a 17-week roadmap, and 10 project ideas [S79] (https://x.com/techyoutbe/status/2131451774775222659). The page was not fetched. A free-copy promo, not an MRR. The other rows are short replies and congratulations. Not promoted. Research status stays partial. [observed statement]
@@ -56,6 +57,7 @@ status: partial
 - Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-15.** Cybersecurity from Scratch Visual Playbook, 48 pages, his count, a promo [S87] (https://x.com/techyoutbe/status/2132427002129092740). Labs are not copied here. Not an MRR. A Claude-launch quip [S88]. Not promoted.
 - **Voice, 2026-12-14.** A visual-notes bundle and a 49K line with no product name [S84][S85] (https://x.com/techyoutbe/status/2132101237906817040). Not promoted.
 - **Tools, 2026-12-13.** CI/CD visual playbook, free copies [S80]. AWS visual guide, 55 percent off [S81]. Linux syllabus [S83]. Not procedures and not an MRR.
 - **Tools, 2026-12-11.** Free exam playbooks [S77] (https://x.com/techyoutbe/status/2130732361067401557). Alan, not his build [S78] (https://x.com/techyoutbe/status/2131041902778818572).
@@ -91,6 +93,7 @@ status: partial
 - Steps: Bundle existing guides/cheat sheets -> Gumroad -> discount events -> pin + reply links. Cost: platform fees. Risk: low price = needs volume. Metric: sales/week.
 
 ## F. Evidence summary
+- **2026-12-15 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 703 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Not promoted. Not an MRR.
 - **2026-12-14 refresh.** Appended 35 posts (35 daily, 0 deepen). 25 collected deepen ids were already stored. `posts.jsonl` now has 692 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. This window was not capped. Not promoted.
 - **2026-12-13 refresh.** Appended 42 posts (42 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 657 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z. Capped at 50 fetched; 42 new rows stored.
 - **2026-12-12 refresh.** Appended 32 posts (32 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 615 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
@@ -119,6 +122,7 @@ status: partial
 - Popularity ≠ expertise.
 
 ## H. Practical applications for Kishore
+- **2026-12-15.** The playbook [S87] (https://x.com/techyoutbe/status/2132427002129092740) is a promo. Do not copy the labs or the incident steps. It is not an MRR. The Claude quip [S88] is not a rate. The free-copy line is not restated and is not withdrawn. He stays partial. Not promoted.
 - **2026-12-14.** The 49K line is his count and not an MRR [S84]. He stays partial.
 - **2026-12-11.** The free copy [S77] (https://x.com/techyoutbe/status/2130732361067401557) is a promo. Not promoted.
 - **2026-12-09.** Do not treat the $81.80 line [S74] (https://x.com/techyoutbe/status/2130318554012766691) as MRR or as a forecast. The free-copy post [S73] (https://x.com/techyoutbe/status/2130405658289992172) is a promo. He stays partial.
@@ -136,6 +140,7 @@ status: partial
 - Board eligibility: creator (format and distribution evidence only). Not advisor-grade for engineering.
 
 ## I. Profile evolution
+- **2026-12-15.** Before, 49K sales/downloads, not an MRR [S84]. After, a 48-page Cybersecurity from Scratch Visual Playbook, a promo [S87] (https://x.com/techyoutbe/status/2132427002129092740). Not an MRR. The free-copy line is not restated and is not withdrawn. Not promoted.
 - **2026-12-14.** Before, free copies and a discount [S80][S81]. After, 49K sales/downloads with no product name [S84] (https://x.com/techyoutbe/status/2132101237906817040). The deepen ids were already stored. Not promoted.
 - **2026-12-13.** Before, free copies did not promote him [S79]. After, still not promoted. Free CI/CD copies [S80] (https://x.com/techyoutbe/status/2131735047883669761). 55 percent off [S81] (https://x.com/techyoutbe/status/2131810589328740428). Capped at 50.
 - **2026-12-12.** Before, a free playbook [S77]. After, 49 free copies of a visual playbook, his promo [S79] (https://x.com/techyoutbe/status/2131451774775222659). Not an MRR. Not promoted.
@@ -158,6 +163,7 @@ status: partial
 - **2026-11-29.** No stance change from the credit line [S14] or the Kubernetes slogans [S9][S10]. A deepen pass with until_id 1961450944572608780 returned no older posts. He is not promoted on that basis. Research status stays partial.
 
 ## Changelog
+- **2026-12-15.** 48-page Cybersecurity from Scratch Visual Playbook, a promo, labs not copied, not an MRR [S87] (https://x.com/techyoutbe/status/2132427002129092740). Claude-launch quip [S88] (https://x.com/techyoutbe/status/2132535144179536165). The free-copy line is not restated and is not withdrawn. He stays partial. Not promoted.
 - **2026-12-14.** 49K sales/downloads, product not named, not an MRR [S84] (https://x.com/techyoutbe/status/2132101237906817040). A 2027 six-skill list [S85] (https://x.com/techyoutbe/status/2132124486615085124). Deepen ids were already stored. He stays partial. Not promoted.
 - **2026-12-13.** Capped at 50. 42 stored. Not promoted. Free CI/CD copies [S80] (https://x.com/techyoutbe/status/2131735047883669761). AWS guide 55 percent off [S81] (https://x.com/techyoutbe/status/2131810589328740428). 95 percent not premium, his percent [S82] (https://x.com/techyoutbe/status/2131738742734176664). Linux syllabus is not a procedure [S83] (https://x.com/techyoutbe/status/2131800482230456340).
 - **2026-12-12.** 49 free copies, his promo, page not fetched [S79] (https://x.com/techyoutbe/status/2131451774775222659). Not promoted.

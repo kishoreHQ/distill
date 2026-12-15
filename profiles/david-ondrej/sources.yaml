@@ -655,3 +655,33 @@
   excerpt: "one of the worst frictions with Antigravity"
   original: true
   confidence: high
+- id: S66
+  url: https://x.com/DavidOndrej1/status/2132416561428254848
+  author: "David Ondrej"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says he made GPT 6.3 Astra his Director agent, that it runs every 15 minutes, unblocks other agents, and uses less than 1% of his weekly limit. Those figures are his. Not a procedure. The never-says-no ad is not in this post."
+  excerpt: "I made GPT 6.3 Astra my Director agent."
+  original: true
+  confidence: high
+- id: S67
+  url: https://x.com/DavidOndrej1/status/2132546457932537927
+  author: "David Ondrej"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He complains that US bare-metal requires emailing support, a $250/mo spend cap, or being out of stock, and he asks for a Hetzner of America. That complaint is his. Not a product metric."
+  excerpt: 'LIMITING MY SPEND AT $250/MO'
+  original: true
+  confidence: high
+- id: S68
+  url: https://x.com/DavidOndrej1/status/2132422888862912928
+  author: "David Ondrej"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says Cloudroom is growing fast. No number. His product. Not a metric."
+  excerpt: "Cloudroom is growing FAST."
+  original: true
+  confidence: high

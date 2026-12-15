@@ -8,7 +8,7 @@ other_identities: [https://github.com/kingskuan]
 website: https://github.com/kingskuan/Claudebot-vibe
 organization:
 role: Aggregator account (operated by @0xKingsKuan per bio)
-research_date: 2026-12-14
+research_date: 2026-12-15
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: verified
 - No evidence of original expertise, products with traction, or first-party methods. Linked bot repo is small (~178★) [S5].
 
 ## C. Core philosophy
+- **2026-12-15.** Seven posts are day lists in Chinese. One names Jev apps: jev-enforce, jev-lint, jev-mcp, Jevvy, and jev-harness [S50] (https://x.com/GitTrend0x/status/2132468391872958507). One names Pi plugins: pi-acp, PI Dashboard, pi-harness, and pi-chrome [S51] (https://x.com/GitTrend0x/status/2132370351682179426). One names Agent Skills [S52] (https://x.com/GitTrend0x/status/2132438087057674303). One names Hermes self-evolution plugins [S53] (https://x.com/GitTrend0x/status/2132324743885848884). Feed items, not procedures and not recommendations. The repos were not fetched. [observed statement]
 - **2026-12-13.** Eight posts are day lists. One names gpui and worldmonitor [S43] (https://x.com/GitTrend0x/status/2131547154220994762). One names Pi extensions, including a container wrapper [S44] (https://x.com/GitTrend0x/status/2131645360736977000). One names Jev community repos and a tool-call risk check, and says they are not official [S45] (https://x.com/GitTrend0x/status/2131743515868610744). This file does not copy those steps. The repos were not fetched. Star counts are the feed's. A feed, not a person and not a recommendation. [observed statement]
 - **2026-12-12.** Two long posts are day lists. One names five Jev-related repos, including an intrusion timeline and a pre-command check [S41] (https://x.com/GitTrend0x/status/2131381185901203889). This file does not copy those steps. Star counts are the feed's. Another names agent skills, including stringers and vork [S42] (https://x.com/GitTrend0x/status/2131350926535348542). The repos were not fetched. A feed, not a person and not a recommendation. The other two long posts are roundups. Their copied routines are not procedures and are not repeated here. [observed statement]
 - **2026-12-11.** This account is still an aggregator. The day list leads with hindsight, a local uncensored app, and sellbird [S40] (https://x.com/GitTrend0x/status/2130822366888427763). Star counts are the feed's. The repos were not fetched. Not recommendations. [observed statement]
@@ -50,6 +51,7 @@ status: verified
 - Not applicable — aggregator. No stable first-party beliefs extracted (posts are templated summaries).
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-15.** Jev apps [S50] (https://x.com/GitTrend0x/status/2132468391872958507). Pi plugins [S51]. Agent Skills [S52]. Hermes self-evolution plugins [S53]. Chinese day lists. Repos were not fetched. Not procedures and not recommendations.
 - **Tools, 2026-12-14.** Argus [S46] (https://x.com/GitTrend0x/status/2131909497148866800). Jev apps [S47] (https://x.com/GitTrend0x/status/2132105960273408305). Pi plugins [S48]. Hermes plugins [S49]. Repos were not fetched. Not procedures.
 - **Tools, 2026-12-13.** Names in the feed include gpui, worldmonitor, pi-less-yolo, and dsh-jev-interceptor [S43] [S44] [S45]. The repos were not fetched. Not recommendations and not procedures.
 - **Tools, 2026-12-12.** Names in the feed include jevline, jev-axi, jev-cli, stringers, and vork [S41] [S42]. The repos were not fetched. Not recommendations and not procedures.
@@ -81,6 +83,7 @@ status: verified
 - **Success metric:** # tools adopted/month from digest; time saved scanning.
 
 ## F. Evidence summary
+- **2026-12-15 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 189 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Feed items, not procedures.
 - **2026-12-14 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 182 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. Feed items, not procedures.
 - **2026-12-13 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 175 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 167 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
@@ -122,6 +125,7 @@ status: verified
 - **Board eligibility:** none (aggregator). Use only as an input feed for the intelligence pipeline.
 
 ## I. Profile evolution
+- **2026-12-15.** Day lists name Jev apps, Pi plugins, Agent Skills, and Hermes plugins [S50][S51][S52][S53] (https://x.com/GitTrend0x/status/2132468391872958507). Feed items, not procedures. Still an aggregator.
 - **2026-12-13.** Day lists, not procedures [S43] (https://x.com/GitTrend0x/status/2131547154220994762) [S44] (https://x.com/GitTrend0x/status/2131645360736977000) [S45] (https://x.com/GitTrend0x/status/2131743515868610744). Still an aggregator.
 - **2026-12-12.** Jev day list, not a procedure [S41] (https://x.com/GitTrend0x/status/2131381185901203889). Agent-skill day list [S42] (https://x.com/GitTrend0x/status/2131350926535348542). Still an aggregator.
 - **2026-12-11.** Still an aggregator. New day-list names are hindsight, locally-uncensored, and sellbird [S40] (https://x.com/GitTrend0x/status/2130822366888427763).
@@ -142,6 +146,7 @@ status: verified
 - **2026-11-29.** Still an aggregator operated by @0xKingsKuan per the bio [S1]. No new first-person stance. The security-audit mention [S8] is not build instructions.
 
 ## Changelog
+- **2026-12-15.** Jev apps, Pi plugins, Agent Skills, and Hermes self-evolution plugins are feed items [S50][S51][S52][S53] (https://x.com/GitTrend0x/status/2132468391872958507). Chinese text. Repos were not fetched. Not procedures.
 - **2026-12-14.** Argus, Jev, Pi plugins, and Hermes plugins are feed items [S46][S47][S48][S49] (https://x.com/GitTrend0x/status/2131909497148866800). Not procedures.
 - **2026-12-13.** gpui list is a feed [S43] (https://x.com/GitTrend0x/status/2131547154220994762). Pi list is not a procedure [S44] (https://x.com/GitTrend0x/status/2131645360736977000). Jev list is not a procedure [S45] (https://x.com/GitTrend0x/status/2131743515868610744).
 - **2026-12-12.** Jev list is not a procedure [S41] (https://x.com/GitTrend0x/status/2131381185901203889). Skills list is a feed [S42] (https://x.com/GitTrend0x/status/2131350926535348542).

@@ -871,3 +871,23 @@
   excerpt: "Close to AGI if it do like this"
   original: true
   confidence: high
+- id: S87
+  url: https://x.com/techyoutbe/status/2132427002129092740
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says he created a 48-page Cybersecurity from Scratch Visual Playbook, with real incidents, real lessons, hands-on labs, and a career roadmap. A promo. The labs and incident steps are not copied here. The 48 is his. Not an MRR. Not promoted. He stays partial."
+  excerpt: "I just created a 48-page Cybersecurity from Scratch Visual Playbook."
+  original: true
+  confidence: high
+- id: S88
+  url: https://x.com/techyoutbe/status/2132535144179536165
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A quip says that after GPT-6.3 Astra it is Claude's turn, and that he was expecting a much bigger launch. Not a rate. Not promoted."
+  excerpt: "i was expecting much bigger launch"
+  original: true
+  confidence: high

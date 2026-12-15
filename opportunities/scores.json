@@ -152,7 +152,7 @@
       "id": "agentic-devops-pipeline",
       "title": "Issue-to-PR pipeline with a human gate and owner-attributable identity",
       "file": "opportunities/agentic-devops-pipeline.yaml",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-15",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -432,6 +432,18 @@
           "source": "S54",
           "url": "https://x.com/Pavan_Belagatti/status/2131625687794798612",
           "note": "Human approval for production availability, security, and customer data. Risk of the action, not capability. Not a paid pilot. The score stays 8."
+        },
+        {
+          "profile": "pavan-belagatti",
+          "source": "S59",
+          "url": "https://x.com/Pavan_Belagatti/status/2132506242329505974",
+          "note": "The agent must not touch production, and a developer is still required at critical stages. No gate count. The guide was not fetched. Not a procedure. The score stays 8."
+        },
+        {
+          "profile": "akhilesh-mishra",
+          "source": "S57",
+          "url": "https://x.com/livingdevops/status/2132361243738747308",
+          "note": "AI shipped the bug and humans are restoring service, his wording. Not a rate and not a procedure. The score stays 8."
         }
       ],
       "non_claims": [
@@ -451,7 +463,7 @@
       "id": "open-core-cli",
       "title": "Free DevOps CLI with a paid desktop app, shipped slowly",
       "file": "opportunities/open-core-cli.yaml",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-15",
       "status": "hypothesis",
       "domains": [
         "developer-tools-oss",
@@ -647,6 +659,18 @@
           "source": "S91",
           "url": "https://x.com/HiTw93/status/2131746493791154662",
           "note": "Mole 1.77. No dollar price. The free CLI is not restated and is not withdrawn. The score stays 8."
+        },
+        {
+          "profile": "tw93",
+          "source": "S100",
+          "url": "https://x.com/HiTw93/status/2132490545922810028",
+          "note": "Mole keeps a Mac clean by having fewer apps. No dollar price. The free CLI is not restated and is not withdrawn. The score stays 8."
+        },
+        {
+          "profile": "theo-browne",
+          "source": "S129",
+          "url": "https://x.com/theo/status/2132390573445451803",
+          "note": "Only the CLI is open source, and computer use is not part. Not a new Mole price. The score stays 8."
         }
       ],
       "non_claims": [
@@ -785,7 +809,7 @@
       "id": "narrow-workflow-saas",
       "title": "One narrow workflow tool, kept beside a day job",
       "file": "opportunities/narrow-workflow-saas.yaml",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-15",
       "status": "hypothesis",
       "domains": [
         "indie-hacking",
@@ -999,6 +1023,18 @@
           "source": "S57",
           "url": "https://x.com/techie_piyush/status/2131720723362361761",
           "note": "$1k MRR is his and the product is not named. The $5k line is a goal. Not a forecast. The score stays 6."
+        },
+        {
+          "profile": "piyush-sachdeva",
+          "source": "S63",
+          "url": "https://x.com/techie_piyush/status/2132445516600672624",
+          "note": "ReelDrop crossed $1k MRR on day 129, with 90 paying customers, his figures. The send-it-yourself gate is restated. Not a forecast. The score stays 6."
+        },
+        {
+          "profile": "pieter-levels",
+          "source": "S107",
+          "url": "https://x.com/levelsio/status/2132482773764182315",
+          "note": "A $2,500 meetup payment is not an MRR. He states no new MRR. The score stays 6."
         }
       ],
       "non_claims": [

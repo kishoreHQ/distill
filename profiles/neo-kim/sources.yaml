@@ -749,3 +749,33 @@
   excerpt: "If I had to learn system design from scratch in 2027, I wouldn't start with complex distributed systems."
   original: true
   confidence: high
+- id: S75
+  url: https://x.com/systemdesignone/status/2132471303537844263
+  author: "Neo Kim"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He names a list of 7 ways to test system functionality: unit, integration, system, functional, end-to-end, regression, and acceptance. This file does not copy it as a runbook. The DevOps-only line is not restated and is not withdrawn."
+  excerpt: "7 ways to test system functionality"
+  original: true
+  confidence: high
+- id: S76
+  url: https://x.com/systemdesignone/status/2132471306893344886
+  author: "Neo Kim"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A sponsor PS for CodeRabbit Verify, which the post calls autonomous PR testing. He says he is happy to partner with CodeRabbit. This file does not copy the test steps. The DevOps-only line is not restated and is not withdrawn."
+  excerpt: "I'm happy to partner with CodeRabbit on this post."
+  original: true
+  confidence: high
+- id: S77
+  url: https://x.com/systemdesignone/status/2132400269077930012
+  author: "Neo Kim"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He invites readers to a newsletter and states 250K+ software engineers. That count is his. The DevOps-only line is not restated and is not withdrawn."
+  excerpt: "Join my newsletter with 250K+ software engineers right now:"
+  original: true
+  confidence: high

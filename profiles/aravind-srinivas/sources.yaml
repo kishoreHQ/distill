@@ -1165,3 +1165,83 @@
   excerpt: "Wouldn't be a fair comparison because of the defaults we had for Opus. Neon had to grow organically"
   original: true
   confidence: high
+- id: S117
+  url: https://x.com/AravSrinivas/status/2132504862579716497
+  author: "Aravind Srinivas"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "Year-end update. He says revenue is up 4.5X YoY, burn is down 47%, gross margins are up 19 pts, more than 50% of revenue is usage-based, and the last round closed at $35B with NVIDIA backing. Those figures are his. Employer product. The 100B and 200B Astra counts are not in this post."
+  excerpt: "Revenue is up 4.5X YoY, and burn is down 47%."
+  original: true
+  confidence: high
+- id: S118
+  url: https://x.com/AravSrinivas/status/2132504864559452345
+  author: "Aravind Srinivas"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says Perplexity has evolved from an answer engine to a work agent. Enterprise is 48% of revenue, including 52 of F100. He says they processed 1+ quadrillion tokens YTD, and 74% are agent tasks in Computer or Teammates. Those figures are his. Employer product."
+  excerpt: "Enterprise is 48% of revenue, including 52 of F100."
+  original: true
+  confidence: high
+- id: S119
+  url: https://x.com/AravSrinivas/status/2132504866300060046
+  author: "Aravind Srinivas"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A separate post says they are post-training work agents for the enterprise with multi-agent and persistence capabilities, and that their research will contribute to improving Nemotron open weights. That sentence is his. Employer product."
+  excerpt: "our research will contribute to improving Nemotron open weights."
+  original: true
+  confidence: high
+- id: S120
+  url: https://x.com/AravSrinivas/status/2132561161283620900
+  author: "Aravind Srinivas"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says multi-agent collaboration is a better form of routing than hard-coded routing, and that Neon + DeepSeek performed as well as Neon at a fraction of the cost. The cost clause continues only as a link. Those comparisons are his. Employer product. Not a procedure."
+  excerpt: "We made Neon + DeepSeek perform as well as Neon but at a fraction of the"
+  original: true
+  confidence: high
+- id: S121
+  url: https://x.com/AravSrinivas/status/2132570020790296922
+  author: "Aravind Srinivas"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says models will allocate compute among themselves rather than hard-coded routing, and to build a good multi-agent harness and sit back. That line is his, not a runbook. Employer product."
+  excerpt: "Build a good multi-agent harness, sit back, relax."
+  original: true
+  confidence: high
+- id: S122
+  url: https://x.com/AravSrinivas/status/2132619450667212964
+  author: "Aravind Srinivas"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says they are actively pruning third-party vendor dependencies and building more in-house. The link was not fetched. Employer product."
+  excerpt: "We’re actively pruning our third party vendor dependencies and building more things in-house."
+  original: true
+  confidence: high
+- id: S123
+  url: https://x.com/AravSrinivas/status/2132578551908258128
+  author: "Aravind Srinivas"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says if legal-vertical revenue were its own company, that company would be worth a few billion, because Perplexity can index documents across connectors. That worth is his hypothetical, not a valuation this repo adopts. Employer product."
+  excerpt: "that company would be worth a few billion."
+  original: true
+  confidence: high
+- id: S124
+  url: https://x.com/AravSrinivas/status/2132560818055393620
+  author: "Aravind Srinivas"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says traditional task-based auto-routers do not beat sampling the same model multiple times, and that their value is no better than rolling a die. That comparison is his. Not a procedure."
+  excerpt: "Their value is no better than rolling a die."
+  original: true
+  confidence: high

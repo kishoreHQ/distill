@@ -8,7 +8,7 @@ other_identities: ["https://github.com/ironfisto", "https://lohar.me", "https://
 website: "https://lohar.me"
 organization: "closed (founder); LiveShortly (building); ex-ServiceNow"
 role: "Product security engineer / indie builder"
-research_date: 2026-12-12
+research_date: 2026-12-15
 confidence: "medium"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -31,6 +31,7 @@ status: "verified"
 - **Evidence:** CVE-2025-66021 (high severity) credited to ironfisto [S8].
 
 ## C. Core philosophy (inferred from products and long post)
+- **2026-12-15.** Before, the only new row was a reply that says Wow [S30]. After, he says if a flight cost is 10k +, buy price-drop protection on MakeMyTrip, and that it worked for him all the time [S31] (https://x.com/ironfisto/status/2132450619571294553). The 10k is his threshold. Not a rate. A reply says Stack overflow is too late now [S32] (https://x.com/ironfisto/status/2132494650976219443). The parent was not fetched. No new security tool. The bearer-token rule [S2] is not restated and is not withdrawn. [observed statement]
 - **2026-12-12.** Before, the only new line was a joke [S29]. After, the only new row is a reply that says Wow [S30] (https://x.com/ironfisto/status/2131471732355837992). The parent was not fetched. The bearer-token rule is not restated and stands. [observed statement]
 - **2026-12-11.** The new row is a joke line, Earth premium subscription [S29] (https://x.com/ironfisto/status/2130582586217078968). The parent was not fetched. Uncertain. The bearer-token rule is not restated and is not withdrawn. [observed statement]
 - **2026-12-09.** One reply. He says yes, it is like mandatory [S28] (https://x.com/ironfisto/status/2130347115427799411). The parent was not fetched, so what is mandatory is not in this file. Uncertain. The bearer-token rule is not restated and is not withdrawn. [observed statement]
@@ -50,6 +51,7 @@ status: "verified"
 - **Observability of agents:** make agent sessions watchable/replayable [S9]. [our interpretation]
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-15.** No new security tool. A flight price-drop note [S31] (https://x.com/ironfisto/status/2132450619571294553). The bearer-token rule [S2] is not restated and is not withdrawn.
 - **Tools, 2026-12-11.** No new tool. The joke line names no product [S29] (https://x.com/ironfisto/status/2130582586217078968).
 - **Tools, 2026-12-09.** No new tool. fc-guard is not restated [S28] (https://x.com/ironfisto/status/2130347115427799411).
 - **Tools, 2026-12-07.** No new security tool. A hashing caption whose link was not fetched [S27] (https://x.com/ironfisto/status/2129651020213219334). No count is stated. The bearer-token rule [S2] stands. The fc-guard repo was not fetched. [observed statement]
@@ -81,6 +83,7 @@ status: "verified"
 - **Steps:** stream/record coding-agent sessions for team review and client demos; add notifications for permission prompts. **Cost:** free tier. **Risk:** leaking secrets in streamed terminals.
 
 ## F. Evidence summary
+- **2026-12-15 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 134 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. No new security tool. The bearer-token rule is not restated and is not withdrawn.
 - **2026-12-12 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 129 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 128 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. The bearer-token rule stands.
 - **2026-12-09 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 124 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. One reply. The parent was not fetched. The bearer-token rule is not withdrawn.
@@ -104,6 +107,7 @@ status: "verified"
 - **Conflicts:** promotes own products [S3].
 
 ## H. Practical applications for Kishore
+- **2026-12-15.** The flight line [S31] (https://x.com/ironfisto/status/2132450619571294553) is his experience. The 10k is his threshold, not a rate. No new security tool. The bearer-token rule [S2] is not restated and is not withdrawn.
 - **2026-12-11.** Do not read [S29] (https://x.com/ironfisto/status/2130582586217078968) as a product. The bearer-token rule stands.
 - **2026-12-09.** Do not read a one-line reply [S28] (https://x.com/ironfisto/status/2130347115427799411) as a rule. The bearer-token line stands.
 - **2026-12-07.** The hashing line [S27] (https://x.com/ironfisto/status/2129651020213219334) is not a control and states no count. The link was not fetched. It does not replace the bearer-token rule [S2]. The fc-guard repo was not fetched. [observed statement]
@@ -120,6 +124,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (security-minded agent design). Not creator/startup — products unproven, audience small.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-15.** Before, a reply with no parent [S30]. After, a flight price-drop note [S31] (https://x.com/ironfisto/status/2132450619571294553). No new security tool. The bearer-token rule is not restated and is not withdrawn.
 - **2026-12-12.** Before, a joke [S29]. After, a reply with no parent [S30] (https://x.com/ironfisto/status/2131471732355837992). The bearer-token rule stands.
 - **2026-12-11.** Before, a reply had no parent [S28]. After, one joke line [S29] (https://x.com/ironfisto/status/2130582586217078968). The bearer-token rule stands.
 - **2026-12-09.** He was not in the 2026-12-08 window. This window has one reply with no parent [S28] (https://x.com/ironfisto/status/2130347115427799411). The bearer-token rule is not withdrawn.
@@ -140,6 +145,7 @@ status: "verified"
 - **2026-11-29.** Before, the identity line was that an agent should not identify with a bearer token [S2]. After, this window does not mention tokens. The new line is code plus DSA [S14], and a Firecracker boot [S15]. [S2] is not withdrawn.
 
 ## Changelog
+- **2026-12-15.** Flight price-drop protection, 10k is his threshold [S31] (https://x.com/ironfisto/status/2132450619571294553). Stack overflow reply, parent not fetched [S32] (https://x.com/ironfisto/status/2132494650976219443). No new security tool. The bearer-token rule is not restated and is not withdrawn.
 - **2026-12-12.** One reply, parent not fetched [S30] (https://x.com/ironfisto/status/2131471732355837992). The bearer-token rule stands.
 - **2026-12-11.** Joke line, parent not fetched [S29] (https://x.com/ironfisto/status/2130582586217078968). Bearer-token rule stands.
 - **2026-12-09.** One reply, parent not fetched [S28] (https://x.com/ironfisto/status/2130347115427799411). No new principle. Bearer-token rule not withdrawn.

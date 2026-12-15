@@ -8,7 +8,7 @@ other_identities: [https://livingdevops.com, https://github.com/akhileshmishrabi
 website: https://livingdevops.com
 organization: Living Devops (founder, self-described)
 role: Founder/instructor, Living Devops; self-described AI Platform Engineer / DevOps lead (14+ yrs, self-reported)
-research_date: 2026-12-14
+research_date: 2026-12-15
 confidence: high
 account_type: person
 primary_domain: automation
@@ -33,6 +33,7 @@ status: verified
 - Products: Living Devops bootcamps, Discord community, GitHub learning repos (Devops-zero-to-hero ~404 stars), toffee-terraform-wrapper [S2][S3].
 
 ## C. Core philosophy
+- **2026-12-15.** Before, a reply said X seems to disagree [S55]. After, he does not restate that reply. He says Azure Storage went down in 35+ regions and geo-redundancy did not save everyone, and that the outage started around 17:30 UTC on Sunday, Dec 13 [S56] (https://x.com/livingdevops/status/2132332251853865092). He says AI wrote the code, reviewed it, deployed it, and shipped the bug, and that some human are working to restore services, his wording [S57] (https://x.com/livingdevops/status/2132361243738747308). He says tech outages are the new normal in the AI-driven efficiency age [S58] (https://x.com/livingdevops/status/2132321665162121471). Those figures are his. Not a rate. Not an outage procedure. He still sells a bootcamp. The 10-person-team line [S40] is not restated and is not withdrawn. The eval list [S50] is not restated and is not withdrawn. [observed statement]
 - **2026-12-14.** Before, an agent is a loop and memory is text on disk [S54]. After, the only new row is a reply that X seems to disagree [S55] (https://x.com/livingdevops/status/2132123272854880424). The parent was not fetched. Not a rate. He still sells a bootcamp. [observed statement]
 - **2026-12-13.** Before, a Linux command list stated no rate [S53]. After, one post reduces the stack to a loop. An LLM predicts the next word, chat pastes history back, tools are functions, skills and persona are markdown, memory is text on disk, and thinking is more prediction [S54] (https://x.com/livingdevops/status/2131747146139627585). A teaching reduction. Not a rate. He still sells a bootcamp. [observed statement]
 - **2026-12-12.** Before, the full note listed ten eval kinds and said deterministic evals are perfect for CI [S50]. After, he does not restate evals. The new note lists 15 Linux commands in the order he uses them, from DNS through strace, and says guessing wastes time [S53] (https://x.com/livingdevops/status/2131351288617062716). Those 15 are his count. Not a rate. This file does not copy the commands as a runbook. He does not say he built Mira. [observed statement]
@@ -58,6 +59,7 @@ status: verified
 - Monetization: Content -> community (Discord) -> paid live cohorts [S2].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-15.** Azure Storage in 35+ regions, his count, and geo-redundancy did not save everyone [S56] (https://x.com/livingdevops/status/2132332251853865092). AI wrote, reviewed, deployed, and shipped the bug [S57] (https://x.com/livingdevops/status/2132361243738747308). Tech outages are the new normal, his line [S58]. Not a rate and not an outage procedure.
 - **Voice, 2026-12-14.** One reply, parent not fetched [S55] (https://x.com/livingdevops/status/2132123272854880424). Not a rate.
 - **Tools, 2026-12-13.** No new product name. The loop list is a definition [S54] (https://x.com/livingdevops/status/2131747146139627585). Not a build guide.
 - **Tools, 2026-12-12.** The order names dig, nc, curl, tcpdump, ss, journalctl, vmstat, pidstat, iostat, df, du, lsof, dmesg, pstree, and strace [S53] (https://x.com/livingdevops/status/2131351288617062716). A teaching list. Not a rate and not a runbook copied here.
@@ -105,6 +107,7 @@ status: verified
 - Success metric: enrollments per cohort, completion, referrals.
 
 ## F. Evidence summary
+- **2026-12-15 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 174 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Not a rate. Not an outage procedure.
 - **2026-12-14 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 166 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. Not a rate.
 - **2026-12-13 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 165 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 164 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
@@ -134,6 +137,7 @@ status: verified
 - Risks: Live-cohort model is time-heavy; X engagement concentrated on fundamentals, not monetization proof.
 
 ## H. Practical applications for Kishore
+- **2026-12-15.** The Azure line [S56] (https://x.com/livingdevops/status/2132332251853865092) is his account of an outage. It is not a procedure and not a rate. The AI-shipped-the-bug line [S57] (https://x.com/livingdevops/status/2132361243738747308) is his. He still sells a bootcamp. The 10-person-team line [S40] is not restated and is not withdrawn. The eval list [S50] is not restated and is not withdrawn.
 - **2026-12-14.** The reply is not a rate [S55].
 - **2026-12-13.** The loop list is a teaching reduction [S54]. It is not a build guide and not a rate.
 - **2026-12-11.** The eval list [S50] (https://x.com/livingdevops/status/2130646586183254424) is a teaching post. Not a rate. He still sells a bootcamp. He does not say he built Mira.
@@ -154,6 +158,7 @@ status: verified
 - Board eligibility: automation (infra orchestration practitioner), creator (DevOps content + education funnel in India). Not ai-engineering (insufficient evidence), not master.
 
 ## I. Profile evolution
+- **2026-12-15.** Before, a reply said X seems to disagree and it was not a rate [S55]. After, Azure Storage failed in 35+ regions and geo-redundancy did not save everyone [S56] (https://x.com/livingdevops/status/2132332251853865092). AI wrote, reviewed, deployed, and shipped the bug [S57] (https://x.com/livingdevops/status/2132361243738747308). Not a rate. Not an outage procedure. The 10-person-team line and the eval list are not restated and are not withdrawn.
 - **2026-12-14.** Before, memory is text [S54]. After, no new rate [S55] (https://x.com/livingdevops/status/2132123272854880424).
 - **2026-12-13.** Before, 15 Linux commands and no rate [S53]. After, an agent is a loop and memory is text [S54] (https://x.com/livingdevops/status/2131747146139627585). Not a rate.
 - **2026-12-12.** Before, ten eval kinds were in the note [S50]. After, he does not restate them. Fifteen Linux commands, his count, in a fixed order [S53] (https://x.com/livingdevops/status/2131351288617062716). Not a rate.
@@ -178,6 +183,7 @@ status: verified
 - **2026-11-29.** Before, the public line was that the 12-term list is fundamentals, not an agent guide [S23][S24]. After, the new line is how to explain a switch: impact, tradeoffs, and owned work [S25]. The hike range [S26] is a reply, not a placement statistic. The Jira-to-Claude warning [S17] is not withdrawn.
 
 ## Changelog
+- **2026-12-15.** Azure Storage down in 35+ regions; geo-redundancy did not save everyone; outage around 17:30 UTC on Sunday Dec 13 [S56] (https://x.com/livingdevops/status/2132332251853865092). AI wrote, reviewed, deployed, and shipped the bug [S57] (https://x.com/livingdevops/status/2132361243738747308). Tech outages are the new normal, his line [S58] (https://x.com/livingdevops/status/2132321665162121471). Not a rate. Not an outage procedure. The 10-person-team line and the eval list are not restated and are not withdrawn.
 - **2026-12-14.** A reply says X seems to disagree [S55] (https://x.com/livingdevops/status/2132123272854880424). The parent was not fetched. Not a rate.
 - **2026-12-13.** Agent is a loop, memory is text on disk [S54] (https://x.com/livingdevops/status/2131747146139627585). Not a rate. Not a build guide.
 - **2026-12-12.** Fifteen Linux commands in his order, network then server then deeper [S53] (https://x.com/livingdevops/status/2131351288617062716). Not a rate. The command list is not copied as a runbook.

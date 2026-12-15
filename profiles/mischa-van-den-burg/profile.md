@@ -8,7 +8,7 @@ other_identities: [https://kubecraft.dev, https://roadmap.kubecraft.dev/]
 website: https://kubecraft.dev
 organization: KubeCraft (founder)
 role: Founder, KubeCraft; DevOps/Kubernetes YouTuber (self-described 120K subs)
-research_date: 2026-12-14
+research_date: 2026-12-15
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -31,6 +31,7 @@ status: verified
 - Communities: career-switchers into DevOps, homelab community.
 
 ## C. Core philosophy
+- **2026-12-15.** Before, an invisible tab costs 20 minutes on the CKA, and the monitoring line was not withdrawn [S40]. After, he says it is five years since he started uploading, that he is making good money, that he is his own boss, fully remote, with 134k subs [S41] (https://x.com/mischavdburg/status/2132541266760175941). Good money is not a dollar figure. The 134k is his count. He says on-prem Kubernetes teaches how it works, and managed Kubernetes is where you get paid [S42] (https://x.com/mischavdburg/status/2132505918512280014). That is not a dollar figure. He says he moved important stuff to self-hosted Forgejo [S43] (https://x.com/mischavdburg/status/2132539540623557068). The parent was not fetched. Not a migration procedure. The monitoring line [S34] is not restated and is not withdrawn. [observed statement]
 - **2026-12-14.** Before, skills you delegate leave, and the monitoring line was not withdrawn [S39]. After, he says an invisible tab costs 20 minutes on the CKA, and that the failure is whitespace rather than Kubernetes [S40] (https://x.com/mischavdburg/status/2132143534295662798). The monitoring line is not restated and is not withdrawn. [observed statement]
 - **2026-12-13.** Before, a container line did not withdraw the monitoring line [S38]. After, he does not restate monitoring. He says two years of AI-written Python left him able to read it and likely to fail a live coding interview, because delegated skills leave [S39] (https://x.com/mischavdburg/status/2131781137802350755). The monitoring line is not withdrawn. [observed statement]
 - **2026-12-12.** Before, he said Ansible is not legacy, and the monitoring line was not withdrawn [S36]. After, he does not restate Ansible. He says a container is one process with a fence, and that the container stops because the process ended [S38] (https://x.com/mischavdburg/status/2131418748527501511). The monitoring line is not restated and is not withdrawn. [observed statement]
@@ -55,6 +56,7 @@ status: verified
 - Infra: Self-host on cheap dedicated servers rather than cloud for his own business [S8].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-15.** Five years, good money, his own boss, fully remote, 134k subs [S41] (https://x.com/mischavdburg/status/2132541266760175941). Good money is not a dollar figure. On-prem versus managed Kubernetes [S42] (https://x.com/mischavdburg/status/2132505918512280014). Self-hosted Forgejo [S43]. The monitoring line is not restated and is not withdrawn.
 - **Voice, 2026-12-14.** A CKA whitespace warning [S40] (https://x.com/mischavdburg/status/2132143534295662798). Not a procedure.
 - **Tools, 2026-12-13.** No new tool. The claim is about skill loss [S39] (https://x.com/mischavdburg/status/2131781137802350755).
 - **Tools, 2026-12-11.** Ansible, not legacy, his count of government servers [S36] (https://x.com/mischavdburg/status/2131056357788864686). Homelab warning [S37] (https://x.com/mischavdburg/status/2130694166564782461).
@@ -97,6 +99,7 @@ status: verified
 - Risks: You own ops/on-call; backups essential. Metric: monthly infra cost, uptime.
 
 ## F. Evidence summary
+- **2026-12-15 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 205 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Good money is not a dollar figure. The monitoring line is not restated and is not withdrawn.
 - **2026-12-14 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 198 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z.
 - **2026-12-13 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 197 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 196 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
@@ -125,6 +128,7 @@ status: verified
 - Risks: high-ticket coaching requires calls/coaching time - not low-maintenance.
 
 ## H. Practical applications for Kishore
+- **2026-12-15.** Good money [S41] (https://x.com/mischavdburg/status/2132541266760175941) is not a dollar figure. The 134k is his count. Managed Kubernetes is where he says you get paid [S42] (https://x.com/mischavdburg/status/2132505918512280014), and that is not a rate. The Forgejo line [S43] is not a migration procedure. The monitoring line [S34] is not restated and is not withdrawn.
 - **2026-12-11.** The homelab warning [S37] (https://x.com/mischavdburg/status/2130694166564782461) is not a build guide. The monitoring line is not withdrawn.
 - **2026-12-09.** The homelab line [S35] (https://x.com/mischavdburg/status/2130331663771034015) is a reason not to quote a lab demo as an enterprise timeline. It is not a bill audit. The monitoring line [S34] is not withdrawn.
 - **2026-12-08.** The new line is an operations test: monitoring that goes down with production is not monitoring [S34] (https://x.com/mischavdburg/status/2129969234453164290). It is not a claim that the context window now holds the system. kagent [S30] is not withdrawn. The context-window line [S28] is not withdrawn. Not a rate.
@@ -142,6 +146,7 @@ status: verified
 - Board eligibility: creator (YouTube + funnel), startup (productized education business). Not ai-engineering.
 
 ## I. Profile evolution
+- **2026-12-15.** Before, a CKA whitespace warning [S40]. After, five years and 134k subs, and good money is not a dollar figure [S41] (https://x.com/mischavdburg/status/2132541266760175941). On-prem teaches, managed is where you get paid [S42] (https://x.com/mischavdburg/status/2132505918512280014). He moved important stuff to self-hosted Forgejo [S43] (https://x.com/mischavdburg/status/2132539540623557068). The monitoring line is not restated and is not withdrawn.
 - **2026-12-14.** Before, delegated skills leave [S39]. After, a CKA tab character [S40] (https://x.com/mischavdburg/status/2132143534295662798). The monitoring line is not withdrawn.
 - **2026-12-13.** Before, the monitoring line stood [S38]. After, it is not restated and not withdrawn. Delegated skills leave [S39] (https://x.com/mischavdburg/status/2131781137802350755).
 - **2026-12-12.** Before, Ansible is not legacy [S36]. After, a container is one process with a fence [S38] (https://x.com/mischavdburg/status/2131418748527501511). The monitoring line is not withdrawn.
@@ -164,6 +169,7 @@ status: verified
 - **2026-11-29.** Before, the isolation note was a rootless per-project container [S16]. After, the new line is that a homelab is the most relevant experience [S19]. That is a hiring slogan, not a measured placement result. The container line is not withdrawn.
 
 ## Changelog
+- **2026-12-15.** Five years, good money, his own boss, fully remote, 134k subs [S41] (https://x.com/mischavdburg/status/2132541266760175941). Good money is not a dollar figure. On-prem Kubernetes teaches how it works; managed Kubernetes is where you get paid [S42] (https://x.com/mischavdburg/status/2132505918512280014). Self-hosted Forgejo [S43] (https://x.com/mischavdburg/status/2132539540623557068). The monitoring line is not restated and is not withdrawn.
 - **2026-12-14.** An invisible tab on the CKA, whitespace rather than Kubernetes [S40] (https://x.com/mischavdburg/status/2132143534295662798). The monitoring line is not withdrawn.
 - **2026-12-13.** Skills you delegate leave [S39] (https://x.com/mischavdburg/status/2131781137802350755). The monitoring line is not withdrawn.
 - **2026-12-12.** A container is one process, and exit ends it [S38] (https://x.com/mischavdburg/status/2131418748527501511). The monitoring line is not withdrawn.

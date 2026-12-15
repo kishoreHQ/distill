@@ -8,7 +8,7 @@ other_identities: [https://thedankoe.com, https://thedankoe.eden.so]
 website: https://thedankoe.com
 organization:            # not verified (promotes Eden; ownership not verified)
 role: Writer/creator; publisher of The Koe Letters newsletter (self-described)
-research_date: 2026-12-14
+research_date: 2026-12-15
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -33,6 +33,7 @@ status: verified
 - Communities: creator economy, "one-person business" audience.
 
 ## C. Core philosophy
+- **2026-12-15.** Before, the only new post was a link with no sentence, and the 99.9 percent line stood [S30]. After, a reply says a copycat would only boost his own article [S31] (https://x.com/thedankoe/status/2132515577222881374). The parent was not fetched. The 99.9 percent line is not restated and is not withdrawn. No price. [observed statement]
 - **2026-12-14.** Before, he had no new rows on 2026-12-13, and the 99.9 percent line stood [S18]. After, the only new post is a link with no sentence [S30] (https://x.com/thedankoe/status/2132159151375876178). The 99.9 percent line is not restated and is not withdrawn. [observed statement]
 - **2026-12-12.** Before, a free case study titled with $10 million was a funnel, and that title was not a verified revenue figure [S28]. After, he does not restate it. He says writing as a skill will never go out of style because processed thinking made the default mind stupid, and that smart people are intentional about the words they write [S29] (https://x.com/thedankoe/status/2131422009280151697). The 99.9% line is not restated and is not withdrawn. [observed statement]
 - **2026-12-09.** This window was not capped. Before, he said to set aside 30 minutes for learning [S26], and that did not withdraw the 99.9% line [S18]. After, he says start writing and posting, and treat the account as a public notebook [S27] (https://x.com/thedankoe/status/2130301382867509615). He also offers a free case study whose title says $10 million, in exchange for Eden emails [S28] (https://x.com/thedankoe/status/2130350694678864380). That title is not a verified revenue figure. Promotional. The 99.9% line is not restated and is not withdrawn. [observed statement]
@@ -52,6 +53,7 @@ status: verified
 - Monetization: Owns the funnel - free letters -> paid guides/books/software [S2].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-15.** No new tool. A reply says a copycat would only boost his own article [S31] (https://x.com/thedankoe/status/2132515577222881374). No price. The 99.9 percent line is not withdrawn.
 - **Voice, 2026-12-09.** The new sentences are a public notebook [S27] (https://x.com/thedankoe/status/2130301382867509615) and a free case study that funnels to Eden email [S28] (https://x.com/thedankoe/status/2130350694678864380). No new tool. The $10 million is a title. The 99.9% line is not withdrawn.
 - **Voice, 2026-12-08.** The new sentence is 30 minutes of learning [S26] (https://x.com/thedankoe/status/2130015396832940334). No new tool. The 99.9% line is not restated and is not withdrawn.
 - **Voice, 2026-12-05.** Short and absolute. The new sentence is do something new and take on more than you can handle [S25]. No new tool.
@@ -92,6 +94,7 @@ status: verified
 - Success metric: email->paid conversion rate.
 
 ## F. Evidence summary
+- **2026-12-15 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 115 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. No price.
 - **2026-12-14 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 114 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. No new sentence.
 - **2026-12-12 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 113 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-09 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 112 rows. Window 2026-12-07T22:16:00Z to 2026-12-09T00:20:27.874Z, collected 2026-12-09T00:20:27.874Z. The 99.9% line is not in this window and is not withdrawn. The $10 million is a title.
@@ -116,6 +119,7 @@ status: verified
 - Opinion differences: Writes without AI [S12] vs AI-content automation advocates; quality-over-volume vs high-frequency posting creators.
 
 ## H. Practical applications for Kishore
+- **2026-12-15.** The copycat reply [S31] (https://x.com/thedankoe/status/2132515577222881374) is not a price. The 99.9 percent line is not withdrawn.
 - **2026-12-09.** The notebook line [S27] (https://x.com/thedankoe/status/2130301382867509615) is his. It is not a one-week income plan. Do not treat the case-study title [S28] (https://x.com/thedankoe/status/2130350694678864380) as revenue. The 99.9% line stands.
 - **2026-12-08.** The 30-minute line [S26] (https://x.com/thedankoe/status/2130015396832940334) is his. It is not a one-week income plan and it does not withdraw the 99.9% line. The word opportunities in that post is not an opportunity score.
 - **2026-12-05.** The new-work line [S25] is his. It is not a one-week income plan and it does not withdraw the 99.9% line.
@@ -128,6 +132,7 @@ status: verified
 - Board eligibility: creator (core: positioning, writing, funnel), master (contrarian take on AI commoditization and quality over volume). Not ai-engineering/automation (no technical evidence).
 
 ## I. Profile evolution
+- **2026-12-15.** Before, a link with no sentence [S30]. After, a copycat would only boost his own article [S31] (https://x.com/thedankoe/status/2132515577222881374). The parent was not fetched. The 99.9 percent line is not withdrawn. No price.
 - **2026-12-14.** The new post is a link with no sentence [S30] (https://x.com/thedankoe/status/2132159151375876178). The 99.9 percent line is not withdrawn.
 - **2026-12-12.** Before, the $10 million title was not a verified figure [S28]. After, writing will not go out of style [S29] (https://x.com/thedankoe/status/2131422009280151697). The 99.9% line is not withdrawn.
 - **2026-12-09.** Before, 30 minutes of learning [S26] did not withdraw the 99.9% line. After, he says post in order to remember [S27] (https://x.com/thedankoe/status/2130301382867509615) and offers a free Eden-email case study [S28] (https://x.com/thedankoe/status/2130350694678864380). The 99.9% line is not withdrawn.
@@ -147,6 +152,7 @@ status: verified
 - **2026-11-29.** Before, the warning was that 99.9% of a guru's followers do not make money [S18]. After, this post does not repeat that percent. It says the right project is found by building the wrong ones [S21]. The 99.9% line is not withdrawn.
 
 ## Changelog
+- **2026-12-15.** A reply says a copycat would only boost his own article [S31] (https://x.com/thedankoe/status/2132515577222881374). The parent was not fetched. The 99.9 percent line is not restated and is not withdrawn. No price.
 - **2026-12-14.** A link and no sentence [S30] (https://x.com/thedankoe/status/2132159151375876178). The 99.9 percent line is not withdrawn.
 - **2026-12-12.** Writing stays a skill because processed thinking is the default [S29] (https://x.com/thedankoe/status/2131422009280151697). The 99.9% line [S18] is not restated and is not withdrawn.
 - **2026-12-09.** Public notebook [S27] (https://x.com/thedankoe/status/2130301382867509615). Free case study titled with $10 million, Eden emails, not a verified figure [S28] (https://x.com/thedankoe/status/2130350694678864380). The 99.9% line is not withdrawn.

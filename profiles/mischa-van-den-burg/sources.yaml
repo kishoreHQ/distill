@@ -402,3 +402,33 @@
   excerpt: "A tab character you can't see will cost you 20 minutes on the CKA."
   original: true
   confidence: high
+- id: S41
+  url: https://x.com/mischavdburg/status/2132541266760175941
+  author: Mischa van den Burg
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says it is five years since he started uploading, that he is making good money, that he is his own boss, fully remote, and that he has 134k subs. Good money is not a dollar figure. The 134k is his count. The monitoring line is not restated and is not withdrawn."
+  excerpt: "Making good money and I’m my own boss now. Fully remote. 134k subs."
+  original: true
+  confidence: high
+- id: S42
+  url: https://x.com/mischavdburg/status/2132505918512280014
+  author: Mischa van den Burg
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says on-prem Kubernetes teaches how it works, and managed Kubernetes is where you get paid. That is not a dollar figure. Not a procedure."
+  excerpt: "On-prem Kubernetes teaches you how it works. Managed Kubernetes is where you get paid."
+  original: true
+  confidence: high
+- id: S43
+  url: https://x.com/mischavdburg/status/2132539540623557068
+  author: Mischa van den Burg
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says he moved all his important stuff to self-hosted Forgejo. The parent was not fetched. Not a migration procedure. The monitoring line is not restated and is not withdrawn."
+  excerpt: "I moved all my important stuff to self hosted Forgejo."
+  original: true
+  confidence: high

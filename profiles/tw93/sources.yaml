@@ -1000,3 +1000,35 @@
   excerpt: "就包了一个 20 刀的先试用了一下，感觉还不错，但我觉得它其实是在非 coding 领域更好。"
   original: true
   confidence: high
+- id: S100
+  url: https://x.com/HiTw93/status/2132490545922810028
+  author: "Tw93"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says he built Mole to keep his Mac clean and light, that fewer apps is one of the best ways, and that Mole can cut in Finder. No dollar price and no 刀 price. Not a procedure. The free CLI is not restated. The collection was capped at 50."
+  excerpt: "I built Mole to keep my Mac clean and light. Turns out, one of the best ways to do that is to have fewer apps installed."
+  original: true
+  confidence: high
+
+- id: S101
+  url: https://x.com/HiTw93/status/2132385955751559517
+  author: "Tw93"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply to kevin_patel says Yado is still in its very early stages. No dollar price. The free CLI is not restated. The collection was capped at 50."
+  excerpt: "Yado is still in its very early stages, so once I’ve improved it further, I’d love to hear your suggestions!"
+  original: true
+  confidence: high
+
+- id: S102
+  url: https://x.com/HiTw93/status/2132377902926938508
+  author: "Tw93"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says home internet is around 1,000 Mbps, that he is happy with a one-person company, and that once the company grows, the cloud will. The sentence cuts off. That is not a new Mole price and not a procedure. The collection was capped at 50."
+  excerpt: "Once the company grows, the cloud will"
+  original: true
+  confidence: high

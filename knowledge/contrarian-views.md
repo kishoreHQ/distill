@@ -245,3 +245,17 @@ Levels says it is not the build part anymore [pieter-levels S104]. He states no 
 Goldie says no AI can promise income [julian-goldie S123] and, in the same capped window, tells people to start a faceless short-video page [julian-goldie S124]. Those prompts are not opportunities.
 
 Pavan says developers who do not understand an AI software factory might have a hard time in 2027 [pavan-belagatti S58]. The human gate is not restated and is not withdrawn. No gate count.
+
+## 2026-12-15 additions
+
+Srinivas says build a multi-agent harness and sit back [aravind-srinivas S121]. Steinberger still writes tools so the agent does the work without touching UIs [peter-steinberger S93]. Both sentences are theirs. The sit-back line is employer product, not a runbook.
+
+Finn says taste has been solved and the moat is ambition [alex-finn S55]. That is his reading. No new ARR. Two Deepseek posts name different models and are not reconciled [alex-finn S56] [alex-finn S57].
+
+Pavan says a developer is still required at critical stages and that the agent must not touch production [pavan-belagatti S59]. No gate count.
+
+Levels states no MRR [pieter-levels S107]. Piyush states $1k MRR for ReelDrop [piyush-sachdeva S63]. That figure is his, not a forecast.
+
+Goldie's no-income line is not in this capped window and is not withdrawn. The boardroom prices are his prompts [julian-goldie S128]. Those prompts are not opportunities.
+
+Wrigley says Skydive is the most impressive demo he has seen [mckay-wrigley S40]. The /goal anti-pattern is not restated and is not withdrawn.

@@ -622,3 +622,35 @@
   excerpt: "Not much of infra cost or operative expenses, I have aws startup credits, google cloud startup credits etc"
   original: true
   confidence: high
+- id: S63
+  url: https://x.com/techie_piyush/status/2132445516600672624
+  author: "Piyush Sachdeva"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says he is at 90 paying customers, that ReelDrop crossed $1k MRR on day 129, that the first 27 customers took 74 days, that none of it came from a sales tool, that he is a cloud engineer with a full-time job and every sale so far came from him in the evenings, and that a $9.99 plan came after a $29 customer called it costly, with 29 of the first 41 customers on it. Those figures are his. Not a forecast. The send-it-yourself gate is restated."
+  excerpt: "My first 27 customers took 74 days. Yesterday ReelDrop crossed $1k MRR, on day 129. None of it came from a sales tool."
+  original: true
+  confidence: high
+
+- id: S64
+  url: https://x.com/techie_piyush/status/2132357591300985249
+  author: "Piyush Sachdeva"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says it is Meta, not ReelDrop. Not a forecast and not his revenue."
+  excerpt: "Its you (@Meta ) not us(@reeldrop_io )"
+  original: true
+  confidence: high
+
+- id: S65
+  url: https://x.com/techie_piyush/status/2132347754278264946
+  author: "Piyush Sachdeva"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says Meta and Instagram APIs are down and that there is no official outage notice. He says it is Meta, not ReelDrop. Not a forecast."
+  excerpt: "@Meta / @instagram APIs are down but no official service outage emails or notifications from them."
+  original: true
+  confidence: high

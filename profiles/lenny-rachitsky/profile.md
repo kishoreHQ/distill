@@ -8,7 +8,7 @@ other_identities: [https://www.lennysnewsletter.com, https://linktr.ee/lennyspod
 website: https://www.lennysnewsletter.com
 organization: Lenny's Newsletter / Lenny's Podcast
 role: Author and podcast host (newsletter + podcast)
-research_date: 2026-12-13
+research_date: 2026-12-15
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -31,6 +31,7 @@ status: verified
 - Note: Much of his content transmits guests' ideas (Atlassian, Google Labs, Linear). Those are labelled as guest statements.
 
 ## C. Core philosophy
+- **2026-12-15.** Before, three short replies named no guest and did not restate a free price [S49]. After, he relays Jeff Patton. "AI is letting us do dumb things, faster." [S51] (https://x.com/lennysan/status/2132530603992207470). Most people live in a "third-world product culture." Customers do not care about the company's metrics [S50] (https://x.com/lennysan/status/2132552453736354266) [S52] (https://x.com/lennysan/status/2132604045495877824). Those lines are the guest's, as Lenny states them. The episode was not transcribed. Not Lenny's revenue. [observed statement]
 - **2026-12-13.** Before, a tool he built is 100 percent free [S47]. After, he does not restate that price. Three rows are short replies and name no guest [S49] (https://x.com/lennysan/status/2131859028288606658). [observed statement]
 - **2026-12-12.** Before, an FDE image was not read and no guest was named [S44]. After, he says he built a podcast-ranking tool for Apple Podcasts and Spotify, and a follow-up says it is 100% free [S46] (https://x.com/lennysan/status/2131482989649621344) [S47] (https://x.com/lennysan/status/2131483301970116773). The product name is not in the posts. The page was not fetched. The free line is his and is not a revenue figure. He says he vibe coded his own Linktree [S48] (https://x.com/lennysan/status/2131445209859002370). The other rows are replies about the tool. No guest is named. [observed statement]
 - **2026-12-11.** Before, a manager survey was his [S42]. After, he points at three attributes of a great FDE and the image was not read [S44] (https://x.com/lennysan/status/2131076383552213111). He says Google crushed Yelp [S45] (https://x.com/lennysan/status/2131145329563312579). That is his. A toddler-trick post is personal and is not a product note. [observed statement]
@@ -54,6 +55,7 @@ status: verified
 - Monetization: Paid subscription + bundled perks + workshops + jobs [S2][S9].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-15.** He relays Jeff Patton. The dumb-things line [S51], the third-world product culture line, and the metrics line [S50][S52] are the guest's, as Lenny states them. The episode was not transcribed. Not his revenue.
 - **Tools, 2026-12-13.** No new tool. No guest is named [S49] (https://x.com/lennysan/status/2131859028288606658).
 - **Tools, 2026-12-12.** A podcast ranking tracker, unnamed in the text, 100% free in his words [S46] [S47] (https://x.com/lennysan/status/2131483301970116773). The page was not fetched.
 - **Tools, 2026-12-11.** No new tool. The FDE image was not read [S44] (https://x.com/lennysan/status/2131076383552213111).
@@ -94,6 +96,7 @@ status: verified
 - Steps: Vibe-code alpha alone -> test with 5-10 users -> only add effort/engineers when pull is measurable.
 
 ## F. Evidence summary
+- **2026-12-15 refresh.** Appended 23 posts (23 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 330 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z.
 - **2026-12-13 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 307 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 24 posts (24 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 304 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 38 posts (38 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 280 rows. Window 2026-12-09T00:00:00Z to 2026-12-11T00:27:14.435Z. This window was not capped. The FDE image was not read.
@@ -120,6 +123,7 @@ status: verified
 - Conflicts: sponsors, paid bundle partners (Product Pass), workshop partner Maven - promotional posts interleaved [S2][S9].
 
 ## H. Practical applications for Kishore
+- **2026-12-15.** The Jeff Patton lines [S50][S51][S52] are the guest's, as Lenny states them. The episode was not transcribed. They are not Lenny's revenue and not a guest dollar to treat as his.
 - **2026-12-11.** Do not invent the three FDE attributes. The image was not read [S44] (https://x.com/lennysan/status/2131076383552213111).
 - **2026-12-09.** The manager-lever line [S42] (https://x.com/lennysan/status/2130362414013337750) is his survey, not a hiring quota. Do not turn SBI [S43] (https://x.com/lennysan/status/2130414571899015184) into a script. The page was not fetched.
 - **2026-12-08.** The ~100 UXR openings and the other role counts [S35] (https://x.com/lennysan/status/2130052233106731030) are his. They are not a hiring quota. The 400% [S37] (https://x.com/lennysan/status/2129957904593928594) is the guest's, as Lenny relays it. The $3B is the guest's valuation, not a revenue target and not Lenny's income. The salary ranges [S38] (https://x.com/lennysan/status/2130005911699878324) are the listings as he pasted them, not audited offers and not a plan. The free year of Google AI Pro [S39] (https://x.com/lennysan/status/2130076420043145517) is his subscription offer. The terms pages were not fetched. The junior line is not restated and is not withdrawn.
@@ -137,6 +141,7 @@ status: verified
 - Board eligibility: startup (frameworks), creator (proven newsletter/podcast business), master (synthesizes many operators; skeptic voice on hype).
 
 ## I. Profile evolution
+- **2026-12-15.** Before, no guest [S49]. After, he relays Jeff Patton [S50][S51] (https://x.com/lennysan/status/2132552453736354266). Those lines are the guest's. The episode was not transcribed. Not his revenue.
 - **2026-12-13.** Before, 100 percent free [S47]. After, that price is not restated. No guest [S49] (https://x.com/lennysan/status/2131859028288606658).
 - **2026-12-12.** Before, the FDE image was not read [S44]. After, a podcast-rank tool he says he built, 100% free, his price, no name in the text [S46] [S47] (https://x.com/lennysan/status/2131483301970116773). Not a revenue figure.
 - **2026-12-11.** Before, managers are the lever [S42]. After, an FDE pointer whose image was not read [S44] (https://x.com/lennysan/status/2131076383552213111) and a Yelp line [S45] (https://x.com/lennysan/status/2131145329563312579).
@@ -158,6 +163,7 @@ status: verified
 - **2026-11-29.** No stance change. The reminder [S15] cannot be quoted as a lesson because the parent was not fetched.
 
 ## Changelog
+- **2026-12-15.** He relays Jeff Patton. "AI is letting us do dumb things, faster." [S51] (https://x.com/lennysan/status/2132530603992207470). Third-world product culture, and customers do not care about the company's metrics [S50] (https://x.com/lennysan/status/2132552453736354266) [S52] (https://x.com/lennysan/status/2132604045495877824). Those lines are the guest's, as Lenny states them. The episode was not transcribed. Not his revenue.
 - **2026-12-13.** Three short replies. No guest [S49] (https://x.com/lennysan/status/2131859028288606658). The 100 percent free line is not restated.
 - **2026-12-12.** Podcast rankings he says he built, name not in the post [S46] (https://x.com/lennysan/status/2131482989649621344). 100% free is his price, not revenue [S47] (https://x.com/lennysan/status/2131483301970116773). Vibe-coded Linktree [S48] (https://x.com/lennysan/status/2131445209859002370).
 - **2026-12-11.** FDE attributes, image not read [S44] (https://x.com/lennysan/status/2131076383552213111). Google crushed Yelp, his line [S45] (https://x.com/lennysan/status/2131145329563312579).

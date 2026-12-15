@@ -1067,3 +1067,35 @@
   excerpt: "But you can just use super intelligent agents for that :D"
   original: true
   confidence: high
+- id: S107
+  url: https://x.com/levelsio/status/2132482773764182315
+  author: "@levelsio (Pieter Levels)"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says he paid $2,500 to host a meetup for 4 hours. That payment is not an MRR. This window does not restate MRR, Stripe, software solved, or work becomes distribution. The collection was capped at 50."
+  excerpt: "I just paid them $2,500 to host my meetup for 4 hours last week!"
+  original: true
+  confidence: high
+
+- id: S108
+  url: https://x.com/levelsio/status/2132486482002669895
+  author: "@levelsio (Pieter Levels)"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says mostly around central Portugal. A place note. Not a product line and not an MRR. The collection was capped at 50."
+  excerpt: "Mostly around central Portugal"
+  original: true
+  confidence: medium
+
+- id: S109
+  url: https://x.com/levelsio/status/2132474644552880345
+  author: "@levelsio (Pieter Levels)"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply is about Portugal and politics. It is not a product line, not an MRR, and not a restatement of software solved or of work becoming distribution. The collection was capped at 50."
+  excerpt: "especially in the center of Portugal"
+  original: true
+  confidence: medium

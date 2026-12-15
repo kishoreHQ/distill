@@ -1,6 +1,6 @@
 id: open-core-cli
 title: Free DevOps CLI with a paid desktop app, shipped slowly
-as_of: '2026-12-13'
+as_of: '2026-12-15'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'Keep a small DevOps or agent utility as a free open-source CLI, and charge once for a desktop app for people who do not live in the terminal. Tw93 describes that split for Mole and for Pake. He also says he answered support by hand and automated a reply only after the question repeated. That is a slow path. It fits low capital. It does not fit a wish for fast revenue.
@@ -134,6 +134,14 @@ evidence:
   source: S91
   url: https://x.com/HiTw93/status/2131746493791154662
   note: Mole 1.77. No dollar price. The free CLI is not restated and is not withdrawn. The score stays 8.
+- profile: tw93
+  source: S100
+  url: https://x.com/HiTw93/status/2132490545922810028
+  note: Mole keeps a Mac clean by having fewer apps. No dollar price. The free CLI is not restated and is not withdrawn. The score stays 8.
+- profile: theo-browne
+  source: S129
+  url: https://x.com/theo/status/2132390573445451803
+  note: Only the CLI is open source, and computer use is not part. Not a new Mole price. The score stays 8.
 risks:
 - Star counts are not revenue. The ledger does not disclose his sales total.
 - Copying the shape without a painful workflow of one's own is how this becomes a wrapper.

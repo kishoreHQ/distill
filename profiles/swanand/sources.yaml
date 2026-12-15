@@ -358,3 +358,33 @@
   excerpt: "Huge thanks in part to Hans Zimmer. Dune 2 was even better!"
   original: true
   confidence: high
+- id: S37
+  url: https://x.com/_swanand/status/2132323209945178179
+  author: Swanand
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says he wrote it with AI in mind, chose to ignore the indie hacker slinging products left and right arc, that it is way more legit now, and that the core activities listed at the end do not change. The post does not name it. The parent was not fetched. No surname. Not promoted."
+  excerpt: "But the core activities listed at the end do not change."
+  original: true
+  confidence: high
+- id: S38
+  url: https://x.com/_swanand/status/1792473935474229472
+  author: Swanand
+  published: '2024-05-20'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A deepen reply says he uses it every day and to use landscape mode, not portrait, because most virtual cam adapters do not support portrait. The parent was not fetched, so the tool is not named. History. It does not supply a surname. Not promoted."
+  excerpt: "Use in landscape mode, not portrait."
+  original: true
+  confidence: medium
+- id: S39
+  url: https://x.com/_swanand/status/1792456404034523393
+  author: Swanand
+  published: '2024-05-20'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He writes that LinkedIn spent $100M on a GenAI project that Accenture built, and calls it sunk cost. That figure is his comment about LinkedIn. It is not his revenue. No surname. History. Not promoted."
+  excerpt: "You spent $100M on a GenAI project that Accenture built for you."
+  original: true
+  confidence: high

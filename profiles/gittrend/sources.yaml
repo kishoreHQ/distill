@@ -488,3 +488,43 @@
   excerpt: "Hermes 生态插件又燃爆了"
   original: true
   confidence: high
+- id: S50
+  url: https://x.com/GitTrend0x/status/2132468391872958507
+  author: "GitTrend"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "Chinese day list names Jev apps, including jev-enforce, jev-lint, jev-mcp, Jevvy, and jev-harness. The repos were not fetched. A feed item, not a procedure and not a recommendation."
+  excerpt: "Jev 应用生态又燃爆了"
+  original: true
+  confidence: high
+- id: S51
+  url: https://x.com/GitTrend0x/status/2132370351682179426
+  author: "GitTrend"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "Chinese day list names Pi plugins, including pi-acp, PI Dashboard, pi-harness, and pi-chrome. The repos were not fetched. A feed item, not a procedure and not a recommendation."
+  excerpt: "Pi 插件生态又燃爆了"
+  original: true
+  confidence: high
+- id: S52
+  url: https://x.com/GitTrend0x/status/2132438087057674303
+  author: "GitTrend"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "Chinese day list names Agent Skills. The repos were not fetched. A feed item, not a procedure and not a recommendation."
+  excerpt: "Agent Skills 技能库又燃爆了"
+  original: true
+  confidence: high
+- id: S53
+  url: https://x.com/GitTrend0x/status/2132324743885848884
+  author: "GitTrend"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "Chinese day list names Hermes self-evolution plugins. The repos were not fetched. A feed item, not a procedure and not a recommendation."
+  excerpt: "Hermes 自进化插件又燃爆了"
+  original: true
+  confidence: high

@@ -1,6 +1,6 @@
 id: agentic-devops-pipeline
 title: Issue-to-PR pipeline with a human gate and owner-attributable identity
-as_of: '2026-12-13'
+as_of: '2026-12-15'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'Help a team that already has GitHub issues wire a coding agent that opens a pull request only when a written rule passes, and that does not authenticate as a shared bearer token. Pavan Belagatti published an issue-to-PR factory. Mukul Lohar argued for owner-attributable agent identity. Peter Steinberger published a four-check autotriage rule. Theo''s tstack README describes multi-model review. Together they describe a service shape. They do not describe a signed customer.
@@ -191,6 +191,14 @@ evidence:
   source: S54
   url: https://x.com/Pavan_Belagatti/status/2131625687794798612
   note: Human approval for production availability, security, and customer data. Risk of the action, not capability. Not a paid pilot. The score stays 8.
+- profile: pavan-belagatti
+  source: S59
+  url: https://x.com/Pavan_Belagatti/status/2132506242329505974
+  note: The agent must not touch production, and a developer is still required at critical stages. No gate count. The guide was not fetched. Not a procedure. The score stays 8.
+- profile: akhilesh-mishra
+  source: S57
+  url: https://x.com/livingdevops/status/2132361243738747308
+  note: AI shipped the bug and humans are restoring service, his wording. Not a rate and not a procedure. The score stays 8.
 risks:
 - Pavan's article is also his public advocacy. Treat it as a design note, not as demand.
 - Steinberger is an OpenAI employee in this snapshot. His model comparisons carry that conflict of interest, as his own profile records.

@@ -1,6 +1,6 @@
 id: narrow-workflow-saas
 title: One narrow workflow tool, kept beside a day job
-as_of: '2026-12-13'
+as_of: '2026-12-15'
 status: hypothesis
 disclaimer: Opportunity scores are hypotheses with links to public evidence. They are not income projections, job offers, or proof that a business exists. Self-reported revenue in the sources belongs to those authors, not to Kishore.
 hypothesis: 'A single workflow tool with an official platform API, a small paid tier, and public metrics, built beside employment rather than instead of it. Piyush Sachdeva''s ReelDrop posts are the evidence for the shape: he states 56 paid users and $694 MRR on day 104, and he also states that a platform-dependent tool needs the platform''s approval. The opportunity is the shape. It is not "build another Instagram DM product", and his numbers are not a target to promise.
@@ -145,6 +145,14 @@ evidence:
   source: S57
   url: https://x.com/techie_piyush/status/2131720723362361761
   note: $1k MRR is his and the product is not named. The $5k line is a goal. Not a forecast. The score stays 6.
+- profile: piyush-sachdeva
+  source: S63
+  url: https://x.com/techie_piyush/status/2132445516600672624
+  note: ReelDrop crossed $1k MRR on day 129, with 90 paying customers, his figures. The send-it-yourself gate is restated. Not a forecast. The score stays 6.
+- profile: pieter-levels
+  source: S107
+  url: https://x.com/levelsio/status/2132482773764182315
+  note: A $2,500 meetup payment is not an MRR. He states no new MRR. The score stays 6.
 risks:
 - Using his MRR as a personal goal would turn one self-report into a promise. The score does not do that.
 - A tool that depends on another company's API can be cloned by that company or by a lab.

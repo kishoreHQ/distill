@@ -340,3 +340,33 @@
   excerpt: Effective communication is the most underrated skill in most fields.
   original: true
   confidence: medium
+- id: S34
+  url: https://x.com/wojakcodes/status/2132612426197762392
+  author: "Wojak Codes (pseudonymous)"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says he tells non-technical people to vibe-code by asking the AI to do whatever works, then explain only what they want to learn. He does not say he built a product. No legal name. Not promoted."
+  excerpt: "I've introduced many non-tech people to vibe coding"
+  original: true
+  confidence: medium
+- id: S35
+  url: https://x.com/wojakcodes/status/2132614430504710617
+  author: "Wojak Codes (pseudonymous)"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says he misses posts about programming languages, system design, and software-design arguments, and that now it is Claude and Codex. No legal name. He does not say he built a product. Not promoted."
+  excerpt: "now it's just Claude and Codex"
+  original: true
+  confidence: medium
+- id: S36
+  url: https://x.com/wojakcodes/status/2132609133925024156
+  author: "Wojak Codes (pseudonymous)"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says Skydive is what Siri should have been. He does not say he built it. No legal name. Not promoted."
+  excerpt: "Skydive is what Siri should have been"
+  original: true
+  confidence: medium

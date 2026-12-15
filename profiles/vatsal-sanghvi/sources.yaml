@@ -432,3 +432,35 @@
   excerpt: "the best repo for verified claude code / agent skills across engineering, product and marketing"
   original: true
   confidence: high
+- id: S44
+  url: https://x.com/vatsal_sanghvi/status/2132539284234342911
+  author: "Vatsal Sanghvi"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says anger is valid and that composure does not invalidate what he felt. Personal. No revenue figure. No product he says he built. He stays partial. Not promoted."
+  excerpt: "you can choose composure without having to invalidate what you felt"
+  original: true
+  confidence: high
+
+- id: S45
+  url: https://x.com/vatsal_sanghvi/status/2132461437759197517
+  author: "Vatsal Sanghvi"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says he does not have any honest feedback. Personal. No revenue figure and no product. Not promoted."
+  excerpt: "honestly, i dont have any honest feedback"
+  original: true
+  confidence: medium
+
+- id: S46
+  url: https://x.com/vatsal_sanghvi/status/2132461985304572155
+  author: "Vatsal Sanghvi"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He asks how to get an invite. Personal. No revenue figure and no product he says he built. Not promoted."
+  excerpt: "how do i get an invite"
+  original: true
+  confidence: medium

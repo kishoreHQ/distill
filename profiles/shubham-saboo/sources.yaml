@@ -781,3 +781,43 @@
   excerpt: "You do not have to push anything on GitHub. Keep it on the branch."
   original: true
   confidence: high
+- id: S79
+  url: https://x.com/Saboo_Shubham_/status/2132534960288645134
+  author: "Shubham Saboo"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says a skill does get updated, and that it takes two clicks. The button on the skill card says Create skill, then choose Update. Nothing is saved until Update, and it will not create a duplicate. The label sentence cuts off. That is what he stated, not a procedure copied here. Employer support."
+  excerpt: 'it takes two clicks: click the button on the skill card (it currently says "Create skill"), then choose "Update"'
+  original: true
+  confidence: high
+- id: S80
+  url: https://x.com/Saboo_Shubham_/status/2132349419244998919
+  author: "Shubham Saboo"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply thanks someone for a detailed review and says they are improving constantly and shipping. Employer support. The solved line is not restated."
+  excerpt: "We are improving constantly and shipping."
+  original: true
+  confidence: high
+- id: S81
+  url: https://x.com/Saboo_Shubham_/status/2132541844181651827
+  author: "Shubham Saboo"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says a repro should appear like the attached image. The image was not read. Employer support."
+  excerpt: "when i was trying to repro your error."
+  original: true
+  confidence: medium
+- id: S82
+  url: https://x.com/Saboo_Shubham_/status/2132345278472868208
+  author: "Shubham Saboo"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply asks someone to send a DM and says he is happy to take a look. Employer support. The parent was not fetched."
+  excerpt: "Please send me a DM. Happy to take a look and help."
+  original: true
+  confidence: high

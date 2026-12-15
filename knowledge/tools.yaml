@@ -778,3 +778,38 @@
   evidence:
   - profile: x-githubprojects
     source: S82
+
+- name: Multi-agent harness over routing
+  note: "Srinivas says multi-agent collaboration beats hard-coded routing, and that Neon plus DeepSeek matched Neon at a fraction of the cost [aravind-srinivas S120] [aravind-srinivas S121]. Those claims are his. Employer product. Not a procedure."
+  evidence:
+  - profile: aravind-srinivas
+    source: S120
+  - profile: aravind-srinivas
+    source: S121
+- name: T3 Connect LAN
+  note: "Theo says T3 Connect uses LAN and Tailscale when available and otherwise falls back to an auth provider [theo-browne S130]. Only the CLI is open source [theo-browne S129]. Capped at 50. Not a telemetry settlement."
+  evidence:
+  - profile: theo-browne
+    source: S130
+  - profile: theo-browne
+    source: S129
+- name: ReelDrop day 129
+  note: "Piyush says ReelDrop crossed $1k MRR on day 129 and that he has 90 paying customers [piyush-sachdeva S63]. Those figures are his. Not a forecast. The send-it-yourself gate is restated."
+  evidence:
+  - profile: piyush-sachdeva
+    source: S63
+- name: Self-healing CI sketch
+  note: "Pavan says an agent can investigate a failed pipeline and must not touch production [pavan-belagatti S59]. The guide was not fetched. Not a procedure copied here."
+  evidence:
+  - profile: pavan-belagatti
+    source: S59
+- name: Jev plugin day list
+  note: "An aggregator day list names Jev plugins [gittrend S50]. The repos were not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: gittrend
+    source: S50
+- name: Manina feed blurb
+  note: "An aggregator post names Manina AI as a phone-control product [x-githubprojects S85]. The repo was not fetched. A feed item, not a procedure and not a recommendation."
+  evidence:
+  - profile: x-githubprojects
+    source: S85

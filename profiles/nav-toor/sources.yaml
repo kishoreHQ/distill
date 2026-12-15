@@ -456,3 +456,53 @@
   excerpt: Today, Microsoft is worth about $3.27 trillion.
   original: true
   confidence: medium
+- id: S46
+  url: https://x.com/heynavtoor/status/2132574881497878788
+  author: "Nav Toor"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He states that 1 in 8 regular users has sent their AI agent a heart, that agents send 3 of every 4 reactions, and that 2 in 3 self-built agents active in November were created after Grok Bot launched. Those ratios are the post's. The linked page was not fetched."
+  excerpt: "1 in 8 regular users has sent their AI agent a heart."
+  original: true
+  confidence: high
+- id: S47
+  url: https://x.com/heynavtoor/status/2132576026203246647
+  author: "Nav Toor"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says people kept building their own agents after talk that big agents would kill the small ones. The parent was not fetched."
+  excerpt: "people just kept building their own"
+  original: true
+  confidence: high
+- id: S48
+  url: https://x.com/heynavtoor/status/2132494581770203495
+  author: "Nav Toor"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He retells a story about Elon Musk, rockets, and SpaceX, and the post states dollar figures. Those figures are the post's retelling, not his revenue. The linked page was not fetched."
+  excerpt: "Then he started SpaceX."
+  original: true
+  confidence: medium
+- id: S49
+  url: https://x.com/heynavtoor/status/2132476220222980561
+  author: "Nav Toor"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He retells a Shark Tank story about Ring and states dollar figures. Those figures are the post's retelling, not his revenue. The linked page was not fetched."
+  excerpt: "The company was Ring."
+  original: true
+  confidence: medium
+- id: S50
+  url: https://x.com/heynavtoor/status/2132452018593898772
+  author: "Nav Toor"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He retells Peter Thiel and Facebook and states a dollar figure. That figure is the post's retelling, not his revenue. The linked page was not fetched."
+  excerpt: "The startup was Facebook."
+  original: true
+  confidence: medium

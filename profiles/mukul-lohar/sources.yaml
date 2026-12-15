@@ -299,3 +299,23 @@
   excerpt: Wow
   original: true
   confidence: low
+- id: S31
+  url: https://x.com/ironfisto/status/2132450619571294553
+  author: Mukul Lohar
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says if a flight cost is 10k +, buy price-drop protection on MakeMyTrip, and that it worked for him all the time. The 10k is his threshold. Not a rate. No new security tool. The bearer-token rule is not restated and is not withdrawn."
+  excerpt: "I think if flights cost is 10k + just buy price drop protection on @makemytrip for me it worked all the time"
+  original: true
+  confidence: high
+- id: S32
+  url: https://x.com/ironfisto/status/2132494650976219443
+  author: Mukul Lohar
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says Stack overflow is too late now. The parent was not fetched. Not a security tool. The bearer-token rule is not restated and is not withdrawn."
+  excerpt: "Stack overflow is too late now"
+  original: true
+  confidence: medium

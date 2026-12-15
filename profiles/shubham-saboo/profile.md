@@ -8,7 +8,7 @@ other_identities: [https://github.com/Shubhamsaboo, https://www.theunwindai.com]
 website: https://www.theunwindai.com
 organization: Google Cloud
 role: Senior AI Product Manager (self-described on X and GitHub)
-research_date: 2026-12-14
+research_date: 2026-12-15
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -25,6 +25,7 @@ status: verified
 - Confidence high.
 
 ## B. Expertise map
+- **2026-12-15.** A skill card updates in two clicks he names, and the label sentence cuts off [S79]. Employer support replies. The /swarms line is not restated.
 - **2026-12-14.** Neon plus /swarms is all you need, his line [S77]. Employer product.
 - **2026-12-13.** Gemini Agent multiplayer, Neon or Opus 5.5 [S75]. Employer product. The sentence cuts off.
 - **Primary:** practical agent/RAG application patterns, curated as runnable templates [S2].
@@ -34,6 +35,7 @@ status: verified
 - **Projects:** awesome-llm-apps, Unwind AI, Kaggle agents course (Google) [S2][S4][S12].
 
 ## C. Core philosophy
+- **2026-12-15.** Before, a Gemini 4 Neon orchestrator with agent /swarms was all you need [S77]. Transcribe prices were not restated. After, the /swarms line is not restated and is not withdrawn. Transcribe prices are not restated. The solved-software line is not restated and is not withdrawn. A reply says a skill updates in two clicks: the button on the skill card says Create skill, then choose Update, and nothing is saved until Update [S79] (https://x.com/Saboo_Shubham_/status/2132534960288645134). The label sentence cuts off. That is what he stated, not a procedure copied here. He says they are improving constantly and shipping [S80] (https://x.com/Saboo_Shubham_/status/2132349419244998919). A repro reply points at an image, and the image was not read [S81] (https://x.com/Saboo_Shubham_/status/2132541844181651827). He asks people to send a DM [S82] (https://x.com/Saboo_Shubham_/status/2132345278472868208). Employer support replies. [observed statement]
 - **2026-12-14.** Before, Gemini Agent was multiplayer with Neon or Opus 5.5 and the ship list cut off [S75]. Transcribe prices were not restated. After, he does not restate multiplayer or those prices. He says a Gemini 4 Neon orchestrator with agent /swarms in Antigravity is all you need [S77] (https://x.com/Saboo_Shubham_/status/2132011642829603281). He tells an agent not to push to GitHub and to keep the work on a branch [S78] (https://x.com/Saboo_Shubham_/status/2132014868324888907). The same post says to delete half the codebase. That instruction is not a method copied here. The solved-software line is not restated and is not withdrawn. [observed statement]
 - **2026-12-13.** Before, Drive HTML opened in Google Sites, and Transcribe prices were not restated [S73]. After, he still does not restate those prices. A weekly ship list names Nano Banana 3, multiplayer Gemini Agent with Neon or Opus 5.5, and Transcribe 1 plus Live 1, and the sentence cuts off [S75] (https://x.com/Saboo_Shubham_/status/2131838899165212864). A free Kaggle evals course is in January [S76] (https://x.com/Saboo_Shubham_/status/2131840623846306044). The solved-software line is not restated and is not withdrawn. Employer product. [observed statement]
 - **2026-12-12.** Before, he launched Gemini Transcribe 1 and stated about $0.19/hr and $0.38/hr, his prices, and he did not restate that software is solved [S70] [S71]. After, he does not restate those prices. He says HTML files in Google Drive open in Google Sites without converting [S73] (https://x.com/Saboo_Shubham_/status/2131457322757357616). A reply says soon with Gemini Agent [S74] (https://x.com/Saboo_Shubham_/status/2131459214795280635). The parent was not fetched. Employer product. The solved-software line is not restated and is not withdrawn. The other rows are short replies. [observed statement]
@@ -58,6 +60,8 @@ status: verified
 - **Product:** good AI PMs pick the right problem, ship demos, explain failure modes [S11].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-15.** A skill card updates in two clicks he names: the button says Create skill, then choose Update [S79] (https://x.com/Saboo_Shubham_/status/2132534960288645134). The label sentence cuts off. Not a procedure copied here. Employer product. The /swarms line is not restated.
+- **Voice, 2026-12-15.** Employer support: improving and shipping [S80] (https://x.com/Saboo_Shubham_/status/2132349419244998919), a repro image that was not read [S81] (https://x.com/Saboo_Shubham_/status/2132541844181651827), and a DM offer [S82] (https://x.com/Saboo_Shubham_/status/2132345278472868208).
 - **Tools, 2026-12-14.** Gemini 4 Neon orchestrator with agent /swarms in Antigravity [S77] (https://x.com/Saboo_Shubham_/status/2132011642829603281). Employer product. A branch-not-push line [S78] is his instruction, not a method copied here.
 - **Voice, 2026-12-14.** A weekly reminder to be delusional with prompts [S77].
 - **Tools, 2026-12-13.** Gemini Agent multiplayer [S75] (https://x.com/Saboo_Shubham_/status/2131838899165212864). Nano Banana 3 layers. Transcribe 1 plus Live 1, prices not restated. Kaggle evals course, free, January [S76] (https://x.com/Saboo_Shubham_/status/2131840623846306044). Employer product.
@@ -104,6 +108,7 @@ status: verified
 - **Cost:** time only. **Time:** ongoing (weekly template). **Complexity:** medium. **Risks:** maintenance burden, model churn breaks templates. **Metric:** stars, newsletter subscribers, sponsor inquiries.
 
 ## F. Evidence summary
+- **2026-12-15 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 435 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. The new lead is a two-click skill-card update, and the /swarms line is not restated.
 - **2026-12-14 refresh.** Appended 13 posts (13 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 428 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. This window was not capped. Transcribe prices are not restated.
 - **2026-12-13 refresh.** Appended 14 posts (14 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 415 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 401 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
@@ -133,6 +138,7 @@ status: verified
 - **Note:** some posts repeat others' claims (e.g. star counts of third-party repos) — don't treat as verified.
 
 ## H. Practical applications for Kishore
+- **2026-12-15.** The two clicks he named [S79] are not a procedure copied here. The /swarms line [S77] is not restated and is not withdrawn. Transcribe prices are not restated.
 - **2026-12-14.** The swarms line is his employer's product [S77]. It is not a runbook.
 - **2026-12-11.** The transcribe prices [S71] (https://x.com/Saboo_Shubham_/status/2131085947525853262) are his employer prices. Do not copy them as a rate for Kishore.
 - **2026-12-09.** Do not treat software is solved [S66] (https://x.com/Saboo_Shubham_/status/2130422140193419433) as a build plan. He works at Google. The no-human line [S68] (https://x.com/Saboo_Shubham_/status/2130199678285492722) is his summary of a paper that was not fetched. It is not a reason to drop a merge gate.
@@ -152,6 +158,7 @@ status: verified
 - **Board eligibility:** ai-engineering (agent patterns), automation (agent company), creator (OSS + newsletter distribution). Not startup (no disclosed revenue business).
 
 ## I. Profile evolution
+- **2026-12-15.** Before, Neon with /swarms was all you need [S77]. After, that line is not restated and is not withdrawn. A skill updates in two clicks he names, and the label sentence cuts off [S79] (https://x.com/Saboo_Shubham_/status/2132534960288645134). The solved line is not restated and is not withdrawn. Transcribe prices are not restated.
 - **2026-12-14.** Before, multiplayer Gemini Agent [S75]. After, Neon with /swarms is all you need, his line [S77] (https://x.com/Saboo_Shubham_/status/2132011642829603281). The solved line is not restated.
 - **2026-12-13.** Before, Transcribe prices were not restated [S73]. After, still not restated. Gemini Agent is multiplayer [S75] (https://x.com/Saboo_Shubham_/status/2131838899165212864). The solved line is not withdrawn.
 - **2026-12-12.** Before, Transcribe prices, his, and software-is-solved not restated [S71] [S70]. After, Drive HTML opens in Google Sites [S73] (https://x.com/Saboo_Shubham_/status/2131457322757357616). The solved line is not withdrawn.
@@ -177,6 +184,7 @@ status: verified
 - **2026-11-29.** Before, he said two prompts in Antigravity nearly solved video editing [S18]. After, he points at Scarlet, an open-source editor he did not claim to build, driven from Antigravity [S21]. [S18] is not withdrawn. No new usage percentage.
 
 ## Changelog
+- **2026-12-15.** Skill card: the button says Create skill, then choose Update, and the label sentence cuts off [S79] (https://x.com/Saboo_Shubham_/status/2132534960288645134). That is what he stated, not a procedure copied here. Improving and shipping [S80] (https://x.com/Saboo_Shubham_/status/2132349419244998919). A repro image was not read [S81] (https://x.com/Saboo_Shubham_/status/2132541844181651827). DM offer [S82] (https://x.com/Saboo_Shubham_/status/2132345278472868208). Employer support. The solved line and the /swarms line are not restated and are not withdrawn. Transcribe prices are not restated.
 - **2026-12-14.** Neon orchestrator with /swarms is all you need, his line [S77] (https://x.com/Saboo_Shubham_/status/2132011642829603281). Do not push, keep the branch [S78] (https://x.com/Saboo_Shubham_/status/2132014868324888907). That instruction is not copied here. The solved line is not restated.
 - **2026-12-13.** Ship list cuts off. Gemini Agent multiplayer, Neon or Opus 5.5 [S75] (https://x.com/Saboo_Shubham_/status/2131838899165212864). Free Kaggle evals course in January [S76] (https://x.com/Saboo_Shubham_/status/2131840623846306044). Employer product. Transcribe prices and the solved line are not restated.
 - **2026-12-12.** Drive HTML to Google Sites [S73] (https://x.com/Saboo_Shubham_/status/2131457322757357616). Gemini Agent soon [S74] (https://x.com/Saboo_Shubham_/status/2131459214795280635). Employer product. Transcribe prices and the solved line are not restated.

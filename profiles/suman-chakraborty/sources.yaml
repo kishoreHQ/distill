@@ -299,3 +299,33 @@
   excerpt: '"it works on my machine" becomes "it worked on the agent''s sandbox"'
   original: true
   confidence: high
+- id: S31
+  url: https://x.com/itsmesumanc/status/2132347619087425544
+  author: Suman Chakraborty
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says he is waiting for the Azure team to come up with a patch fix to the outage. Not a procedure. Not promoted. Research status stays partial."
+  excerpt: "While we wait for Azure team to come up with a patch fix to the outage!"
+  original: true
+  confidence: high
+- id: S32
+  url: https://x.com/itsmesumanc/status/2132345185166340303
+  author: Suman Chakraborty
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says everyone checking whether WhatsApp is down is not looking at a private problem, and that it is all of them. A joke. Not a procedure. Not promoted."
+  excerpt: "No bro, it's all of us."
+  original: true
+  confidence: high
+- id: S33
+  url: https://x.com/itsmesumanc/status/1867653720491827387
+  author: Suman Chakraborty
+  published: '2024-12-13'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A 2024 KubeCon India listing. He says pack cli transforms ML code into an OCI image, and that he is taking people through his buildpacks session. A talk listing. The deepen back to 2024-12-11 is mostly links. History. It does not promote him. Research status stays partial."
+  excerpt: "Taking through my @buildpacks_io session at #KubeConIndia"
+  original: true
+  confidence: high

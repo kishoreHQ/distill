@@ -8,7 +8,7 @@ other_identities: [https://www.alexfinn.ai, https://www.skool.com/vibe-coding-ac
 website: https://www.alexfinn.ai
 organization: Henry Intelligent Machines (HIM); Creator Buddy
 role: Founder/CEO (self-described)
-research_date: 2026-12-14
+research_date: 2026-12-15
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -32,6 +32,7 @@ status: verified
 - **Products:** Creator Buddy, Vibe Coding Academy ($99/mo), HIM [S2][S3][S4].
 
 ## C. Core philosophy
+- **2026-12-15.** Before, he did not restate that ChatGPT 6.3 Astra is the greatest model, and he stated no new ARR [S54]. After, he still does not restate that ranking. He says taste has been solved by ChatGPT 6.3 Astra and that the moat is ambition [S55] (https://x.com/AlexFinn/status/2132411716168302695). That is his reading. He warns about Deepseek 4.1 Flash, open source, SWE Sweep, approaching RSI. One post says it beat ChatGPT 6.2 Sol [S56] (https://x.com/AlexFinn/status/2132560240285790297). A near-duplicate says it beat ChatGPT 6.2 Astra [S57] (https://x.com/AlexFinn/status/2132546926495289473). This file does not reconcile those two lines. No new ARR. The Astra-is-greatest ranking is not restated and is not withdrawn. [observed statement]
 - **2026-12-14.** Before, he restated that ChatGPT 6.3 Astra is the greatest model and stated no new ARR [S52]. After, he does not restate that ranking. A reply says to open source the prompts [S54] (https://x.com/AlexFinn/status/2131965093760172460). The parent was not fetched. No new ARR. [observed statement]
 - **2026-12-13.** Before, he called ChatGPT 6.3 Astra the greatest model because it burns few tokens [S50]. After, he does not restate the token reason. He says Astra is the greatest model ever made, and he names intelligence, eagerness, and joy [S52] (https://x.com/AlexFinn/status/2131627931994845506). The video was not fetched. He says to 10x ambition and not to build the same wrappers, and the prompt cuts off [S53] (https://x.com/AlexFinn/status/2131827237108486381). No new ARR. [observed statement]
 - **2026-12-12.** Before, he stated no new ARR and stated a 3-year guarantee [S48]. After, he does not restate that guarantee. He calls ChatGPT 6.3 Astra the greatest model because, in his words, it is the smartest, the most creative, the best to talk to, and it burns so few tokens [S50] (https://x.com/AlexFinn/status/2131512618900996403). That ranking is his. A second post says one prompt built a 3D shooter and a 40-page roadmap, and the note cuts off [S51] (https://x.com/AlexFinn/status/2131489665664664023). The images were not read. No new ARR. The other rows are replies. [observed statement]
@@ -54,6 +55,7 @@ status: verified
 - **Mission:** HIM to spread AI value to people who don't use AI [S2].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-15.** ChatGPT 6.3 Astra, his reading that taste is solved and the moat is ambition [S55] (https://x.com/AlexFinn/status/2132411716168302695). Deepseek 4.1 Flash, one post says it beat ChatGPT 6.2 Sol [S56] and one says ChatGPT 6.2 Astra [S57]. Not reconciled. No new ARR. The greatest-model ranking is not restated.
 - **Tools, 2026-12-13.** No new product price. The ranking is Astra again [S52] (https://x.com/AlexFinn/status/2131627931994845506). The prompt cuts off [S53] (https://x.com/AlexFinn/status/2131827237108486381).
 - **Tools, 2026-12-11.** Open-weight downloads, his prediction [S48] (https://x.com/AlexFinn/status/2130824076981870689). Dots, not the main driver [S49] (https://x.com/AlexFinn/status/2130539856229228654). No new ARR.
 - **Voice, 2026-12-09.** No new ARR. Muse Charm is a product he tried, not a tool he says he built [S46] (https://x.com/AlexFinn/status/2130102026449322049). The block-replies line has no parent [S47] (https://x.com/AlexFinn/status/2130106531949761013).
@@ -92,6 +94,7 @@ status: verified
 - Problem: API spend/limits. Steps: run an open-weight coding model locally (or on a rented GPU), point agent runtime at it for bulk tasks, keep frontier models for hard steps. Cost: hardware is expensive ($ thousands) — for Kishore prefer rented GPU/cheap APIs. Risk: his quality claims are personal tests. Metric: $/task, success rate.
 
 ## F. Evidence summary
+- **2026-12-15 refresh.** Appended 15 posts (15 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 229 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. No new ARR.
 - **2026-12-14 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 214 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. No new ARR.
 - **2026-12-13 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 212 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 204 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
@@ -121,6 +124,7 @@ status: verified
 - **Disagreement:** open-weights optimism [S10] vs Theo's "never so behind" [Theo S17]; urges heavy replying while levelsio campaigns against AI-generated replies.
 
 ## H. Practical applications for Kishore
+- **2026-12-15.** The ambition line [S55] (https://x.com/AlexFinn/status/2132411716168302695) is his reading. It is not an ARR and not a plan. The Deepseek posts [S56][S57] are not reconciled. No new ARR. The Astra-is-greatest ranking is not restated.
 - **2026-12-14.** No new ARR [S54].
 - **2026-12-11.** The three-year guarantee [S48] (https://x.com/AlexFinn/status/2130824076981870689) is his prediction. No new ARR.
 - **2026-12-09.** Do not treat the Muse Charm review [S46] (https://x.com/AlexFinn/status/2130102026449322049) as a revenue plan. No new ARR. Do not automate replies. His own reply says to block AI replies [S47] (https://x.com/AlexFinn/status/2130106531949761013).
@@ -140,6 +144,7 @@ status: verified
 - **Board eligibility:** creator (core), startup (audience-to-product funnel, but self-reported metrics → lower weight). Not ai-engineering (user, not builder of AI systems), not master.
 
 ## I. Profile evolution
+- **2026-12-15.** Before, the Astra-is-greatest ranking was not restated [S54]. After, still not restated. Taste solved by ChatGPT 6.3 Astra, and the moat is ambition, his reading [S55] (https://x.com/AlexFinn/status/2132411716168302695). No new ARR.
 - **2026-12-14.** Before, Astra is the greatest model, his ranking [S52]. After, that line is not restated. No new ARR [S54] (https://x.com/AlexFinn/status/2131965093760172460).
 - **2026-12-13.** Before, greatest because it burns few tokens [S50]. After, greatest for intelligence, eagerness, and joy [S52] (https://x.com/AlexFinn/status/2131627931994845506). The token reason is not restated. No new ARR.
 - **2026-12-12.** Before, no new ARR and a 3-year guarantee that is his [S48]. After, he does not restate the guarantee. ChatGPT 6.3 Astra is the greatest model in his ranking because it burns few tokens [S50] (https://x.com/AlexFinn/status/2131512618900996403). No new ARR.
@@ -165,6 +170,7 @@ status: verified
 - **2026-11-29.** Before, the newest lines were a truncated reverse prompt [S16] and a 60% off sale until Monday [S17]. After, the model line is that Neon is the best [S18], and the build line is not to rebuild what exists [S19]. The sale is not repeated here. The seven-agent demo [S14] is not withdrawn.
 
 ## Changelog
+- **2026-12-15.** Taste solved by ChatGPT 6.3 Astra, moat is ambition, his reading [S55] (https://x.com/AlexFinn/status/2132411716168302695). Deepseek 4.1 Flash beat ChatGPT 6.2 Sol in one post [S56] (https://x.com/AlexFinn/status/2132560240285790297) and ChatGPT 6.2 Astra in a near-duplicate [S57] (https://x.com/AlexFinn/status/2132546926495289473). Not reconciled. No new ARR. The Astra-is-greatest ranking is not restated.
 - **2026-12-14.** A reply says to open source the prompts [S54] (https://x.com/AlexFinn/status/2131965093760172460). The parent was not fetched. No new ARR. The Astra ranking is not restated.
 - **2026-12-13.** Astra is the greatest model, his ranking, video not fetched [S52] (https://x.com/AlexFinn/status/2131627931994845506). 10x ambition, prompt cuts off [S53] (https://x.com/AlexFinn/status/2131827237108486381). No new ARR.
 - **2026-12-12.** ChatGPT 6.3 Astra, his ranking, few tokens [S50] (https://x.com/AlexFinn/status/2131512618900996403). One-prompt game demo cuts off [S51] (https://x.com/AlexFinn/status/2131489665664664023). No new ARR. The 3-year guarantee is not restated and is not withdrawn.

@@ -539,3 +539,35 @@
   excerpt: "bro open source the prompts already stop teasing us"
   original: true
   confidence: high
+- id: S55
+  url: https://x.com/AlexFinn/status/2132411716168302695
+  author: "Alex Finn"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says taste has been solved by ChatGPT 6.3 Astra and that the moat is now ambition. That is his reading. No new ARR. The Astra-is-greatest ranking is not restated."
+  excerpt: "Now the moat is ambition. How BIG is the idea you're building?"
+  original: true
+  confidence: high
+
+- id: S56
+  url: https://x.com/AlexFinn/status/2132560240285790297
+  author: "Alex Finn"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A warning says Deepseek 4.1 Flash was released and open sourced, that it beat ChatGPT 6.2 Sol on the SWE Sweep benchmark, and that they advertise approaching RSI. His warning. Not reconciled with the near-duplicate that names Astra. No new ARR."
+  excerpt: "It beat ChatGPT 6.2 Sol on the SWE Sweep benchmark"
+  original: true
+  confidence: high
+
+- id: S57
+  url: https://x.com/AlexFinn/status/2132546926495289473
+  author: "Alex Finn"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A near-duplicate warning says Deepseek 4.1 Flash beat ChatGPT 6.2 Astra on the SWE Sweep benchmark and that they advertise approaching RSI. His warning. Not reconciled with the post that names Sol. No new ARR."
+  excerpt: "It beat ChatGPT 6.2 Astra on the SWE Sweep benchmark"
+  original: true
+  confidence: high

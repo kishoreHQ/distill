@@ -300,3 +300,13 @@
   excerpt: "https://t.co/li77S90ikk"
   original: true
   confidence: high
+- id: S31
+  url: https://x.com/thedankoe/status/2132515577222881374
+  author: "Dan Koe"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says a copycat would only boost his own article. The parent was not fetched. The 99.9 percent line is not restated and is not withdrawn. No price."
+  excerpt: "It would only boost my own article more due to people talking about copycats haha"
+  original: true
+  confidence: high

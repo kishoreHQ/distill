@@ -840,3 +840,43 @@
   excerpt: "A self-hosted server for sending yourself push notifications from your own scripts and apps."
   original: true
   confidence: high
+- id: S85
+  url: https://x.com/GithubProjects/status/2132476886110671075
+  author: "GitHub Projects Community"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "An aggregator post names Manina AI and describes phone control. It says no jailbreak. That is still a feed blurb. The repo was not fetched. This file does not describe the hardware. Not a procedure and not a recommendation."
+  excerpt: "Manina AI is now available on iOS and Android."
+  original: true
+  confidence: high
+- id: S86
+  url: https://x.com/GithubProjects/status/2132385616574972057
+  author: "GitHub Projects Community"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "An aggregator post calls Argus an open-source Windows task manager that shows which process locks a file. The repo was not fetched. A feed item, not a procedure and not a recommendation."
+  excerpt: "Argus is an open-source Windows task manager"
+  original: true
+  confidence: high
+- id: S87
+  url: https://x.com/GithubProjects/status/2132351382871285891
+  author: "GitHub Projects Community"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "An aggregator post names Komodo as open-source software for builds and deploys, one dashboard. The repo was not fetched. A feed item, not a procedure and not a recommendation."
+  excerpt: "Komodo is open-source software that builds and deploys"
+  original: true
+  confidence: high
+- id: S88
+  url: https://x.com/GithubProjects/status/2132311117536133532
+  author: "GitHub Projects Community"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "An aggregator post describes an open-source PDF reader and editor in Rust. The post does not name the product. The repo was not fetched. A feed item, not a procedure and not a recommendation."
+  excerpt: "An open-source PDF reader and editor in pure Rust"
+  original: true
+  confidence: high

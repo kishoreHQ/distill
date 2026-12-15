@@ -8,7 +8,7 @@ other_identities: [https://github.com/davidondrej, https://www.youtube.com/@Davi
 website: https://www.cloudroom.dev
 organization: Cloudroom
 role: Founder (self-described "founder of Cloudroom" on GitHub)
-research_date: 2026-12-14
+research_date: 2026-12-15
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: verified
 - **Projects:** Cloudroom (~1.8K★), skills (~4.4K★), superbot (self-hosted assistant), autogit [S2][S3].
 
 ## C. Core philosophy
+- **2026-12-15.** Before, he said one of the worst frictions with Antigravity, and the image was not read [S65]. After, he does not restate that line. It is not withdrawn. He says he made GPT 6.3 Astra his Director agent, that it runs every 15 minutes, and that it uses less than 1% of his weekly limit [S66] (https://x.com/DavidOndrej1/status/2132416561428254848). Those figures are his. Not a procedure. He complains that US bare-metal requires support email or a $250/mo spend cap, and he asks for a Hetzner of America [S67] (https://x.com/DavidOndrej1/status/2132546457932537927). That is not a product metric. He says Cloudroom is growing fast, with no number [S68] (https://x.com/DavidOndrej1/status/2132422888862912928). The never-says-no ad is not restated and is not withdrawn. [observed statement]
 - **2026-12-14.** Before, a reply said we were all lied to and the parent was not fetched [S64]. After, he says one of the worst frictions with Antigravity [S65] (https://x.com/DavidOndrej1/status/2132117926262300678). The image was not read. The never-says-no ad is not restated and is not withdrawn. [observed statement]
 - **2026-12-13.** Before, open weight models are free speech [S62]. After, he does not restate that line. A reply says we were all lied to [S64] (https://x.com/DavidOndrej1/status/2131678913776750932). The parent was not fetched. What the lie is is uncertain. The other rows are short agreements. The never-says-no ad is not restated and is not withdrawn. [observed statement]
 - **2026-12-12.** Before, he said Neon is winning [S61]. After, he does not restate that line. He says open weight models are free speech [S62] (https://x.com/DavidOndrej1/status/2131424470564852040). He says the Opus 5.5 release was deadly for Codex [S63] (https://x.com/DavidOndrej1/status/2131325245529395249). The images were not read. A first-impressions post is a video link and the video was not fetched. The never-says-no ad is not restated and is not withdrawn. The other rows are short replies. [observed statement]
@@ -55,6 +56,8 @@ status: verified
 - **Entrepreneurship/monetization:** distribution ≥50% of time; master one channel where your customer lives [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-15.** GPT 6.3 Astra is his Director agent, running every 15 minutes and using less than 1% of his weekly limit [S66] (https://x.com/DavidOndrej1/status/2132416561428254848). Those figures are his. Not a procedure. Cloudroom is growing fast, his line, with no number [S68] (https://x.com/DavidOndrej1/status/2132422888862912928).
+- **Voice, 2026-12-15.** US bare-metal requires support email or a $250/mo spend cap, his complaint, and he asks for a Hetzner of America [S67] (https://x.com/DavidOndrej1/status/2132546457932537927). Not a product metric. The never-says-no ad is not restated.
 - **Tools, 2026-12-13.** No new tool. The lied-to reply has no parent [S64] (https://x.com/DavidOndrej1/status/2131678913776750932).
 - **Tools, 2026-12-11.** Director, free, any harness, page not fetched [S60] (https://x.com/DavidOndrej1/status/2130755835739386045). Neon is winning, parent not fetched [S61] (https://x.com/DavidOndrej1/status/2130788578263454146).
 - **Tools, 2026-12-09.** Cloudroom and a local Qwen build are his promotions [S58] (https://x.com/DavidOndrej1/status/2130397892527419753) [S59] (https://x.com/DavidOndrej1/status/2130319769081455059). A short Adobe line is an image that was not read. Not a procedure.
@@ -100,6 +103,7 @@ status: verified
 - **Cost:** time. **Complexity:** low. **Risks:** slow feedback if channel is wrong; switch only after a set period. **Metric:** qualified conversations/week, paying users.
 
 ## F. Evidence summary
+- **2026-12-15 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 325 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. The new lead is GPT 6.3 Astra as his Director agent. The never-says-no ad is not restated.
 - **2026-12-14 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 314 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. The image was not read.
 - **2026-12-13 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 312 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 309 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
@@ -129,6 +133,7 @@ status: verified
 - **Conflicts of interest:** sells a paid community promoted in videos [S4][S6]; discount/affiliate promos [S12]; promotes his own Cloudroom.
 
 ## H. Practical applications for Kishore
+- **2026-12-15.** The 15-minute Director run and the under-1% weekly limit are his [S66]. They are not a runbook. The $250/mo bare-metal complaint [S67] is not a product metric. The never-says-no ad is not restated and is not withdrawn.
 - **2026-12-11.** Director is a free-agent promo [S60] (https://x.com/DavidOndrej1/status/2130755835739386045). The page was not fetched. Do not treat it as a runbook.
 - **2026-12-09.** Do not copy the uncensored-model claim [S59] (https://x.com/DavidOndrej1/status/2130319769081455059) into a setup. The video was not fetched. The Neon ranking [S58] (https://x.com/DavidOndrej1/status/2130397892527419753) is his and it sells Cloudroom. The never-says-no ad is not withdrawn.
 - **2026-12-08.** The OpenAI line [S53] (https://x.com/DavidOndrej1/status/2129886722733298173) is his stance about dependence. It is not a vendor plan. The image posts [S54][S55][S56] do not describe a UI in this text. The parent was not fetched. The image was not read. The never-says-no ad is not withdrawn. Cloudroom focus is not withdrawn.
@@ -147,6 +152,7 @@ status: verified
 - **Board eligibility:** ai-engineering (harness tooling), creator (large YouTube education business, self-reported). Not startup (revenue unverified), not master.
 
 ## I. Profile evolution
+- **2026-12-15.** Before, one of the worst frictions with Antigravity, image not read [S65]. After, that line is not restated and is not withdrawn. He made GPT 6.3 Astra his Director agent, runs every 15 minutes, under 1% of his weekly limit, his figures [S66] (https://x.com/DavidOndrej1/status/2132416561428254848). The never-says-no ad is not restated and is not withdrawn.
 - **2026-12-14.** An Antigravity friction line, image not read [S65] (https://x.com/DavidOndrej1/status/2132117926262300678). The never-says-no ad is not withdrawn.
 - **2026-12-13.** Before, open weights are free speech [S62]. After, he does not restate it. We were all lied to, parent not fetched, object uncertain [S64] (https://x.com/DavidOndrej1/status/2131678913776750932). The never-says-no ad is not withdrawn.
 - **2026-12-12.** Before, Neon is winning [S61]. After, he does not restate it. Open weight models are free speech [S62] (https://x.com/DavidOndrej1/status/2131424470564852040). Opus 5.5 was deadly for Codex, his words [S63] (https://x.com/DavidOndrej1/status/2131325245529395249). The never-says-no ad is not withdrawn.
@@ -172,6 +178,7 @@ status: verified
 - **2026-11-29.** Before, he said frontier models are refusing [S20] and that he is focused on Cloudroom [S22], and the never-says-no ad [S16] was still up. After, the new claim is a 9x multi-account line and a verdict that OpenAI is losing [S23]. The sandbox line is repeated [S24]. The never-says-no ad is not withdrawn.
 
 ## Changelog
+- **2026-12-15.** GPT 6.3 Astra is his Director agent, every 15 minutes, under 1% of his weekly limit, his figures [S66] (https://x.com/DavidOndrej1/status/2132416561428254848). Not a procedure. US bare-metal needs support email or a $250/mo spend cap, and he asks for a Hetzner of America [S67] (https://x.com/DavidOndrej1/status/2132546457932537927). Not a product metric. Cloudroom is growing fast, no number [S68] (https://x.com/DavidOndrej1/status/2132422888862912928). The never-says-no ad is not restated and is not withdrawn.
 - **2026-12-14.** One of the worst frictions with Antigravity, image not read [S65] (https://x.com/DavidOndrej1/status/2132117926262300678). The never-says-no ad is not withdrawn.
 - **2026-12-13.** We were all lied to, parent not fetched [S64] (https://x.com/DavidOndrej1/status/2131678913776750932). The never-says-no ad is not withdrawn. Open-weights-as-speech is not restated.
 - **2026-12-12.** Open weights are free speech [S62] (https://x.com/DavidOndrej1/status/2131424470564852040). Opus 5.5 versus Codex [S63] (https://x.com/DavidOndrej1/status/2131325245529395249). The never-says-no ad is not withdrawn. Neon-is-winning is not restated.

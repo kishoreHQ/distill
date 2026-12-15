@@ -8,7 +8,7 @@ other_identities: [https://superlinear.tech]
 website: https://superlinear.tech
 organization: Superlinear (enterprise AI services) — linked from X bio and site names him
 role: CTO (self-described in X bio; exact title at Superlinear not stated on site)
-research_date: 2026-12-14
+research_date: 2026-12-15
 confidence: medium
 account_type: person
 primary_domain: automation
@@ -32,6 +32,7 @@ status: partial
 - **Case studies listed (company claims):** VC-firm AI OS, LegalTech inside MS Word, six-language emergency voice agent for Bangalore police, text-to-SQL for a family office [S2].
 
 ## C. Core philosophy
+- **2026-12-15.** Before, the rows did not supply a surname [S36]. After, nine daily rows still do not. A reply says he wrote it with AI in mind, chose to ignore the indie hacker slinging products left and right arc, that it is way more legit now, and that the core activities listed at the end do not change [S37] (https://x.com/_swanand/status/2132323209945178179). The post does not name it. The parent was not fetched. A deepen pass added 25 older posts, back to 2024-05-20. They are mostly personal or replies. One reply says to use landscape mode, not portrait, because most virtual cam adapters do not support portrait [S38] (https://x.com/_swanand/status/1792473935474229472). The parent was not fetched, so the tool is not named. That tip is history and does not supply a surname. He writes that LinkedIn spent $100M on a GenAI project Accenture built [S39] (https://x.com/_swanand/status/1792456404034523393). That figure is his comment about LinkedIn, not his revenue. No surname. He stays partial. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-14.** Before, the rows did not supply a surname [S35]. After, a Dune note and travel and lyric replies still do not supply a surname [S36] (https://x.com/_swanand/status/2132009109876781201). He stays partial. Not promoted. [observed statement]
 - **2026-12-13.** Before, a deepen did not supply a surname [S32]. After, nine daily rows still do not. He asks what people use Instinct, Muse, or Dots for [S35] (https://x.com/_swanand/status/2131635787196420163). He does not say he built them. No surname. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-12.** Before, the rows did not supply a surname [S30]. After, four daily replies still do not. One compares a service to custody of funds and transaction control [S31] (https://x.com/_swanand/status/2131410921738346772). The parent was not fetched. A deepen pass added 25 older posts, back to 2024-05-22. He says unit tests are not the sole metric [S32] (https://x.com/_swanand/status/1793257855266500957). An index tip is not a product [S33] (https://x.com/_swanand/status/1793277048032469041). A reply states personal corpus figures and that he lives in the UAE [S34] (https://x.com/_swanand/status/1793272703341703447). Those figures are his. They are not a business result. No surname. Not promoted. Research status stays partial. [observed statement]
@@ -53,6 +54,7 @@ status: partial
 - **Careers:** three paths (job ladder, free agent, equity owner); BATNA mindset [S5][S6].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-15.** He wrote it with AI in mind, and the post does not name it [S37] (https://x.com/_swanand/status/2132323209945178179). A landscape tip is history and does not supply a surname [S38]. The $100M line is about LinkedIn, not his revenue [S39]. Not promoted.
 - **Voice, 2026-12-14.** A film note [S36] (https://x.com/_swanand/status/2132009109876781201). No surname. Not promoted.
 - **Tools, 2026-12-13.** Instinct, Muse, and Dots are questions, not products he claims [S35] (https://x.com/_swanand/status/2131635787196420163).
 - **Tools, 2026-12-11.** No product he says he built. The writing line is a boundary [S30] (https://x.com/_swanand/status/2130646452456353937).
@@ -83,6 +85,7 @@ status: partial
 - **Success metric:** cycle time before/after; pilot→production rate.
 
 ## F. Evidence summary
+- **2026-12-15 refresh.** Appended 34 posts (9 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 261 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Deepen oldest 2024-05-20. No surname. Not promoted.
 - **2026-12-14 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 227 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. No surname. Not promoted.
 - **2026-12-13 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 222 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 29 posts (4 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 213 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z. A deepen pass added 25 older posts, back to 2024-05-22.
@@ -109,6 +112,7 @@ status: partial
 - **Conflict of interest:** runs/works at an AI services firm — recommendations favour bespoke enterprise builds.
 
 ## H. Practical applications for Kishore
+- **2026-12-15.** Do not invent a title for the thing he wrote with AI in mind [S37] (https://x.com/_swanand/status/2132323209945178179). The $100M line [S39] (https://x.com/_swanand/status/1792456404034523393) is his comment about LinkedIn, not his revenue. The landscape tip [S38] does not supply a surname. He stays partial. Not promoted.
 - **2026-12-11.** Do not promote him on a writing boundary [S30] (https://x.com/_swanand/status/2130646452456353937). No surname.
 - **2026-12-09.** Do not promote him on a Neon-access reply [S29] (https://x.com/_swanand/status/2130336315929657422). The surname is still a placeholder.
 - **2026-12-08.** The pudding line [S28] (https://x.com/_swanand/status/2129862736091967917) does not state a surname. He stays partial. Not promoted.
@@ -123,6 +127,7 @@ status: partial
 - **Board eligibility:** automation (enterprise workflow automation perspective). Not others yet — too little first-party evidence; revisit after finding talks/blog.
 
 ## I. Profile evolution
+- **2026-12-15.** Before, no surname [S36]. After, still no surname. He wrote it with AI in mind and does not name it [S37] (https://x.com/_swanand/status/2132323209945178179). Deepen back to 2024-05-20 is mostly personal. A virtual-cam tip is history and does not supply a surname [S38]. Not promoted.
 - **2026-12-14.** Still no surname [S36]. Not promoted.
 - **2026-12-13.** Before, no surname [S32]. After, still no surname. Instinct, Muse, or Dots [S35] (https://x.com/_swanand/status/2131635787196420163). Not promoted.
 - **2026-12-12.** Before, no surname [S30]. After, still no surname. Deepen back to 2024-05-22. Unit tests are not the sole metric [S32] (https://x.com/_swanand/status/1793257855266500957). Personal corpus figures are his, not a business [S34] (https://x.com/_swanand/status/1793272703341703447). Not promoted.
@@ -146,6 +151,7 @@ status: partial
 - **2026-11-29.** Before, the new lines were about direct speech to a model [S10]. After, these two replies do not add a principle. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-15.** No surname. Not promoted. He wrote it with AI in mind; the post does not name it; core activities at the end do not change [S37] (https://x.com/_swanand/status/2132323209945178179). Landscape tip is history [S38] (https://x.com/_swanand/status/1792473935474229472). LinkedIn $100M is not his revenue [S39] (https://x.com/_swanand/status/1792456404034523393).
 - **2026-12-14.** A Dune note and no surname [S36] (https://x.com/_swanand/status/2132009109876781201). He stays partial. Not promoted.
 - **2026-12-13.** No surname. Not promoted. Instinct, Muse, or Dots, not claimed as his [S35] (https://x.com/_swanand/status/2131635787196420163).
 - **2026-12-12.** No surname. Not promoted. Custody reply [S31] (https://x.com/_swanand/status/2131410921738346772). Unit tests are not the sole metric [S32] (https://x.com/_swanand/status/1793257855266500957). Index tip [S33] (https://x.com/_swanand/status/1793277048032469041). UAE corpus figures are his, not a business [S34] (https://x.com/_swanand/status/1793272703341703447).

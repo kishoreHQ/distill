@@ -388,3 +388,43 @@
   excerpt: "fable is still a tad more creative at a core level while astra is more capable of using creative tools."
   original: true
   confidence: high
+- id: S40
+  url: https://x.com/mckaywrigley/status/2132553126859391464
+  author: "Mckay Wrigley"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says OpenAI Skydive is the most impressive tech demo he has ever seen, and that he thinks computers just changed forever. That ranking is his. The /goal line is not in this post."
+  excerpt: "openai skydive is the most impressive tech demo"
+  original: true
+  confidence: high
+- id: S41
+  url: https://x.com/mckaywrigley/status/2132553888528269702
+  author: "Mckay Wrigley"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says he does not think anyone knows what the world will look like in a year, and that the singularity is singularity-ing. That is his line, not a forecast."
+  excerpt: "the singularity is singularity-ing."
+  original: true
+  confidence: high
+- id: S42
+  url: https://x.com/mckaywrigley/status/2132554298521448466
+  author: "Mckay Wrigley"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says there are categorically new software experiences to be built, and he calls it a new startup category. The parent was not fetched. That category claim is his."
+  excerpt: "new startup category!"
+  original: true
+  confidence: high
+- id: S43
+  url: https://x.com/mckaywrigley/status/2132543874057060796
+  author: "Mckay Wrigley"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says a major streamer getting excited about building with AI gets more people in, and that more eyes means more builders. The parent was not fetched. That is his line."
+  excerpt: "more eyes = more builders."
+  original: true
+  confidence: high

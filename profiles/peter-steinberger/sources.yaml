@@ -924,3 +924,53 @@
   excerpt: we should bring this to Sol first and then
   original: true
   confidence: low
+- id: S93
+  url: https://x.com/steipete/status/2132629623334920620
+  author: "Peter Steinberger"
+  published: '2026-12-15'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says he writes tools so his agent can do the work without touching any UIs. The parent was not fetched. CLI-first is not withdrawn. Not a runbook."
+  excerpt: "without touching any UIs."
+  original: true
+  confidence: high
+- id: S94
+  url: https://x.com/steipete/status/2132570587646365909
+  author: "Peter Steinberger"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says many use cases got better, faster, and cheaper because Astra understands audio and video natively instead of tricks or transcription. That does not settle telemetry. The link was not fetched."
+  excerpt: "Astra understands audio and video natively, instead of relying on tricks or transcription."
+  original: true
+  confidence: high
+- id: S95
+  url: https://x.com/steipete/status/2132584946837643553
+  author: "Peter Steinberger"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says amp moved to Asta as the default, that 6.3 is a banger, and that 3x is a really good deal on the sub. He writes Asta. The 3x is his comparison, not revenue. The parent was not fetched. That does not settle telemetry."
+  excerpt: "even amp moved to Asta as default"
+  original: true
+  confidence: medium
+- id: S96
+  url: https://x.com/steipete/status/2132584213169975626
+  author: "Peter Steinberger"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply calls something a fancy way to inspire people about what else is doable with realtime video input. The parent was not fetched. That does not settle telemetry."
+  excerpt: "what else is doable with realtime video input"
+  original: true
+  confidence: medium
+- id: S97
+  url: https://x.com/steipete/status/2132584393218892276
+  author: "Peter Steinberger"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "A reply says a Codex session might understand when he is annoyed or being sarcastic from nuance. The parent was not fetched. That does not settle telemetry."
+  excerpt: "being sarcastic based on nuance"
+  original: true
+  confidence: medium

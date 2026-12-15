@@ -489,3 +489,35 @@
   excerpt: Great feedback. On it.
   original: true
   confidence: low
+- id: S50
+  url: https://x.com/lennysan/status/2132552453736354266
+  author: "Lenny Rachitsky"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "Takeaways he attributes to Jeff Patton. Most people live in a third-world product culture. Customers do not care about the company's metrics. Those lines are the guest's, as Lenny states them. The episode was not transcribed. Not Lenny's revenue."
+  excerpt: "Customers don’t care about your metrics."
+  original: true
+  confidence: high
+
+- id: S51
+  url: https://x.com/lennysan/status/2132530603992207470
+  author: "Lenny Rachitsky"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He quotes Jeff Patton: AI is letting us do dumb things, faster. He also names a third-world product culture. Those lines are the guest's, as Lenny states them. The episode was not transcribed. Not Lenny's revenue."
+  excerpt: "AI is letting us do dumb things, faster."
+  original: true
+  confidence: high
+
+- id: S52
+  url: https://x.com/lennysan/status/2132604045495877824
+  author: "Lenny Rachitsky"
+  published: '2026-12-14'
+  researched: '2026-12-15'
+  type: x_post
+  description: "He says Jeff Patton points out that most PMs work in third-world product cultures. That line is the guest's, as Lenny states it. The episode was not transcribed. Not Lenny's revenue."
+  excerpt: "Most career advice is for \"first-world\" product teams."
+  original: true
+  confidence: high

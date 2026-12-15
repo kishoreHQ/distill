@@ -8,7 +8,7 @@ other_identities: [https://github.com/wojakcodes]
 website:
 organization:
 role:
-research_date: 2026-12-13
+research_date: 2026-12-15
 confidence: low
 account_type: person
 primary_domain: ai-engineering
@@ -31,6 +31,7 @@ status: partial
 - Content mix: majority lifestyle, India-society commentary, provocative/insulting language and bait posts; minority technical [S7].
 
 ## C. Core philosophy
+- **2026-12-15.** Before, a deepen still had no legal name and no product he built [S32]. After, he still does not give a legal name and he does not say he built a product. He says he tells non-technical people to vibe-code by asking the AI to do whatever works, then explain only what they want to learn [S34] (https://x.com/wojakcodes/status/2132612426197762392). He says he misses posts about programming languages, and that now it is Claude and Codex [S35] (https://x.com/wojakcodes/status/2132614430504710617). He says Skydive is what Siri should have been [S36] (https://x.com/wojakcodes/status/2132609133925024156). He does not say he built Skydive. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-13.** No daily rows. A deepen pass added 25 older posts from 2024-08-26. Before, he stated no legal name and no product he built. After, he still does not. A reply says to rent a cheap Linode and configure it yourself for learning [S32] (https://x.com/wojakcodes/status/1827978835108720730). He says communication is underrated [S33] (https://x.com/wojakcodes/status/1827986583208747199). The other rows are jokes and replies. No legal name. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-12.** Before, he described an intern using Obvious and did not say he built it, and he stated no legal name. After, he says there is a reason vibe coders do not read their code [S31] (https://x.com/wojakcodes/status/2131329271151095891). The image was not read. No legal name. He does not say he built a product. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-11.** Before, he said he would switch to Antigravity and stated no legal name [S26]. After, he describes an intern using Obvious [S29] (https://x.com/wojakcodes/status/2131069819810414763). He does not say he is the intern or that he built the product. The repo was not fetched. He still does not give a legal name [S30] (https://x.com/wojakcodes/status/2130598180769468567). He is not promoted. [observed statement]
@@ -45,6 +46,7 @@ status: partial
 - Monetization: freelancing/agency (2024) [S6]. Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-15.** Skydive, which he says is what Siri should have been [S36] (https://x.com/wojakcodes/status/2132609133925024156). He does not say he built it. The vibe-code line is advice to other people [S34]. He says it is Claude and Codex now [S35]. Not a product. Not promoted.
 - **Tools, 2026-12-13.** Linode, as learning advice, not a product he claims [S32] (https://x.com/wojakcodes/status/1827978835108720730).
 - **Tools, 2026-12-11.** Obvious, someone else's, in his telling [S29] (https://x.com/wojakcodes/status/2131069819810414763). He does not say he built it.
 - **Tools, 2026-12-09.** Antigravity and Claude are tools he says he uses [S26] (https://x.com/wojakcodes/status/2130195797690265643). He does not say he built them.
@@ -66,6 +68,7 @@ status: partial
 - Note: this is a common practice; the account is one of many sources for it, not an authority.
 
 ## F. Evidence summary
+- **2026-12-15 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 173 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Not promoted. No legal name.
 - **2026-12-13 refresh.** Appended 25 posts (0 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 169 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z. A deepen pass added 25 older posts from 2024-08-26. No daily rows.
 - **2026-12-12 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 144 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 143 rows. Not promoted. No legal name.
@@ -85,6 +88,7 @@ status: partial
 - Popularity ≠ expertise.
 
 ## H. Practical applications for Kishore
+- **2026-12-15.** He does not say he built a product [S34] (https://x.com/wojakcodes/status/2132612426197762392). No legal name. Not promoted. Skydive is not a product he claims [S36].
 - **2026-12-11.** Do not treat the intern story [S29] (https://x.com/wojakcodes/status/2131069819810414763) as his product. No legal name. Not promoted.
 - **2026-12-09.** The $200 plan [S27] (https://x.com/wojakcodes/status/2130186911952368127) is his bill, not a price to copy. He stays partial. No legal name.
 - **2026-12-08.** The milestone file [S14] (https://x.com/wojakcodes/status/2129974256826270115) is a habit he states. It does not name a product he built. The freehand comparison [S15] and the $100m line [S16] are his accounts of other people's products. The electronics-student line [S19] is not a legal name. He stays partial. Not promoted.
@@ -96,6 +100,7 @@ status: partial
 - Board eligibility: none (unverified identity, insufficient technical evidence).
 
 ## I. Profile evolution
+- **2026-12-15.** Before, no legal name and no product he built [S32]. After, still neither. He tells non-technical people to vibe-code by asking the AI to do whatever works, then explain only what they want to learn [S34] (https://x.com/wojakcodes/status/2132612426197762392). He misses language posts, and now it is Claude and Codex [S35]. Skydive is what Siri should have been [S36]. Not promoted. Stays partial.
 - **2026-12-13.** Before, no legal name and no product he built. After, a deepen on 2024-08-26 still has neither [S32] (https://x.com/wojakcodes/status/1827978835108720730). Not promoted.
 - **2026-12-12.** Before, no legal name and no product he said he built. After, vibe coders do not read their code, image not read [S31] (https://x.com/wojakcodes/status/2131329271151095891). Not promoted.
 - **2026-12-11.** Before, no legal name and no product he built [S26]. After, still no legal name [S30] (https://x.com/wojakcodes/status/2130598180769468567). Not promoted.
@@ -110,6 +115,7 @@ status: partial
 - **2026-11-28.** A deepen pass returned no posts older than the oldest stored row (until_id 1828755619710718418). No new rows. No section A–H change. Research status stays partial. Not promoted.
 
 ## Changelog
+- **2026-12-15.** No legal name. Not promoted. He does not say he built a product. Vibe-code advice to non-technical people [S34] (https://x.com/wojakcodes/status/2132612426197762392). He misses language posts, and now it is Claude and Codex [S35] (https://x.com/wojakcodes/status/2132614430504710617). Skydive is what Siri should have been [S36] (https://x.com/wojakcodes/status/2132609133925024156). Stays partial.
 - **2026-12-13.** Deepen only, 25 posts from 2024-08-26. No legal name. Not promoted. Linode for learning [S32] (https://x.com/wojakcodes/status/1827978835108720730). Communication [S33] (https://x.com/wojakcodes/status/1827986583208747199).
 - **2026-12-12.** No legal name. Not promoted. Vibe-coder line, image not read [S31] (https://x.com/wojakcodes/status/2131329271151095891).
 - **2026-12-11.** Not promoted. Intern used Obvious, he does not say he built it [S29] (https://x.com/wojakcodes/status/2131069819810414763). No legal name [S30] (https://x.com/wojakcodes/status/2130598180769468567).

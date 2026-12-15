@@ -8,7 +8,7 @@ other_identities: [https://www.linkedin.com/in/schakraborty007, http://topmate.i
 website:
 organization: Platform9 Systems
 role: Solutions Architect (per X bio and KubeCon India 2026 speaker bio)
-research_date: 2026-12-12
+research_date: 2026-12-15
 confidence: high
 account_type: person
 primary_domain: automation
@@ -31,6 +31,7 @@ status: partial
 - Communities: CNCF India (KubeCon India, KCD Delhi, Cloud Native Kolkata), conference speaker.
 
 ## C. Core philosophy
+- **2026-12-15.** Before, a 2027 sandbox prediction did not promote him [S30]. After, two daily rows. He is waiting for an Azure patch for the outage [S31] (https://x.com/itsmesumanc/status/2132347619087425544). He says a WhatsApp outage is not just one person [S32] (https://x.com/itsmesumanc/status/2132345185166340303). Neither is a procedure. A deepen pass added 25 older posts, back to 2024-12-11. They are mostly links and KubeCon India listings, including his buildpacks session [S33] (https://x.com/itsmesumanc/status/1867653720491827387). The deepen is history and does not promote him. The sample is still talks and links, not a fuller verified essay. Research status stays partial. Not promoted. [observed statement]
 - **2026-12-12.** Before, a deepen back to 2024-12-14 was mostly links, and he was not promoted [S29]. After, no deepen. He predicts that in 2027 it works on my machine becomes it worked on the agent's sandbox [S30] (https://x.com/itsmesumanc/status/2131461076231536665). A prediction, not a playbook. The other row says learning Linux is a must. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-11.** One daily row links a headline and does not say he wrote it [S28] (https://x.com/itsmesumanc/status/2130570214614106528). Not a procedure. A deepen pass added 25 older posts, back to 2024-12-14. They are mostly links, including Kine [S29] (https://x.com/itsmesumanc/status/1870813210938614254) and a Kubernetes troubleshooting list. He does not say he built Kine. A KubeCon hello does not add a principle. He is not promoted. [observed statement]
 - **2026-12-07.** No daily rows in the window. The deepen pass added 25 older posts, from 2024-12-25 through 2025-01-09. They are still tool links, certification posts, greetings, and short replies. He says CPU is a compressible resource, so Kubernetes can throttle it without stopping the process, and that memory is incompressible, so using more than allocated may terminate the process [S23] (https://x.com/itsmesumanc/status/1871790868681879579). The image was not fetched. That is a short fact, not a method. He posts a Kyverno Certified Associate badge [S24] (https://x.com/itsmesumanc/status/1877443696871846183) and LFEL1014, Scaling Cloud Native Applications with KEDA [S25] (https://x.com/itsmesumanc/status/1873240567846678857). The Credly pages were not fetched. Another Credly post does not name the certificate in the text [S26] (https://x.com/itsmesumanc/status/1875912544600408279). A reply says they are DevOps engineers minimizing cloud footprint to reduce cost [S27] (https://x.com/itsmesumanc/status/1874884334811013408). The parent was not fetched. There is no dollar figure. He is not promoted. Principles remain short opinions, and these rows do not add a framework or a playbook. Research status stays partial. [observed statement]
@@ -44,6 +45,7 @@ status: partial
 - Little opinion content on X; mostly event announcements, certifications, news shares, and some personal/national commentary. Operational philosophy inferred from talk abstracts: move beyond defaults, measure (audit logs, latency metrics) before tuning [S2]. Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-15.** No new tool he says he built. Daily rows are an Azure wait [S31] and a WhatsApp line [S32]. The deepen names a buildpacks session at KubeCon India [S33] (https://x.com/itsmesumanc/status/1867653720491827387). History. Not a method. Not promoted.
 - **Tools, 2026-12-11.** Kine is a link, not a tool he says he built [S29] (https://x.com/itsmesumanc/status/1870813210938614254). The daily row is a headline [S28] (https://x.com/itsmesumanc/status/2130570214614106528).
 - **Tools, 2026-12-07.** Compressible CPU versus incompressible memory, as he states it [S23]. Named certificates: Kyverno Certified Associate [S24] and KEDA scaling [S25]. The unnamed Credly post stays unnamed [S26]. Tool names in the deepen sample, as shares rather than reviews: Kubewall, Kruize Autotune, Retina, an on-call assistant for Prometheus alerts, and a GenAI Kubernetes recommender. He does not say he built them. Pages were not fetched. The footprint reply has no dollar figure [S27]. Not a stack recommendation.
 - **Tools, 2026-12-05.** A Go CLI for a Kubernetes lab, as the post names it [S22]. He does not say he built it. The page was not fetched.
@@ -70,6 +72,7 @@ status: partial
 - Steps: enable audit logs -> dashboard apiserver latency by verb/user agent -> identify noisy controllers -> configure APF FlowSchemas -> fix heavy LIST clients. Complexity: high; for large clusters only.
 
 ## F. Evidence summary
+- **2026-12-15 refresh.** Appended 27 posts (2 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 254 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Deepen oldest 2024-12-11. The deepen is history and does not promote him. Research status stays partial.
 - **2026-12-12 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 227 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
 - **2026-12-11 refresh.** Appended 26 posts (1 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 225 rows. Deepen oldest 2024-12-14. Not promoted.
 - **2026-12-07 refresh.** Added 25 (0 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 199 rows. Window 2026-12-05T22:11:58Z to 2026-12-07T00:11:58.485Z, collected 2026-12-07T00:11:58.485Z. Deepen rows are older than the window, back to 2024-12-25. Not promoted.
@@ -91,6 +94,7 @@ status: partial
 - No monetization/startup evidence.
 
 ## H. Practical applications for Kishore
+- **2026-12-15.** Do not turn the Azure wait [S31] (https://x.com/itsmesumanc/status/2132347619087425544) or the WhatsApp line [S32] (https://x.com/itsmesumanc/status/2132345185166340303) into a procedure. The buildpacks listing [S33] is history. He is not promoted. Research status stays partial.
 - **2026-12-11.** Do not turn the headline [S28] (https://x.com/itsmesumanc/status/2130570214614106528) into a method. He is not promoted.
 - **2026-12-07.** The CPU sentence [S23] is one fact. The certificates [S24][S25] do not supply a playbook. The cost reply has no figure [S27]. He stays partial.
 - **2026-12-05.** The lab link [S22] is not a clinic and not a claim that he wrote the tool. He stays partial.
@@ -103,6 +107,7 @@ status: partial
 - Board eligibility: automation (infra/platform ops). Not creator/startup/master (insufficient evidence).
 
 ## I. Profile evolution
+- **2026-12-15.** Before, a sandbox prediction, not promoted [S30]. After, daily rows are outage quips [S31][S32]. Deepen back to 2024-12-11 is links and a KubeCon India buildpacks listing [S33] (https://x.com/itsmesumanc/status/1867653720491827387). The deepen is history and does not promote him. Research status stays partial.
 - **2026-12-12.** Before, links, not promoted [S29]. After, a 2027 sandbox prediction [S30] (https://x.com/itsmesumanc/status/2131461076231536665). Not promoted.
 - **2026-12-11.** Before, a deepen back to 2024-12-25 did not promote him. After, another deepen back to 2024-12-14 is still links [S29] (https://x.com/itsmesumanc/status/1870813210938614254). Not promoted.
 - **2026-12-07.** Before, a Go CLI link did not say he built the tool, and he stayed partial [S22]. After, 25 older posts reach 2024-12-25. No daily rows. The new sentence is compressible CPU versus incompressible memory [S23]. Certificates are Kyverno [S24] and KEDA [S25]. One Credly post does not name the certificate [S26]. The stateless-versus-VM line [S15] is not restated and is not withdrawn. Research status stays partial. Not promoted.
@@ -118,6 +123,7 @@ status: partial
 - **2026-11-28.** Two short replies, a health note to a community member (https://x.com/itsmesumanc/status/2126363594455671170) and a congratulations. No section A–H change. Research status stays partial.
 
 ## Changelog
+- **2026-12-15.** Not promoted. Azure patch wait [S31] (https://x.com/itsmesumanc/status/2132347619087425544). WhatsApp line [S32] (https://x.com/itsmesumanc/status/2132345185166340303). Deepen is history back to 2024-12-11, mostly links and a buildpacks talk listing [S33] (https://x.com/itsmesumanc/status/1867653720491827387). Research status stays partial.
 - **2026-12-12.** Sandbox prediction, not a playbook [S30] (https://x.com/itsmesumanc/status/2131461076231536665). Not promoted.
 - **2026-12-11.** Not promoted. One headline link [S28] (https://x.com/itsmesumanc/status/2130570214614106528). Deepen back to 2024-12-14, mostly links, including Kine [S29] (https://x.com/itsmesumanc/status/1870813210938614254).
 - **2026-12-07.** Not promoted. Added 25 (0 daily, 25 deepen), back to 2024-12-25. CPU versus memory is one fact [S23]. Kyverno [S24]. KEDA [S25]. One Credly post does not name the certificate [S26]. Footprint reply has no dollar figure [S27].
