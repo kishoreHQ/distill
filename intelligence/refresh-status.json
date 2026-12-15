@@ -1,6 +1,6 @@
 {
   "ran": false,
   "date": "2026-12-15",
-  "reason": "X_BEARER_TOKEN absent; live refresh skipped. A supplied official public X read was appended by hand for 2026-12-15. This environment did not call the X API.",
+  "reason": "X_BEARER_TOKEN absent; live refresh skipped",
   "profiles": []
 }
