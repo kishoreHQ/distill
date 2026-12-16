@@ -432,3 +432,14 @@
   excerpt: "I moved all my important stuff to self hosted Forgejo."
   original: true
   confidence: high
+
+- id: S44
+  url: https://x.com/mischavdburg/status/2132868373235061218
+  author: "Mischa van den Burg"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says patch your servers and close your ports, and that everything else in security is commentary. A slogan. Not a procedure."
+  excerpt: "Patch your servers and close your ports."
+  original: true
+  confidence: high

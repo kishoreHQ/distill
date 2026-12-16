@@ -571,3 +571,34 @@
   excerpt: "It beat ChatGPT 6.2 Astra on the SWE Sweep benchmark"
   original: true
   confidence: high
+
+- id: S58
+  url: https://x.com/AlexFinn/status/2132637702671700199
+  author: "Alex Finn"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says ChatGPT Skydive is AGI and that he cannot find a computer task it cannot do better and faster than humans. That reading is his. No ARR. The collection was capped at 50."
+  excerpt: "ChatGPT Skydive is AGI."
+  original: true
+  confidence: high
+- id: S59
+  url: https://x.com/AlexFinn/status/2132650304114249742
+  author: "Alex Finn"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "A reply says a Skydive plan that saves him 40+ hours a month is worth more than the most expensive $500 plan. The parent was not fetched. That comparison is his. Not an ARR. The collection was capped at 50."
+  excerpt: "worth significantly more than the most expensive $500 plan"
+  original: true
+  confidence: medium
+- id: S60
+  url: https://x.com/AlexFinn/status/2132927656756924780
+  author: "Alex Finn"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says the video game industry is the single biggest opportunity in AI right now, and that the sentence cuts off at make. No ARR. The collection was capped at 50."
+  excerpt: "The video game industry is the single biggest opportunity in AI right now"
+  original: true
+  confidence: high

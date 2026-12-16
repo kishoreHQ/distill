@@ -329,3 +329,14 @@
   excerpt: "Taking through my @buildpacks_io session at #KubeConIndia"
   original: true
   confidence: high
+
+- id: S34
+  url: https://x.com/itsmesumanc/status/2132698737403380222
+  author: "Suman Chakraborty"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He jokes that Azure says another region is the fallback if one region goes down, during an outage. Not a new role. Not promoted."
+  excerpt: "if one Region goes down"
+  original: true
+  confidence: high

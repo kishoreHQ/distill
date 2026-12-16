@@ -319,3 +319,14 @@
   excerpt: "Stack overflow is too late now"
   original: true
   confidence: medium
+
+- id: S33
+  url: https://x.com/ironfisto/status/2132785368122712443
+  author: "Mukul Lohar"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "A reply says a local-inference plus Skydive style self-hosted solution is the future. The parent was not fetched. The bearer-token rule is not in this sentence."
+  excerpt: "local inference + skydive kind of self hosted solution is future."
+  original: true
+  confidence: medium

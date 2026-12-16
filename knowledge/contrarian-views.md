@@ -259,3 +259,17 @@ Levels states no MRR [pieter-levels S107]. Piyush states $1k MRR for ReelDrop [p
 Goldie's no-income line is not in this capped window and is not withdrawn. The boardroom prices are his prompts [julian-goldie S128]. Those prompts are not opportunities.
 
 Wrigley says Skydive is the most impressive demo he has seen [mckay-wrigley S40]. The /goal anti-pattern is not restated and is not withdrawn.
+
+## 2026-12-16 additions
+
+Srinivas says real-world engineering will happen inside agent harnesses [aravind-srinivas S126]. Steinberger says he does not use Claude, and that frame analysis moved token cost from impossible to a lot [peter-steinberger S98] [peter-steinberger S99]. Both sentences are theirs. CLI-first is not withdrawn.
+
+Finn says ChatGPT Skydive is AGI [alex-finn S58]. That is his reading. No new ARR. The taste line is not restated and is not withdrawn [alex-finn S55].
+
+Pavan says humans should not define the workflows, and the sentence cuts off [pavan-belagatti S60]. The same approval gates apply to agent code [pavan-belagatti S61]. The production-touch ban is not restated and is not withdrawn [pavan-belagatti S59]. No gate count.
+
+Levels states no MRR [pieter-levels S110]. He says under $300k ARR growth is down 90% and that AGI labs are wiping out the bottom of the market. That is his reading of a friend's ChartMogul export, not his MRR. Piyush has no new rows. The $1k ReelDrop line is not withdrawn.
+
+Goldie's no-income line is not in this capped window and is not withdrawn [julian-goldie S123]. A monthly-fee stage is his prompt [julian-goldie S131]. Those prompts are not opportunities.
+
+Wrigley has no new rows. The /goal anti-pattern is not restated and is not withdrawn.

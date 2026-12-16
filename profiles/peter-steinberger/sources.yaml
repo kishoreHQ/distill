@@ -974,3 +974,24 @@
   excerpt: "being sarcastic based on nuance"
   original: true
   confidence: medium
+
+- id: S98
+  url: https://x.com/steipete/status/2132930607743385613
+  author: "Peter Steinberger"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "A reply says testing is becoming harder since he does not use Claude, and that pull requests or insights are welcome. The parent was not fetched. CLI-first is not in this sentence."
+  excerpt: "use claude"
+  original: true
+  confidence: medium
+- id: S99
+  url: https://x.com/steipete/status/2132670726973124922
+  author: "Peter Steinberger"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "A reply says audio and video analysis uses fewer tokens, and that Skydive is good because it analyzes a huge number of frames, so the cost moved from impossible to just a lot. The parent was not fetched. Not a procedure."
+  excerpt: "analyzes an incredible amount of frames"
+  original: true
+  confidence: medium

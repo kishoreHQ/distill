@@ -8,7 +8,7 @@ other_identities: [https://www.alexfinn.ai, https://www.skool.com/vibe-coding-ac
 website: https://www.alexfinn.ai
 organization: Henry Intelligent Machines (HIM); Creator Buddy
 role: Founder/CEO (self-described)
-research_date: 2026-12-15
+research_date: 2026-12-16
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -26,12 +26,14 @@ status: verified
 - Confidence high on identity; medium on business numbers (self-reported).
 
 ## B. Expertise map
+- **2026-12-16.** Skydive is the product he is using [S58]. No new ARR. Capped at 50.
 - **Primary:** X audience growth and creator monetization (built ~200K followers by 2024, ~487K now) [S1][S5].
 - **Secondary:** vibe-coding education for non-programmers; solo AI app (Creator Buddy) [S3][S4]; personal agent setups (Hermes, local models) [S9][S11].
 - **Business:** creator → SaaS → paid community → VC-backed startup funnel [S2][S3][S4].
 - **Products:** Creator Buddy, Vibe Coding Academy ($99/mo), HIM [S2][S3][S4].
 
 ## C. Core philosophy
+- **2026-12-16.** Before, taste had been solved and the moat was ambition, and he stated no new ARR [S55]. After, he does not restate taste or an ARR. He says ChatGPT Skydive is AGI [S58] (https://x.com/AlexFinn/status/2132637702671700199). A reply says 40+ hours a month is worth more than the most expensive $500 plan [S59] (https://x.com/AlexFinn/status/2132650304114249742). The parent was not fetched. He says the video game industry is the single biggest AI opportunity, and the sentence cuts off [S60] (https://x.com/AlexFinn/status/2132927656756924780). That is his reading. No new ARR. The collection was capped at 50. [observed statement]
 - **2026-12-15.** Before, he did not restate that ChatGPT 6.3 Astra is the greatest model, and he stated no new ARR [S54]. After, he still does not restate that ranking. He says taste has been solved by ChatGPT 6.3 Astra and that the moat is ambition [S55] (https://x.com/AlexFinn/status/2132411716168302695). That is his reading. He warns about Deepseek 4.1 Flash, open source, SWE Sweep, approaching RSI. One post says it beat ChatGPT 6.2 Sol [S56] (https://x.com/AlexFinn/status/2132560240285790297). A near-duplicate says it beat ChatGPT 6.2 Astra [S57] (https://x.com/AlexFinn/status/2132546926495289473). This file does not reconcile those two lines. No new ARR. The Astra-is-greatest ranking is not restated and is not withdrawn. [observed statement]
 - **2026-12-14.** Before, he restated that ChatGPT 6.3 Astra is the greatest model and stated no new ARR [S52]. After, he does not restate that ranking. A reply says to open source the prompts [S54] (https://x.com/AlexFinn/status/2131965093760172460). The parent was not fetched. No new ARR. [observed statement]
 - **2026-12-13.** Before, he called ChatGPT 6.3 Astra the greatest model because it burns few tokens [S50]. After, he does not restate the token reason. He says Astra is the greatest model ever made, and he names intelligence, eagerness, and joy [S52] (https://x.com/AlexFinn/status/2131627931994845506). The video was not fetched. He says to 10x ambition and not to build the same wrappers, and the prompt cuts off [S53] (https://x.com/AlexFinn/status/2131827237108486381). No new ARR. [observed statement]
@@ -55,6 +57,7 @@ status: verified
 - **Mission:** HIM to spread AI value to people who don't use AI [S2].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-16.** Skydive, which he calls AGI [S58] (https://x.com/AlexFinn/status/2132637702671700199). The $500 comparison is a reply [S59]. No new ARR.
 - **Tools, 2026-12-15.** ChatGPT 6.3 Astra, his reading that taste is solved and the moat is ambition [S55] (https://x.com/AlexFinn/status/2132411716168302695). Deepseek 4.1 Flash, one post says it beat ChatGPT 6.2 Sol [S56] and one says ChatGPT 6.2 Astra [S57]. Not reconciled. No new ARR. The greatest-model ranking is not restated.
 - **Tools, 2026-12-13.** No new product price. The ranking is Astra again [S52] (https://x.com/AlexFinn/status/2131627931994845506). The prompt cuts off [S53] (https://x.com/AlexFinn/status/2131827237108486381).
 - **Tools, 2026-12-11.** Open-weight downloads, his prediction [S48] (https://x.com/AlexFinn/status/2130824076981870689). Dots, not the main driver [S49] (https://x.com/AlexFinn/status/2130539856229228654). No new ARR.
@@ -94,6 +97,7 @@ status: verified
 - Problem: API spend/limits. Steps: run an open-weight coding model locally (or on a rented GPU), point agent runtime at it for bulk tasks, keep frontier models for hard steps. Cost: hardware is expensive ($ thousands) — for Kishore prefer rented GPU/cheap APIs. Risk: his quality claims are personal tests. Metric: $/task, success rate.
 
 ## F. Evidence summary
+- **2026-12-16 refresh.** Appended 23 posts (23 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 252 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z. The collection was capped at 50. No new ARR [S58].
 - **2026-12-15 refresh.** Appended 15 posts (15 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 229 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. No new ARR.
 - **2026-12-14 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 214 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. No new ARR.
 - **2026-12-13 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 212 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
@@ -118,12 +122,14 @@ status: verified
 - Top: [S5][S6] growth method, [S3] Creator Buddy story, [S2] HIM.
 
 ## G. Strengths and weaknesses
+- **2026-12-16.** Calling Skydive AGI is his reaction [S58]. It is not a measured result. No new ARR.
 - **Strong:** demonstrated X distribution and conversion of audience into products/community [S1][S3][S4].
 - **Weak/limited:** revenue numbers self-reported; heavy hype and sweeping claims (e.g. week-to-money-app [S8], SBF post [S13]); fast reversals on model takes [S9][S10].
 - **Conflicts of interest:** sells Creator Buddy and a $99/mo community whose pitch depends on the "anyone can make money with AI" message [S3][S4]; startup HIM benefits from AI-agent hype.
 - **Disagreement:** open-weights optimism [S10] vs Theo's "never so behind" [Theo S17]; urges heavy replying while levelsio campaigns against AI-generated replies.
 
 ## H. Practical applications for Kishore
+- **2026-12-16.** Before, taste was solved and there was no new ARR [S55]. After, Skydive is the focus and he states no ARR [S58] (https://x.com/AlexFinn/status/2132637702671700199). The games line cuts off [S60]. Not a plan. Capped at 50.
 - **2026-12-15.** The ambition line [S55] (https://x.com/AlexFinn/status/2132411716168302695) is his reading. It is not an ARR and not a plan. The Deepseek posts [S56][S57] are not reconciled. No new ARR. The Astra-is-greatest ranking is not restated.
 - **2026-12-14.** No new ARR [S54].
 - **2026-12-11.** The three-year guarantee [S48] (https://x.com/AlexFinn/status/2130824076981870689) is his prediction. No new ARR.
@@ -144,6 +150,7 @@ status: verified
 - **Board eligibility:** creator (core), startup (audience-to-product funnel, but self-reported metrics → lower weight). Not ai-engineering (user, not builder of AI systems), not master.
 
 ## I. Profile evolution
+- **2026-12-16.** Before, taste solved, no new ARR [S55]. After, Skydive is AGI, his words, and the taste line is not restated and is not withdrawn [S58]. No new ARR. Capped at 50.
 - **2026-12-15.** Before, the Astra-is-greatest ranking was not restated [S54]. After, still not restated. Taste solved by ChatGPT 6.3 Astra, and the moat is ambition, his reading [S55] (https://x.com/AlexFinn/status/2132411716168302695). No new ARR.
 - **2026-12-14.** Before, Astra is the greatest model, his ranking [S52]. After, that line is not restated. No new ARR [S54] (https://x.com/AlexFinn/status/2131965093760172460).
 - **2026-12-13.** Before, greatest because it burns few tokens [S50]. After, greatest for intelligence, eagerness, and joy [S52] (https://x.com/AlexFinn/status/2131627931994845506). The token reason is not restated. No new ARR.
@@ -170,6 +177,7 @@ status: verified
 - **2026-11-29.** Before, the newest lines were a truncated reverse prompt [S16] and a 60% off sale until Monday [S17]. After, the model line is that Neon is the best [S18], and the build line is not to rebuild what exists [S19]. The sale is not repeated here. The seven-agent demo [S14] is not withdrawn.
 
 ## Changelog
+- **2026-12-16.** Capped at 50. No new ARR. He says ChatGPT Skydive is AGI [S58] (https://x.com/AlexFinn/status/2132637702671700199). A $500 plan is worth it if it saves 40+ hours, his reply [S59]. The taste line is not restated and is not withdrawn.
 - **2026-12-15.** Taste solved by ChatGPT 6.3 Astra, moat is ambition, his reading [S55] (https://x.com/AlexFinn/status/2132411716168302695). Deepseek 4.1 Flash beat ChatGPT 6.2 Sol in one post [S56] (https://x.com/AlexFinn/status/2132560240285790297) and ChatGPT 6.2 Astra in a near-duplicate [S57] (https://x.com/AlexFinn/status/2132546926495289473). Not reconciled. No new ARR. The Astra-is-greatest ranking is not restated.
 - **2026-12-14.** A reply says to open source the prompts [S54] (https://x.com/AlexFinn/status/2131965093760172460). The parent was not fetched. No new ARR. The Astra ranking is not restated.
 - **2026-12-13.** Astra is the greatest model, his ranking, video not fetched [S52] (https://x.com/AlexFinn/status/2131627931994845506). 10x ambition, prompt cuts off [S53] (https://x.com/AlexFinn/status/2131827237108486381). No new ARR.

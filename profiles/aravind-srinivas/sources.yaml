@@ -1245,3 +1245,44 @@
   excerpt: "Their value is no better than rolling a die."
   original: true
   confidence: high
+
+- id: S125
+  url: https://x.com/AravSrinivas/status/2132866348225359937
+  author: "Aravind Srinivas"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says Astra 6.3 usage has crossed 500B tokens on Perplexity Computer, external usage, and that it remains the number one deliberate model-picker choice. Those figures are his. Not a procedure."
+  excerpt: "crossed 500B tokens on Perplexity Computer"
+  original: true
+  confidence: high
+- id: S126
+  url: https://x.com/AravSrinivas/status/2132919339900887054
+  author: "Aravind Srinivas"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says real-world engineering in 2026 is about where software engineering was at the end of 2025, and that more people will do industrial design, 3D printing, and small-scale manufacturing inside agent harnesses. That reading is his."
+  excerpt: "inside agent harnesses"
+  original: true
+  confidence: high
+- id: S127
+  url: https://x.com/AravSrinivas/status/2132879400748404996
+  author: "Aravind Srinivas"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says Perplexity is the work operating system for the enterprise. That is his line. Employer product."
+  excerpt: "Perplexity is the work operating system for the enterprise."
+  original: true
+  confidence: high
+- id: S128
+  url: https://x.com/AravSrinivas/status/2132661830183247877
+  author: "Aravind Srinivas"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says the chrome bid did not work, so he pivoted to being a b2b sales guy. A joke in his voice. Not a title change and not a revenue figure."
+  excerpt: "the chrome bid didn't work"
+  original: true
+  confidence: high

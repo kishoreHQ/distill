@@ -1099,3 +1099,14 @@
   excerpt: "especially in the center of Portugal"
   original: true
   confidence: medium
+
+- id: S110
+  url: https://x.com/levelsio/status/2132911055483621612
+  author: "@levelsio (Pieter Levels)"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He posts median yearly ARR growth from ChartMogul data a friend generated. Under $300k ARR, growth is down 90%. He says AGI labs are wiping out the bottom of the market. That is his reading. The ChartMogul page was not fetched. Not his MRR. The collection was capped at 50."
+  excerpt: "Under $300k ARR, growth is down 90%"
+  original: true
+  confidence: high

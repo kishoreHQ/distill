@@ -388,3 +388,14 @@
   excerpt: "You spent $100M on a GenAI project that Accenture built for you."
   original: true
   confidence: high
+
+- id: S40
+  url: https://x.com/_swanand/status/2132718728458735706
+  author: "Swanand"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says running chaos monkey on agents, swarms, clusters, and factories shows harnesses are still in their infancy. No surname in this post. Not promoted."
+  excerpt: "infancy era of harnesses"
+  original: true
+  confidence: high

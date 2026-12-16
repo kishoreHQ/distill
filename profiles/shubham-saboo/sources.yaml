@@ -821,3 +821,24 @@
   excerpt: "Please send me a DM. Happy to take a look and help."
   original: true
   confidence: high
+
+- id: S83
+  url: https://x.com/Saboo_Shubham_/status/2132909971142844525
+  author: "Shubham Saboo"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says Lyria 4 is awesome and tells people to try it in the Gemini API, Google AI Studio, or Gemini for business. Employer product. The solved-software line is not in this post."
+  excerpt: "Lyria 4 is awesome."
+  original: true
+  confidence: high
+- id: S84
+  url: https://x.com/Saboo_Shubham_/status/2132989285221732437
+  author: "Shubham Saboo"
+  published: '2026-12-16'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says Google Antigravity is now available for Workspace users, with no Google Cloud setup, just buy the subscription. That is his employer's announcement. Not a forecast."
+  excerpt: "No google Cloud Setup, just buy the subscription"
+  original: true
+  confidence: high

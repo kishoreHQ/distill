@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/navtoor]
 website: https://linktr.ee/navtoor
 organization:
 role: AI content creator (self-described; sponsorships)
-research_date: 2026-12-15
+research_date: 2026-12-16
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -30,6 +30,7 @@ status: verified
 - No evidence of building products or technical systems.
 
 ## C. Core philosophy
+- **2026-12-16.** Before, the profile's business stories were retellings. After, the new long posts are again retellings (Facebook, Nvidia, GeoCities). He describes Maxfusion as one API key, hundreds of models, and no subscription, and he says Maxfusion claims a lower price [S51] (https://x.com/heynavtoor/status/2132900606058824122). He does not say he built it. A $10K credit line is the company's, as he writes it. Not a forecast. [observed statement]
 - **2026-12-15.** Before, he retold company figures that were not his revenue [S45]. After, a post states that 1 in 8 regular users has sent their AI agent a heart, that agents send 3 of every 4 reactions, and that 2 in 3 self-built agents active in November were created after Grok Bot launched [S46] (https://x.com/heynavtoor/status/2132574881497878788). Those ratios are the post's. The linked page was not fetched. A reply says people kept building their own [S47] (https://x.com/heynavtoor/status/2132576026203246647). Other posts retell Musk, Thiel, and Ring stories [S48][S49][S50] (https://x.com/heynavtoor/status/2132494581770203495). Those are retellings, not his revenue. [observed statement]
 - **2026-12-13.** Three long posts retell a buyer who was refused. He says Ross Perot tried to buy Microsoft and states that Microsoft is worth about $3.27 trillion [S45] (https://x.com/heynavtoor/status/2131766289387737378). Sibling posts do the same for Apple and Nvidia. Those figures are his sentences. Not his revenue. [observed statement]
 - **2026-12-12.** He says WHOOP charges up to $359 a year and that someone built NOOP, a free app for a WHOOP band, and the note cuts off [S44] (https://x.com/heynavtoor/status/2131422516350734615). He does not say he built NOOP. The $359 is his statement of their price. The other long rows retell Jobs, Bezos, and Intel stories, and those articles were not fetched. The figures in them are his retelling. [observed statement]
@@ -49,6 +50,7 @@ status: verified
 - Only content strategy can be inferred (our interpretation): storytelling + practical free tools + consistency. One early prompting opinion: don't have AI write its own prompts [S7].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-16.** Maxfusion, one API key, his description of their offer [S51] (https://x.com/heynavtoor/status/2132900606058824122). He does not say he built it.
 - **Tools, 2026-12-15.** No new tool he says he built. The ratios are the post's [S46] (https://x.com/heynavtoor/status/2132574881497878788). The linked page was not fetched. Musk, Thiel, and Ring posts are retellings [S48][S49][S50].
 - **Tools, 2026-12-13.** No new tool. The posts are historical retellings [S45] (https://x.com/heynavtoor/status/2131766289387737378).
 - **Tools, 2026-12-11.** No tool he says he built. Persistent runners are a relay [S42] (https://x.com/heynavtoor/status/2131058798995685382).
@@ -83,6 +85,7 @@ status: verified
 - **Success metric:** median impressions/post, follower growth/week.
 
 ## F. Evidence summary
+- **2026-12-16 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 217 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z.
 - **2026-12-15 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 207 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Ratios are the post's. Retellings are not his revenue.
 - **2026-12-13 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 201 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
 - **2026-12-12 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 198 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
@@ -104,11 +107,13 @@ status: verified
 - Top: [S3] pinned story, [S2] sponsorship listing, [S5] pain hook.
 
 ## G. Strengths and weaknesses
+- **2026-12-16.** The Maxfusion price comparison is their claim, as he states it [S51]. Not his revenue.
 - **Strong:** demonstrated rapid follower growth (0 → ~152K in ~19 months) [S1].
 - **Weak:** no original technical work; facts in stories are not sourced in posts; low engagement rate relative to followers per third-party tracker [S2].
 - **Conflicts:** paid partnerships — tool recommendations may be sponsored [S2].
 
 ## H. Practical applications for Kishore
+- **2026-12-16.** The post is a launch description, not evidence he owns the product [S51]. Not a target.
 - **2026-12-15.** The heart and agent ratios [S46] (https://x.com/heynavtoor/status/2132574881497878788) are the post's. The linked page was not fetched. The dollar figures in the Musk, Thiel, and Ring retellings are not his [S48][S49][S50].
 - **2026-12-11.** The CI line [S42] (https://x.com/heynavtoor/status/2131058798995685382) is a relay. Do not treat the deal retellings as his revenue.
 - **2026-12-09.** Do not take prompt engineering is dead [S39] (https://x.com/heynavtoor/status/2130400070193578179) as a method. Do not treat the acquisition dollars [S41] (https://x.com/heynavtoor/status/2130304324907696481) as a target. He says the numbers change.
@@ -124,6 +129,7 @@ status: verified
 - **Board eligibility:** creator only (format case study). Not a source of technical or business advice.
 
 ## I. Profile evolution
+- **2026-12-16.** The new product name is Maxfusion, described in the third person [S51].
 - **2026-12-15.** Before, company figures that were not his revenue [S45]. After, the heart and agent ratios are the post's, and the linked page was not fetched [S46] (https://x.com/heynavtoor/status/2132574881497878788). Musk, Thiel, and Ring posts are retellings [S48][S49][S50].
 - **2026-12-13.** The new rows are refusal stories with company figures he states [S45] (https://x.com/heynavtoor/status/2131766289387737378). Not his revenue.
 - **2026-12-12.** NOOP is someone else's free app, in his words, and the note cuts off [S44] (https://x.com/heynavtoor/status/2131422516350734615). He does not say he built it.
@@ -147,6 +153,7 @@ status: verified
 - **2026-11-29.** No change to the audience-building lines already in the profile. The new material is a medical-model pointer [S14] and valuation stories [S15]. The dollar figures are not audited here.
 
 ## Changelog
+- **2026-12-16.** Maxfusion is one API key and no subscription, his description of their offer [S51] (https://x.com/heynavtoor/status/2132900606058824122). He does not say he built it. Not a forecast.
 - **2026-12-15.** 1 in 8, 3 of every 4, and 2 in 3 are the post's ratios [S46] (https://x.com/heynavtoor/status/2132574881497878788). The linked page was not fetched. People kept building their own [S47] (https://x.com/heynavtoor/status/2132576026203246647). Musk, Thiel, and Ring stories are retellings, not his revenue [S48][S49][S50] (https://x.com/heynavtoor/status/2132494581770203495).
 - **2026-12-13.** Microsoft about $3.27 trillion is his sentence, not his revenue [S45] (https://x.com/heynavtoor/status/2131766289387737378). Apple and Nvidia posts are the same kind of story.
 - **2026-12-12.** NOOP, he does not say he built it, note cuts off [S44] (https://x.com/heynavtoor/status/2131422516350734615). Historical threads were not checked against the articles.

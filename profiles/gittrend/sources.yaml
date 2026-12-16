@@ -528,3 +528,24 @@
   excerpt: "Hermes 自进化插件又燃爆了"
   original: true
   confidence: high
+
+- id: S54
+  url: https://x.com/GitTrend0x/status/2132634362784907726
+  author: "GitTrend"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "Aggregator feed. It names heygen-com/hyperframes as an open-source AI video editor that renders MP4 from HTML. The repo was not fetched. Not a procedure."
+  excerpt: "heygen-com/hyperframes"
+  original: true
+  confidence: medium
+- id: S55
+  url: https://x.com/GitTrend0x/status/2132830748084212010
+  author: "GitTrend"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "Aggregator feed. It names Jev ecosystem apps, including a trading app. The repos were not fetched. Not a procedure."
+  excerpt: "Jev"
+  original: true
+  confidence: medium

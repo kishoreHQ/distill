@@ -256,3 +256,12 @@ Goldie's $39 sale is not an opportunity [julian-goldie S121]. The no-income line
 - **ReelDrop.** $1k MRR on day 129 and 90 paying customers, his figures [piyush-sachdeva S63]. Not a forecast.
 - **Self-healing CI.** The agent must not touch production [pavan-belagatti S59]. The guide was not fetched. Not a procedure.
 - **Feed items.** Jev and Pi plugins [gittrend S50] [gittrend S51]. Manina, Argus, and Komodo [x-githubprojects S85] [x-githubprojects S86] [x-githubprojects S87]. Repos were not fetched. Not procedures.
+
+## 2026-12-16 names
+
+- **Astra 6.3 volume.** Srinivas states 500B external tokens on Perplexity Computer [aravind-srinivas S125]. Harnesses for industrial design, his line [aravind-srinivas S126]. Employer product. Not a procedure.
+- **Skydive.** Finn calls it AGI [alex-finn S58]. Saini says it wrote a post [akshay-saini S32]. Ondrej says Cursor CLI is the worst CLI [david-ondrej S69]. Those readings are theirs. Not a benchmark.
+- **Yado local model.** SigLIP 2, on device [tw93 S105]. An early-bird line says 15刀 and does not name the product [tw93 S106]. Not a Mole list price. The free CLI is not withdrawn.
+- **ChartMogul bands.** Under $300k ARR, growth is down 90%, his reading of a friend's export [pieter-levels S110]. Not his MRR.
+- **Approval gates.** The same gates apply to agent code [pavan-belagatti S61]. Not a procedure. No gate count.
+- **Feed items.** hyperframes and a Jev blurb [gittrend S54] [gittrend S55]. Mercury Agent's Optimus and Locally Uncensored [x-githubprojects S89] [x-githubprojects S90]. Repos were not fetched. Not procedures.

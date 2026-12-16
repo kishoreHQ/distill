@@ -310,3 +310,14 @@
   excerpt: "It would only boost my own article more due to people talking about copycats haha"
   original: true
   confidence: high
+
+- id: S32
+  url: https://x.com/thedankoe/status/2132882020770480219
+  author: "Dan Koe"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He lists stop eating, sleeping, working, breathing, thinking, and treating yourself like shit. No price. The 99.9 percent line is not in this post."
+  excerpt: "Stop eating like shit"
+  original: true
+  confidence: high

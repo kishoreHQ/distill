@@ -464,3 +464,24 @@
   excerpt: "how do i get an invite"
   original: true
   confidence: medium
+
+- id: S47
+  url: https://x.com/vatsal_sanghvi/status/2132870395095388484
+  author: "Vatsal Sanghvi"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says token high is absolutely real and token anxiety is only one part of it. No revenue figure. Not promoted."
+  excerpt: "token high is absolutely real"
+  original: true
+  confidence: high
+- id: S48
+  url: https://x.com/vatsal_sanghvi/status/2027821741746384912
+  author: "Vatsal Sanghvi"
+  published: '2026-02-28'
+  researched: '2026-12-16'
+  type: x_post
+  description: "A deepen post from 2026-02-28 says he was visiting Dubai after 10 years when the airspace closed. Personal. No product revenue. Not promoted. More older posts were still available."
+  excerpt: "visiting dubai after 10 years"
+  original: true
+  confidence: high

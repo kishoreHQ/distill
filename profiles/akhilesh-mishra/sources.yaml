@@ -584,3 +584,34 @@
   excerpt: "Tech outages are new normal in the AI-driven efficiency age."
   original: true
   confidence: high
+
+- id: S59
+  url: https://x.com/livingdevops/status/2132929202748072228
+  author: "Akhilesh Mishra"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "A reply says software needs to be maintainable, easy to scale, and resilient, and that without that it is vibe-coded junk. The parent was not fetched."
+  excerpt: "its just a vibe coded junk"
+  original: true
+  confidence: medium
+- id: S60
+  url: https://x.com/livingdevops/status/2132931724070019110
+  author: "Akhilesh Mishra"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says OpenAI and Anthropic are trading bragging rights while China is winning the AI race. That reading is his. The linked page was not fetched."
+  excerpt: "winning the AI race"
+  original: true
+  confidence: high
+- id: S61
+  url: https://x.com/livingdevops/status/2132890049759076534
+  author: "Akhilesh Mishra"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He posts a DNS-failure interview walkthrough that cuts off. This file does not copy the steps. It is a teaching post, and he sells a bootcamp."
+  excerpt: "Walk me through it."
+  original: true
+  confidence: high

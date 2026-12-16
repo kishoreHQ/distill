@@ -685,3 +685,14 @@
   excerpt: "Cloudroom is growing FAST."
   original: true
   confidence: high
+
+- id: S69
+  url: https://x.com/DavidOndrej1/status/2132882203919192193
+  author: "David Ondrej"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says Cursor CLI is the worst CLI to work with, for anyone building on Codex, Claude, or Cursor. That is his. The never-says-no line is not in this post."
+  excerpt: "Cursor CLI is the worst CLI to work with"
+  original: true
+  confidence: high

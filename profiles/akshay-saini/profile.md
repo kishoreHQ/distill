@@ -8,7 +8,7 @@ other_identities: ["https://namastedev.com", "https://github.com/akshaymarch7", 
 website: "http://namastedev.com"
 organization: "NamasteDev"
 role: "Founder / teacher"
-research_date: 2026-12-15
+research_date: 2026-12-16
 confidence: "high"
 account_type: "person"
 primary_domain: "content-creation"
@@ -25,11 +25,13 @@ status: "verified"
 - **Confidence:** high.
 
 ## B. Expertise map
+- **2026-12-16.** Skydive, which he says wrote a post for him [S32]. Not a course price.
 - **Primary:** developer education for Indian students/early-career engineers (JavaScript, React, Node, DSA, frontend system design, now AI) [S16].
 - **Secondary:** building an edtech business on a YouTube audience (NamasteDev, sales/coupons) [S12][S16]; commentary on AI and engineering careers [S2][S3][S9].
 - **Projects:** teaching repos (netflix-gpt, devTinder), recent RAG/video-AI repos [S17].
 
 ## C. Core philosophy
+- **2026-12-16.** Before, Jarvis is here and he stated no method [S30]. After, he says Skydive is writing the post on his behalf [S32] (https://x.com/akshaymarch7/status/2132740022847865000). He says his team told him it is illegal to use bots on IRCTC, and he asks how true that is [S33] (https://x.com/akshaymarch7/status/2132800261152539063). This file does not answer that question and does not record a method. The password question is not restated. [observed statement]
 - **2026-12-15.** Before, he asked how to share passwords with AI agents and stated no method [S28]. After, he does not restate that question or the hiring-system line. He says SkyDive is fast [S29] (https://x.com/akshaymarch7/status/2132590944193228880). He says Jarvis is here [S30] (https://x.com/akshaymarch7/status/2132572574106477006). He says we are getting closer [S31] (https://x.com/akshaymarch7/status/2132575032811667883). Thin. No method. [observed statement]
 - **2026-12-14.** Before, he said the hiring system is broken [S26]. After, he does not restate that line. He asks how to share passwords with AI agents securely [S28] (https://x.com/akshaymarch7/status/2132022077431693510). The post states no method. This file does not answer it. [observed statement]
 - **2026-12-13.** Before, software that users cannot change would come to seem strange [S25]. After, he does not restate that line. He says AI writes the resume and AI rejects it, that hiring is broken, and that fixing it is a billion-dollar idea [S26] (https://x.com/akshaymarch7/status/2131662101404168209). That billion is a pitch, not a verified figure. He says they should have called a model GPT 7 Astra and that it is the best right now [S27] (https://x.com/akshaymarch7/status/2131664211629740525). That ranking is his. The salary line is not restated. [observed statement]
@@ -45,6 +47,7 @@ status: "verified"
 - **Monetization:** low-price, lifetime-access courses with seasonal discounts [S12].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-16.** Skydive wrote the post, his claim [S32] (https://x.com/akshaymarch7/status/2132740022847865000). The IRCTC question is not a method [S33].
 - **Tools, 2026-12-15.** SkyDive, a speed line [S29] (https://x.com/akshaymarch7/status/2132590944193228880). Jarvis is here [S30]. Getting closer [S31]. No method. The password question is not restated.
 - **Voice, 2026-12-14.** A question, and no method in the post [S28] (https://x.com/akshaymarch7/status/2132022077431693510).
 - **Tools, 2026-12-13.** No new tool. GPT 7 Astra is his ranking [S27] (https://x.com/akshaymarch7/status/2131664211629740525). The image was not read.
@@ -70,6 +73,7 @@ status: "verified"
 - **Steps:** before each agent task write: outcome, constraints/context, verification; after, explain "why this design"; once a week, pick a stretch task. **Metric:** % tasks accepted without rework.
 
 ## F. Evidence summary
+- **2026-12-16 refresh.** Appended 24 posts (24 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 140 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z. No course price [S32].
 - **2026-12-15 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 116 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Thin. No method.
 - **2026-12-14 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 112 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. No method in the question.
 - **2026-12-13 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 110 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
@@ -81,12 +85,14 @@ status: "verified"
 18 sources; 92 X posts (2024-05 → 2026-11). Top: [S16] NamasteDev, [S2] delegation, [S9] coding vs engineering, [S3] juniors, [S1] YouTube milestone.
 
 ## G. Strengths and weaknesses
+- **2026-12-16.** He teaches, and the Skydive posts are demos [S32]. The IRCTC line is a question, not a method [S33].
 - **Strong:** pedagogy and audience trust among Indian developers; sensible, grounded takes on AI and careers.
 - **Limited evidence:** few hands-on AI engineering artifacts beyond teaching repos; business metrics not public.
 - **Noise:** lots of motivational, festival, market/news posts (e.g., NVIDIA leadership news) that are not distillable.
 - **Conflicts of interest:** sells courses; career-anxiety posts can funnel to sales [S12][S13].
 
 ## H. Practical applications for Kishore
+- **2026-12-16.** Before, Jarvis is here and there was no method [S30]. After, Skydive is the demo [S32]. Do not treat the IRCTC question as a task to copy [S33].
 - **2026-12-15.** SkyDive, Jarvis, and getting closer are thin lines [S29][S30][S31] (https://x.com/akshaymarch7/status/2132590944193228880). No method. The hiring-system line and the password question are not restated.
 - **2026-12-14.** The password question has no method in the post [S28]. It is not a guide.
 - **2026-12-11.** The salary line [S24] (https://x.com/akshaymarch7/status/2130658376300609557) is a warning about other people's risk. Not a rate.
@@ -95,6 +101,7 @@ status: "verified"
 - **Board eligibility:** creator (education audience → product), startup (edtech business on audience). Not ai-engineering advisor (commentary > demonstrated AI systems).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-16.** Before, thin SkyDive lines and no method [S30]. After, Skydive is writing the post, his claim [S32]. The password question is not restated.
 - **2026-12-15.** Before, a password question with no method [S28]. After, that question and the hiring line are not restated. SkyDive is fast, Jarvis is here, and we are getting closer [S29][S30][S31] (https://x.com/akshaymarch7/status/2132590944193228880). Thin. No method.
 - **2026-12-14.** Before, hiring is broken [S26]. After, that line is not restated. The new row is a question [S28] (https://x.com/akshaymarch7/status/2132022077431693510).
 - **2026-12-13.** Before, software users cannot change would seem strange [S25]. After, hiring is broken, his pitch [S26] (https://x.com/akshaymarch7/status/2131662101404168209). The salary line is not withdrawn.
@@ -108,6 +115,7 @@ status: "verified"
 - **2026-11-28.** Before, the profile's content notes did not state a hiring metric. After, the metric he states is quality of the work, not how much of the diff an AI wrote [S23].
 
 ## Changelog
+- **2026-12-16.** Skydive is writing the post, his claim [S32] (https://x.com/akshaymarch7/status/2132740022847865000). His team said IRCTC bots are illegal, and he asks how true that is [S33] (https://x.com/akshaymarch7/status/2132800261152539063). Not a method. The password question is not restated.
 - **2026-12-15.** SkyDive is fast [S29] (https://x.com/akshaymarch7/status/2132590944193228880). Jarvis is here [S30] (https://x.com/akshaymarch7/status/2132572574106477006). We are getting closer [S31] (https://x.com/akshaymarch7/status/2132575032811667883). Thin. The hiring line and the password question are not restated. No method.
 - **2026-12-14.** He asks how to share passwords with agents securely, and states no method [S28] (https://x.com/akshaymarch7/status/2132022077431693510). The hiring line is not restated.
 - **2026-12-13.** Hiring is broken, and the billion-dollar line is a pitch [S26] (https://x.com/akshaymarch7/status/2131662101404168209). GPT 7 Astra is his ranking [S27] (https://x.com/akshaymarch7/status/2131664211629740525).

@@ -779,3 +779,24 @@
   excerpt: "Join my newsletter with 250K+ software engineers right now:"
   original: true
   confidence: high
+
+- id: S78
+  url: https://x.com/systemdesignone/status/2132830615833608364
+  author: "Neo Kim"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says agentic AI is the future and points at 10 papers. The papers were not fetched. This is a list, not a method copied here."
+  excerpt: "Agentic AI is the future."
+  original: true
+  confidence: high
+- id: S79
+  url: https://x.com/systemdesignone/status/2132885840472793528
+  author: "Neo Kim"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says someone built a platform where companies hire AI agents like employees, and that the line AI will not replace your job became a joke. He does not say he built the platform. The page was not fetched."
+  excerpt: "hire AI agents like actual employees."
+  original: true
+  confidence: medium

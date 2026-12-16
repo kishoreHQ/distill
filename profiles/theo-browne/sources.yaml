@@ -1311,3 +1311,44 @@
   excerpt: "feeling the speed differences in the latest T3 Code nightly."
   original: true
   confidence: high
+
+- id: S132
+  url: https://x.com/theo/status/2132704091541508545
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says his tolerance for broken software has gone to zero, and that agents can fix it or should fire whoever wrote the bad code and replace it. That is his. Not a procedure. The collection was capped at 50."
+  excerpt: "Your agents can fix it."
+  original: true
+  confidence: high
+- id: S133
+  url: https://x.com/theo/status/2132725367463190838
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says he was less than 0.4% of all T3 Code mentions in a clip, and that the other person's team had asked him to join. That percentage is his. Not revenue. The collection was capped at 50."
+  excerpt: "I was less than 0.4% of all T3 Code"
+  original: true
+  confidence: high
+- id: S134
+  url: https://x.com/theo/status/2132728018254930356
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says he has poured time, energy, and money into an open source solution and that the sentence cuts off at Endless shit. No dollar figure. Not a loss figure. The collection was capped at 50."
+  excerpt: "building a great open source solution"
+  original: true
+  confidence: high
+- id: S135
+  url: https://x.com/theo/status/2132712112728498456
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He wants about 5 T3 Code users in San Francisco to watch while he makes fixes, so he is not over-optimizing for his own usage. Not a revenue figure. The collection was capped at 50."
+  excerpt: "5 T3 Code users in SF"
+  original: true
+  confidence: high

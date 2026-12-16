@@ -8,7 +8,7 @@ other_identities: [https://github.com/davidondrej, https://www.youtube.com/@Davi
 website: https://www.cloudroom.dev
 organization: Cloudroom
 role: Founder (self-described "founder of Cloudroom" on GitHub)
-research_date: 2026-12-15
+research_date: 2026-12-16
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -25,12 +25,14 @@ status: verified
 - Confidence high (X ↔ GitHub ↔ website consistent).
 
 ## B. Expertise map
+- **2026-12-16.** Cursor CLI, which he ranks worst [S69]. No new Cloudroom number.
 - **Primary:** agentic coding workflows and harnesses; builds Cloudroom (cloud sandboxes for any harness) [S2][S7].
 - **Secondary:** AI-education content and paid community [S4][S6]; AI SaaS founding (claims $70K ARR in <1 month for Cloudroom, self-reported) [S4].
 - **Technical:** multi-harness operation (Claude Code, Codex, Pi, OpenCode, Cursor) [S2][S10]; agent skills design (questioning, ADRs, prompt deepening) [S3].
 - **Projects:** Cloudroom (~1.8K★), skills (~4.4K★), superbot (self-hosted assistant), autogit [S2][S3].
 
 ## C. Core philosophy
+- **2026-12-16.** Before, Astra was his Director agent and Cloudroom was growing with no number [S66][S68]. The never-says-no line was not withdrawn [S16]. After, he does not restate the Director schedule or a Cloudroom number. He says Cursor CLI is the worst CLI to work with [S69] (https://x.com/DavidOndrej1/status/2132882203919192193). The never-says-no line is not restated and is not withdrawn. [observed statement]
 - **2026-12-15.** Before, he said one of the worst frictions with Antigravity, and the image was not read [S65]. After, he does not restate that line. It is not withdrawn. He says he made GPT 6.3 Astra his Director agent, that it runs every 15 minutes, and that it uses less than 1% of his weekly limit [S66] (https://x.com/DavidOndrej1/status/2132416561428254848). Those figures are his. Not a procedure. He complains that US bare-metal requires support email or a $250/mo spend cap, and he asks for a Hetzner of America [S67] (https://x.com/DavidOndrej1/status/2132546457932537927). That is not a product metric. He says Cloudroom is growing fast, with no number [S68] (https://x.com/DavidOndrej1/status/2132422888862912928). The never-says-no ad is not restated and is not withdrawn. [observed statement]
 - **2026-12-14.** Before, a reply said we were all lied to and the parent was not fetched [S64]. After, he says one of the worst frictions with Antigravity [S65] (https://x.com/DavidOndrej1/status/2132117926262300678). The image was not read. The never-says-no ad is not restated and is not withdrawn. [observed statement]
 - **2026-12-13.** Before, open weight models are free speech [S62]. After, he does not restate that line. A reply says we were all lied to [S64] (https://x.com/DavidOndrej1/status/2131678913776750932). The parent was not fetched. What the lie is is uncertain. The other rows are short agreements. The never-says-no ad is not restated and is not withdrawn. [observed statement]
@@ -56,6 +58,7 @@ status: verified
 - **Entrepreneurship/monetization:** distribution ≥50% of time; master one channel where your customer lives [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-16.** Cursor CLI is the worst CLI, his line [S69] (https://x.com/DavidOndrej1/status/2132882203919192193). The never-says-no line is not restated and is not withdrawn.
 - **Tools, 2026-12-15.** GPT 6.3 Astra is his Director agent, running every 15 minutes and using less than 1% of his weekly limit [S66] (https://x.com/DavidOndrej1/status/2132416561428254848). Those figures are his. Not a procedure. Cloudroom is growing fast, his line, with no number [S68] (https://x.com/DavidOndrej1/status/2132422888862912928).
 - **Voice, 2026-12-15.** US bare-metal requires support email or a $250/mo spend cap, his complaint, and he asks for a Hetzner of America [S67] (https://x.com/DavidOndrej1/status/2132546457932537927). Not a product metric. The never-says-no ad is not restated.
 - **Tools, 2026-12-13.** No new tool. The lied-to reply has no parent [S64] (https://x.com/DavidOndrej1/status/2131678913776750932).
@@ -103,6 +106,7 @@ status: verified
 - **Cost:** time. **Complexity:** low. **Risks:** slow feedback if channel is wrong; switch only after a set period. **Metric:** qualified conversations/week, paying users.
 
 ## F. Evidence summary
+- **2026-12-16 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 333 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z.
 - **2026-12-15 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 325 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. The new lead is GPT 6.3 Astra as his Director agent. The never-says-no ad is not restated.
 - **2026-12-14 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 314 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. The image was not read.
 - **2026-12-13 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 312 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
@@ -127,12 +131,14 @@ status: verified
 - Top: [S2] Cloudroom, [S3] skills, [S6] AI SaaS video, [S4] community claims.
 
 ## G. Strengths and weaknesses
+- **2026-12-16.** The CLI ranking is his [S69]. It is not a benchmark. He still sells a community.
 - **Strong:** real shipped OSS agent infrastructure; practical skill library.
 - **Limited evidence:** revenue and subscriber numbers are self-reported [S4]; a third-party tracker shows his community shrinking Aug→Nov 2026 [S5].
 - **Risks:** hype-style takes ("AGI really is here", "rewrite your entire codebase") [S9]; some posts are off-topic culture-war content (seen in Nov 2026 sample).
 - **Conflicts of interest:** sells a paid community promoted in videos [S4][S6]; discount/affiliate promos [S12]; promotes his own Cloudroom.
 
 ## H. Practical applications for Kishore
+- **2026-12-16.** Before, the never-says-no line was an ad [S16] and Cloudroom had no number [S68]. After, the never-says-no line is not restated and is not withdrawn. The new line is that Cursor CLI is the worst to build on [S69]. Not a control to copy.
 - **2026-12-15.** The 15-minute Director run and the under-1% weekly limit are his [S66]. They are not a runbook. The $250/mo bare-metal complaint [S67] is not a product metric. The never-says-no ad is not restated and is not withdrawn.
 - **2026-12-11.** Director is a free-agent promo [S60] (https://x.com/DavidOndrej1/status/2130755835739386045). The page was not fetched. Do not treat it as a runbook.
 - **2026-12-09.** Do not copy the uncensored-model claim [S59] (https://x.com/DavidOndrej1/status/2130319769081455059) into a setup. The video was not fetched. The Neon ranking [S58] (https://x.com/DavidOndrej1/status/2130397892527419753) is his and it sells Cloudroom. The never-says-no ad is not withdrawn.
@@ -152,6 +158,7 @@ status: verified
 - **Board eligibility:** ai-engineering (harness tooling), creator (large YouTube education business, self-reported). Not startup (revenue unverified), not master.
 
 ## I. Profile evolution
+- **2026-12-16.** Before, Astra was the Director agent [S66]. After, Cursor CLI is the worst CLI, his words [S69]. The never-says-no line is not withdrawn [S16].
 - **2026-12-15.** Before, one of the worst frictions with Antigravity, image not read [S65]. After, that line is not restated and is not withdrawn. He made GPT 6.3 Astra his Director agent, runs every 15 minutes, under 1% of his weekly limit, his figures [S66] (https://x.com/DavidOndrej1/status/2132416561428254848). The never-says-no ad is not restated and is not withdrawn.
 - **2026-12-14.** An Antigravity friction line, image not read [S65] (https://x.com/DavidOndrej1/status/2132117926262300678). The never-says-no ad is not withdrawn.
 - **2026-12-13.** Before, open weights are free speech [S62]. After, he does not restate it. We were all lied to, parent not fetched, object uncertain [S64] (https://x.com/DavidOndrej1/status/2131678913776750932). The never-says-no ad is not withdrawn.
@@ -178,6 +185,7 @@ status: verified
 - **2026-11-29.** Before, he said frontier models are refusing [S20] and that he is focused on Cloudroom [S22], and the never-says-no ad [S16] was still up. After, the new claim is a 9x multi-account line and a verdict that OpenAI is losing [S23]. The sandbox line is repeated [S24]. The never-says-no ad is not withdrawn.
 
 ## Changelog
+- **2026-12-16.** Cursor CLI is the worst CLI to work with, his line [S69] (https://x.com/DavidOndrej1/status/2132882203919192193). The never-says-no line is not restated and is not withdrawn. No new Cloudroom number.
 - **2026-12-15.** GPT 6.3 Astra is his Director agent, every 15 minutes, under 1% of his weekly limit, his figures [S66] (https://x.com/DavidOndrej1/status/2132416561428254848). Not a procedure. US bare-metal needs support email or a $250/mo spend cap, and he asks for a Hetzner of America [S67] (https://x.com/DavidOndrej1/status/2132546457932537927). Not a product metric. Cloudroom is growing fast, no number [S68] (https://x.com/DavidOndrej1/status/2132422888862912928). The never-says-no ad is not restated and is not withdrawn.
 - **2026-12-14.** One of the worst frictions with Antigravity, image not read [S65] (https://x.com/DavidOndrej1/status/2132117926262300678). The never-says-no ad is not withdrawn.
 - **2026-12-13.** We were all lied to, parent not fetched [S64] (https://x.com/DavidOndrej1/status/2131678913776750932). The never-says-no ad is not withdrawn. Open-weights-as-speech is not restated.

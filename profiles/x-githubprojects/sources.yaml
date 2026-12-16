@@ -880,3 +880,24 @@
   excerpt: "An open-source PDF reader and editor in pure Rust"
   original: true
   confidence: high
+
+- id: S89
+  url: https://x.com/GithubProjects/status/2132873642174447686
+  author: "GitHub Projects Community"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "Aggregator feed. It asks whether OpenAI is copying an open-source repo, and names Mercury Agent's Optimus next to Skydive. The repo was not fetched. The question is the account's. Not a finding copied here."
+  excerpt: "Is OpenAI copying this open-source repo?"
+  original: true
+  confidence: medium
+- id: S90
+  url: https://x.com/GithubProjects/status/2132874759075750051
+  author: "GitHub Projects Community"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "Aggregator feed. It describes Locally Uncensored as a free local app that shows every diff before it touches files. The repo was not fetched. Not a procedure."
+  excerpt: "every diff before it touches your files"
+  original: true
+  confidence: medium

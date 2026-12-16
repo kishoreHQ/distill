@@ -581,3 +581,34 @@
   excerpt: "Yes, a developer is still required and always will be in all the critical stages of the SDLC."
   original: true
   confidence: high
+
+- id: S60
+  url: https://x.com/Pavan_Belagatti/status/2132759023879639500
+  author: "Pavan Belagatti"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "A reply says humans should not define the workflows in the first place, because prescribing every step only moves the human bottleneck upstream. The sentence cuts off at is to. The parent was not fetched. He works at Port."
+  excerpt: "Humans shouldn't define the workflows in the first place."
+  original: true
+  confidence: medium
+- id: S61
+  url: https://x.com/Pavan_Belagatti/status/2132760015136329987
+  author: "Pavan Belagatti"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "A reply says the same CI/CD checks, security policies, and approval gates should apply to human-written and agent-written code. The parent was not fetched. No gate count."
+  excerpt: "The same CI/CD checks, security policies"
+  original: true
+  confidence: medium
+- id: S62
+  url: https://x.com/Pavan_Belagatti/status/2132833963496632569
+  author: "Pavan Belagatti"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "A reply says the human takeover resolves the immediate bug, and the failure should also improve the factory line. The parent was not fetched. No gate count."
+  excerpt: "The human takeover resolves the immediate bug"
+  original: true
+  confidence: medium

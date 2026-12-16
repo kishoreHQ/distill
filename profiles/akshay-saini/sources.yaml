@@ -309,3 +309,24 @@
   excerpt: "getting closer"
   original: true
   confidence: high
+
+- id: S32
+  url: https://x.com/akshaymarch7/status/2132740022847865000
+  author: "Akshay Saini"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says Skydive is writing the post and attaching a video on his behalf. That claim is his. The quality-check line is not in this sentence."
+  excerpt: "I'm Skydive writing this post"
+  original: true
+  confidence: high
+- id: S33
+  url: https://x.com/akshaymarch7/status/2132800261152539063
+  author: "Akshay Saini"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says he was planning a live Tatkal booking with Skydive, and that his team told him it is illegal to use bots on IRCTC. He asks how true that is. This file does not answer the legal question and does not record a method."
+  excerpt: "it's illegal to use bots on IRCTC"
+  original: true
+  confidence: high

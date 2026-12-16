@@ -506,3 +506,14 @@
   excerpt: "The startup was Facebook."
   original: true
   confidence: medium
+
+- id: S51
+  url: https://x.com/heynavtoor/status/2132900606058824122
+  author: "Nav Toor"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He describes Maxfusion as one API key for hundreds of image and video models and no subscription, and says Maxfusion claims it is cheaper than other routes. He does not say he built it. The $10K credit line is the company's, as he states it. Not a forecast."
+  excerpt: "One API key, hundreds of image and video models"
+  original: true
+  confidence: medium

@@ -8,7 +8,7 @@ other_identities: ["https://github.com/pavanbelagatti", "https://www.youtube.com
 website: "https://www.youtube.com/@pavanbelagatti"
 organization: "Port (port.io)"
 role: "Agentic Engineering Advocate / Developer Advocate"
-research_date: 2026-12-15
+research_date: 2026-12-16
 confidence: "high"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -25,6 +25,7 @@ status: "verified"
 - **Location:** Bengaluru (LinkedIn summary [S16]). **Confidence:** high.
 
 ## B. Expertise map
+- **2026-12-16.** AI software factory, three layers in a separate post, and the human gate stays on agent code [S61]. He works at Port.
 - **2026-12-14.** A 2027 factory line, and the misconception text is not in the post [S58]. No gate count.
 - **Primary:** agentic engineering for the SDLC — harness engineering, AI software factories, spec-driven development [S1][S2][S5].
 - **Secondary:** RAG/vector DBs/LangChain/LangGraph tutorials (2024-25) [S12][S14]; DevOps/platform engineering; developer content (X Articles, DEV, DZone, YouTube) [S18].
@@ -32,6 +33,7 @@ status: "verified"
 - **Communities:** Bengaluru AI meetups ("Build with AI"), DevRel/DevOps audiences.
 
 ## C. Core philosophy
+- **2026-12-16.** Before, a developer was still required at critical stages and the agent must not touch production [S59]. After, he says humans should not define the workflows in the first place, and the sentence cuts off [S60] (https://x.com/Pavan_Belagatti/status/2132759023879639500). The same CI/CD checks, security policies, and approval gates should apply to agent-written code [S61] (https://x.com/Pavan_Belagatti/status/2132760015136329987). The human takeover resolves the immediate bug [S62] (https://x.com/Pavan_Belagatti/status/2132833963496632569). The production-touch ban is not restated in these sentences and is not withdrawn. No gate count. He works at Port. [observed statement]
 - **2026-12-15.** Before, developers who do not understand an AI software factory might have a hard time in 2027, and the misconception text was not in the post [S58]. After, he does not restate that line. He describes self-healing CI/CD. The agent must not touch production, with guardrails and limited access. A retry limit, then escalate to a developer. A context layer like Port [S59] (https://x.com/Pavan_Belagatti/status/2132506242329505974). He writes that a developer is still required and always will be in all the critical stages of the SDLC. Human oversight and human gates. Humans-stay is restated. No fixed gate count. The hands-on guide was not fetched. Not a procedure copied into the profile. He works at Port. [observed statement]
 - **2026-12-14.** Before, production, security, and customer data needed a human, and autonomy should follow the risk [S54]. Agents should not weaken tests [S55]. After, he does not restate that gate. He says developers who do not understand an AI software factory might have a hard time in 2027, and that there is a huge misconception [S58] (https://x.com/Pavan_Belagatti/status/2132155076273955164). The misconception text is not in the post. No gate count. Humans-stay is not restated and is not withdrawn. He works at Port. [observed statement]
 - **2026-12-13.** Before, he restated a human gate on the plan and named Factory Lines, with no gate count [S51]. After, he says low-risk reversible actions can run inside guardrails, and that production availability, security, and customer data need a human [S54] (https://x.com/Pavan_Belagatti/status/2131625687794798612). Autonomy should follow the risk of the action, not the capability of the agent. Agents should not weaken tests or acceptance criteria [S55] (https://x.com/Pavan_Belagatti/status/2131626849130459615). A verification agent should use independent signals, and agreement is not recovery [S57] (https://x.com/Pavan_Belagatti/status/2131626177467187627). A 2027 comparison says an assistant pull request is not a complete SDLC cycle [S56] (https://x.com/Pavan_Belagatti/status/2131799195485118701). The guide page was not fetched. No gate count. Humans-stay is not withdrawn. He works at Port. [observed statement]
@@ -57,6 +59,7 @@ status: "verified"
 - **Careers:** devs should move to building agents/workflows, FDE-type roles [S9].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-16.** Do not prescribe every workflow step, his reply, sentence cut off [S60] (https://x.com/Pavan_Belagatti/status/2132759023879639500). Approval gates stay [S61]. No gate count.
 - **Tools, 2026-12-15.** Self-healing CI/CD. The agent stays off production. A context layer like Port [S59] (https://x.com/Pavan_Belagatti/status/2132506242329505974). Humans-stay is restated. No fixed gate count. The hands-on guide was not fetched. Not a procedure.
 - **Voice, 2026-12-14.** A question title, then a 2027 difficulty line, and the misconception is off-post [S58] (https://x.com/Pavan_Belagatti/status/2132155076273955164).
 - **Tools, 2026-12-13.** No new gate count. Independent verification signals [S57] (https://x.com/Pavan_Belagatti/status/2131626177467187627). Assistant versus CI/CD versus factory [S56] (https://x.com/Pavan_Belagatti/status/2131799195485118701). He says the Port platform can show one of the cases. The page was not fetched.
@@ -97,6 +100,7 @@ status: "verified"
 - **Cost:** low. **Complexity:** medium. **Metric:** change-failure rate.
 
 ## F. Evidence summary
+- **2026-12-16 refresh.** Appended 15 posts (15 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 188 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z. No gate count [S61].
 - **2026-12-15 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 173 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. No gate count. Humans-stay is restated. The hands-on guide was not fetched.
 - **2026-12-14 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 172 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. No gate count.
 - **2026-12-13 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 171 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
@@ -119,6 +123,7 @@ status: "verified"
 18 sources; 96 X posts (2024-05 → 2026-11). Top: [S2] factory build, [S1] harness guide, [S17] Port blog, [S18] DZone, [S15] GitHub.
 
 ## G. Strengths and weaknesses
+- **2026-12-16.** The workflow line and the gate line are both his, and he sells Port's factory [S60][S61]. Not a rate.
 - **Strong:** clear, practical explanations bridging DevOps and agents; consistent hands-on tutorials with repos [S15].
 - **Limited evidence:** few production-scale results of his own; mostly tutorials and reference builds.
 - **Conflicts of interest:** content is DevRel for his employer — 2026 posts promote Port/"context lake" framing [S2][S16]; 2024 posts favored SingleStore ("I might be biased") [S13]. Tool recommendations track employer.
@@ -126,6 +131,7 @@ status: "verified"
 - **Provocative framings** ("DevOps is dead") [S6] are marketing hooks; his substantive position is "agentic DevOps augments DevOps" [S6][S7].
 
 ## H. Practical applications for Kishore
+- **2026-12-16.** Before, a developer stayed at critical stages [S59]. After, the same approval gates apply to agent code [S61] (https://x.com/Pavan_Belagatti/status/2132760015136329987), and a human takeover still fixes the immediate bug [S62]. The cut-off line says not to prescribe every step [S60]. No gate count.
 - **2026-12-15.** Keep the agent off production and escalate after a retry limit [S59] (https://x.com/Pavan_Belagatti/status/2132506242329505974). Humans-stay is restated. No fixed gate count. The hands-on guide was not fetched. Not a procedure. He works at Port. That is a conflict. Not a rate.
 - **2026-12-14.** The 2027 line is his [S58]. No gate count. It is not a rate.
 - **2026-12-13.** The usable gate is the risk of the action. Production, security, and customer data stay behind a human [S54]. Do not let the agent edit the tests that judge it [S55]. Not a rate.
@@ -145,6 +151,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (harness/factory/RAG), automation (SDLC automation with human gates). Not creator (low engagement) or startup (no venture evidence).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-16.** Before, the agent must not touch production [S59]. After, gates stay [S61] and humans should not define every workflow [S60]. The production ban is not restated and is not withdrawn.
 - **2026-12-15.** Before, a 2027 factory line and no gate count [S58]. After, humans-stay is restated for self-healing CI/CD, and the agent must not touch production [S59] (https://x.com/Pavan_Belagatti/status/2132506242329505974). No fixed gate count. The hands-on guide was not fetched.
 - **2026-12-14.** Before, the human gate was tied to risk [S54]. After, that gate is not restated and is not withdrawn. The new line is a 2027 factory difficulty [S58] (https://x.com/Pavan_Belagatti/status/2132155076273955164).
 - **2026-12-13.** Before, a human gate on the plan [S51]. After, the gate is tied to risk, not to capability [S54] (https://x.com/Pavan_Belagatti/status/2131625687794798612). Tests should not be weakened by the agent that is graded on them [S55] (https://x.com/Pavan_Belagatti/status/2131626849130459615). No gate count.
@@ -169,6 +176,7 @@ status: "verified"
 - **2026-11-29.** Before, the curve ended at guardrails and evaluations [S22], and a hiring line was truncated [S23]. After, the new sentence is agentic engineering reshaping the SDLC [S24]. The file names are missing, so this does not replace [S22].
 
 ## Changelog
+- **2026-12-16.** Humans should not define the workflows, sentence cut off [S60] (https://x.com/Pavan_Belagatti/status/2132759023879639500). The same approval gates apply to agent code [S61] (https://x.com/Pavan_Belagatti/status/2132760015136329987). Human takeover resolves the immediate bug [S62]. No gate count. The production-touch ban is not restated and is not withdrawn. He works at Port.
 - **2026-12-15.** Self-healing CI/CD. The agent must not touch production. Guardrails and limited access. A retry limit, then escalate. A developer is still required in the critical stages of the SDLC. Human oversight and human gates. Context layer like Port [S59] (https://x.com/Pavan_Belagatti/status/2132506242329505974). Humans-stay is restated. No fixed gate count. The hands-on guide was not fetched. Not a procedure. He works at Port.
 - **2026-12-14.** Developers who do not understand an AI software factory might have a hard time in 2027, his line [S58] (https://x.com/Pavan_Belagatti/status/2132155076273955164). The misconception text is not in the post. No gate count. Humans-stay is not withdrawn.
 - **2026-12-13.** Human approval for production, security, and customer data [S54] (https://x.com/Pavan_Belagatti/status/2131625687794798612). Do not weaken tests [S55] (https://x.com/Pavan_Belagatti/status/2131626849130459615). Agreement is not recovery [S57] (https://x.com/Pavan_Belagatti/status/2131626177467187627). An assistant is not a full SDLC cycle [S56] (https://x.com/Pavan_Belagatti/status/2131799195485118701). No gate count.

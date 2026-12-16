@@ -370,3 +370,24 @@
   excerpt: "Skydive is what Siri should have been"
   original: true
   confidence: medium
+
+- id: S37
+  url: https://x.com/wojakcodes/status/2132731961064255903
+  author: "Wojak Codes (pseudonymous)"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says AI can build almost everything from 0 to 90-95 percent, and that the last 5-10 percent is what separates people. He lists cheap models, system design, questions, and speed. No legal name. He does not name a product he built. Not promoted."
+  excerpt: "the last 5-10% of a product."
+  original: true
+  confidence: high
+- id: S38
+  url: https://x.com/wojakcodes/status/1827378663622402439
+  author: "Wojak Codes (pseudonymous)"
+  published: '2024-08-24'
+  researched: '2026-12-16'
+  type: x_post
+  description: "A deepen post from 2024-08-24 says domain-driven design and OOP help mid-to-high level developers and hinder both dimwits and pros who want to ship fast. No legal name and no product he built. Not promoted."
+  excerpt: "Domain Driven Design and OOP"
+  original: true
+  confidence: high

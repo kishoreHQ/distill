@@ -891,3 +891,24 @@
   excerpt: "i was expecting much bigger launch"
   original: true
   confidence: high
+
+- id: S89
+  url: https://x.com/techyoutbe/status/2132906942486167821
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He offers a Linux for DevOps visual playbook and says FREE 101 slots. A promotion. Not an MRR. The collection was capped at 50. Not promoted."
+  excerpt: "FREE 101 Slots"
+  original: true
+  confidence: high
+- id: S90
+  url: https://x.com/techyoutbe/status/2132911590211248499
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says 15+ years and 30+ certifications do not prepare you for trade-off questions, and that anyone can draw an architecture while the sentence continues into consequences. Self-described experience. Not an MRR. The collection was capped at 50. Not promoted."
+  excerpt: "certifications alone cannot prepare you to answer."
+  original: true
+  confidence: high

@@ -1301,3 +1301,24 @@
   excerpt: "SEO Gurus are selling AEO for $8k/month and acting like it's rocket science"
   original: true
   confidence: high
+
+- id: S130
+  url: https://x.com/JulianGoldieSEO/status/2132931198322135363
+  author: "Julian Goldie"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He describes six levels of Hermes Agent and says Hermes is free and open source, made by Nous Research. The post is a prompt toward a paid join link. Not an opportunity. The no-income line is not in this sentence. The collection was capped at 50."
+  excerpt: "Hermes is free and open source, made by Nous Research."
+  original: true
+  confidence: high
+- id: S131
+  url: https://x.com/JulianGoldieSEO/status/2132860735252308468
+  author: "Julian Goldie"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says stage 5 is to charge a monthly fee, not a one-off, and stage 6 is to sell the same agent to the next business. That is a prompt. Not an opportunity. The collection was capped at 50."
+  excerpt: "Charge a monthly fee, not a one-off."
+  original: true
+  confidence: high

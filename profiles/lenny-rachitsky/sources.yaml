@@ -521,3 +521,14 @@
   excerpt: "Most career advice is for \"first-world\" product teams."
   original: true
   confidence: high
+
+- id: S53
+  url: https://x.com/lennysan/status/2132912978735583475
+  author: "Lenny Rachitsky"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He relays takeaways from Gemini's head of post-training. One is that Neon deliberately traded raw capability for better feel. The episode was not fetched. The feel line is the guest's, as Lenny states it."
+  excerpt: "traded raw capability for better"
+  original: true
+  confidence: medium

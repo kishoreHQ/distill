@@ -2616,3 +2616,24 @@
   excerpt: "All 3 of them have roughly 100M users."
   original: true
   confidence: high
+
+- id: R-118
+  url: https://x.com/championswimmer/status/2132835576126624219
+  author: "Arnav Gupta"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says he does not believe wholesale saas-is-dead theories. If more people run tiny analytics beside their own apps, he expects a single-binary plus object store, not a ClickHouse, Kafka, and ZooKeeper jungle. That is his. Not a title. Not an MRR."
+  excerpt: "wholesale \"saas is dead\" theories"
+  original: true
+  confidence: high
+- id: R-119
+  url: https://x.com/championswimmer/status/2132945695581594017
+  author: "Arnav Gupta"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says a Meta One subscription checkout failed silently, and that friends in other teams found an Instagram verified subscription blocked the migration. He does not state a job title. The Meta-versus-Railway gap stays open."
+  excerpt: "Meta One subscription"
+  original: true
+  confidence: medium

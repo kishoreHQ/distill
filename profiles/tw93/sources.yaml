@@ -1032,3 +1032,44 @@
   excerpt: "Once the company grows, the cloud will"
   original: true
   confidence: high
+
+- id: S103
+  url: https://x.com/HiTw93/status/2132713889049764257
+  author: "Tw93"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says a $100 weekly GPT 6.3 Astra quota, used half the day with Gemini, has 26% left, and that he still wants Claude Code even though he dislikes the company. He says Astra is better than 6.2 and still a bit behind Claude Opus 5.5 on programming. Those comparisons are his. Not a Mole price. The collection was capped at 50."
+  excerpt: "100 刀的周额度就只剩 26% 了"
+  original: true
+  confidence: high
+- id: S104
+  url: https://x.com/HiTw93/status/2132721481348255937
+  author: "Tw93"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "A reply says he is building a multi-agent coding client in pure Swift, still for his own use. The parent was not fetched. No dollar price. The collection was capped at 50."
+  excerpt: "纯Swift写的"
+  original: true
+  confidence: medium
+- id: S105
+  url: https://x.com/HiTw93/status/2132820486426144958
+  author: "Tw93"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He says Yado switched to the local image model SigLIP 2 after his tests, and that search stays on device. No dollar price in this sentence. The collection was capped at 50."
+  excerpt: "本地图片模型 SigLIP 2"
+  original: true
+  confidence: high
+- id: S106
+  url: https://x.com/HiTw93/status/2132826436449042659
+  author: "Tw93"
+  published: '2026-12-15'
+  researched: '2026-12-16'
+  type: x_post
+  description: "He states an early-bird price, 20% off, 15刀, and points people who already bought Mole Pake at the code YADOLOVE. The sentence does not name the product. Treating 15刀 as a Yado list price is uncertain. It is not a new Mole list price. The collection was capped at 50."
+  excerpt: "15 刀就可以可购买"
+  original: true
+  confidence: medium

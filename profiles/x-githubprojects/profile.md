@@ -8,7 +8,7 @@ other_identities: [https://ko-fi.com/githubprojects]
 website: https://ko-fi.com/githubprojects
 organization:            # unofficial; operator not identified
 role:
-research_date: 2026-12-15
+research_date: 2026-12-16
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -27,11 +27,13 @@ status: verified
 - Confidence: medium (account nature is clear; ownership unknown).
 
 ## B. Expertise map
+- **2026-12-16.** Feed names: Mercury Agent / Optimus [S89], Locally Uncensored [S90]. Repos not fetched.
 - **2026-12-14.** Serena, dontbemichael, strata, Logfire, and LangBot are feed items [S79][S80][S81][S82][S83]. Not procedures.
 - Function: curation of open-source repositories, increasingly AI/agent tools (in a 75-post sample, ~30 mention AI/agents/LLM/MCP/Claude; others: self-hosting/homelab, dev tools, media tools) [S3][S4][S5].
 - No first-party expertise, philosophy or products evidenced.
 
 ## C. Core philosophy
+- **2026-12-16.** This account is an aggregator. It asks whether OpenAI is copying a repo and names Mercury Agent's Optimus next to Skydive [S89] (https://x.com/GithubProjects/status/2132873642174447686). It describes Locally Uncensored as a local app that shows every diff before files change [S90] (https://x.com/GithubProjects/status/2132874759075750051). The repos were not fetched. Not procedures. The copying question is the account's, not a finding. [observed statement]
 - **2026-12-15.** Twelve posts are a feed. One names Manina AI as a phone-control product and says no jailbreak [S85] (https://x.com/GithubProjects/status/2132476886110671075). That line is still a feed blurb. The repo was not fetched. This file does not describe the hardware. One names Argus, a Windows task manager that shows which process locks a file [S86] (https://x.com/GithubProjects/status/2132385616574972057). One names Komodo, a build and deploy dashboard [S87] (https://x.com/GithubProjects/status/2132351382871285891). One describes a Rust PDF reader and does not name the product [S88] (https://x.com/GithubProjects/status/2132311117536133532). The repos were not fetched. Feed items, not procedures and not recommendations. [observed statement]
 - **2026-12-13.** Nine posts are a feed. Detect It Easy inspects headers without launching the file [S74] (https://x.com/GithubProjects/status/2131562188364243330). llm.asm is described as a bare-metal AI OS [S75] (https://x.com/GithubProjects/status/2131779615807164897). Anubis weighs connections [S76] (https://x.com/GithubProjects/status/2131810570416640333). Gear optimizes agent instructions [S77] (https://x.com/GithubProjects/status/2131675463731081574). dsh-superagent replies with a pull request [S78] (https://x.com/GithubProjects/status/2131719469399773255). The repos were not fetched. This file does not copy steps. A feed, not a person and not a recommendation. [observed statement]
 - **2026-12-12.** The feed names Hindsight as agent memory [S68] (https://x.com/GithubProjects/status/2131282859356996077), LibreDesk as a single-binary support desk [S70] (https://x.com/GithubProjects/status/2131228988811133411), LTX Desktop as local AI video [S72] (https://x.com/GithubProjects/status/2131441394778825174), and Projections as structural diffs [S73] (https://x.com/GithubProjects/status/2131381769626910813). Linger links a task back to a recording, and the outbound sentence cuts off [S71] (https://x.com/GithubProjects/status/2131417482988810282). HackBrowserData is described as decrypting browser passwords, cookies, and history [S69] (https://x.com/GithubProjects/status/2131234319993815111). The repos were not fetched. A link is not a procedure. An aggregator, not a person. [observed statement]
@@ -53,6 +55,7 @@ status: verified
 - No evidence found (aggregator). Implicit editorial stance: "open-source alternative to paid tool" [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-16.** Show the diff before the edit, the feed's description of someone else's app [S90]. Not a procedure.
 - **Tools, 2026-12-15.** Manina AI, a phone-control blurb, repo not fetched [S85] (https://x.com/GithubProjects/status/2132476886110671075). Argus, a Windows task manager that shows which process locks a file [S86]. Komodo, a build and deploy dashboard [S87]. A Rust PDF reader, product not named [S88]. Not procedures and not recommendations.
 - **Tools, 2026-12-14.** Serena over MCP [S79] (https://x.com/GithubProjects/status/2132145024397877470). dontbemichael [S80]. strata [S81]. Logfire [S82]. LangBot [S83]. An unnamed push server [S84]. Repos were not fetched. Not procedures.
 - **Tools, 2026-12-13.** Detect It Easy, llm.asm, Anubis, Gear, and dsh-superagent [S74] [S75] [S76] [S77] [S78]. The repos were not fetched. Not procedures and not recommendations.
@@ -87,6 +90,7 @@ status: verified
 - Success metric: % of surfaced tools Kishore actually trials.
 
 ## F. Evidence summary
+- **2026-12-16 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 333 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z. Aggregator.
 - **2026-12-15 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 324 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Feed items, not procedures.
 - **2026-12-14 refresh.** Appended 16 posts (16 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 312 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. Feed items, not procedures.
 - **2026-12-13 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 296 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
@@ -110,11 +114,13 @@ status: verified
 - 75 X posts (25 Nov 2026, 25 Mar 2026, 25 May 2025); 1 long-form (Ko-fi page). 7 sources.
 
 ## G. Strengths and weaknesses
+- **2026-12-16.** The copying question is unanswered here [S89]. Not an advisor.
 - Strengths: high-volume, fast discovery of trending repos; strong AI-tool coverage.
 - Weaknesses: no evaluation depth; posts are one-liners; meme/filler content; no disclosure policy for sponsored shares; anonymous operator.
 - Popularity ≠ expertise: large follower count does not imply vetted recommendations.
 
 ## H. Practical applications for Kishore
+- **2026-12-16.** A local agent that shows diffs is a feed blurb [S90]. The repo was not fetched. Not a procedure.
 - **2026-12-15.** Manina AI is a phone-control blurb [S85] (https://x.com/GithubProjects/status/2132476886110671075). The repo was not fetched. Not a procedure and not a recommendation.
 - **2026-12-11.** Do not follow a feed price [S67] (https://x.com/GithubProjects/status/2130732993417555984) into a purchase. Not a recommendation.
 - **2026-12-09.** Do not follow a feed item into a phone server [S62] (https://x.com/GithubProjects/status/2130341905737355761) or a 2FA migration [S64] (https://x.com/GithubProjects/status/2130135029485555945). The repos were not fetched.
@@ -131,6 +137,7 @@ status: verified
 - Board eligibility: none (aggregator; not an expert). Signal-feed only.
 
 ## I. Profile evolution
+- **2026-12-16.** Still an aggregator. New blurbs name Optimus and Locally Uncensored [S89][S90].
 - **2026-12-15.** Feed items name Manina AI, Argus, Komodo, and a Rust PDF reader [S85][S86][S87][S88] (https://x.com/GithubProjects/status/2132476886110671075). Repos were not fetched. Not procedures. Still an aggregator.
 - **2026-12-13.** Feed items, not procedures [S74] (https://x.com/GithubProjects/status/2131562188364243330) [S75] (https://x.com/GithubProjects/status/2131779615807164897) [S76] (https://x.com/GithubProjects/status/2131810570416640333). Still an aggregator.
 - **2026-12-12.** Feed items, repos not fetched. HackBrowserData is not a procedure [S69] (https://x.com/GithubProjects/status/2131234319993815111). Linger cuts off [S71] (https://x.com/GithubProjects/status/2131417482988810282).
@@ -153,6 +160,7 @@ status: verified
 - **2026-11-29.** Still an aggregator. No person to put on a board. The new names do not change that.
 
 ## Changelog
+- **2026-12-16.** Aggregator. Is OpenAI copying Mercury Agent's Optimus, the account's question [S89] (https://x.com/GithubProjects/status/2132873642174447686). Locally Uncensored shows diffs first [S90] (https://x.com/GithubProjects/status/2132874759075750051). Repos were not fetched. Not procedures.
 - **2026-12-15.** Manina AI is a phone-control blurb, repo not fetched [S85] (https://x.com/GithubProjects/status/2132476886110671075). Argus shows which process locks a file [S86] (https://x.com/GithubProjects/status/2132385616574972057). Komodo is a build and deploy dashboard [S87] (https://x.com/GithubProjects/status/2132351382871285891). A Rust PDF reader, product not named [S88] (https://x.com/GithubProjects/status/2132311117536133532). Not procedures and not recommendations.
 - **2026-12-14.** Serena, dontbemichael, strata, Logfire, and LangBot are feed items [S79][S80][S81][S82][S83] (https://x.com/GithubProjects/status/2132145024397877470). Not procedures.
 - **2026-12-13.** Detect It Easy is a feed item, not a procedure [S74] (https://x.com/GithubProjects/status/2131562188364243330). llm.asm is not a procedure [S75] (https://x.com/GithubProjects/status/2131779615807164897). Anubis is not a procedure [S76] (https://x.com/GithubProjects/status/2131810570416640333). Gear [S77] (https://x.com/GithubProjects/status/2131675463731081574). dsh-superagent [S78] (https://x.com/GithubProjects/status/2131719469399773255).
