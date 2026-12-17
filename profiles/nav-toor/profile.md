@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/navtoor]
 website: https://linktr.ee/navtoor
 organization:
 role: AI content creator (self-described; sponsorships)
-research_date: 2026-12-16
+research_date: 2026-12-17
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -25,6 +25,7 @@ status: verified
 - No website, company, GitHub or long-form found; real-world identity beyond the handle not verified. Treated as a creator account (person), confidence medium.
 
 ## B. Expertise map
+- **2026-12-17.** He describes Cosmo as a phone rather than another app [S52] (https://x.com/heynavtoor/status/2133260379950289108). The page was not fetched. He does not say in this sentence that he built it.
 - **Primary:** fast audience growth on X with AI-tool and business-history content; sponsorship monetization [S1][S2][S3].
 - **Formats:** narrative hooks ("In 2006, Yahoo offered…"), "free tool beats paid SaaS", pain-first workflow hooks, numbered lists [S3][S4][S5][S6].
 - No evidence of building products or technical systems.
@@ -129,6 +130,7 @@ status: verified
 - **Board eligibility:** creator only (format case study). Not a source of technical or business advice.
 
 ## I. Profile evolution
+- **2026-12-17.** Cosmo is a phone, his sentence [S52]. A GitHub acquisition retelling is history, not his revenue.
 - **2026-12-16.** The new product name is Maxfusion, described in the third person [S51].
 - **2026-12-15.** Before, company figures that were not his revenue [S45]. After, the heart and agent ratios are the post's, and the linked page was not fetched [S46] (https://x.com/heynavtoor/status/2132574881497878788). Musk, Thiel, and Ring posts are retellings [S48][S49][S50].
 - **2026-12-13.** The new rows are refusal stories with company figures he states [S45] (https://x.com/heynavtoor/status/2131766289387737378). Not his revenue.
@@ -153,6 +155,7 @@ status: verified
 - **2026-11-29.** No change to the audience-building lines already in the profile. The new material is a medical-model pointer [S14] and valuation stories [S15]. The dollar figures are not audited here.
 
 ## Changelog
+- **2026-12-17.** Cosmo is a phone, not another app, his sentence [S52] (https://x.com/heynavtoor/status/2133260379950289108). The page was not fetched. He does not say in this sentence that he built it. A GitHub price retelling is history, not his revenue.
 - **2026-12-16.** Maxfusion is one API key and no subscription, his description of their offer [S51] (https://x.com/heynavtoor/status/2132900606058824122). He does not say he built it. Not a forecast.
 - **2026-12-15.** 1 in 8, 3 of every 4, and 2 in 3 are the post's ratios [S46] (https://x.com/heynavtoor/status/2132574881497878788). The linked page was not fetched. People kept building their own [S47] (https://x.com/heynavtoor/status/2132576026203246647). Musk, Thiel, and Ring stories are retellings, not his revenue [S48][S49][S50] (https://x.com/heynavtoor/status/2132494581770203495).
 - **2026-12-13.** Microsoft about $3.27 trillion is his sentence, not his revenue [S45] (https://x.com/heynavtoor/status/2131766289387737378). Apple and Nvidia posts are the same kind of story.

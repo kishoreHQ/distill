@@ -696,3 +696,23 @@
   excerpt: "Cursor CLI is the worst CLI to work with"
   original: true
   confidence: high
+- id: S70
+  url: https://x.com/DavidOndrej1/status/2133161851580219881
+  author: David Ondrej
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: A reply says Neon is the best. The parent was not fetched. The never-says-no ad is not restated.
+  excerpt: Neon is the best
+  original: true
+  confidence: medium
+- id: S71
+  url: https://x.com/DavidOndrej1/status/2133161955154387246
+  author: David Ondrej
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: A reply says Windows users do not spend money and that anyone building desktop apps knows this. The parent was not fetched. That is his. Not a revenue figure for a product he names.
+  excerpt: Windows users don't spend money.
+  original: true
+  confidence: medium

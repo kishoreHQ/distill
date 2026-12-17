@@ -842,3 +842,33 @@
   excerpt: "No google Cloud Setup, just buy the subscription"
   original: true
   confidence: high
+- id: S85
+  url: https://x.com/Saboo_Shubham_/status/2133094779994968458
+  author: Shubham Saboo
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: 'He lists a Google ship day: Gemini Decision 2 scores text, images, audio, video, and PDFs in one pass; Google Antigravity is available for Workspace accounts; Lyria 4 is for music co-production. Employer product. The solved line is not restated.'
+  excerpt: Gemini Decision 2 scores text, images, audio, video and PDFs
+  original: true
+  confidence: high
+- id: S86
+  url: https://x.com/Saboo_Shubham_/status/2133311810283684099
+  author: Shubham Saboo
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He introduces Gemini Live Duplex 1, a full-duplex model that can see, listen, and talk at the same time. Employer product. The solved line is not restated.
+  excerpt: Introducing Gemini Live Duplex 1
+  original: true
+  confidence: high
+- id: S87
+  url: https://x.com/Saboo_Shubham_/status/2133041909279211522
+  author: Shubham Saboo
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He quotes an Antigravity team claim that mean time to first token was cut 8.5 percent by compressing requests by close to 2x. That figure is the quote. The page was not fetched.
+  excerpt: mean time to first token (TTFT)
+  original: true
+  confidence: high

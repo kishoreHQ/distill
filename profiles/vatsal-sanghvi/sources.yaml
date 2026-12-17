@@ -485,3 +485,13 @@
   excerpt: "visiting dubai after 10 years"
   original: true
   confidence: high
+- id: S49
+  url: https://x.com/vatsal_sanghvi/status/2133249873566949783
+  author: Vatsal Sanghvi
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says sheru bhai simulator games have taken over the Indian Play Store leaderboard and that most are from non-Indian developers, which he finds concerning for user data. The post states no revenue figure. He was not promoted. The sentence cuts off.
+  excerpt: sheru bhai simulator games have taken over
+  original: true
+  confidence: high

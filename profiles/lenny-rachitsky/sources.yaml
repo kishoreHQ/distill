@@ -532,3 +532,23 @@
   excerpt: "traded raw capability for better"
   original: true
   confidence: medium
+- id: S54
+  url: https://x.com/lennysan/status/2133292217649488037
+  author: Lenny Rachitsky
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says the number-one criticism of Gemini Neon is design, and he relays how Google is fixing it, per Melvin Johnson. The steps are the guest's, as Lenny states them. The clip was not fetched.
+  excerpt: 'The #1 criticism of Gemini Neon is design.'
+  original: true
+  confidence: high
+- id: S55
+  url: https://x.com/lennysan/status/2133273133457317916
+  author: Lenny Rachitsky
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: 'He quotes Jeff Patton: AI will build a cool idea quickly and does not make sure you are solving a problem for someone. That sentence is the guest''s, as Lenny posts it.'
+  excerpt: doesn't make sure that you're actually solving a problem
+  original: true
+  confidence: high

@@ -613,7 +613,7 @@
   - profile: shubham-saboo
     source: S71
 - name: Yado
-  note: "Tw93 says Yado is an early version for Mac cleanup of an iPhone [tw93 S86]. A reply names discount codes and no dollar price [tw93 S87]. The free CLI is not withdrawn. The collection was capped at 50. On 2026-12-12 he says it has been out for a day and a half, that some people ordered before using it, and that the note states no dollar price [tw93 S88]. A reply says a small model classifies photos and that an organizing agent is not built yet [tw93 S89]. YADO90 states no price [tw93 S90]. The free CLI is not restated and is not withdrawn. The collection was capped at 50 again."
+  note: "Tw93 says Yado is an early version for Mac cleanup of an iPhone [tw93 S86]. A reply names discount codes and no dollar price [tw93 S87]. The free CLI is not withdrawn. The collection was capped at 50. On 2026-12-12 he says it has been out for a day and a half, that some people ordered before using it, and that the note states no dollar price [tw93 S88]. A reply says a small model classifies photos and that an organizing agent is not built yet [tw93 S89]. YADO90 states no price [tw93 S90]. The free CLI is not restated and is not withdrawn. The collection was capped at 50 again. On 2026-12-17 he names Yado as Mole for iPhone, local AI, no photos uploaded, $15.20 once [tw93 S107]. YADOLOVE brings a Mole-owner price to $13.68 [tw93 S108]. Those prices are his. That is not a Mole CLI list price. The free CLI is not withdrawn."
   evidence:
   - profile: tw93
     source: S86
@@ -813,3 +813,56 @@
   evidence:
   - profile: x-githubprojects
     source: S85
+- name: Hydra 1 Flash
+  note: "Srinivas introduces Hydra 1 Flash, an open-weight multi-agent research model, and says scaling width beats scaling depth [aravind-srinivas S130] [aravind-srinivas S133]. Employer product. Not a procedure."
+  evidence:
+  - profile: aravind-srinivas
+    source: S130
+  - profile: aravind-srinivas
+    source: S133
+- name: Perplexity Guardian
+  note: "Srinivas introduces Perplexity Guardian, starting with Guardian 1 Decider for live logs and agent sessions [aravind-srinivas S134]. Employer product. Not a procedure."
+  evidence:
+  - profile: aravind-srinivas
+    source: S134
+- name: Astra 6.3 1T
+  note: "Srinivas says Astra 6.3 passed 1T tokens within 100 hours, 70-30 external versus internal [aravind-srinivas S129]. Those figures are his. Employer product. Not a procedure."
+  evidence:
+  - profile: aravind-srinivas
+    source: S129
+- name: Gemini Live Duplex 1
+  note: "Saboo introduces Gemini Live Duplex 1, a model that sees, listens, and talks at the same time [shubham-saboo S86]. The same day's ship list names Gemini Decision 2, Antigravity for Workspace, and Lyria 4 [shubham-saboo S85]. Employer products. Not a procedure."
+  evidence:
+  - profile: shubham-saboo
+    source: S86
+  - profile: shubham-saboo
+    source: S85
+- name: Yado price
+  note: "Tw93 names Yado as Mole for iPhone at $15.20 once, local AI, no photos uploaded [tw93 S107]. YADOLOVE brings a Mole-owner price to $13.68 [tw93 S108]. Those prices are his. Not a Mole CLI list price. The free CLI is not withdrawn."
+  evidence:
+  - profile: tw93
+    source: S107
+  - profile: tw93
+    source: S108
+- name: Skydive coordinator
+  note: "Wrigley says Skydive is the interface for a coordinator agent over a Codex session [mckay-wrigley S44]. Theo says Skydive is unbelievably cool [theo-browne S136]. Not a benchmark."
+  evidence:
+  - profile: mckay-wrigley
+    source: S44
+  - profile: theo-browne
+    source: S136
+- name: EditHere
+  note: "An aggregator post calls EditHere a local-first feedback workbench [x-githubprojects S91]. The repo was not fetched. A feed item, not a procedure."
+  evidence:
+  - profile: x-githubprojects
+    source: S91
+- name: DeepSeek-OCR 2
+  note: "An aggregator post says DeepSeek-OCR 2 runs locally on a CUDA machine [x-githubprojects S92]. The repo was not fetched. A feed item, not a procedure."
+  evidence:
+  - profile: x-githubprojects
+    source: S92
+- name: rusty-teams
+  note: "An aggregator post names danieldaeschle/rusty-teams [gittrend S56]. The repo was not fetched. A feed item, not a recommendation."
+  evidence:
+  - profile: gittrend
+    source: S56

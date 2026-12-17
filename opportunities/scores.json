@@ -152,7 +152,7 @@
       "id": "agentic-devops-pipeline",
       "title": "Issue-to-PR pipeline with a human gate and owner-attributable identity",
       "file": "opportunities/agentic-devops-pipeline.yaml",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -444,6 +444,12 @@
           "source": "S57",
           "url": "https://x.com/livingdevops/status/2132361243738747308",
           "note": "AI shipped the bug and humans are restoring service, his wording. Not a rate and not a procedure. The score stays 8."
+        },
+        {
+          "profile": "pavan-belagatti",
+          "source": "S64",
+          "url": "https://x.com/Pavan_Belagatti/status/2133086364333736072",
+          "note": "Write specs before code. The guide was not fetched. The production ban is not withdrawn. Score unchanged."
         }
       ],
       "non_claims": [
@@ -463,7 +469,7 @@
       "id": "open-core-cli",
       "title": "Free DevOps CLI with a paid desktop app, shipped slowly",
       "file": "opportunities/open-core-cli.yaml",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "status": "hypothesis",
       "domains": [
         "developer-tools-oss",
@@ -671,6 +677,12 @@
           "source": "S129",
           "url": "https://x.com/theo/status/2132390573445451803",
           "note": "Only the CLI is open source, and computer use is not part. Not a new Mole price. The score stays 8."
+        },
+        {
+          "profile": "tw93",
+          "source": "S107",
+          "url": "https://x.com/HiTw93/status/2133207790273638629",
+          "note": "Yado, Mole for iPhone, $15.20 once, local AI, no photos uploaded. His price. Not the CLI list price."
         }
       ],
       "non_claims": [
@@ -809,7 +821,7 @@
       "id": "narrow-workflow-saas",
       "title": "One narrow workflow tool, kept beside a day job",
       "file": "opportunities/narrow-workflow-saas.yaml",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "status": "hypothesis",
       "domains": [
         "indie-hacking",
@@ -1035,6 +1047,18 @@
           "source": "S107",
           "url": "https://x.com/levelsio/status/2132482773764182315",
           "note": "A $2,500 meetup payment is not an MRR. He states no new MRR. The score stays 6."
+        },
+        {
+          "profile": "piyush-sachdeva",
+          "source": "S66",
+          "url": "https://x.com/techie_piyush/status/2132996633101246820",
+          "note": "$1100 MRR. Product not named in the text. Images not read. Self-reported. Score unchanged."
+        },
+        {
+          "profile": "pieter-levels",
+          "source": "S113",
+          "url": "https://x.com/levelsio/status/2133084557033558164",
+          "note": "He lists vibe-coded replacement of SaaS as one cause. Parent not fetched. Not his MRR. Score unchanged."
         }
       ],
       "non_claims": [

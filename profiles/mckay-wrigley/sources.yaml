@@ -428,3 +428,13 @@
   excerpt: "more eyes = more builders."
   original: true
   confidence: high
+- id: S44
+  url: https://x.com/mckaywrigley/status/2133349386956804372
+  author: Mckay Wrigley
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says showing Skydive something in his app and having it coordinate a Codex session is a 0 to 1 experience, and that Skydive is the interface for a coordinator agent. That is his.
+  excerpt: skydive is the *perfect* interface for a coordinator agent.
+  original: true
+  confidence: high

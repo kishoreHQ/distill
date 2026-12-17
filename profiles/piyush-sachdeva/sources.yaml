@@ -654,3 +654,23 @@
   excerpt: "@Meta / @instagram APIs are down but no official service outage emails or notifications from them."
   original: true
   confidence: high
+- id: S66
+  url: https://x.com/techie_piyush/status/2132996633101246820
+  author: Piyush Sachdeva
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He states $1100 MRR. The product is not named in the text. The images were not read. That figure is his. The send-it-yourself gate is not restated.
+  excerpt: $1100 MRR now
+  original: true
+  confidence: high
+- id: S67
+  url: https://x.com/techie_piyush/status/2133227548284960830
+  author: Piyush Sachdeva
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: A support reply says a ReelDrop problem might be from a Meta outage and that the issue is from Meta, not ReelDrop. The parent was not fetched. Not an MRR.
+  excerpt: the issue is from meta side not reeldrop
+  original: true
+  confidence: medium

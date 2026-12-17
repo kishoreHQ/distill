@@ -1322,3 +1322,23 @@
   excerpt: "Charge a monthly fee, not a one-off."
   original: true
   confidence: high
+- id: S132
+  url: https://x.com/JulianGoldieSEO/status/2133306168940560623
+  author: Julian Goldie
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He describes a Google Gemini agent that works across Gmail, Docs, Sheets, Slides, and Drive, and that checks with you before emailing anyone outside the company. The product page was not fetched. The post funnels to his lists. The collection was capped at 50. The no-income line is not in this window.
+  excerpt: checks with you before emailing anyone outside your company
+  original: true
+  confidence: high
+- id: S133
+  url: https://x.com/JulianGoldieSEO/status/2133251557001216287
+  author: Julian Goldie
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says an assistant cut an AI agent's work from 76 turns to 23, and that this is what Perplexity saw across 40 research tasks. Those counts are his summary. The page was not fetched. The collection was capped at 50. Those prompts are not opportunities.
+  excerpt: from 76 turns to 23
+  original: true
+  confidence: high

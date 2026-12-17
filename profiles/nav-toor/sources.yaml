@@ -517,3 +517,13 @@
   excerpt: "One API key, hundreds of image and video models"
   original: true
   confidence: medium
+- id: S52
+  url: https://x.com/heynavtoor/status/2133260379950289108
+  author: Nav Toor
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says the phone has not really changed in 20 years and that Cosmo is a phone, not another app. The product page was not fetched. He does not state that he built Cosmo in this sentence.
+  excerpt: Cosmo is a phone, not another app.
+  original: true
+  confidence: high

@@ -612,3 +612,23 @@
   excerpt: "The human takeover resolves the immediate bug"
   original: true
   confidence: medium
+- id: S63
+  url: https://x.com/Pavan_Belagatti/status/2133190604880539952
+  author: Pavan Belagatti
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says the next opportunity for software engineers is building and orchestrating an AI software factory, not only mastering coding assistants or automating CI/CD. The linked page was not fetched. No gate count.
+  excerpt: how to build and orchestrate an AI Software Factory
+  original: true
+  confidence: high
+- id: S64
+  url: https://x.com/Pavan_Belagatti/status/2133086364333736072
+  author: Pavan Belagatti
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says he always recommends writing specs before writing code, and that clear intent matters more once coding is easier. The guide was not fetched. The production-touch ban is not restated.
+  excerpt: I always recommend writing specs before writing code.
+  original: true
+  confidence: high

@@ -995,3 +995,23 @@
   excerpt: "analyzes an incredible amount of frames"
   original: true
   confidence: medium
+- id: S100
+  url: https://x.com/steipete/status/2133021701655105548
+  author: Peter Steinberger
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: A reply says you do not need the code anymore and that an idea board is enough. The parent was not fetched. Whether this withdraws the CLI-first line is uncertain.
+  excerpt: you don’t need the code anymore
+  original: true
+  confidence: medium
+- id: S101
+  url: https://x.com/steipete/status/2133035601083715993
+  author: Peter Steinberger
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: A reply says any regular Codex session will be more effective and that computer use is not needed for that task. The parent was not fetched. CLI-first is not withdrawn.
+  excerpt: you really don’t need computer use
+  original: true
+  confidence: medium

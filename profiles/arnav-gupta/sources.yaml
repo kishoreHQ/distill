@@ -2637,3 +2637,53 @@
   excerpt: "Meta One subscription"
   original: true
   confidence: medium
+- id: R-120
+  url: https://x.com/championswimmer/status/2133015673374683186
+  author: Arnav Gupta
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says he thought pull requests would die inside companies by the end of 2026, that he overestimated the timing, and that he thinks it will happen in 2027. The spelling in the post is his. Not a job title. The daily collection was capped at 50.
+  excerpt: pull requets
+  original: true
+  confidence: high
+- id: R-121
+  url: https://x.com/championswimmer/status/2133227123703775695
+  author: Arnav Gupta
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He lists three ways to pay for Antigravity and says we use method 3 at work. He does not name the employer. Not a job title. The Meta gap stays open. The daily collection was capped at 50.
+  excerpt: 'We use method #3 at work'
+  original: true
+  confidence: high
+- id: R-122
+  url: https://x.com/championswimmer/status/2133268990877196771
+  author: Arnav Gupta
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He calls a set of Claude prompts a Claudism and says those features are aligned to Anthropic's revenue more than to the task. That is his. Not a job title.
+  excerpt: aligned to Anthropic’s revenue
+  original: true
+  confidence: high
+- id: R-123
+  url: https://x.com/championswimmer/status/2133310772294148295
+  author: Arnav Gupta
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says AI is as much an entertainment product as a productivity product, like the computer and the GPU. That is his. Not a job title.
+  excerpt: AI is just as much an entertainment product
+  original: true
+  confidence: high
+- id: R-124
+  url: https://x.com/championswimmer/status/1068896984315109376
+  author: Arnav Gupta
+  published: '2018-12-01'
+  researched: '2026-12-17'
+  type: x_post
+  description: A deepen post from 2018 says do not make apps in React Native and to learn Kotlin or Swift. That is history. It does not state a current title. He was not promoted.
+  excerpt: Do not make apps in React Native.
+  original: true
+  confidence: high

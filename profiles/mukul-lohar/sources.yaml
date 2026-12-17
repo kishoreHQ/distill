@@ -330,3 +330,13 @@
   excerpt: "local inference + skydive kind of self hosted solution is future."
   original: true
   confidence: medium
+- id: S34
+  url: https://x.com/ironfisto/status/2133121942597304736
+  author: Mukul Lohar
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: The only new row is a reply whose text is the word Self. The parent was not fetched. The bearer-token rule is not restated.
+  excerpt: Self
+  original: true
+  confidence: medium

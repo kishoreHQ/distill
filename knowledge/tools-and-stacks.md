@@ -265,3 +265,14 @@ Goldie's $39 sale is not an opportunity [julian-goldie S121]. The no-income line
 - **ChartMogul bands.** Under $300k ARR, growth is down 90%, his reading of a friend's export [pieter-levels S110]. Not his MRR.
 - **Approval gates.** The same gates apply to agent code [pavan-belagatti S61]. Not a procedure. No gate count.
 - **Feed items.** hyperframes and a Jev blurb [gittrend S54] [gittrend S55]. Mercury Agent's Optimus and Locally Uncensored [x-githubprojects S89] [x-githubprojects S90]. Repos were not fetched. Not procedures.
+
+## 2026-12-17 names
+
+- **Hydra 1 Flash.** Open-weight multi-agent research model. Width beats depth, his claim [aravind-srinivas S130] [aravind-srinivas S133]. Employer product. Not a procedure.
+- **Perplexity Guardian.** Guardian 1 Decider screens live logs and agent sessions [aravind-srinivas S134]. Employer product. Not a procedure.
+- **Astra 6.3 volume.** 1T tokens within 100 hours, 70-30 external versus internal, his figures [aravind-srinivas S129]. Not a procedure.
+- **Gemini Live Duplex 1.** Sees, listens, and talks at once [shubham-saboo S86]. Decision 2, Antigravity for Workspace, and Lyria 4 are the same day's ship list [shubham-saboo S85]. Employer products.
+- **Yado.** Mole for iPhone, local AI, no photos uploaded, $15.20 once, his price [tw93 S107]. $13.68 with YADOLOVE for Mole owners [tw93 S108]. Not a Mole CLI list price. The free CLI is not withdrawn.
+- **Skydive as coordinator.** Wrigley has it drive a Codex session [mckay-wrigley S44]. Theo calls it unbelievably cool [theo-browne S136]. Finn's 20x stopwatch reply reads as a joke [alex-finn S62]. Not a benchmark.
+- **T3 Code sqlite.** Databases of 100gb and up take more than 5 minutes to migrate, his timing [theo-browne S137]. Capped at 50. Not a telemetry settlement.
+- **Feed items.** rusty-teams and a Jev roundup [gittrend S56] [gittrend S57]. EditHere and DeepSeek-OCR 2 [x-githubprojects S91] [x-githubprojects S92]. Repos were not fetched. Not procedures.

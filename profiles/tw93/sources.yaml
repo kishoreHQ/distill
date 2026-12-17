@@ -1073,3 +1073,23 @@
   excerpt: "15 刀就可以可购买"
   original: true
   confidence: medium
+- id: S107
+  url: https://x.com/HiTw93/status/2133207790273638629
+  author: Tw93
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He introduces Yado as Mole for iPhone. It cleans an iPhone from a Mac, keeps best shots, moves big videos, and searches with local AI. He says no photos are uploaded. Early bird 20 percent. Pay $15.20 once and get free updates forever. That price is his. The collection was capped at 50. The free CLI is not restated.
+  excerpt: Pay $15.20 once, get free updates forever.
+  original: true
+  confidence: high
+- id: S108
+  url: https://x.com/HiTw93/status/2133211440710578416
+  author: Tw93
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says people who already bought Mole can use YADOLOVE for an extra 10 percent off, which brings a price to $13.68. That figure is his. The product in the discount sentence is the prior purchase plus the code. The collection was capped at 50. The free CLI is not restated.
+  excerpt: That brings it down to $13.68.
+  original: true
+  confidence: high

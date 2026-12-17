@@ -8,7 +8,7 @@ other_identities: [https://projectminimi.com]
 website: https://projectminimi.com
 organization: minimi (@minimi_ai / @project_minimi)
 role: Founder (self-described)
-research_date: 2026-12-16
+research_date: 2026-12-17
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -20,6 +20,7 @@ status: partial
 # Ojasvika "Oz" (@Ozacle23)
 
 ## A. Identity
+- **2026-12-17.** Not promoted. The invite names power users and states no surname [S40] (https://x.com/Ozacle23/status/2133162593179312594).
 - **2026-12-16.** These rows do not state a surname. Not promoted. [observed statement]
 - **2026-12-09.** These rows do not state a surname. The minimi larger-screen line is not restated [S22]. She reports a Jan Aushadhi price [S28] (https://x.com/Ozacle23/status/2130170693048517063). Not promoted. [observed statement]
 - Display name "Ojasvika (Oz)"; surname not found. X id 1460656460103258122, ~8.4K followers, Bangalore [S1].
@@ -133,6 +134,7 @@ status: partial
 - **Board eligibility:** startup (early-stage, Indian consumer-AI founder perspective) — low weight. Not others.
 
 ## I. Profile evolution
+- **2026-12-17.** Not promoted. No surname [S40].
 - **2026-12-16.** Still partial. No surname. Clicky is not defined [S39].
 - **2026-12-14.** No surname in the new rows [S37][S38]. Not promoted.
 - **2026-12-13.** Before, no surname [S32]. After, still no surname. Deepen back to 2025-09-25. Not promoted. Bangalore ask cuts off [S33] (https://x.com/Ozacle23/status/2131609250199945436).
@@ -158,6 +160,7 @@ status: partial
 - **2026-11-29.** Before, the in-person session was already the method [S5][S12]. After, she repeats it [S14] and adds a hiring line against free work [S13]. A deepen pass with until_id 1983392670157549588 returned no older posts. She is not promoted. The surname is still not in the sources. Research status stays partial.
 
 ## Changelog
+- **2026-12-17.** Not promoted. An invite names power users, supporters, and friends and states no surname [S40] (https://x.com/Ozacle23/status/2133162593179312594). The other rows are personal.
 - **2026-12-16.** Not promoted. No surname. She rejects talk of the demise of clicky and does not define it [S39] (https://x.com/Ozacle23/status/2132784527064080557).
 - **2026-12-14.** A cake question and a launch-video line, no surname [S37][S38] (https://x.com/Ozacle23/status/2131981547582669301). She stays partial. Not promoted.
 - **2026-12-13.** No surname. Not promoted. Bangalore ask cuts off [S33] (https://x.com/Ozacle23/status/2131609250199945436). Hero-section aha [S34] (https://x.com/Ozacle23/status/1971992524488429614). Life-changing product, unnamed [S36] (https://x.com/Ozacle23/status/1971993806716497945). Deepen back to 2025-09-25.

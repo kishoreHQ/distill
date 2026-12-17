@@ -8,7 +8,7 @@ other_identities: [https://superlinear.tech]
 website: https://superlinear.tech
 organization: Superlinear (enterprise AI services) — linked from X bio and site names him
 role: CTO (self-described in X bio; exact title at Superlinear not stated on site)
-research_date: 2026-12-16
+research_date: 2026-12-17
 confidence: medium
 account_type: person
 primary_domain: automation
@@ -20,6 +20,7 @@ status: partial
 # Swanand (@_swanand)
 
 ## A. Identity
+- **2026-12-17.** Not promoted. The new rows do not supply a surname.
 - **2026-12-16.** These rows do not state a surname. Not promoted. [observed statement]
 - **2026-12-09.** Five rows. None states a surname. A reply says he can access Neon [S29] (https://x.com/_swanand/status/2130336315929657422). The parent was not fetched. That is not an employer. Not promoted. [observed statement]
 - Display name "Swanand"; surname not found in sources read. X id 16080017, ~9.8K followers, active since 2008; based across Abu Dhabi/Bangalore/Pune per location field [S1].
@@ -33,6 +34,7 @@ status: partial
 - **Case studies listed (company claims):** VC-firm AI OS, LegalTech inside MS Word, six-language emergency voice agent for Bangalore police, text-to-SQL for a family office [S2].
 
 ## C. Core philosophy
+- **2026-12-17.** Serious mapping software is built the hard way, his line, and he names OpenStreetMap and MapMyIndia [S41] (https://x.com/_swanand/status/2133131434823127087). Pricing is learned after flops, and the post states no figure [S42]. [observed statement]
 - **2026-12-16.** Before, deepen rows did not supply a surname [S39]. After, they still do not. He says chaos monkey on agents, swarms, clusters, and factories shows harnesses are in their infancy [S40] (https://x.com/_swanand/status/2132718728458735706). Not promoted.
 - **2026-12-15.** Before, the rows did not supply a surname [S36]. After, nine daily rows still do not. A reply says he wrote it with AI in mind, chose to ignore the indie hacker slinging products left and right arc, that it is way more legit now, and that the core activities listed at the end do not change [S37] (https://x.com/_swanand/status/2132323209945178179). The post does not name it. The parent was not fetched. A deepen pass added 25 older posts, back to 2024-05-20. They are mostly personal or replies. One reply says to use landscape mode, not portrait, because most virtual cam adapters do not support portrait [S38] (https://x.com/_swanand/status/1792473935474229472). The parent was not fetched, so the tool is not named. That tip is history and does not supply a surname. He writes that LinkedIn spent $100M on a GenAI project Accenture built [S39] (https://x.com/_swanand/status/1792456404034523393). That figure is his comment about LinkedIn, not his revenue. No surname. He stays partial. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-14.** Before, the rows did not supply a surname [S35]. After, a Dune note and travel and lyric replies still do not supply a surname [S36] (https://x.com/_swanand/status/2132009109876781201). He stays partial. Not promoted. [observed statement]
@@ -133,6 +135,7 @@ status: partial
 - **Board eligibility:** automation (enterprise workflow automation perspective). Not others yet — too little first-party evidence; revisit after finding talks/blog.
 
 ## I. Profile evolution
+- **2026-12-17.** Not promoted. No surname. Mapping is the hard way [S41]. Pricing after flops [S42].
 - **2026-12-16.** Still partial. No surname. Harnesses are in their infancy [S40].
 - **2026-12-15.** Before, no surname [S36]. After, still no surname. He wrote it with AI in mind and does not name it [S37] (https://x.com/_swanand/status/2132323209945178179). Deepen back to 2024-05-20 is mostly personal. A virtual-cam tip is history and does not supply a surname [S38]. Not promoted.
 - **2026-12-14.** Still no surname [S36]. Not promoted.
@@ -158,6 +161,7 @@ status: partial
 - **2026-11-29.** Before, the new lines were about direct speech to a model [S10]. After, these two replies do not add a principle. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-17.** Not promoted. The rows do not supply a surname. Serious mapping software is built the hard way, and he names OpenStreetMap and MapMyIndia [S41] (https://x.com/_swanand/status/2133131434823127087). Pricing is learned after flops, with no figure in the text [S42] (https://x.com/_swanand/status/2133117780400705721).
 - **2026-12-16.** Not promoted. No surname. Harnesses are in their infancy if you chaos-test them, his line [S40] (https://x.com/_swanand/status/2132718728458735706).
 - **2026-12-15.** No surname. Not promoted. He wrote it with AI in mind; the post does not name it; core activities at the end do not change [S37] (https://x.com/_swanand/status/2132323209945178179). Landscape tip is history [S38] (https://x.com/_swanand/status/1792473935474229472). LinkedIn $100M is not his revenue [S39] (https://x.com/_swanand/status/1792456404034523393).
 - **2026-12-14.** A Dune note and no surname [S36] (https://x.com/_swanand/status/2132009109876781201). He stays partial. Not promoted.

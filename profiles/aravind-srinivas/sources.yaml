@@ -1286,3 +1286,63 @@
   excerpt: "the chrome bid didn't work"
   original: true
   confidence: high
+- id: S129
+  url: https://x.com/AravSrinivas/status/2133084281463619584
+  author: Aravind Srinivas
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says Astra 6.3 passed 1T tokens of usage within 100 hours of release, with a 70-30 external versus internal split. Those figures are his. Employer product. Not a procedure.
+  excerpt: We passed a 1T tokens of Astra 6.3 usage within 100 hours
+  original: true
+  confidence: high
+- id: S130
+  url: https://x.com/AravSrinivas/status/2133260772281352227
+  author: Aravind Srinivas
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He introduces Hydra 1 Flash, an open-weight research model trained at Perplexity with multi-agent RL. He says it ranks number 1 among open-weight models on Vals AI's Legal Research Bench v2 and matches Claude Opus 5.5 on WANDR at under a fifth of the cost. Those rankings are his. Not a procedure.
+  excerpt: Introducing Hydra 1 Flash, an open-weight research model
+  original: true
+  confidence: high
+- id: S131
+  url: https://x.com/AravSrinivas/status/2133263234828521579
+  author: Aravind Srinivas
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says Perplexity is surpassing $1b in ARR, with +19% gross margin growth and 4.5x YoY top-line revenue growth, and that the north star is an automated researcher. Those figures are his company figures. Not a forecast for anyone else.
+  excerpt: surpassing $1b in ARR
+  original: true
+  confidence: high
+- id: S132
+  url: https://x.com/AravSrinivas/status/2133232158236164525
+  author: Aravind Srinivas
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says docs and sheets will be used inside AIs, and that AI is the super app for the enterprise. That is his reading. Employer product.
+  excerpt: AI is the super app for the enterprise.
+  original: true
+  confidence: high
+- id: S133
+  url: https://x.com/AravSrinivas/status/2133260774294630616
+  author: Aravind Srinivas
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says scaling width, adding agents, beats scaling depth, more reasoning tokens. The WANDR scores in the post are his. Not a procedure.
+  excerpt: scaling width (adding agents) beats scaling depth
+  original: true
+  confidence: high
+- id: S134
+  url: https://x.com/AravSrinivas/status/2133288306201014779
+  author: Aravind Srinivas
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He introduces Perplexity Guardian, a cyber model family, starting with Guardian 1 Decider for live logs and agent sessions. He says it outperforms anything else at a fraction of the cost. That comparison is his. Not a procedure.
+  excerpt: Introducing Perplexity Guardian
+  original: true
+  confidence: high

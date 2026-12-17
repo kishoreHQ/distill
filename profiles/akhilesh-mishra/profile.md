@@ -8,7 +8,7 @@ other_identities: [https://livingdevops.com, https://github.com/akhileshmishrabi
 website: https://livingdevops.com
 organization: Living Devops (founder, self-described)
 role: Founder/instructor, Living Devops; self-described AI Platform Engineer / DevOps lead (14+ yrs, self-reported)
-research_date: 2026-12-16
+research_date: 2026-12-17
 confidence: high
 account_type: person
 primary_domain: automation
@@ -34,6 +34,7 @@ status: verified
 - Products: Living Devops bootcamps, Discord community, GitHub learning repos (Devops-zero-to-hero ~404 stars), toffee-terraform-wrapper [S2][S3].
 
 ## C. Core philosophy
+- **2026-12-17.** He says show me what you have built will be the most important interview question in 2027-28 [S62] (https://x.com/livingdevops/status/2133092419680051241). A Kubernetes-in-production article beats any certification, his line, and the article was not fetched [S63]. [observed statement]
 - **2026-12-16.** Before, AI shipped the bug and humans were restoring service [S57]. After, he does not restate that line. A reply says software without maintainability, scale, and resilience is vibe-coded junk [S59] (https://x.com/livingdevops/status/2132929202748072228). He says China is winning the AI race while OpenAI and Anthropic trade bragging rights [S60] (https://x.com/livingdevops/status/2132931724070019110). A DNS interview walkthrough cuts off [S61]. This file does not copy the steps. He sells a bootcamp. [observed statement]
 - **2026-12-15.** Before, a reply said X seems to disagree [S55]. After, he does not restate that reply. He says Azure Storage went down in 35+ regions and geo-redundancy did not save everyone, and that the outage started around 17:30 UTC on Sunday, Dec 13 [S56] (https://x.com/livingdevops/status/2132332251853865092). He says AI wrote the code, reviewed it, deployed it, and shipped the bug, and that some human are working to restore services, his wording [S57] (https://x.com/livingdevops/status/2132361243738747308). He says tech outages are the new normal in the AI-driven efficiency age [S58] (https://x.com/livingdevops/status/2132321665162121471). Those figures are his. Not a rate. Not an outage procedure. He still sells a bootcamp. The 10-person-team line [S40] is not restated and is not withdrawn. The eval list [S50] is not restated and is not withdrawn. [observed statement]
 - **2026-12-14.** Before, an agent is a loop and memory is text on disk [S54]. After, the only new row is a reply that X seems to disagree [S55] (https://x.com/livingdevops/status/2132123272854880424). The parent was not fetched. Not a rate. He still sells a bootcamp. [observed statement]
@@ -164,6 +165,7 @@ status: verified
 - Board eligibility: automation (infra orchestration practitioner), creator (DevOps content + education funnel in India). Not ai-engineering (insufficient evidence), not master.
 
 ## I. Profile evolution
+- **2026-12-17.** Interview question is what you have built [S62]. Kubernetes production over a certification, article not fetched [S63]. He still sells a bootcamp.
 - **2026-12-16.** Before, humans restore service [S57]. After, vibe-coded junk is the failure mode he names [S59]. The restore line is not restated and is not withdrawn.
 - **2026-12-15.** Before, a reply said X seems to disagree and it was not a rate [S55]. After, Azure Storage failed in 35+ regions and geo-redundancy did not save everyone [S56] (https://x.com/livingdevops/status/2132332251853865092). AI wrote, reviewed, deployed, and shipped the bug [S57] (https://x.com/livingdevops/status/2132361243738747308). Not a rate. Not an outage procedure. The 10-person-team line and the eval list are not restated and are not withdrawn.
 - **2026-12-14.** Before, memory is text [S54]. After, no new rate [S55] (https://x.com/livingdevops/status/2132123272854880424).
@@ -190,6 +192,7 @@ status: verified
 - **2026-11-29.** Before, the public line was that the 12-term list is fundamentals, not an agent guide [S23][S24]. After, the new line is how to explain a switch: impact, tradeoffs, and owned work [S25]. The hike range [S26] is a reply, not a placement statistic. The Jira-to-Claude warning [S17] is not withdrawn.
 
 ## Changelog
+- **2026-12-17.** Show me what you have built will be the interview question in 2027-28, his line [S62] (https://x.com/livingdevops/status/2133092419680051241). An unread article beats a Kubernetes certification, his comparison [S63] (https://x.com/livingdevops/status/2133181370801533109). He still sells a bootcamp.
 - **2026-12-16.** Software without maintainability is vibe-coded junk, his reply [S59] (https://x.com/livingdevops/status/2132929202748072228). China is winning the AI race, his reading [S60] (https://x.com/livingdevops/status/2132931724070019110). A DNS walkthrough cuts off and is not copied [S61]. He sells a bootcamp.
 - **2026-12-15.** Azure Storage down in 35+ regions; geo-redundancy did not save everyone; outage around 17:30 UTC on Sunday Dec 13 [S56] (https://x.com/livingdevops/status/2132332251853865092). AI wrote, reviewed, deployed, and shipped the bug [S57] (https://x.com/livingdevops/status/2132361243738747308). Tech outages are the new normal, his line [S58] (https://x.com/livingdevops/status/2132321665162121471). Not a rate. Not an outage procedure. The 10-person-team line and the eval list are not restated and are not withdrawn.
 - **2026-12-14.** A reply says X seems to disagree [S55] (https://x.com/livingdevops/status/2132123272854880424). The parent was not fetched. Not a rate.

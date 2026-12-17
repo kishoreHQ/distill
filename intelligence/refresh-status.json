@@ -1,6 +1,7 @@
 {
   "ran": false,
-  "date": "2026-12-16",
-  "reason": "X_BEARER_TOKEN absent; live refresh skipped",
-  "profiles": []
+  "date": "2026-12-17",
+  "reason": "Supplied official public X read was appended in this refresh. This environment did not call the X API. X_BEARER_TOKEN was not used. Profile essays for profiles that gained rows were updated from that read.",
+  "rows_appended": 452,
+  "profiles_with_new_rows": 27
 }

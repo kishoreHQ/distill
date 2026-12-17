@@ -8,7 +8,7 @@ other_identities: [https://github.com/tw93, https://tw93.fun, https://weekly.tw9
 website: https://tw93.fun
 organization: Independent developer (Mole, Pake, Kami, MiaoYan, Waza, Kaku)
 role: Indie open-source developer / product maker (legal name not stated in sources read)
-research_date: 2026-12-16
+research_date: 2026-12-17
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -25,6 +25,7 @@ status: verified
 - Confidence high (identity cross-linked across X/GitHub/blog).
 
 ## B. Expertise map
+- **2026-12-17.** Yado is Mole for iPhone: clean the phone from a Mac, local AI search, no photos uploaded, $15.20 once [S107] (https://x.com/HiTw93/status/2133207790273638629). The collection was capped at 50.
 - **2026-12-16.** Yado uses local SigLIP 2 [S105]. A Swift multi-agent client is still private [S104]. No Mole list price.
 - **2026-12-14.** A 6-machine home fleet, his setup [S95]. Cloud is still best in the end [S96]. Capped at 50.
 - **2026-12-13.** Mole 1.77, 77.9K stars, his count, no dollar price [S91]. Yado still early, 48 versions [S94]. Capped at 50.
@@ -63,6 +64,7 @@ status: verified
 - **Trust:** protect account reputation; avoid grey-market AI accounts [S11].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-17.** Yado, local AI, no photo upload, $15.20 once [S107]. YADOLOVE takes a Mole purchase to $13.68, his figure [S108] (https://x.com/HiTw93/status/2133211440710578416). The free CLI is not restated and is not withdrawn.
 - **Tools, 2026-12-16.** SigLIP 2, local, his test [S105] (https://x.com/HiTw93/status/2132820486426144958). Astra versus Claude Code is his comparison [S103]. The 15刀 line does not name the product [S106].
 - **Tools, 2026-12-15.** Mole, fewer apps, including Finder cut, and no dollar price [S100] (https://x.com/HiTw93/status/2132490545922810028). Yado is still very early [S101] (https://x.com/HiTw93/status/2132385955751559517). The free CLI is not withdrawn. Capped at 50.
 - **Voice, 2026-12-15.** He is happy with a one-person company, and the cloud sentence cuts off [S102] (https://x.com/HiTw93/status/2132377902926938508). That is not a Mole price and not a procedure. Capped at 50.
@@ -153,6 +155,7 @@ status: verified
 - Top: [S3] 21 practices, [S4] Mole monetization story, [S5] Waza, [S2] repos.
 
 ## G. Strengths and weaknesses
+- **2026-12-17.** He is selling Yado at $15.20 once, his price [S107]. That is not a Mole CLI list price.
 - **2026-12-16.** The 15刀 early-bird line does not name the product [S106]. It is not a Mole list price. The free CLI is not withdrawn.
 - **Strong:** demonstrated OSS traction (multiple 60K+★ repos) and a documented path to paid revenue [S2][S4]; disciplined, safety-first engineering.
 - **Limited evidence:** revenue numbers not disclosed (only refund rate) [S4]; much content is Chinese-language — some nuance may be lost in translation (our reading).
@@ -182,6 +185,7 @@ status: verified
 - **Board eligibility:** ai-engineering (agent practice depth), startup (OSS→paid demonstrated), automation (support automation threshold, agent rigs). Not creator (Chinese-language audience growth not analysed).
 
 ## I. Profile evolution
+- **2026-12-17.** Capped at 50. Yado is named and priced at $15.20 once [S107]. $13.68 is a Mole-owner discount [S108]. The free CLI is not withdrawn.
 - **2026-12-16.** Before, no dollar price [S100]. After, Yado's local model changed [S105] and a 15刀 line does not name the product [S106]. The free CLI is not withdrawn. Capped at 50.
 - **2026-12-15.** Before, a home fleet and a CI drop, and cloud was still best in the end [S95][S96]. After, still no Mole list price and no 刀 price. Fewer apps, including Finder cut [S100] (https://x.com/HiTw93/status/2132490545922810028). Yado is still very early [S101]. The cloud sentence cuts off [S102]. Capped at 50. The free CLI is not withdrawn.
 - **2026-12-14.** Before, Mole 1.77 had no dollar price [S91]. After, still no Mole list price. The new note is a home fleet and a CI drop he states [S95] (https://x.com/HiTw93/status/2132134802128355726). Cloud remains the end state [S96]. Capped at 50. The free CLI is not withdrawn.
@@ -209,6 +213,7 @@ status: verified
 - **2026-11-29.** Before, he disliked marketing Mole and called an 8折 a burden [S25], and the dollar price stayed $15.20 with the Mac CLI free [S20][S23]. After, this window does not restate the dollar price. The new model is the one-person company whose employee is a Mac Mini [S26][S27]. The free Mac build is not withdrawn.
 
 ## Changelog
+- **2026-12-17.** Capped at 50. Yado is Mole for iPhone, local AI, no photos uploaded, $15.20 once, his price [S107] (https://x.com/HiTw93/status/2133207790273638629). YADOLOVE for people who already bought Mole brings a price to $13.68, his figure [S108] (https://x.com/HiTw93/status/2133211440710578416). That is not a Mole CLI list price. The free CLI is not restated and is not withdrawn.
 - **2026-12-16.** Capped at 50. No Mole list price. Astra versus Claude Code is his comparison [S103] (https://x.com/HiTw93/status/2132713889049764257). Yado uses local SigLIP 2 [S105] (https://x.com/HiTw93/status/2132820486426144958). 15刀 early-bird and code YADOLOVE do not name the product [S106] (https://x.com/HiTw93/status/2132826436449042659). The free CLI is not withdrawn.
 - **2026-12-15.** No Mole dollar price and no 刀 price. Fewer apps, including Finder cut [S100] (https://x.com/HiTw93/status/2132490545922810028). Yado is still very early [S101] (https://x.com/HiTw93/status/2132385955751559517). Home internet about 1,000 Mbps, happy with a one-person company, and the cloud sentence cuts off [S102] (https://x.com/HiTw93/status/2132377902926938508). That is not a new Mole price and not a procedure. MOLE90 and the prior dollar prices are not restated. Capped at 50. The free CLI is not withdrawn.
 - **2026-12-14.** A 6-machine fleet and CI at $14.51 then $1.68, his figures, with a pause for his approval [S95] (https://x.com/HiTw93/status/2132134802128355726). Not a procedure copied here. Cloud is still best in the end [S96] (https://x.com/HiTw93/status/2132144807976054948). MOLE90 states no price [S97]. Yado is still early [S98]. Capped at 50. The free CLI is not withdrawn.

@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/techfusionist, http://t3pacademy.gumroad.co
 website: https://linktr.ee/techfusionist
 organization:            # "Tech Fusionist" brand; no company verified
 role:                    # not verified
-research_date: 2026-12-16
+research_date: 2026-12-17
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -20,6 +20,7 @@ status: partial
 # Kushal Gangil - "Tech Fusionist" (@techyoutbe)
 
 ## A. Identity
+- **2026-12-17.** Not promoted. The new rows are a migration checklist, a playbook promo, and a cited report. A deepen back to 2025-08-22 is diagrams and a free guide. No employer is verified from these rows.
 - **2026-12-16.** Free slots and a 50 percent launch offer are promotions. They are not an MRR. Not promoted. The collection was capped at 50. [observed statement]
 - **2026-12-09.** A deepen pass added 25 older posts, back to 2025-08-24 (id 1959456882701250992) [S75] (https://x.com/techyoutbe/status/1959456882701250992). They are diagram titles and link replies, including a CI/CD image [S76] (https://x.com/techyoutbe/status/1959683711043338566). The images were not read. No employer. Not promoted. [observed statement]
 - X display name "Tech Fusionist | Kushal Gangil", @techyoutbe (id 1677266359636439040, since 2023-07); ~61.5k followers; ~50k posts (very high volume) [S1].
@@ -34,6 +35,7 @@ status: partial
 - Technical depth: not established from evidence; content is mostly summaries/visuals. 47 of 75 sampled posts have <80 characters of text (image/link posts).
 
 ## C. Core philosophy
+- **2026-12-17.** He says discovery is an underestimated phase of a server migration [S91] (https://x.com/techyoutbe/status/2133072129667289593). A 9-in-10 vibe-coder line is attributed to a report that was not fetched [S93]. [observed statement]
 - **2026-12-16.** Before, free copies did not promote him. After, he offers a Linux for DevOps playbook with FREE 101 slots [S89] (https://x.com/techyoutbe/status/2132906942486167821) and an Azure playbook at 50 percent off for 10 slots. He says certifications cannot answer trade-off questions [S90] (https://x.com/techyoutbe/status/2132911590211248499). The 15+ years and 30+ certifications are his. Not an MRR. Capped at 50. Not promoted.
 - **2026-12-15.** Before, a 49K sales/downloads line was not an MRR and did not promote him [S84]. After, he says he created a 48-page Cybersecurity from Scratch Visual Playbook, with real incidents, real lessons, and hands-on labs [S87] (https://x.com/techyoutbe/status/2132427002129092740). A promo. The labs and incident steps are not copied here. Not an MRR. A quip says it is Claude's turn and that he was expecting a much bigger launch [S88] (https://x.com/techyoutbe/status/2132535144179536165). The free-copy line is not restated and is not withdrawn. This window does not repeat a price. He stays partial. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-14.** Before, a free playbook and a 55 percent off line did not promote him, and the collection was capped at 50 [S80][S81]. After, this window was not capped. He says they crossed 49K sales/downloads [S84] (https://x.com/techyoutbe/status/2132101237906817040). The image was not read. The product is not named. That count is his, not an MRR. A 2027 list is Linux, Docker, Kubernetes, CI/CD, DevOps with AI, and DevSecOps [S85] (https://x.com/techyoutbe/status/2132124486615085124). A reply says close to AGI if it does like this [S86] (https://x.com/techyoutbe/status/2132115009497174262). The parent was not fetched. A deepen pass returned 25 ids that were already stored, so no new older row was appended. He stays partial. Not promoted. [observed statement]
@@ -60,6 +62,7 @@ status: partial
 - Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-17.** An AI System Design Visual Playbook he says he completed [S92] (https://x.com/techyoutbe/status/2133116332229189928). The page was not fetched. Not a procedure.
 - **Tools, 2026-12-16.** Trade-offs over certificates, his line [S90] (https://x.com/techyoutbe/status/2132911590211248499). The free-slot post is a promo [S89].
 - **Tools, 2026-12-15.** Cybersecurity from Scratch Visual Playbook, 48 pages, his count, a promo [S87] (https://x.com/techyoutbe/status/2132427002129092740). Labs are not copied here. Not an MRR. A Claude-launch quip [S88]. Not promoted.
 - **Voice, 2026-12-14.** A visual-notes bundle and a 49K line with no product name [S84][S85] (https://x.com/techyoutbe/status/2132101237906817040). Not promoted.
@@ -121,6 +124,7 @@ status: partial
 - 75 X posts (25 Nov 2026, 25 Apr 2026, 25 Aug 2025); 2 long-form attempts (Linktree read; Gumroad page returned no content). 8 sources.
 
 ## G. Strengths and weaknesses
+- **2026-12-17.** The playbook is a product he announces [S92]. No price is in that post. Not an MRR.
 - **2026-12-16.** The playbooks are what he sells [S89]. Not an MRR. Stays partial.
 - Strengths: consistent visual format; multi-channel distribution; monetization in place.
 - Weaknesses: little original analysis; high share of image-only posts; sponsored/promotional posts (giveaways, AI-tool shoutouts) mixed in, disclosure inconsistent [S6].
@@ -147,6 +151,7 @@ status: partial
 - Board eligibility: creator (format and distribution evidence only). Not advisor-grade for engineering.
 
 ## I. Profile evolution
+- **2026-12-17.** Not promoted. Discovery questions [S91]. Playbook promo [S92]. A cited 9-in-10 line [S93]. Deepen back to 2025-08-22 does not promote him.
 - **2026-12-16.** Still partial. Free slots and a sale [S89]. Capped at 50.
 - **2026-12-15.** Before, 49K sales/downloads, not an MRR [S84]. After, a 48-page Cybersecurity from Scratch Visual Playbook, a promo [S87] (https://x.com/techyoutbe/status/2132427002129092740). Not an MRR. The free-copy line is not restated and is not withdrawn. Not promoted.
 - **2026-12-14.** Before, free copies and a discount [S80][S81]. After, 49K sales/downloads with no product name [S84] (https://x.com/techyoutbe/status/2132101237906817040). The deepen ids were already stored. Not promoted.
@@ -171,6 +176,7 @@ status: partial
 - **2026-11-29.** No stance change from the credit line [S14] or the Kubernetes slogans [S9][S10]. A deepen pass with until_id 1961450944572608780 returned no older posts. He is not promoted on that basis. Research status stays partial.
 
 ## Changelog
+- **2026-12-17.** Not promoted. Discovery is an underestimated migration phase, his line [S91] (https://x.com/techyoutbe/status/2133072129667289593). He completed an AI System Design Visual Playbook, his counts [S92] (https://x.com/techyoutbe/status/2133116332229189928). Nearly 9 in 10 vibe coders are solopreneurs, attributed to a report that was not fetched [S93] (https://x.com/techyoutbe/status/2133242543727112236). A deepen back to 2025-08-22 is diagrams, Git commands, and a free interview guide. Not an MRR.
 - **2026-12-16.** Capped at 50. Not promoted. FREE 101 slots for a Linux playbook [S89] (https://x.com/techyoutbe/status/2132906942486167821). Certifications do not answer trade-off questions, his line [S90] (https://x.com/techyoutbe/status/2132911590211248499). Not an MRR.
 - **2026-12-15.** 48-page Cybersecurity from Scratch Visual Playbook, a promo, labs not copied, not an MRR [S87] (https://x.com/techyoutbe/status/2132427002129092740). Claude-launch quip [S88] (https://x.com/techyoutbe/status/2132535144179536165). The free-copy line is not restated and is not withdrawn. He stays partial. Not promoted.
 - **2026-12-14.** 49K sales/downloads, product not named, not an MRR [S84] (https://x.com/techyoutbe/status/2132101237906817040). A 2027 six-skill list [S85] (https://x.com/techyoutbe/status/2132124486615085124). Deepen ids were already stored. He stays partial. Not promoted.

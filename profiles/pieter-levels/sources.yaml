@@ -1110,3 +1110,33 @@
   excerpt: "Under $300k ARR, growth is down 90%"
   original: true
   confidence: high
+- id: S111
+  url: https://x.com/levelsio/status/2133117962756497885
+  author: '@levelsio (Pieter Levels)'
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: A reply says AGI labs will eat a large part of the entire US economy. The parent was not fetched. That is his reading. Not his MRR. The collection was capped at 50.
+  excerpt: AGI labs will eat a large part of the entire US economy
+  original: true
+  confidence: medium
+- id: S112
+  url: https://x.com/levelsio/status/2133095850306146620
+  author: '@levelsio (Pieter Levels)'
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He posts a concentration paragraph that says classic SaaS is under pressure while B2B software spend concentrates among AI-native winners, and he quotes Gartner totals. The page was not fetched. Those totals are not his MRR. The collection was capped at 50.
+  excerpt: Classic SaaS is under pressure
+  original: true
+  confidence: high
+- id: S113
+  url: https://x.com/levelsio/status/2133084557033558164
+  author: '@levelsio (Pieter Levels)'
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: 'A reply lists causes for a ChartMogul pattern: more competition because vibe coding is easier, replacement of SaaS by people''s own vibe-coded versions, or a bad economy. The parent was not fetched. Not his MRR. The collection was capped at 50.'
+  excerpt: replacement of SaaS with people's own vibe coded versions
+  original: true
+  confidence: medium

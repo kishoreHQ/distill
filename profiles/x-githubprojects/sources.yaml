@@ -901,3 +901,23 @@
   excerpt: "every diff before it touches your files"
   original: true
   confidence: medium
+- id: S91
+  url: https://x.com/GithubProjects/status/2133343945350582551
+  author: GitHub Projects Community
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: Aggregator feed. EditHere is described as a local-first feedback workbench. The repo was not fetched. Not a procedure.
+  excerpt: EditHere is a local-first feedback workbench
+  original: true
+  confidence: high
+- id: S92
+  url: https://x.com/GithubProjects/status/2133238261426569468
+  author: GitHub Projects Community
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: Aggregator feed. DeepSeek-OCR 2 is described as running locally on a CUDA machine to convert document images and PDFs to Markdown. The repo was not fetched. Not a procedure.
+  excerpt: DeepSeek-OCR 2 runs locally
+  original: true
+  confidence: high

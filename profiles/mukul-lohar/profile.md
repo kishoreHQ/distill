@@ -8,7 +8,7 @@ other_identities: ["https://github.com/ironfisto", "https://lohar.me", "https://
 website: "https://lohar.me"
 organization: "closed (founder); LiveShortly (building); ex-ServiceNow"
 role: "Product security engineer / indie builder"
-research_date: 2026-12-16
+research_date: 2026-12-17
 confidence: "medium"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -32,6 +32,7 @@ status: "verified"
 - **Evidence:** CVE-2025-66021 (high severity) credited to ironfisto [S8].
 
 ## C. Core philosophy (inferred from products and long post)
+- **2026-12-17.** The only new row is the word Self [S34] (https://x.com/ironfisto/status/2133121942597304736). The parent was not fetched. The bearer-token rule is not restated and is not withdrawn. [observed statement]
 - **2026-12-16.** Before, the bearer-token rule stood and was not withdrawn. After, he does not restate it. A reply says local inference plus a Skydive-style self-hosted setup is the future [S33] (https://x.com/ironfisto/status/2132785368122712443). The parent was not fetched. He also says Skydive looks like a start and mentions mechanical engineering as another career. The bearer-token rule is not withdrawn. [observed statement]
 - **2026-12-15.** Before, the only new row was a reply that says Wow [S30]. After, he says if a flight cost is 10k +, buy price-drop protection on MakeMyTrip, and that it worked for him all the time [S31] (https://x.com/ironfisto/status/2132450619571294553). The 10k is his threshold. Not a rate. A reply says Stack overflow is too late now [S32] (https://x.com/ironfisto/status/2132494650976219443). The parent was not fetched. No new security tool. The bearer-token rule [S2] is not restated and is not withdrawn. [observed statement]
 - **2026-12-12.** Before, the only new line was a joke [S29]. After, the only new row is a reply that says Wow [S30] (https://x.com/ironfisto/status/2131471732355837992). The parent was not fetched. The bearer-token rule is not restated and stands. [observed statement]
@@ -130,6 +131,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (security-minded agent design). Not creator/startup — products unproven, audience small.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-17.** One word, Self [S34]. The bearer-token rule stands.
 - **2026-12-16.** The bearer-token rule stands. The new sentence is local inference plus Skydive [S33].
 - **2026-12-15.** Before, a reply with no parent [S30]. After, a flight price-drop note [S31] (https://x.com/ironfisto/status/2132450619571294553). No new security tool. The bearer-token rule is not restated and is not withdrawn.
 - **2026-12-12.** Before, a joke [S29]. After, a reply with no parent [S30] (https://x.com/ironfisto/status/2131471732355837992). The bearer-token rule stands.
@@ -152,6 +154,7 @@ status: "verified"
 - **2026-11-29.** Before, the identity line was that an agent should not identify with a bearer token [S2]. After, this window does not mention tokens. The new line is code plus DSA [S14], and a Firecracker boot [S15]. [S2] is not withdrawn.
 
 ## Changelog
+- **2026-12-17.** The only new row is the word Self [S34] (https://x.com/ironfisto/status/2133121942597304736). The parent was not fetched. The bearer-token rule is not restated and is not withdrawn.
 - **2026-12-16.** Local inference plus a Skydive-style self-hosted setup is the future, his reply [S33] (https://x.com/ironfisto/status/2132785368122712443). The bearer-token rule is not restated and is not withdrawn.
 - **2026-12-15.** Flight price-drop protection, 10k is his threshold [S31] (https://x.com/ironfisto/status/2132450619571294553). Stack overflow reply, parent not fetched [S32] (https://x.com/ironfisto/status/2132494650976219443). No new security tool. The bearer-token rule is not restated and is not withdrawn.
 - **2026-12-12.** One reply, parent not fetched [S30] (https://x.com/ironfisto/status/2131471732355837992). The bearer-token rule stands.

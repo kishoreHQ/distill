@@ -8,7 +8,7 @@ other_identities: [https://www.lennysnewsletter.com, https://linktr.ee/lennyspod
 website: https://www.lennysnewsletter.com
 organization: Lenny's Newsletter / Lenny's Podcast
 role: Author and podcast host (newsletter + podcast)
-research_date: 2026-12-16
+research_date: 2026-12-17
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -31,6 +31,7 @@ status: verified
 - Note: Much of his content transmits guests' ideas (Atlassian, Google Labs, Linear). Those are labelled as guest statements.
 
 ## C. Core philosophy
+- **2026-12-17.** He relays that the top criticism of Gemini Neon is design [S54] (https://x.com/lennysan/status/2133292217649488037) and a Patton line that AI does not check you are solving a problem [S55] (https://x.com/lennysan/status/2133273133457317916). Those sentences are the guests', as he posts them. [observed statement]
 - **2026-12-16.** Before, a guest line was his relay and not his revenue [S50]. After, he says Google was called cooked and then shipped Gemini Neon, quoting other people. His own takeaway from the head of post-training is that Neon traded raw capability for better feel [S53] (https://x.com/lennysan/status/2132912978735583475). The episode was not fetched. That feel line is the guest's, as Lenny states it. [observed statement]
 - **2026-12-15.** Before, three short replies named no guest and did not restate a free price [S49]. After, he relays Jeff Patton. "AI is letting us do dumb things, faster." [S51] (https://x.com/lennysan/status/2132530603992207470). Most people live in a "third-world product culture." Customers do not care about the company's metrics [S50] (https://x.com/lennysan/status/2132552453736354266) [S52] (https://x.com/lennysan/status/2132604045495877824). Those lines are the guest's, as Lenny states them. The episode was not transcribed. Not Lenny's revenue. [observed statement]
 - **2026-12-13.** Before, a tool he built is 100 percent free [S47]. After, he does not restate that price. Three rows are short replies and name no guest [S49] (https://x.com/lennysan/status/2131859028288606658). [observed statement]
@@ -146,6 +147,7 @@ status: verified
 - Board eligibility: startup (frameworks), creator (proven newsletter/podcast business), master (synthesizes many operators; skeptic voice on hype).
 
 ## I. Profile evolution
+- **2026-12-17.** Design is the criticism of Gemini Neon, relayed [S54]. Solving a problem is still the guest's point [S55].
 - **2026-12-16.** Before, a relay [S50]. After, Neon traded raw capability for feel, the guest's point as Lenny writes it [S53].
 - **2026-12-15.** Before, no guest [S49]. After, he relays Jeff Patton [S50][S51] (https://x.com/lennysan/status/2132552453736354266). Those lines are the guest's. The episode was not transcribed. Not his revenue.
 - **2026-12-13.** Before, 100 percent free [S47]. After, that price is not restated. No guest [S49] (https://x.com/lennysan/status/2131859028288606658).
@@ -169,6 +171,7 @@ status: verified
 - **2026-11-29.** No stance change. The reminder [S15] cannot be quoted as a lesson because the parent was not fetched.
 
 ## Changelog
+- **2026-12-17.** The number-one criticism of Gemini Neon is design, relayed from Melvin Johnson [S54] (https://x.com/lennysan/status/2133292217649488037). Jeff Patton, as Lenny quotes him, says AI does not make sure you are solving a problem [S55] (https://x.com/lennysan/status/2133273133457317916).
 - **2026-12-16.** Neon traded raw capability for better feel, a guest's line as he states it [S53] (https://x.com/lennysan/status/2132912978735583475). The episode was not fetched.
 - **2026-12-15.** He relays Jeff Patton. "AI is letting us do dumb things, faster." [S51] (https://x.com/lennysan/status/2132530603992207470). Third-world product culture, and customers do not care about the company's metrics [S50] (https://x.com/lennysan/status/2132552453736354266) [S52] (https://x.com/lennysan/status/2132604045495877824). Those lines are the guest's, as Lenny states them. The episode was not transcribed. Not his revenue.
 - **2026-12-13.** Three short replies. No guest [S49] (https://x.com/lennysan/status/2131859028288606658). The 100 percent free line is not restated.

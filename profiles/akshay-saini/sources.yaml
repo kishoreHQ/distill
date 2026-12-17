@@ -330,3 +330,13 @@
   excerpt: "it's illegal to use bots on IRCTC"
   original: true
   confidence: high
+- id: S34
+  url: https://x.com/akshaymarch7/status/2133192029475914201
+  author: Akshay Saini
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says a free open-source alternative of SkyDive is already out, less than 24 hours later, and that AI can ship massive software overnight. That is his. He does not say he built the alternative.
+  excerpt: Free Open Source alternative of SkyDive
+  original: true
+  confidence: high

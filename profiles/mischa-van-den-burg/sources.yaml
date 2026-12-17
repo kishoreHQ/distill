@@ -443,3 +443,13 @@
   excerpt: "Patch your servers and close your ports."
   original: true
   confidence: high
+- id: S45
+  url: https://x.com/mischavdburg/status/2133230783670227134
+  author: Mischa van den Burg
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says five half-built cloud services impress nobody, and that one cluster you can talk about for an hour gets you hired. That is his hiring line. No dollar figure.
+  excerpt: One cluster you can talk about for an hour gets you hired.
+  original: true
+  confidence: high

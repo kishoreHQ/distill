@@ -800,3 +800,13 @@
   excerpt: "hire AI agents like actual employees."
   original: true
   confidence: medium
+- id: S80
+  url: https://x.com/systemdesignone/status/2133254105300685224
+  author: Neo Kim
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says Axiom formally verified core OpenSSL client paths in less than a month without rewriting the C code, using mathematical proofs. He does not say he built Axiom. The page was not fetched. The DevOps-only line is not restated.
+  excerpt: formally verified core OpenSSL client paths
+  original: true
+  confidence: high

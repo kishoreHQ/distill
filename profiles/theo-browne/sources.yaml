@@ -1352,3 +1352,23 @@
   excerpt: "5 T3 Code users in SF"
   original: true
   confidence: high
+- id: S136
+  url: https://x.com/theo/status/2133151238674137335
+  author: Theo Browne (Theo - t3.gg)
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says Skydive is unbelievably cool and that he feels he just saw the future. That is his reaction. The collection was capped at 50. This does not settle telemetry.
+  excerpt: Skydive is unbelievably cool.
+  original: true
+  confidence: high
+- id: S137
+  url: https://x.com/theo/status/2133341628807127414
+  author: Theo Browne (Theo - t3.gg)
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says a stream is delayed until fixes land in T3 Code nightly for database migrations. The biggest sqlite databases, 100gb and up, are taking more than 5 minutes to migrate. That timing is his. The collection was capped at 50. This does not settle telemetry.
+  excerpt: the biggest sqlite dbs (100gb+) are taking
+  original: true
+  confidence: high

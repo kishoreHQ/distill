@@ -602,3 +602,23 @@
   excerpt: "The video game industry is the single biggest opportunity in AI right now"
   original: true
   confidence: high
+- id: S61
+  url: https://x.com/AlexFinn/status/2133285255352373435
+  author: Alex Finn
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says this is the worst it will ever be. He says ChatGPT Astra 6.3 makes apps and games at a professional AAA quality, that Claude Opus supplies genius-level intelligence, that Grok Bot can do all your work, and that ChatGPT Skydive can use a computer 20x faster than any other human. Those comparisons are his. No new ARR. The taste line is not restated.
+  excerpt: This is the worst it'll ever be.
+  original: true
+  confidence: high
+- id: S62
+  url: https://x.com/AlexFinn/status/2133290992338096630
+  author: Alex Finn
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: A reply says he timed Skydive against himself, recorded it, and ran the experiment 200 more times, then writes Confirmed 20x. The parent was not fetched. The wording reads as a joke, so the experiment is uncertain. No new ARR.
+  excerpt: Confirmed 20x
+  original: true
+  confidence: medium

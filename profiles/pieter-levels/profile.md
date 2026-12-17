@@ -8,7 +8,7 @@ other_identities: [https://levels.io, https://github.com/levelsio, https://readm
 website: https://levels.io
 organization: Solo founder (Nomads.com, Remote OK, Photo AI, Interior AI, Hoodmaps)
 role: Solo bootstrapped founder / developer
-research_date: 2026-12-16
+research_date: 2026-12-17
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -38,6 +38,7 @@ status: verified
 - **Communities:** indie hackers / build-in-public X, digital nomads.
 
 ## C. Core philosophy
+- **2026-12-17.** Before, under $300k ARR growth is down 90% in a friend's ChartMogul export, and he stated no MRR [S110]. After, he still states no MRR. He says AGI labs will eat a large part of the US economy [S111] (https://x.com/levelsio/status/2133117962756497885). He quotes a line that classic SaaS is under pressure [S112] (https://x.com/levelsio/status/2133095850306146620). A reply lists vibe-coded replacements of SaaS [S113] (https://x.com/levelsio/status/2133084557033558164). The pages and parents were not fetched. The solved line and the distribution line are not restated and are not withdrawn. The collection was capped at 50. [observed statement]
 - **2026-12-16.** Before, the hard part was audience, distribution, network effects, and capital, and he stated no MRR [S104]. After, he still states no MRR. He posts ChartMogul median ARR growth, data a friend generated, and says under $300k ARR growth is down 90% and that AGI labs are wiping out the bottom of the market [S110] (https://x.com/levelsio/status/2132911055483621612). The ChartMogul page was not fetched. That is his reading, not his MRR. This window does not restate software solved or work becomes distribution. Those lines are not withdrawn. The collection was capped at 50. [observed statement]
 - **2026-12-15.** Before, the hard part was audience, distribution, network effects, and capital, and he stated no MRR [S104]. After, the product lines are absent. This window does not restate MRR, Stripe, "software solved", or "work becomes distribution". The rows are mostly Portugal and politics [S108][S109]. A reply says he paid $2,500 to host a meetup for 4 hours [S107] (https://x.com/levelsio/status/2132482773764182315). That payment is not an MRR. No new MRR. The solved line is not restated and is not withdrawn. The collection was capped at 50. [observed statement]
 - **2026-12-14.** Before, he was summarizing Stripe data and stated no MRR, and he did not restate that software has been fully solved [S101][S94]. After, he still states no MRR. He says it is not the build part anymore, and names audience, distribution, network effects, and capital [S104] (https://x.com/levelsio/status/2131999562726584710). He says it wiped them out and may be his most successful project ever [S105] (https://x.com/levelsio/status/2132146306668007567). The parent was not fetched. No product name and no dollar figure, so what was wiped is uncertain. He says you can use super intelligent agents for that [S106] (https://x.com/levelsio/status/2132055158024699970). The parent was not fetched. A $12,000 flight line is a complaint about a meal, not revenue. This window was not capped. The solved line is not restated and is not withdrawn. [observed statement]
@@ -193,6 +194,7 @@ status: verified
 - **Board eligibility:** master (long track record in solo leverage), startup (core expertise), automation (zero-employee ops). Not ai-engineering (uses AI tools but no AI-systems depth shown) nor creator (huge audience, but no teachable creator method was extracted here).
 
 ## I. Profile evolution
+- **2026-12-17.** No new MRR. AGI labs and the US economy, his reply [S111]. Classic SaaS under pressure is a quote [S112]. Vibe-coded replacement is one cause he lists [S113]. Capped at 50. The solved line is not withdrawn.
 - **2026-12-16.** Before, no MRR and the hard part was distribution [S104]. After, under $300k ARR growth is down 90% in the chart he posted [S110]. Not his MRR. The solved line is not restated and is not withdrawn. Capped at 50.
 - **2026-12-15.** Before, audience, distribution, network effects, and capital, and no MRR [S104]. After, those product lines are absent. No new MRR. A $2,500 meetup payment is not an MRR [S107] (https://x.com/levelsio/status/2132482773764182315). The solved line is not restated and is not withdrawn. Capped at 50.
 - **2026-12-14.** Before, no MRR and a Stripe summary with no new figure [S101]. After, still no MRR. The hard part is audience, distribution, network effects, and capital [S104] (https://x.com/levelsio/status/2131999562726584710). The solved line is not restated.
@@ -221,6 +223,7 @@ status: verified
 - **2026-11-29.** Before, the handoff to X had no receipt [S31], and the false-positive line was 4 on about 4000 [S26]. After, the count is 5 and the stated rate is 0.01% [S32], without a new denominator. He clarifies that he is not against automation [S33]. What "that" was in [S31] is still not defined by these posts. No receipt is in this window.
 
 ## Changelog
+- **2026-12-17.** Capped at 50. No new MRR. AGI labs will eat a large part of the US economy, his reply [S111] (https://x.com/levelsio/status/2133117962756497885). Classic SaaS is under pressure, a quote whose page was not fetched [S112] (https://x.com/levelsio/status/2133095850306146620). A reply lists vibe-coded replacements of SaaS [S113] (https://x.com/levelsio/status/2133084557033558164). The solved line and the distribution line are not restated and are not withdrawn.
 - **2026-12-16.** Capped at 50. No new MRR. ChartMogul median growth, his reading of a friend's export: under $300k ARR, growth is down 90%, and he says AGI labs are wiping out the bottom [S110] (https://x.com/levelsio/status/2132911055483621612). The solved line and the distribution line are not restated and are not withdrawn.
 - **2026-12-15.** Capped at 50. No new MRR. This window does not restate MRR, Stripe, "software solved", or "work becomes distribution". A $2,500 meetup for 4 hours is not an MRR [S107] (https://x.com/levelsio/status/2132482773764182315). The solved line is not restated and is not withdrawn.
 - **2026-12-14.** Not the build anymore: audience, distribution, network effects, capital [S104] (https://x.com/levelsio/status/2131999562726584710). A wiped-them-out line names no product and no dollar [S105] (https://x.com/levelsio/status/2132146306668007567). No MRR. This window was not capped.

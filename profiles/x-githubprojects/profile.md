@@ -8,7 +8,7 @@ other_identities: [https://ko-fi.com/githubprojects]
 website: https://ko-fi.com/githubprojects
 organization:            # unofficial; operator not identified
 role:
-research_date: 2026-12-16
+research_date: 2026-12-17
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -27,6 +27,7 @@ status: verified
 - Confidence: medium (account nature is clear; ownership unknown).
 
 ## B. Expertise map
+- **2026-12-17.** Feed items include EditHere and DeepSeek-OCR 2 [S91] [S92]. Repos were not fetched. Not procedures.
 - **2026-12-16.** Feed names: Mercury Agent / Optimus [S89], Locally Uncensored [S90]. Repos not fetched.
 - **2026-12-14.** Serena, dontbemichael, strata, Logfire, and LangBot are feed items [S79][S80][S81][S82][S83]. Not procedures.
 - Function: curation of open-source repositories, increasingly AI/agent tools (in a 75-post sample, ~30 mention AI/agents/LLM/MCP/Claude; others: self-hosting/homelab, dev tools, media tools) [S3][S4][S5].
@@ -137,6 +138,7 @@ status: verified
 - Board eligibility: none (aggregator; not an expert). Signal-feed only.
 
 ## I. Profile evolution
+- **2026-12-17.** Aggregator only. EditHere [S91]. DeepSeek-OCR 2 [S92].
 - **2026-12-16.** Still an aggregator. New blurbs name Optimus and Locally Uncensored [S89][S90].
 - **2026-12-15.** Feed items name Manina AI, Argus, Komodo, and a Rust PDF reader [S85][S86][S87][S88] (https://x.com/GithubProjects/status/2132476886110671075). Repos were not fetched. Not procedures. Still an aggregator.
 - **2026-12-13.** Feed items, not procedures [S74] (https://x.com/GithubProjects/status/2131562188364243330) [S75] (https://x.com/GithubProjects/status/2131779615807164897) [S76] (https://x.com/GithubProjects/status/2131810570416640333). Still an aggregator.
@@ -160,6 +162,7 @@ status: verified
 - **2026-11-29.** Still an aggregator. No person to put on a board. The new names do not change that.
 
 ## Changelog
+- **2026-12-17.** Feed only. EditHere, a local-first feedback workbench, repo not fetched [S91] (https://x.com/GithubProjects/status/2133343945350582551). DeepSeek-OCR 2 runs locally on CUDA, repo not fetched [S92] (https://x.com/GithubProjects/status/2133238261426569468). Not procedures.
 - **2026-12-16.** Aggregator. Is OpenAI copying Mercury Agent's Optimus, the account's question [S89] (https://x.com/GithubProjects/status/2132873642174447686). Locally Uncensored shows diffs first [S90] (https://x.com/GithubProjects/status/2132874759075750051). Repos were not fetched. Not procedures.
 - **2026-12-15.** Manina AI is a phone-control blurb, repo not fetched [S85] (https://x.com/GithubProjects/status/2132476886110671075). Argus shows which process locks a file [S86] (https://x.com/GithubProjects/status/2132385616574972057). Komodo is a build and deploy dashboard [S87] (https://x.com/GithubProjects/status/2132351382871285891). A Rust PDF reader, product not named [S88] (https://x.com/GithubProjects/status/2132311117536133532). Not procedures and not recommendations.
 - **2026-12-14.** Serena, dontbemichael, strata, Logfire, and LangBot are feed items [S79][S80][S81][S82][S83] (https://x.com/GithubProjects/status/2132145024397877470). Not procedures.

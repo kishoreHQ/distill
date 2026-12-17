@@ -8,7 +8,7 @@ other_identities: [https://ugcpulse.app]
 website: https://ugcpulse.app
 organization:            # self-described agent-led consumer app studio; name not verified
 role:                    # self-described "chief distribution officer" (bio wording); not verified
-research_date: 2026-12-16
+research_date: 2026-12-17
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -20,6 +20,7 @@ status: partial
 # Vatsal Sanghvi (@vatsal_sanghvi)
 
 ## A. Identity
+- **2026-12-17.** Not promoted. One row, and it states no revenue figure [S49].
 - **2026-12-16.** Daily rows are a playlist and a token-high line. A deepen pass added 25 older posts back to 2026-02-28, mostly a Dubai trip. No revenue figure. Not promoted. [observed statement]
 - **2026-12-09.** No deepen pass. The rows do not add an employer or a product he built. Not promoted. [observed statement]
 - X @vatsal_sanghvi (id 1905455468346310658), account created 2025-03-28; Bengaluru; ~5.1k followers [S1].
@@ -149,6 +150,7 @@ status: partial
 - Board eligibility: startup (distribution/app-factory), creator (UGC/hook workflows). Confidence medium.
 
 ## I. Profile evolution
+- **2026-12-17.** Not promoted. Simulator games and user data, sentence cut off [S49]. No revenue figure.
 - **2026-12-16.** Still partial. Daily rows are personal. Deepen rows are travel [S48].
 - **2026-12-15.** Before, no revenue figure and a repo he does not say he built [S43]. After, personal, anger and composure [S44] (https://x.com/vatsal_sanghvi/status/2132539284234342911). No revenue figure. No product he says he built in a way that would close the gap. He stays partial. Not promoted.
 - **2026-12-14.** No revenue figure [S43]. Not promoted.
@@ -173,6 +175,7 @@ status: partial
 - **2026-11-29.** Before, good consumer products improve an existing behaviour [S12], and automation cannot replace finding what works [S3]. After, this window does not revise those lines. The new sentence is to take the takeover story less seriously [S14]. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-17.** Not promoted. Sheru bhai simulator games lead an Indian Play Store list, and he is concerned about user data [S49] (https://x.com/vatsal_sanghvi/status/2133249873566949783). The sentence cuts off. No revenue figure.
 - **2026-12-16.** Not promoted. Token high is real, his line [S47] (https://x.com/vatsal_sanghvi/status/2132870395095388484). Deepen added 25 posts back to 2026-02-28, a Dubai trip [S48] (https://x.com/vatsal_sanghvi/status/2027821741746384912). More older posts remain. No revenue.
 - **2026-12-15.** Personal, anger and composure [S44] (https://x.com/vatsal_sanghvi/status/2132539284234342911). No revenue figure. No product he says he built in a way that would close the gap. He stays partial. Not promoted.
 - **2026-12-14.** A verified-skills repo he does not say he built, and no revenue figure [S43] (https://x.com/vatsal_sanghvi/status/2132019554255802678). He stays partial. Not promoted.

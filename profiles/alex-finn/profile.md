@@ -8,7 +8,7 @@ other_identities: [https://www.alexfinn.ai, https://www.skool.com/vibe-coding-ac
 website: https://www.alexfinn.ai
 organization: Henry Intelligent Machines (HIM); Creator Buddy
 role: Founder/CEO (self-described)
-research_date: 2026-12-16
+research_date: 2026-12-17
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -33,6 +33,7 @@ status: verified
 - **Products:** Creator Buddy, Vibe Coding Academy ($99/mo), HIM [S2][S3][S4].
 
 ## C. Core philosophy
+- **2026-12-17.** Before, ChatGPT Skydive is AGI and he stated no new ARR [S58]. After, he still states no ARR. He says this is the worst it will ever be, and that Skydive uses a computer 20x faster than any other human [S61] (https://x.com/AlexFinn/status/2133285255352373435). A stopwatch reply that says confirmed 20x reads as a joke [S62] (https://x.com/AlexFinn/status/2133290992338096630). The taste line is not restated and is not withdrawn. [observed statement]
 - **2026-12-16.** Before, taste had been solved and the moat was ambition, and he stated no new ARR [S55]. After, he does not restate taste or an ARR. He says ChatGPT Skydive is AGI [S58] (https://x.com/AlexFinn/status/2132637702671700199). A reply says 40+ hours a month is worth more than the most expensive $500 plan [S59] (https://x.com/AlexFinn/status/2132650304114249742). The parent was not fetched. He says the video game industry is the single biggest AI opportunity, and the sentence cuts off [S60] (https://x.com/AlexFinn/status/2132927656756924780). That is his reading. No new ARR. The collection was capped at 50. [observed statement]
 - **2026-12-15.** Before, he did not restate that ChatGPT 6.3 Astra is the greatest model, and he stated no new ARR [S54]. After, he still does not restate that ranking. He says taste has been solved by ChatGPT 6.3 Astra and that the moat is ambition [S55] (https://x.com/AlexFinn/status/2132411716168302695). That is his reading. He warns about Deepseek 4.1 Flash, open source, SWE Sweep, approaching RSI. One post says it beat ChatGPT 6.2 Sol [S56] (https://x.com/AlexFinn/status/2132560240285790297). A near-duplicate says it beat ChatGPT 6.2 Astra [S57] (https://x.com/AlexFinn/status/2132546926495289473). This file does not reconcile those two lines. No new ARR. The Astra-is-greatest ranking is not restated and is not withdrawn. [observed statement]
 - **2026-12-14.** Before, he restated that ChatGPT 6.3 Astra is the greatest model and stated no new ARR [S52]. After, he does not restate that ranking. A reply says to open source the prompts [S54] (https://x.com/AlexFinn/status/2131965093760172460). The parent was not fetched. No new ARR. [observed statement]
@@ -150,6 +151,7 @@ status: verified
 - **Board eligibility:** creator (core), startup (audience-to-product funnel, but self-reported metrics → lower weight). Not ai-engineering (user, not builder of AI systems), not master.
 
 ## I. Profile evolution
+- **2026-12-17.** No new ARR. Worst it will ever be, his line [S61]. The 20x stopwatch reply is uncertain [S62]. The taste line is not withdrawn.
 - **2026-12-16.** Before, taste solved, no new ARR [S55]. After, Skydive is AGI, his words, and the taste line is not restated and is not withdrawn [S58]. No new ARR. Capped at 50.
 - **2026-12-15.** Before, the Astra-is-greatest ranking was not restated [S54]. After, still not restated. Taste solved by ChatGPT 6.3 Astra, and the moat is ambition, his reading [S55] (https://x.com/AlexFinn/status/2132411716168302695). No new ARR.
 - **2026-12-14.** Before, Astra is the greatest model, his ranking [S52]. After, that line is not restated. No new ARR [S54] (https://x.com/AlexFinn/status/2131965093760172460).
@@ -177,6 +179,7 @@ status: verified
 - **2026-11-29.** Before, the newest lines were a truncated reverse prompt [S16] and a 60% off sale until Monday [S17]. After, the model line is that Neon is the best [S18], and the build line is not to rebuild what exists [S19]. The sale is not repeated here. The seven-agent demo [S14] is not withdrawn.
 
 ## Changelog
+- **2026-12-17.** No new ARR. He says this is the worst it will ever be, and that Skydive uses a computer 20x faster than any other human [S61] (https://x.com/AlexFinn/status/2133285255352373435). A stopwatch reply says confirmed 20x and reads as a joke [S62] (https://x.com/AlexFinn/status/2133290992338096630). The taste line is not restated and is not withdrawn.
 - **2026-12-16.** Capped at 50. No new ARR. He says ChatGPT Skydive is AGI [S58] (https://x.com/AlexFinn/status/2132637702671700199). A $500 plan is worth it if it saves 40+ hours, his reply [S59]. The taste line is not restated and is not withdrawn.
 - **2026-12-15.** Taste solved by ChatGPT 6.3 Astra, moat is ambition, his reading [S55] (https://x.com/AlexFinn/status/2132411716168302695). Deepseek 4.1 Flash beat ChatGPT 6.2 Sol in one post [S56] (https://x.com/AlexFinn/status/2132560240285790297) and ChatGPT 6.2 Astra in a near-duplicate [S57] (https://x.com/AlexFinn/status/2132546926495289473). Not reconciled. No new ARR. The Astra-is-greatest ranking is not restated.
 - **2026-12-14.** A reply says to open source the prompts [S54] (https://x.com/AlexFinn/status/2131965093760172460). The parent was not fetched. No new ARR. The Astra ranking is not restated.

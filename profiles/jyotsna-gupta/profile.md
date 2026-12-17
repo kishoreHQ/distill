@@ -8,7 +8,7 @@ other_identities: ["https://github.com/imjenal", "https://imjenal.github.io/"]
 website: "https://imjenal.github.io/"
 organization: "Visa; Women Who Go Bangalore; golangjobs.tech"
 role: "Staff Engineer; community founder"
-research_date: "2026-11-24"
+research_date: 2026-12-17
 confidence: "medium"
 account_type: "person"
 primary_domain: "software-engineering"
@@ -66,6 +66,8 @@ status: "verified"
 - **Board eligibility:** none — insufficient evidence in the requested domains (AI engineering, automation, creator, startup). Re-evaluate if she publishes technical content.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-17.** Brands beyond the metros, link not fetched [S14] (https://x.com/imJenal/status/2133284167941284318). No section A–H change.
+- **2026-12-17.** One substantive row points brands beyond metros at a link that was not fetched [S14] (https://x.com/imJenal/status/2133284167941284318). No section A–H change.
 - **2019-2020:** Go workshops, Women Who Go meetups, Mozilla talks [S2][S3][S4].
 - **2023:** international talk on WebAssembly with Go [S1].
 - **2025-2026:** mostly lifestyle/industry humor and job shares [S5][S6][S9]; still organizing events [S10].

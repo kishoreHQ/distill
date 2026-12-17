@@ -399,3 +399,23 @@
   excerpt: "infancy era of harnesses"
   original: true
   confidence: high
+- id: S41
+  url: https://x.com/_swanand/status/2133131434823127087
+  author: Swanand
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says serious mapping software was built the hard way, names OpenStreetMap and MapMyIndia, and says he would love to be proved wrong by people using Claude. The post does not supply a surname. He was not promoted.
+  excerpt: the only way to build serious mapping software
+  original: true
+  confidence: high
+- id: S42
+  url: https://x.com/_swanand/status/2133117780400705721
+  author: Swanand
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says pricing is something you only learn after a bunch of flops. No figure is in the text. The post does not supply a surname. He was not promoted.
+  excerpt: Pricing is something you only learn after a bunch of flops.
+  original: true
+  confidence: high

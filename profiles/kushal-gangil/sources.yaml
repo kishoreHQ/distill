@@ -912,3 +912,33 @@
   excerpt: "certifications alone cannot prepare you to answer."
   original: true
   confidence: high
+- id: S91
+  url: https://x.com/techyoutbe/status/2133072129667289593
+  author: Kushal Gangil (Tech Fusionist)
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says that if he had to migrate 500 production servers to Azure, he would start with discovery questions, and that discovery is one of the most underestimated phases. That is his teaching line. Not an MRR. He was not promoted.
+  excerpt: discovery one of the most underestimated phases
+  original: true
+  confidence: high
+- id: S92
+  url: https://x.com/techyoutbe/status/2133116332229189928
+  author: Kushal Gangil (Tech Fusionist)
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says he completed an AI System Design Visual Playbook with 60 pages, 15 architectures, and 75 interview questions. Those counts are his. The page was not fetched. Not an MRR. He was not promoted.
+  excerpt: I just completed my AI System Design Visual Playbook.
+  original: true
+  confidence: high
+- id: S93
+  url: https://x.com/techyoutbe/status/2133242543727112236
+  author: Kushal Gangil (Tech Fusionist)
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says nearly 9 in 10 vibe coders are solopreneurs or small business owners, and he attributes the line to an Emergent Labs 2026 year-end report. The report was not fetched. Not an MRR. He was not promoted.
+  excerpt: Nearly 9 in 10 vibe coders are solopreneurs
+  original: true
+  confidence: high

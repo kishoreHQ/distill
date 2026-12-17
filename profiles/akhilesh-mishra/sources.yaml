@@ -615,3 +615,23 @@
   excerpt: "Walk me through it."
   original: true
   confidence: high
+- id: S62
+  url: https://x.com/livingdevops/status/2133092419680051241
+  author: Akhilesh Mishra
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says show me what you have built will be the most important interview question in 2027-28. That is his forecast. He still sells a bootcamp.
+  excerpt: Show me What You Have Built
+  original: true
+  confidence: high
+- id: S63
+  url: https://x.com/livingdevops/status/2133181370801533109
+  author: Akhilesh Mishra
+  published: '2026-12-16'
+  researched: '2026-12-17'
+  type: x_post
+  description: He says an article will teach more about running Kubernetes in production than any certification. The article was not fetched. Not a rate.
+  excerpt: running Kubernetes in production than any certification
+  original: true
+  confidence: high

@@ -273,3 +273,19 @@ Levels states no MRR [pieter-levels S110]. He says under $300k ARR growth is dow
 Goldie's no-income line is not in this capped window and is not withdrawn [julian-goldie S123]. A monthly-fee stage is his prompt [julian-goldie S131]. Those prompts are not opportunities.
 
 Wrigley has no new rows. The /goal anti-pattern is not restated and is not withdrawn.
+
+## 2026-12-17 additions
+
+Srinivas says scaling width beats scaling depth [aravind-srinivas S133]. Steinberger says a regular Codex session does not need computer use for that task [peter-steinberger S101]. An idea-board reply is uncertain without the parent [peter-steinberger S100]. Both sentences are theirs. CLI-first is not withdrawn.
+
+Finn says this is the worst the tools will ever be [alex-finn S61]. That is his reading. No new ARR. The taste line is not restated and is not withdrawn.
+
+Pavan says the opportunity is an AI software factory, and he writes specs before code [pavan-belagatti S63] [pavan-belagatti S64]. The production-touch ban is not restated and is not withdrawn [pavan-belagatti S59]. No gate count.
+
+Levels states no MRR [pieter-levels S111]. He says AGI labs will eat a large part of the US economy, and a reply lists vibe-coded replacements of SaaS [pieter-levels S113]. Piyush states $1100 MRR and does not name the product [piyush-sachdeva S66]. That figure is his, not a forecast.
+
+Goldie's no-income line is not in this capped window and is not withdrawn. A check before an outside email is his summary [julian-goldie S132]. Those prompts are not opportunities.
+
+Wrigley says Skydive is the interface for a coordinator agent [mckay-wrigley S44]. The /goal anti-pattern is not restated and is not withdrawn.
+
+Arnav thinks in-company pull requests die in 2027 [arnav-gupta R-120]. That prediction states no title. The saas-is-dead rejection is not restated and is not withdrawn.

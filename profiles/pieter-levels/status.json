@@ -4,7 +4,7 @@
  "x_user_id": "1577241403",
  "display_name": "@levelsio (Pieter Levels)",
  "research_status": "verified",
- "posts_read": 1167,
+ "posts_read": 1217,
  "posts_by_band": {
   "0-6mo": 51,
   "6-24mo": 45,
@@ -50,11 +50,13 @@
   "refresh_2026_12_15_daily": 50,
   "refresh_2026_12_15_deepen": 0,
   "refresh_2026_12_16_daily": 50,
-  "refresh_2026_12_16_deepen": 0
+  "refresh_2026_12_16_deepen": 0,
+  "refresh_2026_12_17_daily": 50,
+  "refresh_2026_12_17_deepen": 0
  },
  "longform_fetched": 8,
- "sources_count": 110,
- "last_post_id": "2132916384258814322",
+ "sources_count": 113,
+ "last_post_id": "2133298145929138624",
  "researched_at": "2026-11-24T14:25:00+05:30",
  "x_calls_used_note": "batch A shared budget; see batch-A-summary.md",
  "limitations": [
@@ -82,7 +84,8 @@
   "2026-12-13 append is a date window, not a full timeline. Added 50 (50 daily, 0 deepen); 0 collected ids were already in the file.",
   "2026-12-14 append is a date window, not a full timeline. Added 22 (22 daily, 0 deepen); 0 collected ids were already in the file.",
   "2026-12-15 append is a date window, not a full timeline. Added 50 (50 daily, 0 deepen); 0 collected ids were already in the file.",
-  "2026-12-16 append is a date window, not a full timeline. Added 50 (50 daily, 0 deepen); 0 collected ids were already in the file. The collection was capped at 50."
+  "2026-12-16 append is a date window, not a full timeline. Added 50 (50 daily, 0 deepen); 0 collected ids were already in the file. The collection was capped at 50.",
+  "2026-12-17 append is a date window, not a full timeline. Added 50 (50 daily, 0 deepen); 0 collected ids were already in the file. The collection was capped at 50."
  ],
  "completeness": {
   "identity": {
@@ -91,7 +94,7 @@
   },
   "source_coverage": {
    "score": 2,
-   "reason": "116 posts + 8 blog posts. posts_read is 1167 after the 2026-12-16 window."
+   "reason": "116 posts + 8 blog posts. posts_read is 1217 after the 2026-12-17 window."
   },
   "expertise": {
    "score": 2,
@@ -124,10 +127,10 @@
  },
  "completeness_total": 18,
  "completeness_max": 18,
- "last_refresh": "2026-12-16T00:15:16.046Z",
- "last_refresh_note": "Official public X read supplied for 2026-12-16. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 474 rows in the supplied archive across 27 profiles. No handles failed. alex-finn, julian-goldie, kushal-gangil, pieter-levels, theo-browne, and tw93 were capped at 50 fetched posts. A deepen pass added 25 older posts for vatsal-sanghvi, back to 2026-02-28, and 25 for x-wojakcodes, back to 2024-08-24. Promotion is not decided in this note. x-aravind stays excluded. Not in this window: harkirat-singh, jyotsna-gupta, mckay-wrigley, piyush-sachdeva, tom-dorr. This profile added 50 (50 daily, 0 deepen); 0 collected ids were already in the file. The collection was capped at 50.",
+ "last_refresh": "2026-12-17T00:27:03.367Z",
+ "last_refresh_note": "Official public X read supplied for 2026-12-17. Window 2026-12-15T22:12:00Z to 2026-12-17T00:27:03.367Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 452 rows in the supplied archive. No handles failed. arnav-gupta, julian-goldie, pieter-levels, theo-browne, and tw93 were capped at 50 fetched posts. A deepen pass added older posts for arnav-gupta, back to 2018-11-26, and for kushal-gangil, back to 2025-08-22. Promotion is not decided in this note. x-aravind stays excluded. Not in this window: dan-koe, harkirat-singh, suman-chakraborty, tom-dorr, x-wojakcodes. 2026-12-17 append is a date window, not a full timeline. Added 50 (50 daily, 0 deepen); 0 collected ids were already in the file. The collection was capped at 50.",
  "posts_date_range": [
   "2023-02-25",
-  "2026-12-15"
+  "2026-12-16"
  ]
 }

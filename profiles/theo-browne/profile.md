@@ -8,7 +8,7 @@ other_identities: [https://t3.gg, https://github.com/t3dotgg, https://github.com
 website: https://t3.gg
 organization: T3 (t3.codes / t3.chat), Ping.gg
 role: CEO (self-described "Full time CEO @t3dotcodes & @t3dotchat")
-research_date: 2026-12-16
+research_date: 2026-12-17
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -25,6 +25,7 @@ status: verified
 - Research date 2026-11-24. Confidence: high.
 
 ## B. Expertise map
+- **2026-12-17.** T3 Code nightly is blocked on sqlite migrations for databases of 100gb and up, which he says take more than 5 minutes [S137] (https://x.com/theo/status/2133341628807127414). The collection was capped at 50.
 - **2026-12-16.** T3 Code, his product, and he wants to watch other users [S135]. Capped at 50.
 - **2026-12-15.** GPT-6.3 Astra is cheaper than Opus 5.5 for most real work, his comparison [S128]. T3 Connect uses LAN and Tailscale when available [S130]. Capped at 50. The 137x load is not restated.
 - **2026-12-14.** T3 Code long-thread loads, up to 137x on his threads [S122]. SSH-as-command is not the protocol [S123]. Capped at 50.
@@ -36,6 +37,7 @@ status: verified
 - **Projects:** T3 Code [S3], T3 Chat [S1], create-t3-app (linked on t3.gg), UploadThing (named in [S6]), tstack [S5].
 
 ## C. Core philosophy
+- **2026-12-17.** Before, agents can fix broken software [S132]. After, he does not restate that line. He says Skydive is unbelievably cool [S136] (https://x.com/theo/status/2133151238674137335). The loss figure is not restated. Telemetry is not settled. The collection was capped at 50. [observed statement]
 - **2026-12-16.** Before, a price comparison was his and was not revenue, and it did not settle telemetry [S128]. After, he does not restate a loss or a telemetry number. He says agents can fix broken software or should fire whoever wrote it and replace it [S132] (https://x.com/theo/status/2132704091541508545). He says he was less than 0.4% of T3 Code mentions in a clip [S133] (https://x.com/theo/status/2132725367463190838). He says he poured time, energy, and money into an open source solution, and the sentence cuts off [S134] (https://x.com/theo/status/2132728018254930356). He wants to watch about 5 T3 Code users in San Francisco [S135]. No new revenue figure. The collection was capped at 50. [observed statement]
 - **2026-12-15.** Before, T3 Code loaded long threads up to 137x faster on his threads, and the nearly $1m loss was not restated [S122][S118]. After, he does not restate the 137x load or the loss. He says GPT-6.3 Astra is better than Fable 5.2 and cheaper than Opus 5.5 for most real work, that the "$10,474" goes further on Codex, and that the $500 plan feels practically infinite [S128] (https://x.com/theo/status/2132359448148766784). Those prices are his comparison, not revenue, and they do not settle telemetry. He says only the CLI is open source, and computer use is not part [S129] (https://x.com/theo/status/2132390573445451803). The parent was not fetched. He says T3 Connect uses LAN and Tailscale when available and otherwise falls back to an auth provider [S130] (https://x.com/theo/status/2132602566425125292). The parent was not fetched. He says he feels the speed differences in the latest T3 Code nightly and does not state 137x [S131] (https://x.com/theo/status/2132394516120543426). The collection was capped at 50. [observed statement]
 - **2026-12-14.** Before, he was down nearly $1m on T3 Code and said free and open source is the core, and he did not restate borderline AGI [S118][S119]. After, he does not restate the loss or the AGI line. He says T3 Code should feel significantly faster on really long threads, up to 137x faster to load on his real threads [S122] (https://x.com/theo/status/2132260064023261506). That multiple is his. He says SSH the protocol is good and SSH as a command to remote agents is not [S123] (https://x.com/theo/status/2132259332985356683). A nightly should be about 30 percent better, and he is not stopping until 90 percent [S124] (https://x.com/theo/status/2132267825926660387). Those percents are his. He says a plaintext instruction change is not worth worrying about [S125] (https://x.com/theo/status/2132059846635889133). That judgment is his. Not a procedure. Replying to Arnav, a firewall bug is not just works, and he made the T3 Code network layer after bad flight SSH [S126] (https://x.com/theo/status/2132267208005050381). Voice mode is not a great fit until it is 10x better [S127] (https://x.com/theo/status/2132243211842445459). The parent was not fetched. The collection was capped at 50. This does not settle telemetry. [observed statement]
@@ -182,6 +184,7 @@ status: verified
 - **Board eligibility:** ai-engineering (core), creator (proven developer-content distribution), master (product + distribution combo). Not automation-specialist nor startup (no disclosed business metrics).
 
 ## I. Profile evolution
+- **2026-12-17.** Capped at 50. Skydive is unbelievably cool, his reaction [S136]. T3 Code sqlite migrations for 100gb+ databases take more than 5 minutes, his timing [S137]. No loss figure. Telemetry is not settled.
 - **2026-12-16.** Before, no telemetry settlement [S128]. After, tolerance for broken software is zero and agents should fix it [S132]. The loss is not restated and is not withdrawn. Capped at 50.
 - **2026-12-15.** Before, long threads loaded up to 137x faster, his figure, and the nearly $1m loss was not restated [S122][S118]. After, he does not restate the 137x load or the loss. GPT-6.3 Astra is better than Fable 5.2 and cheaper than Opus 5.5 for most real work, his comparison [S128] (https://x.com/theo/status/2132359448148766784). Capped at 50. Telemetry is not settled.
 - **2026-12-14.** Before, a nearly $1m loss and a free-and-open-source line [S118][S119]. After, he does not restate them. Long threads load up to 137x faster, his figure [S122] (https://x.com/theo/status/2132260064023261506). SSH-as-command is the complaint [S123]. Capped at 50. Telemetry is not settled.
@@ -210,6 +213,7 @@ status: verified
 - **2026-11-29.** Before, the telemetry posts do not agree [S24][S26]. After, this reply [S27] does not settle them.
 
 ## Changelog
+- **2026-12-17.** Capped at 50. No loss figure and no telemetry settlement. Skydive is unbelievably cool, his reaction [S136] (https://x.com/theo/status/2133151238674137335). T3 Code nightly is waiting on sqlite migrations; 100gb+ databases take more than 5 minutes, his timing [S137] (https://x.com/theo/status/2133341628807127414).
 - **2026-12-16.** Capped at 50. No loss figure and no telemetry settlement. Agents can fix broken software, his line [S132] (https://x.com/theo/status/2132704091541508545). He was less than 0.4% of T3 Code mentions, his count [S133]. He wants to watch 5 T3 Code users [S135].
 - **2026-12-15.** GPT-6.3 Astra is better than Fable 5.2 and cheaper than Opus 5.5 for most real work, his comparison, not revenue [S128] (https://x.com/theo/status/2132359448148766784). The "$10,474" goes further on Codex, and the $500 plan feels practically infinite, his. Only the CLI is open source, and computer use is not part [S129] (https://x.com/theo/status/2132390573445451803). T3 Connect uses LAN and Tailscale when available, otherwise an auth provider [S130] (https://x.com/theo/status/2132602566425125292). The parents were not fetched. Nightly speed, and 137x is not restated [S131] (https://x.com/theo/status/2132394516120543426). Capped at 50. The loss is not restated. Telemetry is not settled.
 - **2026-12-14.** T3 Code long threads up to 137x faster to load, his figure [S122] (https://x.com/theo/status/2132260064023261506). SSH the protocol is good and SSH as a command is not [S123] (https://x.com/theo/status/2132259332985356683). A firewall bug is not just works [S126] (https://x.com/theo/status/2132267208005050381). Capped at 50. The loss and the AGI line are not restated. Telemetry is not settled.

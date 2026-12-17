@@ -8,7 +8,7 @@ other_identities: [https://github.com/kingskuan]
 website: https://github.com/kingskuan/Claudebot-vibe
 organization:
 role: Aggregator account (operated by @0xKingsKuan per bio)
-research_date: 2026-12-16
+research_date: 2026-12-17
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -26,6 +26,7 @@ status: verified
 - Confidence medium (operator identity limited to handle). Account type: aggregator.
 
 ## B. Expertise map
+- **2026-12-17.** Feed items include rusty-teams and a Jev roundup [S56] [S57]. Repos were not fetched. Not procedures.
 - **2026-12-16.** Feed names: hyperframes [S54], Jev apps [S55]. Repos not fetched.
 - **2026-12-14.** Day lists name Argus, Jev, Pi plugins, and Hermes plugins [S46][S47][S48][S49]. Feed items, not procedures.
 - Curation of trending GitHub repos (AI agents, skills, Claude Code/Pi/Hermes ecosystems), in templated Chinese threads [S2][S3].
@@ -131,6 +132,7 @@ status: verified
 - **Board eligibility:** none (aggregator). Use only as an input feed for the intelligence pipeline.
 
 ## I. Profile evolution
+- **2026-12-17.** Aggregator only. rusty-teams [S56]. Jev roundup [S57].
 - **2026-12-16.** Still an aggregator. New names are hyperframes and Jev [S54][S55].
 - **2026-12-15.** Day lists name Jev apps, Pi plugins, Agent Skills, and Hermes plugins [S50][S51][S52][S53] (https://x.com/GitTrend0x/status/2132468391872958507). Feed items, not procedures. Still an aggregator.
 - **2026-12-13.** Day lists, not procedures [S43] (https://x.com/GitTrend0x/status/2131547154220994762) [S44] (https://x.com/GitTrend0x/status/2131645360736977000) [S45] (https://x.com/GitTrend0x/status/2131743515868610744). Still an aggregator.
@@ -153,6 +155,7 @@ status: verified
 - **2026-11-29.** Still an aggregator operated by @0xKingsKuan per the bio [S1]. No new first-person stance. The security-audit mention [S8] is not build instructions.
 
 ## Changelog
+- **2026-12-17.** Feed only. rusty-teams, repo not fetched [S56] (https://x.com/GitTrend0x/status/2132996750042448090). A Jev roundup names iamaamir/system-one [S57] (https://x.com/GitTrend0x/status/2133193140974538816). Not procedures.
 - **2026-12-16.** Aggregator. hyperframes [S54] (https://x.com/GitTrend0x/status/2132634362784907726). Jev ecosystem, including a trading app [S55] (https://x.com/GitTrend0x/status/2132830748084212010). Repos were not fetched. Not procedures.
 - **2026-12-15.** Jev apps, Pi plugins, Agent Skills, and Hermes self-evolution plugins are feed items [S50][S51][S52][S53] (https://x.com/GitTrend0x/status/2132468391872958507). Chinese text. Repos were not fetched. Not procedures.
 - **2026-12-14.** Argus, Jev, Pi plugins, and Hermes plugins are feed items [S46][S47][S48][S49] (https://x.com/GitTrend0x/status/2131909497148866800). Not procedures.
