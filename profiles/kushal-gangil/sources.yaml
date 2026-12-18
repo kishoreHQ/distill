@@ -942,3 +942,73 @@
   excerpt: Nearly 9 in 10 vibe coders are solopreneurs
   original: true
   confidence: high
+- id: S94
+  url: "https://x.com/techyoutbe/status/2133492260293709999"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "He reacts to a GPT-6.3 ASTRA demo that predicted the number on a die hidden underneath a cup by analyzing its movement. Someone else's demo. He does not say he built ASTRA. Not a named-product MRR. The collection was capped at 50. Not promoted."
+  excerpt: "GPT-6.3 ASTRA correctly predicted the number on a die hidden underneath a cup"
+  original: true
+  confidence: high
+- id: S95
+  url: "https://x.com/techyoutbe/status/2133626696574370240"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "He says he published 125+ tech ebooks for free and made close to $9.9K with about 50K sales/downloads. That figure is his. It is ebook sales, not a named-product MRR. The collection was capped at 50. Not promoted."
+  excerpt: "made close to $9.9K with ~50K sales/downloads"
+  original: true
+  confidence: high
+- id: S96
+  url: "https://x.com/techyoutbe/status/2133507361025536323"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "He says $1,000+ and 5,498 downloads this month so far on his visual guides. Those counts are his. Guide sales, not a named-product MRR. The stored text cuts off at the guide list. The collection was capped at 50. Not promoted."
+  excerpt: "$1,000+ and 5,498 downloads this month (Dec26) so far!"
+  original: true
+  confidence: high
+- id: S97
+  url: "https://x.com/techyoutbe/status/2133640685534453922"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "He offers a free visual-notes playbook for people who know VMware and are struggling with Nutanix. A free-copy promo. Not a named-product MRR. The page was not fetched. The collection was capped at 50. Not promoted."
+  excerpt: "Here's a FREE Visual Notes Playbook"
+  original: true
+  confidence: high
+- id: S98
+  url: "https://x.com/techyoutbe/status/2133630911313047967"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "After 15+ years in IT, he says knowing when to say no is underrated. Complete items in the post include not migrating every workload to Kubernetes, and not guaranteeing zero downtime without understanding application dependencies. The next item cuts off. The 15+ years matches experience already recorded. Not a named-product MRR. The collection was capped at 50. Not promoted."
+  excerpt: "knowing when to say NO."
+  original: true
+  confidence: high
+- id: S99
+  url: "https://x.com/techyoutbe/status/2133513477591609717"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "He says a video inspired him to try Skydive. A trial. He does not say he built Skydive. The collection was capped at 50. Not promoted."
+  excerpt: "This video inspired me to try Skydive"
+  original: true
+  confidence: high
+- id: S100
+  url: "https://x.com/techyoutbe/status/2133657740337885375"
+  author: "Kushal Gangil (Tech Fusionist)"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "He posts a line about a Skydive competitor in two days, for Pro, Max, and Ultra plans, including Android. The text does not say he built it. The collection was capped at 50. Not promoted."
+  excerpt: "Skydive competitor in just 2 days"
+  original: true
+  confidence: high

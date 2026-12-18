@@ -391,3 +391,53 @@
   excerpt: "Domain Driven Design and OOP"
   original: true
   confidence: high
+- id: S39
+  url: "https://x.com/wojakcodes/status/2133613975049007556"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "He says he gave his spare Antigravity Pro account to his girlfriend and that in a week she built a small personal platform to teach herself Japanese, an AI reel generator using random templates on github, and a cmd tool to offload some light GPU work on Kaggle. Those builds are hers. The sentence cuts off at the. No legal name. He does not say he built them. Not promoted."
+  excerpt: "gave my spare Antigravity Pro account to my girlfriend"
+  original: true
+  confidence: high
+- id: S40
+  url: "https://x.com/wojakcodes/status/2133633462930379228"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "He says the first thing after downloading a vibe-coded project is to ask an AI agent to optimize it for your hardware, and that one prompt made Claude speed a popular AI video generation template up 5X for him. He does not say he built the template. No legal name. Not promoted."
+  excerpt: "Claude made a popular AI video generation template 5X faster for me."
+  original: true
+  confidence: high
+- id: S41
+  url: "https://x.com/wojakcodes/status/2133612632179663282"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "He calls himself a software engineer while describing enjoyment at non-tech friends using AI to build random things. A self-description. It is not a legal name and not a product he says he built. Not promoted."
+  excerpt: "as a software engineer, I feel a certain enjoyment"
+  original: true
+  confidence: high
+- id: S42
+  url: "https://x.com/wojakcodes/status/2133618806056706469"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "He says the Hedra team found 3 attention heads out of 2,800, tweaked them, and improved how the model follows instructions, with no retraining. He calls it cool work from the team. He does not say he did that work. No legal name. Not promoted."
+  excerpt: "Pretty cool work from the team."
+  original: true
+  confidence: high
+- id: S43
+  url: "https://x.com/wojakcodes/status/2133406134363202014"
+  author: "Wojak Codes (pseudonymous)"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "A reply says AI is most helpful for people who have the taste and understanding to complete the last 5-10 percent, with or without AI. A restatement of his earlier line. No legal name and no product he says he built. Not promoted."
+  excerpt: "complete the last 5-10% (with or without AI)"
+  original: true
+  confidence: high

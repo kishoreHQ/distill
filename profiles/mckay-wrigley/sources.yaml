@@ -438,3 +438,23 @@
   excerpt: skydive is the *perfect* interface for a coordinator agent.
   original: true
   confidence: high
+- id: S45
+  url: https://x.com/mckaywrigley/status/2133358271524376971
+  author: Mckay Wrigley
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says for him Codex handles code-level verification and review, and Skydive acts as a stand-in for human QA. The parent was not fetched. That split is his. Not a procedure. The coordinator-interface line is not in this post and is not withdrawn.
+  excerpt: codex handles code level verification and review, skydive acts as stand-in for human qa
+  original: true
+  confidence: high
+- id: S46
+  url: https://x.com/mckaywrigley/status/2133406406212759600
+  author: Mckay Wrigley
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says Skydive has custom instructions you can set, in the settings tab in ChatGPT or Codex. The parent was not fetched. That is his. Not a procedure.
+  excerpt: skydive has custom instructions you can set
+  original: true
+  confidence: high

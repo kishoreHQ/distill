@@ -622,3 +622,43 @@
   excerpt: Confirmed 20x
   original: true
   confidence: medium
+- id: S63
+  url: https://x.com/AlexFinn/status/2133627517567414325
+  author: Alex Finn
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says he bought an M5 Ultra with 512gb memory because of talk about local models getting banned, states a $26,000 price, and says the only way to protect sovereignty is acquiring compute and saving model weights. He says he told people this in January when this Mac Studio cost $10,000. Those prices are his. No new ARR. The worst-it-will-ever-be line is not in this post.
+  excerpt: Bought the M5 Ultra with 512gb memory
+  original: true
+  confidence: high
+- id: S64
+  url: https://x.com/AlexFinn/status/2133368235294966096
+  author: Alex Finn
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He describes a ChatGPT Skydive use case that breaks down a football game in real time, including formations and the impact of plays, and imagines the same for a high school football tape, a baseball swing, and a chess match. He says it did it perfectly. That is his. No new ARR. The worst-it-will-ever-be line is not in this post.
+  excerpt: have Skydive in real time break down the tape
+  original: true
+  confidence: high
+- id: S65
+  url: https://x.com/AlexFinn/status/2133637327985705302
+  author: Alex Finn
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says he has M3 Ultras and finally has the set of 4. That hardware line is his. No new ARR.
+  excerpt: Have M3 Ultras. Finally have the set of 4
+  original: true
+  confidence: high
+- id: S66
+  url: https://x.com/AlexFinn/status/2133637139602817148
+  author: Alex Finn
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says from a dollar-per-gigabyte view the M5 Ultra is pretty comparable to the sparks, and that you cannot go wrong with either as long as you have compute. That comparison is his. The parent was not fetched. No new ARR. Not a purchasing procedure.
+  excerpt: the M5 ultra is pretty comparable to the sparks
+  original: true
+  confidence: high

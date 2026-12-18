@@ -495,3 +495,23 @@
   excerpt: sheru bhai simulator games have taken over
   original: true
   confidence: high
+- id: S50
+  url: "https://x.com/vatsal_sanghvi/status/2133525932812181796"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "He says being nice and being kind are two different things. A personal line. The post states no revenue figure and names no product he built. Not promoted."
+  excerpt: "being nice and being kind are two different things"
+  original: true
+  confidence: high
+- id: S51
+  url: "https://x.com/vatsal_sanghvi/status/2133640842535665778"
+  author: "Vatsal Sanghvi"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "He names claude, muse, and bot, says life is too short for a perfectly optimised existence, and says it is all about the lore, never the tokens. The posts.jsonl copy cuts off earlier. This excerpt is from the supplied read of the same post. Personal. No revenue figure. He does not name a product he built. Not promoted."
+  excerpt: "it is all about the lore, never the tokens"
+  original: true
+  confidence: high

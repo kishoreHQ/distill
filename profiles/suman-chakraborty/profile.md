@@ -8,7 +8,7 @@ other_identities: [https://www.linkedin.com/in/schakraborty007, http://topmate.i
 website:
 organization: Platform9 Systems
 role: Solutions Architect (per X bio and KubeCon India 2026 speaker bio)
-research_date: 2026-12-16
+research_date: 2026-12-18
 confidence: high
 account_type: person
 primary_domain: automation
@@ -26,12 +26,14 @@ status: partial
 - Confidence: high on identity; content depth partial.
 
 ## B. Expertise map
+- **2026-12-18.** Not promoted. Twenty-one older posts, back to 2024-11-19. A buildpacks talk is a session he says he is giving [S35] (https://x.com/itsmesumanc/status/1865743779845861403). These posts do not state a new role.
 - Primary: Kubernetes platform engineering / cloud-native operations (API server performance, multi-cluster add-ons, checkpointing, VMware migration) [S2][S3][S7][S8].
 - Secondary: AI infrastructure governance (MCP certification, AI cost governance with agentgateway) [S4][S5].
 - Credentials: CKA, CKS (renewed twice), MCPA [S5][S6].
 - Communities: CNCF India (KubeCon India, KCD Delhi, Cloud Native Kolkata), conference speaker.
 
 ## C. Core philosophy
+- **2026-12-18.** Before, an outage joke did not promote him [S34]. After, this window is deepen only, 21 posts back to 2024-11-19. He says he has a talk on simplifying MLOps operations with buildpacks [S35] (https://x.com/itsmesumanc/status/1865743779845861403). That matches the KubeCon India session already listed [S33]. He shares Amazon EKS Auto Mode and says it gives a dev and ml team more flexibility [S36] (https://x.com/itsmesumanc/status/1865097895017398280). He does not say he built it. The other rows are travel, greetings, and a community day. No sentence states a new role. Not promoted. [observed statement]
 - **2026-12-16.** Before, deepen rows were talk listings and he was not promoted [S33]. After, he jokes that Azure's other region is the fallback [S34]. No new principle. Not promoted.
 - **2026-12-15.** Before, a 2027 sandbox prediction did not promote him [S30]. After, two daily rows. He is waiting for an Azure patch for the outage [S31] (https://x.com/itsmesumanc/status/2132347619087425544). He says a WhatsApp outage is not just one person [S32] (https://x.com/itsmesumanc/status/2132345185166340303). Neither is a procedure. A deepen pass added 25 older posts, back to 2024-12-11. They are mostly links and KubeCon India listings, including his buildpacks session [S33] (https://x.com/itsmesumanc/status/1867653720491827387). The deepen is history and does not promote him. The sample is still talks and links, not a fuller verified essay. Research status stays partial. Not promoted. [observed statement]
 - **2026-12-12.** Before, a deepen back to 2024-12-14 was mostly links, and he was not promoted [S29]. After, no deepen. He predicts that in 2027 it works on my machine becomes it worked on the agent's sandbox [S30] (https://x.com/itsmesumanc/status/2131461076231536665). A prediction, not a playbook. The other row says learning Linux is a must. Not promoted. Research status stays partial. [observed statement]
@@ -47,6 +49,7 @@ status: partial
 - Little opinion content on X; mostly event announcements, certifications, news shares, and some personal/national commentary. Operational philosophy inferred from talk abstracts: move beyond defaults, measure (audit logs, latency metrics) before tuning [S2]. Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-18.** buildpacks, in a talk he says he is giving [S35] (https://x.com/itsmesumanc/status/1865743779845861403). Amazon EKS Auto Mode is a feature he comments on [S36] (https://x.com/itsmesumanc/status/1865097895017398280).
 - **Tools, 2026-12-16.** An outage joke, not a design [S34].
 - **Tools, 2026-12-15.** No new tool he says he built. Daily rows are an Azure wait [S31] and a WhatsApp line [S32]. The deepen names a buildpacks session at KubeCon India [S33] (https://x.com/itsmesumanc/status/1867653720491827387). History. Not a method. Not promoted.
 - **Tools, 2026-12-11.** Kine is a link, not a tool he says he built [S29] (https://x.com/itsmesumanc/status/1870813210938614254). The daily row is a headline [S28] (https://x.com/itsmesumanc/status/2130570214614106528).
@@ -113,6 +116,7 @@ status: partial
 - Board eligibility: automation (infra/platform ops). Not creator/startup/master (insufficient evidence).
 
 ## I. Profile evolution
+- **2026-12-18.** Still partial. Not promoted. Deepen only, back to 2024-11-19. The buildpacks sentence is a talk [S35] (https://x.com/itsmesumanc/status/1865743779845861403). No new role.
 - **2026-12-16.** Still partial. One outage joke [S34].
 - **2026-12-15.** Before, a sandbox prediction, not promoted [S30]. After, daily rows are outage quips [S31][S32]. Deepen back to 2024-12-11 is links and a KubeCon India buildpacks listing [S33] (https://x.com/itsmesumanc/status/1867653720491827387). The deepen is history and does not promote him. Research status stays partial.
 - **2026-12-12.** Before, links, not promoted [S29]. After, a 2027 sandbox prediction [S30] (https://x.com/itsmesumanc/status/2131461076231536665). Not promoted.
@@ -130,6 +134,7 @@ status: partial
 - **2026-11-28.** Two short replies, a health note to a community member (https://x.com/itsmesumanc/status/2126363594455671170) and a congratulations. No section A–H change. Research status stays partial.
 
 ## Changelog
+- **2026-12-18.** Not promoted. Deepen only, 21 posts back to 2024-11-19. A talk on simplifying MLOps with buildpacks [S35] (https://x.com/itsmesumanc/status/1865743779845861403). EKS Auto Mode is a share [S36] (https://x.com/itsmesumanc/status/1865097895017398280). No new role in these words.
 - **2026-12-16.** Not promoted. Azure fallback joke during an outage [S34] (https://x.com/itsmesumanc/status/2132698737403380222). No new role.
 - **2026-12-15.** Not promoted. Azure patch wait [S31] (https://x.com/itsmesumanc/status/2132347619087425544). WhatsApp line [S32] (https://x.com/itsmesumanc/status/2132345185166340303). Deepen is history back to 2024-12-11, mostly links and a buildpacks talk listing [S33] (https://x.com/itsmesumanc/status/1867653720491827387). Research status stays partial.
 - **2026-12-12.** Sandbox prediction, not a playbook [S30] (https://x.com/itsmesumanc/status/2131461076231536665). Not promoted.

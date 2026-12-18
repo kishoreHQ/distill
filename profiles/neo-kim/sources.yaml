@@ -810,3 +810,53 @@
   excerpt: formally verified core OpenSSL client paths
   original: true
   confidence: high
+- id: S81
+  url: https://x.com/systemdesignone/status/2133556765442617563
+  author: Neo Kim
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He posts a list titled system design in 99 lines. The visible items name DNS, REST, indexes, GraphQL, RBAC, and WebRTC, and the text cuts off at item 7. This file does not expand the list into steps. It is a list, not a method. The DevOps-only line is not in this post.
+  excerpt: "System design in 99 lines (save now):"
+  original: true
+  confidence: high
+- id: S82
+  url: https://x.com/systemdesignone/status/2133439766792220867
+  author: Neo Kim
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says AI does not need humans to train other AI models anymore. He says Sabi gave Noema-1.5 two GPUs and two hours to make Qwen hallucinate less, and that it trained Qwen on its own. The factual-accuracy sentence cuts off. He does not say he built Sabi or Noema. Those figures are his summary. The DevOps-only line is not in this post.
+  excerpt: "Sabi gave its new model, Noema-1.5, just 2 GPUs and 2 hours"
+  original: true
+  confidence: high
+- id: S83
+  url: https://x.com/systemdesignone/status/2133640354175832296
+  author: Neo Kim
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says he would rather pay per token than keep GPUs running just in case. That preference is his. The parent was not fetched. The DevOps-only line is not restated.
+  excerpt: I'd rather pay per token than keep GPUs running just in case.
+  original: true
+  confidence: medium
+- id: S84
+  url: https://x.com/systemdesignone/status/2133640665859035194
+  author: Neo Kim
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says Parasail launched Elastic Endpoints and that early AI startups building on open models can apply for up to $50K in credits. That credit line is Parasail's, as he writes it. He does not say he built Parasail. Not his revenue. The post cuts off at without. The DevOps-only line is not in this post.
+  excerpt: can apply for up to $50K in credits.
+  original: true
+  confidence: high
+- id: S85
+  url: https://x.com/systemdesignone/status/2133439133741912357
+  author: Neo Kim
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says giving AI its own GPU budget for research is a crazy concept. That reaction is his. He does not say he built the model. The DevOps-only line is not restated.
+  excerpt: Giving AI its own GPU budget for research is a crazy concept in itself.
+  original: true
+  confidence: medium

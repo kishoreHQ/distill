@@ -276,3 +276,13 @@ Goldie's $39 sale is not an opportunity [julian-goldie S121]. The no-income line
 - **Skydive as coordinator.** Wrigley has it drive a Codex session [mckay-wrigley S44]. Theo calls it unbelievably cool [theo-browne S136]. Finn's 20x stopwatch reply reads as a joke [alex-finn S62]. Not a benchmark.
 - **T3 Code sqlite.** Databases of 100gb and up take more than 5 minutes to migrate, his timing [theo-browne S137]. Capped at 50. Not a telemetry settlement.
 - **Feed items.** rusty-teams and a Jev roundup [gittrend S56] [gittrend S57]. EditHere and DeepSeek-OCR 2 [x-githubprojects S91] [x-githubprojects S92]. Repos were not fetched. Not procedures.
+
+## 2026-12-18 names
+
+- **Perplexity coding agent.** 80% of first-week-of-December PRs, a 3.7x merged-PR rise, and a Code Mode rewrite, his figures [aravind-srinivas S135] [aravind-srinivas S136]. A same-model harness blog was not fetched [aravind-srinivas S137]. Employer product. Not a procedure.
+- **Director.** Ondrej says it made every other AI agent obsolete [david-ondrej S72]. That ranking is his. The never-says-no ad is not withdrawn.
+- **M5 Ultra.** 512gb, and a $26,000 price, his [alex-finn S63]. Local weights as sovereignty. Not a buying guide.
+- **Skydive as QA.** Codex reviews code and Skydive stands in for human QA [mckay-wrigley S45]. Saini says a reCAPTCHA check passed [akshay-saini S35]. Those claims are theirs. Not a method.
+- **Yado.** An extra YADOLOVE discount states no amount [tw93 S109]. An unnamed multi-agent coding tool is still incubating [tw93 S112]. Not a Mole CLI list price. The free CLI is not withdrawn.
+- **T3 Code throughput.** Overtaken OpenRouter for raw token throughput, and $0 off those tokens, his figures [theo-browne S140] [theo-browne S141]. Capped at 50. Not a telemetry settlement.
+- **Feed items.** hermes-workstation-os [gittrend S58]. LedFx and AgentOps [x-githubprojects S93] [x-githubprojects S94]. Repos were not fetched. Not procedures.

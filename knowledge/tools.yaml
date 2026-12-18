@@ -866,3 +866,37 @@
   evidence:
   - profile: gittrend
     source: S56
+- name: Perplexity coding agent
+  note: "Srinivas says Perplexity is now a coding agent. In the first week of December, 80% of PRs were created with Perplexity, and merged PRs grew 3.7x over six months, his figures [aravind-srinivas S135]. They rewrote the harness in Code Mode [aravind-srinivas S136]. Employer product. Not a procedure. The blog was not fetched [aravind-srinivas S137]."
+  evidence:
+  - profile: aravind-srinivas
+    source: S135
+  - profile: aravind-srinivas
+    source: S136
+  - profile: aravind-srinivas
+    source: S137
+- name: M5 Ultra local compute
+  note: "Finn says he bought an M5 Ultra with 512gb memory and states a $26,000 price, because local weights are how he would protect sovereignty if models are limited [alex-finn S63]. That price is his. Not a buying guide."
+  evidence:
+  - profile: alex-finn
+    source: S63
+- name: Director agent
+  note: "Ondrej says Director made every other AI agent obsolete, and that it is open-source and free [david-ondrej S72]. That ranking is his. The never-says-no ad is not withdrawn."
+  evidence:
+  - profile: david-ondrej
+    source: S72
+- name: Hermes workstation feed
+  note: "An aggregator day list leads with CoeusInstitute/hermes-workstation-os [gittrend S58]. The repo was not fetched. A feed item, not a procedure."
+  evidence:
+  - profile: gittrend
+    source: S58
+- name: LedFx
+  note: "An aggregator post says LedFx turns audio into real-time effects across LED strips [x-githubprojects S93]. The repo was not fetched. A feed item, not a procedure."
+  evidence:
+  - profile: x-githubprojects
+    source: S93
+- name: AgentOps
+  note: "An aggregator post calls AgentOps an open-source Python SDK [x-githubprojects S94]. The repo was not fetched. A feed item, not a procedure."
+  evidence:
+  - profile: x-githubprojects
+    source: S94

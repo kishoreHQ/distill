@@ -8,7 +8,7 @@ other_identities: [https://github.com/Shubhamsaboo, https://www.theunwindai.com]
 website: https://www.theunwindai.com
 organization: Google Cloud
 role: Senior AI Product Manager (self-described on X and GitHub)
-research_date: 2026-12-17
+research_date: 2026-12-18
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -25,6 +25,7 @@ status: verified
 - Confidence high.
 
 ## B. Expertise map
+- **2026-12-18.** Current focus is Google's shipping pace, his line [S88] (https://x.com/Saboo_Shubham_/status/2133448804984832113), and Gemini 4 Neon to the top on taste, quality and Vibes [S89] (https://x.com/Saboo_Shubham_/status/2133636585136754815). A reply says build something that gets better as the models improve [S90]. Before, the ship list was Gemini Decision 2, Antigravity, Lyria 4, and Duplex 1 [S85][S86]. The solved line and Duplex 1 are not restated.
 - **2026-12-17.** The ship list is Gemini Decision 2, Antigravity for Workspace accounts, and Lyria 4 [S85] (https://x.com/Saboo_Shubham_/status/2133094779994968458). Gemini Live Duplex 1 sees, listens, and talks at once [S86] (https://x.com/Saboo_Shubham_/status/2133311810283684099).
 - **2026-12-16.** Lyria 4 and Antigravity for Workspace, his employer's announcements [S83][S84].
 - **2026-12-15.** A skill card updates in two clicks he names, and the label sentence cuts off [S79]. Employer support replies. The /swarms line is not restated.
@@ -37,6 +38,7 @@ status: verified
 - **Projects:** awesome-llm-apps, Unwind AI, Kaggle agents course (Google) [S2][S4][S12].
 
 ## C. Core philosophy
+- **2026-12-18.** Before, the solved line was not restated, and the new lines were a ship list [S85] and Gemini Live Duplex 1 [S86]. After, the solved line is still not restated and is not withdrawn. Duplex 1 is not restated and is not withdrawn. He says Google is operating at a different level, the pace is insane, and the team is shipping like it's day one [S88] (https://x.com/Saboo_Shubham_/status/2133448804984832113). He says Gemini 4 Neon to the top on taste, quality and Vibes [S89] (https://x.com/Saboo_Shubham_/status/2133636585136754815). A reply says build something that gets better as the models and intelligence improve [S90] (https://x.com/Saboo_Shubham_/status/2133456823793660174). The parent was not fetched. That is his line, not a procedure. A reply says coding agents need no skills anymore [S91] (https://x.com/Saboo_Shubham_/status/2133617233599594953). The parent was not fetched, so that reading is uncertain. It does not withdraw skills he named earlier. [observed statement]
 - **2026-12-17.** Before, the solved line was not restated [S84]. After, it is still not restated. The new lines are a ship list [S85] and a full-duplex voice model [S86]. [observed statement]
 - **2026-12-16.** Before, a Neon orchestrator with /swarms was all you need, and the solved line was not restated [S77]. After, he does not restate the solved line. He says Lyria 4 is awesome and points at the Gemini API [S83] (https://x.com/Saboo_Shubham_/status/2132909971142844525). He says Google Antigravity is available for Workspace users and that you buy the subscription, with no Google Cloud setup [S84] (https://x.com/Saboo_Shubham_/status/2132989285221732437). Employer product. Not a forecast. [observed statement]
 - **2026-12-15.** Before, a Gemini 4 Neon orchestrator with agent /swarms was all you need [S77]. Transcribe prices were not restated. After, the /swarms line is not restated and is not withdrawn. Transcribe prices are not restated. The solved-software line is not restated and is not withdrawn. A reply says a skill updates in two clicks: the button on the skill card says Create skill, then choose Update, and nothing is saved until Update [S79] (https://x.com/Saboo_Shubham_/status/2132534960288645134). The label sentence cuts off. That is what he stated, not a procedure copied here. He says they are improving constantly and shipping [S80] (https://x.com/Saboo_Shubham_/status/2132349419244998919). A repro reply points at an image, and the image was not read [S81] (https://x.com/Saboo_Shubham_/status/2132541844181651827). He asks people to send a DM [S82] (https://x.com/Saboo_Shubham_/status/2132345278472868208). Employer support replies. [observed statement]
@@ -64,6 +66,8 @@ status: verified
 - **Product:** good AI PMs pick the right problem, ship demos, explain failure modes [S11].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-18.** Gemini 4 Neon, his ranking on taste, quality, and Vibes [S89] (https://x.com/Saboo_Shubham_/status/2133636585136754815). Employer product. Duplex 1 is not restated and is not withdrawn. The solved line is not restated and is not withdrawn.
+- **Voice, 2026-12-18.** The pace is insane, and the team is shipping like it's day one [S88] (https://x.com/Saboo_Shubham_/status/2133448804984832113). Build something that gets better as the models and intelligence improve [S90] (https://x.com/Saboo_Shubham_/status/2133456823793660174).
 - **Tools, 2026-12-17.** Gemini Decision 2, Antigravity for Workspace, Lyria 4 [S85]. Gemini Live Duplex 1 [S86]. An 8.5 percent TTFT cut is a quoted Antigravity claim [S87] (https://x.com/Saboo_Shubham_/status/2133041909279211522). The page was not fetched. Not a procedure.
 - **Tools, 2026-12-16.** Antigravity for Workspace, buy the subscription, his line [S84] (https://x.com/Saboo_Shubham_/status/2132989285221732437). The solved line is not restated and is not withdrawn.
 - **Tools, 2026-12-15.** A skill card updates in two clicks he names: the button says Create skill, then choose Update [S79] (https://x.com/Saboo_Shubham_/status/2132534960288645134). The label sentence cuts off. Not a procedure copied here. Employer product. The /swarms line is not restated.
@@ -146,6 +150,7 @@ status: verified
 - **Note:** some posts repeat others' claims (e.g. star counts of third-party repos) — don't treat as verified.
 
 ## H. Practical applications for Kishore
+- **2026-12-18.** The shipping-pace line [S88] (https://x.com/Saboo_Shubham_/status/2133448804984832113) and the Neon ranking [S89] (https://x.com/Saboo_Shubham_/status/2133636585136754815) are his employer's. They are not a runbook. The build-something reply [S90] (https://x.com/Saboo_Shubham_/status/2133456823793660174) is not a procedure. The solved line and Duplex 1 are not restated and are not withdrawn. A no-skills reply is uncertain because the parent was not fetched [S91] (https://x.com/Saboo_Shubham_/status/2133617233599594953), and it is not a reason to drop a skill file.
 - **2026-12-16.** Before, the solved line was not restated [S77]. After, it is still not restated and is not withdrawn. Antigravity is a Workspace subscription, his announcement [S84]. Not a plan to copy as income.
 - **2026-12-15.** The two clicks he named [S79] are not a procedure copied here. The /swarms line [S77] is not restated and is not withdrawn. Transcribe prices are not restated.
 - **2026-12-14.** The swarms line is his employer's product [S77]. It is not a runbook.
@@ -167,6 +172,7 @@ status: verified
 - **Board eligibility:** ai-engineering (agent patterns), automation (agent company), creator (OSS + newsletter distribution). Not startup (no disclosed revenue business).
 
 ## I. Profile evolution
+- **2026-12-18.** Before, a ship list and Duplex 1 [S85][S86]. The solved line was not restated. After, the solved line is still not restated and is not withdrawn. Duplex 1 is not restated and is not withdrawn. The new lines are shipping pace [S88] and Gemini 4 Neon on taste, quality, and Vibes [S89] (https://x.com/Saboo_Shubham_/status/2133636585136754815).
 - **2026-12-17.** Ship list and Duplex 1 [S85] [S86]. The solved line is not restated.
 - **2026-12-16.** Before, /swarms was all you need [S77]. After, the new lines are Lyria 4 and Antigravity for Workspace [S83][S84]. The solved line is not withdrawn.
 - **2026-12-15.** Before, Neon with /swarms was all you need [S77]. After, that line is not restated and is not withdrawn. A skill updates in two clicks he names, and the label sentence cuts off [S79] (https://x.com/Saboo_Shubham_/status/2132534960288645134). The solved line is not restated and is not withdrawn. Transcribe prices are not restated.
@@ -195,6 +201,7 @@ status: verified
 - **2026-11-29.** Before, he said two prompts in Antigravity nearly solved video editing [S18]. After, he points at Scarlet, an open-source editor he did not claim to build, driven from Antigravity [S21]. [S18] is not withdrawn. No new usage percentage.
 
 ## Changelog
+- **2026-12-18.** Google's pace is insane and the team is shipping like day one, his line [S88] (https://x.com/Saboo_Shubham_/status/2133448804984832113). Gemini 4 Neon to the top on taste, quality and Vibes [S89] (https://x.com/Saboo_Shubham_/status/2133636585136754815). Build something that gets better as the models and intelligence improve [S90] (https://x.com/Saboo_Shubham_/status/2133456823793660174). The parent was not fetched. A no-skills reply is uncertain, parent not fetched [S91] (https://x.com/Saboo_Shubham_/status/2133617233599594953). The solved line and Duplex 1 are not restated and are not withdrawn. Not a procedure.
 - **2026-12-17.** Gemini Decision 2, Antigravity for Workspace, and Lyria 4, his ship list [S85] (https://x.com/Saboo_Shubham_/status/2133094779994968458). Gemini Live Duplex 1 sees, listens, and talks at once [S86] (https://x.com/Saboo_Shubham_/status/2133311810283684099). An 8.5 percent TTFT cut is quoted [S87]. The solved line is not restated.
 - **2026-12-16.** Lyria 4, his promo [S83] (https://x.com/Saboo_Shubham_/status/2132909971142844525). Antigravity is available for Workspace users, buy the subscription [S84] (https://x.com/Saboo_Shubham_/status/2132989285221732437). The solved line is not restated and is not withdrawn.
 - **2026-12-15.** Skill card: the button says Create skill, then choose Update, and the label sentence cuts off [S79] (https://x.com/Saboo_Shubham_/status/2132534960288645134). That is what he stated, not a procedure copied here. Improving and shipping [S80] (https://x.com/Saboo_Shubham_/status/2132349419244998919). A repro image was not read [S81] (https://x.com/Saboo_Shubham_/status/2132541844181651827). DM offer [S82] (https://x.com/Saboo_Shubham_/status/2132345278472868208). Employer support. The solved line and the /swarms line are not restated and are not withdrawn. Transcribe prices are not restated.

@@ -872,3 +872,43 @@
   excerpt: mean time to first token (TTFT)
   original: true
   confidence: high
+- id: S88
+  url: https://x.com/Saboo_Shubham_/status/2133448804984832113
+  author: Shubham Saboo
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says Google is operating at a different level, the pace is insane, and the team is shipping like it is day one. That is his. Employer. The solved line and Duplex 1 are not in this post.
+  excerpt: The pace is INSANE and the team is shipping like it's day one.
+  original: true
+  confidence: high
+- id: S89
+  url: https://x.com/Saboo_Shubham_/status/2133636585136754815
+  author: Shubham Saboo
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says they need to ship more, and Gemini 4 Neon to the top on taste, quality and Vibes. That ranking is his. Employer product. Duplex 1 is not restated.
+  excerpt: Gemini 4 Neon to the top on taste, quality and Vibes.
+  original: true
+  confidence: high
+- id: S90
+  url: https://x.com/Saboo_Shubham_/status/2133456823793660174
+  author: Shubham Saboo
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says to build something that gets better as the models and intelligence improve. The parent was not fetched. That is his line. Not a procedure. The solved line is not in this post.
+  excerpt: Build something that gets better as the models and intelligence improve.
+  original: true
+  confidence: high
+- id: S91
+  url: https://x.com/Saboo_Shubham_/status/2133617233599594953
+  author: Shubham Saboo
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says coding agents need no skills anymore. The parent was not fetched, so what changed is uncertain. Not a procedure and not a withdrawal of skills he previously named.
+  excerpt: Seems like your coding agents need no skills anymore.
+  original: true
+  confidence: high

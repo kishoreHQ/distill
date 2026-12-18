@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/navtoor]
 website: https://linktr.ee/navtoor
 organization:
 role: AI content creator (self-described; sponsorships)
-research_date: 2026-12-17
+research_date: 2026-12-18
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -25,12 +25,14 @@ status: verified
 - No website, company, GitHub or long-form found; real-world identity beyond the handle not verified. Treated as a creator account (person), confidence medium.
 
 ## B. Expertise map
+- **2026-12-18.** A Bezos fundraising post is a retelling [S53]. The first-person line is a texted intern and no new app [S54].
 - **2026-12-17.** He describes Cosmo as a phone rather than another app [S52] (https://x.com/heynavtoor/status/2133260379950289108). The page was not fetched. He does not say in this sentence that he built it.
 - **Primary:** fast audience growth on X with AI-tool and business-history content; sponsorship monetization [S1][S2][S3].
 - **Formats:** narrative hooks ("In 2006, Yahoo offered…"), "free tool beats paid SaaS", pain-first workflow hooks, numbered lists [S3][S4][S5][S6].
 - No evidence of building products or technical systems.
 
 ## C. Core philosophy
+- **2026-12-18.** Before, he described Cosmo as a phone, and a price retelling was not his revenue [S52]. After, a 1995 Bezos fundraising story says about 60 investors, roughly $50,000 each, and $1 million to keep Amazon growing [S53] (https://x.com/heynavtoor/status/2133563199014453608). The text cuts off. Those figures are the retelling, not his revenue. A reply says using your own product is the best proof [S55] (https://x.com/heynavtoor/status/2133555479725109702). That stance is his. He says he handed an intern the inbox, meeting briefs, receipts, and unused subscriptions, that he texts it, and that there is no new app [S54] (https://x.com/heynavtoor/status/2133671012533449056). Inbox first was his move [S56] (https://x.com/heynavtoor/status/2133671090144846227). The other long posts are retellings or descriptions of other people's products. He does not say he built them. They are not his revenue. [observed statement]
 - **2026-12-16.** Before, the profile's business stories were retellings. After, the new long posts are again retellings (Facebook, Nvidia, GeoCities). He describes Maxfusion as one API key, hundreds of models, and no subscription, and he says Maxfusion claims a lower price [S51] (https://x.com/heynavtoor/status/2132900606058824122). He does not say he built it. A $10K credit line is the company's, as he writes it. Not a forecast. [observed statement]
 - **2026-12-15.** Before, he retold company figures that were not his revenue [S45]. After, a post states that 1 in 8 regular users has sent their AI agent a heart, that agents send 3 of every 4 reactions, and that 2 in 3 self-built agents active in November were created after Grok Bot launched [S46] (https://x.com/heynavtoor/status/2132574881497878788). Those ratios are the post's. The linked page was not fetched. A reply says people kept building their own [S47] (https://x.com/heynavtoor/status/2132576026203246647). Other posts retell Musk, Thiel, and Ring stories [S48][S49][S50] (https://x.com/heynavtoor/status/2132494581770203495). Those are retellings, not his revenue. [observed statement]
 - **2026-12-13.** Three long posts retell a buyer who was refused. He says Ross Perot tried to buy Microsoft and states that Microsoft is worth about $3.27 trillion [S45] (https://x.com/heynavtoor/status/2131766289387737378). Sibling posts do the same for Apple and Nvidia. Those figures are his sentences. Not his revenue. [observed statement]
@@ -51,6 +53,7 @@ status: verified
 - Only content strategy can be inferred (our interpretation): storytelling + practical free tools + consistency. One early prompting opinion: don't have AI write its own prompts [S7].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-18.** Using your own product is the best proof, his reply [S55] (https://x.com/heynavtoor/status/2133555479725109702). Inbox first, his move [S56] (https://x.com/heynavtoor/status/2133671090144846227). No new tool he says he built. The Bezos dollars are a retelling [S53].
 - **Tools, 2026-12-16.** Maxfusion, one API key, his description of their offer [S51] (https://x.com/heynavtoor/status/2132900606058824122). He does not say he built it.
 - **Tools, 2026-12-15.** No new tool he says he built. The ratios are the post's [S46] (https://x.com/heynavtoor/status/2132574881497878788). The linked page was not fetched. Musk, Thiel, and Ring posts are retellings [S48][S49][S50].
 - **Tools, 2026-12-13.** No new tool. The posts are historical retellings [S45] (https://x.com/heynavtoor/status/2131766289387737378).
@@ -114,6 +117,7 @@ status: verified
 - **Conflicts:** paid partnerships — tool recommendations may be sponsored [S2].
 
 ## H. Practical applications for Kishore
+- **2026-12-18.** The Bezos dollars [S53] (https://x.com/heynavtoor/status/2133563199014453608) are a retelling, not his revenue and not a target. The intern list [S54] (https://x.com/heynavtoor/status/2133671012533449056) is his account. It is not a runbook. Using your own product is the best proof, his reply [S55].
 - **2026-12-16.** The post is a launch description, not evidence he owns the product [S51]. Not a target.
 - **2026-12-15.** The heart and agent ratios [S46] (https://x.com/heynavtoor/status/2132574881497878788) are the post's. The linked page was not fetched. The dollar figures in the Musk, Thiel, and Ring retellings are not his [S48][S49][S50].
 - **2026-12-11.** The CI line [S42] (https://x.com/heynavtoor/status/2131058798995685382) is a relay. Do not treat the deal retellings as his revenue.
@@ -130,6 +134,7 @@ status: verified
 - **Board eligibility:** creator only (format case study). Not a source of technical or business advice.
 
 ## I. Profile evolution
+- **2026-12-18.** Before, Cosmo was a phone in his sentence [S52]. After, the Bezos story is a retelling, not his revenue [S53] (https://x.com/heynavtoor/status/2133563199014453608). The stance that is his is that using your own product is the best proof [S55] (https://x.com/heynavtoor/status/2133555479725109702).
 - **2026-12-17.** Cosmo is a phone, his sentence [S52]. A GitHub acquisition retelling is history, not his revenue.
 - **2026-12-16.** The new product name is Maxfusion, described in the third person [S51].
 - **2026-12-15.** Before, company figures that were not his revenue [S45]. After, the heart and agent ratios are the post's, and the linked page was not fetched [S46] (https://x.com/heynavtoor/status/2132574881497878788). Musk, Thiel, and Ring posts are retellings [S48][S49][S50].
@@ -155,6 +160,7 @@ status: verified
 - **2026-11-29.** No change to the audience-building lines already in the profile. The new material is a medical-model pointer [S14] and valuation stories [S15]. The dollar figures are not audited here.
 
 ## Changelog
+- **2026-12-18.** A Bezos fundraising retelling, roughly $50,000 each and $1 million for Amazon, not his revenue [S53] (https://x.com/heynavtoor/status/2133563199014453608). Using your own product is the best proof, his reply [S55] (https://x.com/heynavtoor/status/2133555479725109702). He texts an intern the inbox and the chores, no new app [S54] (https://x.com/heynavtoor/status/2133671012533449056). Inbox first was his move [S56] (https://x.com/heynavtoor/status/2133671090144846227). Not a runbook.
 - **2026-12-17.** Cosmo is a phone, not another app, his sentence [S52] (https://x.com/heynavtoor/status/2133260379950289108). The page was not fetched. He does not say in this sentence that he built it. A GitHub price retelling is history, not his revenue.
 - **2026-12-16.** Maxfusion is one API key and no subscription, his description of their offer [S51] (https://x.com/heynavtoor/status/2132900606058824122). He does not say he built it. Not a forecast.
 - **2026-12-15.** 1 in 8, 3 of every 4, and 2 in 3 are the post's ratios [S46] (https://x.com/heynavtoor/status/2132574881497878788). The linked page was not fetched. People kept building their own [S47] (https://x.com/heynavtoor/status/2132576026203246647). Musk, Thiel, and Ring stories are retellings, not his revenue [S48][S49][S50] (https://x.com/heynavtoor/status/2132494581770203495).

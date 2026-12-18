@@ -4,9 +4,9 @@
  "x_user_id": "63066473",
  "display_name": "Arnav Gupta",
  "research_status": "partial",
- "posts_read": 660,
+ "posts_read": 671,
  "posts_read_note": "state/sync.json in the extra bundle reports 200 X posts read. The archive did not include those posts. posts.jsonl keeps those evidence-quote rows (null metrics) and now also holds official public X rows appended on 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-29, and 2026-11-30. posts_read is the number of rows in this file, not that missing 200. A 2026-11-28 official read added later rows. A deepen pass that day returned no older posts. He is not promoted on that basis. A 2026-12-02 official read added daily rows and 25 older posts back to 2018-12-14. posts_read is the number of rows in this file, not that missing 200. He is not promoted. The Meta-versus-Railway gap stays open. A 2026-12-08 official read added 4 rows (4 daily, 0 deepen). A 2026-12-09 official read added 63 rows (38 daily, 25 deepen). A 2026-12-11 official read added 50 rows (50 daily, 0 deepen). A 2026-12-12 official read added 27 rows (27 daily, 0 deepen). A 2026-12-13 official read added 10 rows (10 daily, 0 deepen). posts_read is the number of rows in this file, not that missing 200. He is not promoted. The Meta-versus-Railway gap stays open. A 2026-12-14 official read added 43 rows (18 daily, 25 deepen back to 2018-12-03). posts_read is the number of rows in this file, not the missing 200. He is not promoted. The Meta gap stays open.",
- "posts_in_repo": 660,
+ "posts_in_repo": 671,
  "posts_by_band": {
   "0-6mo": 100,
   "6-24mo": 50,
@@ -56,11 +56,13 @@
   "refresh_2026_12_16_daily": 14,
   "refresh_2026_12_16_deepen": 0,
   "refresh_2026_12_17_daily": 29,
-  "refresh_2026_12_17_deepen": 25
+  "refresh_2026_12_17_deepen": 25,
+  "refresh_2026_12_18_daily": 11,
+  "refresh_2026_12_18_deepen": 0
  },
  "longform_fetched": 49,
- "sources_count": 268,
- "last_post_id": "2133315843127959790",
+ "sources_count": 272,
+ "last_post_id": "2133688940121006240",
  "researched_at": "2026-11-22T10:53:00Z",
  "limitations": [
   "Full post metadata was not in extra/arnav-gupta. posts.jsonl holds short evidence quotes only, and metrics are null.",
@@ -90,7 +92,8 @@
   "2026-12-14 append is a date window, not a full timeline. Added 43 (18 daily, 25 deepen); 0 collected ids were already in the file.",
   "2026-12-15 append is a date window, not a full timeline. Added 19 (19 daily, 0 deepen); 0 collected ids were already in the file.",
   "2026-12-16 append is a date window, not a full timeline. Added 14 (14 daily, 0 deepen); 0 collected ids were already in the file.",
-  "2026-12-17 append is a date window, not a full timeline. Added 54 (29 daily, 25 deepen); 0 collected ids were already in the file. The collection was capped at 50."
+  "2026-12-17 append is a date window, not a full timeline. Added 54 (29 daily, 25 deepen); 0 collected ids were already in the file. The collection was capped at 50.",
+  "2026-12-18 append is a date window, not a full timeline. Added 11 (11 daily, 0 deepen); 0 collected ids were already in the file."
  ],
  "completeness": {
   "identity": {
@@ -99,7 +102,7 @@
   },
   "source_coverage": {
    "score": 1,
-   "reason": "2026-11-25 added a real post sample. The original 200-post file is still absent, and YouTube lines still lack speaker labels. posts_read is 660 after the 2026-12-17 window."
+   "reason": "2026-11-25 added a real post sample. The original 200-post file is still absent, and YouTube lines still lack speaker labels. posts_read is 671 after the 2026-12-18 window."
   },
   "expertise": {
    "score": 2,
@@ -132,10 +135,10 @@
  },
  "converted_from": "extra/arnav-gupta",
  "companion_agent_id_in_source": "65a2e109-1c74-48c6-9800-5d094624c125",
- "last_refresh": "2026-12-17T00:27:03.367Z",
- "last_refresh_note": "Official public X read supplied for 2026-12-17. Window 2026-12-15T22:12:00Z to 2026-12-17T00:27:03.367Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 452 rows in the supplied archive. No handles failed. arnav-gupta, julian-goldie, pieter-levels, theo-browne, and tw93 were capped at 50 fetched posts. A deepen pass added older posts for arnav-gupta, back to 2018-11-26, and for kushal-gangil, back to 2025-08-22. Promotion is not decided in this note. x-aravind stays excluded. Not in this window: dan-koe, harkirat-singh, suman-chakraborty, tom-dorr, x-wojakcodes. 2026-12-17 append is a date window, not a full timeline. Added 54 (29 daily, 25 deepen); 0 collected ids were already in the file. The collection was capped at 50.",
+ "last_refresh": "2026-12-18T00:21:21.323Z",
+ "last_refresh_note": "Official public X read supplied for 2026-12-18. Window 2026-12-16T22:15:00Z to 2026-12-18T00:21:21.323Z. This environment did not call the X API. Impression counts are API fields, not audited reach. posts.jsonl text is stored up to 280 characters. Long posts in the supplied read included note_tweet text; excerpts in sources.yaml may quote that body. 501 rows in the supplied archive. No handles failed. julian-goldie, kushal-gangil, pieter-levels, and theo-browne were capped at 50 fetched posts. A deepen pass added older posts for ojasvika, back to 2025-09-19, and for suman-chakraborty, back to 2024-11-19. Promotion is not decided in this note. x-aravind stays excluded. Not in this window: dan-koe, harkirat-singh, jyotsna-gupta, mukul-lohar, peter-steinberger, tom-dorr. 2026-12-18 append is a date window, not a full timeline. Added 11 (11 daily, 0 deepen); 0 collected ids were already in the file.",
  "posts_date_range": [
   "2018-11-26",
-  "2026-12-16"
+  "2026-12-17"
  ]
 }

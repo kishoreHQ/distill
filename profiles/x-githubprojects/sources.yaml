@@ -921,3 +921,73 @@
   excerpt: DeepSeek-OCR 2 runs locally
   original: true
   confidence: high
+- id: S93
+  url: https://x.com/GithubProjects/status/2133389228830789958
+  author: "GitHub Projects Community"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "Aggregator feed. LedFx turns audio into real-time effects across LED strips. The repo was not fetched. Not a procedure and not a recommendation."
+  excerpt: "LedFx turns audio into real-time effects"
+  original: true
+  confidence: high
+- id: S94
+  url: https://x.com/GithubProjects/status/2133479825046434277
+  author: "GitHub Projects Community"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "Aggregator feed. AgentOps is described as an open-source Python SDK that replays agent sessions and tracks LLM spend. The repo was not fetched. Not a procedure and not a recommendation."
+  excerpt: "AgentOps is an open-source Python SDK"
+  original: true
+  confidence: high
+- id: S95
+  url: https://x.com/GithubProjects/status/2133540245119615435
+  author: "GitHub Projects Community"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "Aggregator feed. The post describes a free C# IDE with step-back debugging, hot reload, and profilers. It does not name the product. The repo was not fetched. Not a procedure and not a recommendation."
+  excerpt: "Free c# ide with step-back debugging, hot reload, and profilers built in"
+  original: true
+  confidence: high
+- id: S96
+  url: https://x.com/GithubProjects/status/2133606919650894204
+  author: "GitHub Projects Community"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "Aggregator feed. Freefall is described as an open-source macOS voice and screen agent. The repo was not fetched. Not a procedure and not a recommendation."
+  excerpt: "Freefall is an open-source macOS voice and screen agent"
+  original: true
+  confidence: high
+- id: S97
+  url: https://x.com/GithubProjects/status/2133625025202933838
+  author: "GitHub Projects Community"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "Aggregator feed. Hatamoto is described as an open-source CMS in one Go binary plus Postgres. The repo was not fetched. Not a procedure and not a recommendation."
+  excerpt: "Hatamoto is an open-source CMS"
+  original: true
+  confidence: high
+- id: S98
+  url: https://x.com/GithubProjects/status/2133585536304742771
+  author: "GitHub Projects Community"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "Aggregator feed. Repo Wrapped turns a repository's 2026 activity into story cards. The post says free to use. That line is the feed's. The repo was not fetched. Not a procedure and not a recommendation."
+  excerpt: "Repo Wrapped turns your repo"
+  original: true
+  confidence: high
+- id: S99
+  url: https://x.com/GithubProjects/status/2133672334422864031
+  author: "GitHub Projects Community"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "Aggregator feed. The post says Hugging Face released Diffusers.js and names FLUX.3, Qwen-Image 2.1, and Wan 2.1 on WebGPU. Those names are the feed's. The repo was not fetched. Not a procedure and not a recommendation."
+  excerpt: "Hugging Face just released Diffusers.js"
+  original: true
+  confidence: high

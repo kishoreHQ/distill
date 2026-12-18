@@ -8,7 +8,7 @@ other_identities: [https://ugcpulse.app]
 website: https://ugcpulse.app
 organization:            # self-described agent-led consumer app studio; name not verified
 role:                    # self-described "chief distribution officer" (bio wording); not verified
-research_date: 2026-12-17
+research_date: 2026-12-18
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -28,12 +28,14 @@ status: partial
 - No website/LinkedIn verified in this pass. Confidence: medium.
 
 ## B. Expertise map
+- **2026-12-18.** Not promoted. Six daily posts. No revenue figure [S50] (https://x.com/vatsal_sanghvi/status/2133525932812181796).
 - Primary: consumer/prosumer app distribution and growth - UGC, ad creatives, app-store optimisation, paywalls [S3][S4][S5].
 - Secondary: agent-assisted lean studio operations [S1][S6]; studio/holdco business models [S8].
 - Products: UGC Pulse (linked) [S2]; worked on ad creatives for AudionotesApp [S5].
 - Communities: Bengaluru startup scene; Gujarat manufacturing contacts (offers RL-data access) (see posts.jsonl 2026-11-15).
 
 ## C. Core philosophy
+- **2026-12-18.** Before, a simulator line stated no revenue figure [S49]. After, he says being nice and being kind are two different things [S50] (https://x.com/vatsal_sanghvi/status/2133525932812181796). That line is personal. He also says life is too short for a perfectly optimised existence, names claude, muse, and bot, and says it is all about the lore, never the tokens [S51] (https://x.com/vatsal_sanghvi/status/2133640842535665778). No revenue figure. The post does not name a product he built. The other rows are personal. Not promoted. [observed statement]
 - **2026-12-16.** Before, rows were personal and he was not promoted. After, he says token high is real [S47] (https://x.com/vatsal_sanghvi/status/2132870395095388484). The deepen rows are travel, including a Dubai trip after 10 years [S48] (https://x.com/vatsal_sanghvi/status/2027821741746384912). More older posts were still available. No revenue. Not promoted.
 - **2026-12-15.** Before, he pointed at a skills repo and did not say he built it, and he stated no revenue figure [S43]. After, the new material is personal, on anger and composure [S44] (https://x.com/vatsal_sanghvi/status/2132539284234342911). The other rows are personal [S45][S46]. No revenue figure. No product he says he built in a way that would close the gap. He stays partial. Not promoted. [observed statement]
 - **2026-12-14.** Before, a word list stated no revenue figure [S42]. After, he points at a repo of verified Claude Code and agent skills and does not say he built it [S43] (https://x.com/vatsal_sanghvi/status/2132019554255802678). No revenue figure. He stays partial. Not promoted. [observed statement]
@@ -61,6 +63,7 @@ status: partial
 - Large share of posts are personal/lifestyle (coffee, life reflections) - low signal.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-18.** Claude, Muse, and bot appear in a personal post [S51] (https://x.com/vatsal_sanghvi/status/2133640842535665778). No revenue figure.
 - **Tools, 2026-12-16.** Token high is his phrase [S47]. No product figure.
 - **Voice, 2026-12-15.** Anger is valid, and composure does not invalidate what he felt [S44] (https://x.com/vatsal_sanghvi/status/2132539284234342911). The other rows are personal [S45][S46]. No revenue figure. No product he says he built. He stays partial. Not promoted.
 - **Voice, 2026-12-14.** A thank-me-later repo link, and he does not say he built it [S43] (https://x.com/vatsal_sanghvi/status/2132019554255802678). Not promoted.
@@ -150,6 +153,7 @@ status: partial
 - Board eligibility: startup (distribution/app-factory), creator (UGC/hook workflows). Confidence medium.
 
 ## I. Profile evolution
+- **2026-12-18.** Not promoted. Personal rows. No revenue figure [S50] (https://x.com/vatsal_sanghvi/status/2133525932812181796).
 - **2026-12-17.** Not promoted. Simulator games and user data, sentence cut off [S49]. No revenue figure.
 - **2026-12-16.** Still partial. Daily rows are personal. Deepen rows are travel [S48].
 - **2026-12-15.** Before, no revenue figure and a repo he does not say he built [S43]. After, personal, anger and composure [S44] (https://x.com/vatsal_sanghvi/status/2132539284234342911). No revenue figure. No product he says he built in a way that would close the gap. He stays partial. Not promoted.
@@ -175,6 +179,7 @@ status: partial
 - **2026-11-29.** Before, good consumer products improve an existing behaviour [S12], and automation cannot replace finding what works [S3]. After, this window does not revise those lines. The new sentence is to take the takeover story less seriously [S14]. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-18.** Not promoted. Being nice and being kind are two different things [S50] (https://x.com/vatsal_sanghvi/status/2133525932812181796). Lore, never the tokens, and no revenue figure [S51] (https://x.com/vatsal_sanghvi/status/2133640842535665778).
 - **2026-12-17.** Not promoted. Sheru bhai simulator games lead an Indian Play Store list, and he is concerned about user data [S49] (https://x.com/vatsal_sanghvi/status/2133249873566949783). The sentence cuts off. No revenue figure.
 - **2026-12-16.** Not promoted. Token high is real, his line [S47] (https://x.com/vatsal_sanghvi/status/2132870395095388484). Deepen added 25 posts back to 2026-02-28, a Dubai trip [S48] (https://x.com/vatsal_sanghvi/status/2027821741746384912). More older posts remain. No revenue.
 - **2026-12-15.** Personal, anger and composure [S44] (https://x.com/vatsal_sanghvi/status/2132539284234342911). No revenue figure. No product he says he built in a way that would close the gap. He stays partial. Not promoted.

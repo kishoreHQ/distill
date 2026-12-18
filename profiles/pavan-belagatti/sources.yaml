@@ -632,3 +632,63 @@
   excerpt: I always recommend writing specs before writing code.
   original: true
   confidence: high
+- id: S65
+  url: https://x.com/Pavan_Belagatti/status/2133438084058624477
+  author: Pavan Belagatti
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He walks through a hypothetical AI software factory. A developer files a Jira ticket to add discount code support. Agents implement the change in an isolated environment and open a PR. Policy gates plus human approval clear it for existing CI/CD. He says the real implementation will not be this simple. This is his example, not a procedure to copy. No gate count. He works at Port. The production-touch ban is not in this post.
+  excerpt: This is just shown hypothetically to help people understand how an AI software factory works.
+  original: true
+  confidence: high
+- id: S66
+  url: https://x.com/Pavan_Belagatti/status/2133425860942393733
+  author: Pavan Belagatti
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says he still believes human approvals will remain important for critical changes, even as agents become more autonomous. The parent was not fetched. Humans-stay is restated for critical changes. No gate count. The production-touch ban is not in this sentence.
+  excerpt: human approvals will remain important for critical changes
+  original: true
+  confidence: medium
+- id: S67
+  url: https://x.com/Pavan_Belagatti/status/2133428730215235771
+  author: Pavan Belagatti
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says the aim of an AI software factory is not to replace devs but to empower them. Zero-touch automation is possible, and he says that is not the intended idea. Small companies can have zero-touch factories. When companies and teams grow, place devs at all critical stages. Humans-stay is restated for that growth case. No gate count. The production-touch ban is not in this post and is not withdrawn.
+  excerpt: not to replace devs but to empower them
+  original: true
+  confidence: high
+- id: S68
+  url: https://x.com/Pavan_Belagatti/status/2133428977465545172
+  author: Pavan Belagatti
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says complete path tracing is available and that he uses Port to do that. He works at Port. The parent was not fetched.
+  excerpt: I use Port to do that.
+  original: true
+  confidence: medium
+- id: S69
+  url: https://x.com/Pavan_Belagatti/status/2133426580974407860
+  author: Pavan Belagatti
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says a context layer like Port can reduce upto 80% of token cost, and that token budgets and retry limits matter. The 80% is his claim. The spelling upto is his. Not a rate. He works at Port. The parent was not fetched.
+  excerpt: reduce upto 80% of your token cost
+  original: true
+  confidence: medium
+- id: S70
+  url: https://x.com/Pavan_Belagatti/status/2133427740028399761
+  author: Pavan Belagatti
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says humans are usually the gates that approve or reject, and that once agents learn this, some parts can be handed over slowly. That does not withdraw humans on critical changes. No gate count. The parent was not fetched.
+  excerpt: we can hand over some parts slowly.
+  original: true
+  confidence: medium

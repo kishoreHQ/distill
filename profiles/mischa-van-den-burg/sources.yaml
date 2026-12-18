@@ -453,3 +453,13 @@
   excerpt: One cluster you can talk about for an hour gets you hired.
   original: true
   confidence: high
+- id: S46
+  url: https://x.com/mischavdburg/status/2133593319624032430
+  author: "Mischa van den Burg"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "He says that with GitOps a second cluster is a template you apply, and that if it feels like a project the first cluster is not really in Git. That is his. Not a dollar figure. Not a runbook. The hiring line and the monitoring line are not restated."
+  excerpt: "With GitOps, a second cluster is a template you apply."
+  original: true
+  confidence: high

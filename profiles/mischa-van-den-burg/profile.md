@@ -8,7 +8,7 @@ other_identities: [https://kubecraft.dev, https://roadmap.kubecraft.dev/]
 website: https://kubecraft.dev
 organization: KubeCraft (founder)
 role: Founder, KubeCraft; DevOps/Kubernetes YouTuber (self-described 120K subs)
-research_date: 2026-12-17
+research_date: 2026-12-18
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -25,12 +25,14 @@ status: verified
 - Confidence: high.
 
 ## B. Expertise map
+- **2026-12-18.** GitOps, his line: a second cluster is a template you apply [S46] (https://x.com/mischavdburg/status/2133593319624032430). Not a dollar figure.
 - Primary: DevOps career education business - YouTube -> lead magnet -> high-touch career program [S1][S2][S3].
 - Secondary: Kubernetes/homelab/self-hosting practice (Talos, Rancher, Hetzner) [S8][S12]; solo info-business building [S5].
 - Products: KubeCraft program (claims 1,000+ members); free roadmap quiz; earlier vim course [S2][S3][S5].
 - Communities: career-switchers into DevOps, homelab community.
 
 ## C. Core philosophy
+- **2026-12-18.** Before, one cluster you can talk about for an hour gets you hired [S45]. The monitoring line was not restated. After, he does not restate the hiring line and does not restate the monitoring line. Those lines are not withdrawn. He says that with GitOps a second cluster is a template you apply, and that if it feels like a project the first cluster is not really in Git [S46] (https://x.com/mischavdburg/status/2133593319624032430). That is his. Not a dollar figure. Not a runbook. [observed statement]
 - **2026-12-17.** One cluster you can talk about for an hour gets you hired, his line [S45] (https://x.com/mischavdburg/status/2133230783670227134). The monitoring line is not restated. [observed statement]
 - **2026-12-16.** Before, security notes in the profile were more specific than a slogan. After, he says patch your servers and close your ports, and that everything else in security is commentary [S44] (https://x.com/mischavdburg/status/2132868373235061218). A slogan. Not a procedure. [observed statement]
 - **2026-12-15.** Before, an invisible tab costs 20 minutes on the CKA, and the monitoring line was not withdrawn [S40]. After, he says it is five years since he started uploading, that he is making good money, that he is his own boss, fully remote, with 134k subs [S41] (https://x.com/mischavdburg/status/2132541266760175941). Good money is not a dollar figure. The 134k is his count. He says on-prem Kubernetes teaches how it works, and managed Kubernetes is where you get paid [S42] (https://x.com/mischavdburg/status/2132505918512280014). That is not a dollar figure. He says he moved important stuff to self-hosted Forgejo [S43] (https://x.com/mischavdburg/status/2132539540623557068). The parent was not fetched. Not a migration procedure. The monitoring line [S34] is not restated and is not withdrawn. [observed statement]
@@ -58,6 +60,8 @@ status: verified
 - Infra: Self-host on cheap dedicated servers rather than cloud for his own business [S8].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-18.** GitOps, a second cluster as a template, his line [S46] (https://x.com/mischavdburg/status/2133593319624032430). Not a procedure.
+- **Voice, 2026-12-18.** The hiring line [S45] and the monitoring line [S34] are not restated and are not withdrawn. Not a dollar figure.
 - **Tools, 2026-12-16.** Patch and close ports, his slogan [S44] (https://x.com/mischavdburg/status/2132868373235061218). Not a procedure.
 - **Voice, 2026-12-15.** Five years, good money, his own boss, fully remote, 134k subs [S41] (https://x.com/mischavdburg/status/2132541266760175941). Good money is not a dollar figure. On-prem versus managed Kubernetes [S42] (https://x.com/mischavdburg/status/2132505918512280014). Self-hosted Forgejo [S43]. The monitoring line is not restated and is not withdrawn.
 - **Voice, 2026-12-14.** A CKA whitespace warning [S40] (https://x.com/mischavdburg/status/2132143534295662798). Not a procedure.
@@ -133,6 +137,7 @@ status: verified
 - Risks: high-ticket coaching requires calls/coaching time - not low-maintenance.
 
 ## H. Practical applications for Kishore
+- **2026-12-18.** The GitOps sentence [S46] (https://x.com/mischavdburg/status/2133593319624032430) is his. It is not a runbook. The hiring line and the monitoring line are not restated and are not withdrawn. Not a dollar figure.
 - **2026-12-16.** The line is a reminder, not a checklist to copy [S44].
 - **2026-12-15.** Good money [S41] (https://x.com/mischavdburg/status/2132541266760175941) is not a dollar figure. The 134k is his count. Managed Kubernetes is where he says you get paid [S42] (https://x.com/mischavdburg/status/2132505918512280014), and that is not a rate. The Forgejo line [S43] is not a migration procedure. The monitoring line [S34] is not restated and is not withdrawn.
 - **2026-12-11.** The homelab warning [S37] (https://x.com/mischavdburg/status/2130694166564782461) is not a build guide. The monitoring line is not withdrawn.
@@ -152,6 +157,7 @@ status: verified
 - Board eligibility: creator (YouTube + funnel), startup (productized education business). Not ai-engineering.
 
 ## I. Profile evolution
+- **2026-12-18.** Before, one cluster and an hour gets you hired [S45]. After, that hiring line is not restated and is not withdrawn. A second cluster is a template you apply, his GitOps line [S46] (https://x.com/mischavdburg/status/2133593319624032430). The monitoring line is not restated and is not withdrawn. Not a dollar figure.
 - **2026-12-17.** One cluster, one hour, hired [S45]. No dollar figure.
 - **2026-12-16.** The new sentence is patch and close ports [S44]. Not a procedure.
 - **2026-12-15.** Before, a CKA whitespace warning [S40]. After, five years and 134k subs, and good money is not a dollar figure [S41] (https://x.com/mischavdburg/status/2132541266760175941). On-prem teaches, managed is where you get paid [S42] (https://x.com/mischavdburg/status/2132505918512280014). He moved important stuff to self-hosted Forgejo [S43] (https://x.com/mischavdburg/status/2132539540623557068). The monitoring line is not restated and is not withdrawn.
@@ -177,6 +183,7 @@ status: verified
 - **2026-11-29.** Before, the isolation note was a rootless per-project container [S16]. After, the new line is that a homelab is the most relevant experience [S19]. That is a hiring slogan, not a measured placement result. The container line is not withdrawn.
 
 ## Changelog
+- **2026-12-18.** With GitOps, a second cluster is a template you apply. If it feels like a project, the first cluster is not really in Git [S46] (https://x.com/mischavdburg/status/2133593319624032430). Not a runbook. Not a dollar figure. The hiring line and the monitoring line are not restated and are not withdrawn.
 - **2026-12-17.** Five half-built cloud services impress nobody. One cluster you can talk about for an hour gets you hired [S45] (https://x.com/mischavdburg/status/2133230783670227134). No dollar figure. The monitoring line is not restated.
 - **2026-12-16.** Patch your servers and close your ports. Everything else in security is commentary [S44] (https://x.com/mischavdburg/status/2132868373235061218). Not a procedure.
 - **2026-12-15.** Five years, good money, his own boss, fully remote, 134k subs [S41] (https://x.com/mischavdburg/status/2132541266760175941). Good money is not a dollar figure. On-prem Kubernetes teaches how it works; managed Kubernetes is where you get paid [S42] (https://x.com/mischavdburg/status/2132505918512280014). Self-hosted Forgejo [S43] (https://x.com/mischavdburg/status/2132539540623557068). The monitoring line is not restated and is not withdrawn.

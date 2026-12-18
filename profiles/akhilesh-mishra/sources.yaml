@@ -635,3 +635,53 @@
   excerpt: running Kubernetes in production than any certification
   original: true
   confidence: high
+- id: S64
+  url: https://x.com/livingdevops/status/2133530771759788420
+  author: Akhilesh Mishra
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says if he were you he would watch this video over and over. That is a video hook. It is not a method. He still sells a bootcamp. Not a rate.
+  excerpt: If I were you, I would watch this video over and over.
+  original: true
+  confidence: high
+- id: S65
+  url: https://x.com/livingdevops/status/2133485594038677837
+  author: Akhilesh Mishra
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He posts a four-part path for Linux, cloud with Terraform, Kubernetes, and running AI in production. He says to build an AI agent that reads logs and opens a PR, then put guardrails on it. Your repos are your CV, his line. This file does not copy the steps. The 2027-28 interview line is not in this post. Not a rate. He still sells a bootcamp.
+  excerpt: Build an AI agent that reads your logs and opens a PR. Then put guardrails on it.
+  original: true
+  confidence: high
+- id: S66
+  url: https://x.com/livingdevops/status/2133611672053104915
+  author: Akhilesh Mishra
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says cyber attacks are becoming the new normal, thanks to AI, and that long-lived credentials remain the biggest exploit vector. That is his line. Not a procedure and not a rate.
+  excerpt: Long-lived credentials remain the biggest exploit vector, thanks to bad security practices
+  original: true
+  confidence: high
+- id: S67
+  url: https://x.com/livingdevops/status/2133717001864692119
+  author: Akhilesh Mishra
+  published: '2026-12-18'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says tech is the only industry that fixes complexity by adding more of it. AI was supposed to reduce toil, and now people review AI-generated PRs all day. He says a simple deployment needs 14 approval gates. That count is his complaint, not a gate design and not a rate.
+  excerpt: Now we review AI-generated PRs all day.
+  original: true
+  confidence: high
+- id: S68
+  url: https://x.com/livingdevops/status/2133653271466447291
+  author: Akhilesh Mishra
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says he joined the Sojern team and asks whether the other person also works at RateGain. It names no job title. It does not rewrite the Living Devops line. Not a rate.
+  excerpt: I joined sojern team.
+  original: true
+  confidence: medium

@@ -289,3 +289,23 @@ Goldie's no-income line is not in this capped window and is not withdrawn. A che
 Wrigley says Skydive is the interface for a coordinator agent [mckay-wrigley S44]. The /goal anti-pattern is not restated and is not withdrawn.
 
 Arnav thinks in-company pull requests die in 2027 [arnav-gupta R-120]. That prediction states no title. The saas-is-dead rejection is not restated and is not withdrawn.
+
+## 2026-12-18 additions
+
+Srinivas says his own engineers moved onto a Perplexity coding agent, and that 80% of PRs in the first week of December were created with it [aravind-srinivas S135]. He says a Code Mode rewrite surpassed other harnesses for software engineering [aravind-srinivas S136]. Those figures are his. Hydra and the 1T line are not restated. Not a procedure.
+
+Theo says the frontier ranking is his list, by usefulness to him [theo-browne S139]. T3 Code overtook OpenRouter for raw token throughput and they make $0 off those tokens, his figures [theo-browne S140] [theo-browne S141]. He agrees regional bans are an argument for open-weight models [theo-browne S143]. That does not settle telemetry. The collection was capped at 50.
+
+Steinberger has no new rows. CLI-first is not withdrawn.
+
+Finn says the way to protect sovereignty is local compute and saved weights, and he states a $26,000 machine price [alex-finn S63]. That is his reading. No new ARR. The worst-it-will-ever-be line is not restated and is not withdrawn.
+
+Pavan says a software-factory walkthrough is hypothetical and that zero-touch is not the idea [pavan-belagatti S65] [pavan-belagatti S67]. Humans stay on critical changes [pavan-belagatti S66]. The production-touch ban is not restated and is not withdrawn. No gate count.
+
+Levels states no MRR [pieter-levels S114]. He says social media is less fun because the share is an AI's build [pieter-levels S115]. Piyush states no new MRR [piyush-sachdeva S68]. The $1100 line is not withdrawn.
+
+Goldie's no-income line is not in this capped window and is not withdrawn. A money-back hook is his prompt [julian-goldie S136]. Those prompts are not opportunities.
+
+Wrigley says Skydive stands in for human QA next to Codex review [mckay-wrigley S45]. The /goal anti-pattern is not restated and is not withdrawn.
+
+Arnav rejects a 2-year Messages API migration and states no title [arnav-gupta R-125] [arnav-gupta R-126]. The 2027 pull-request prediction is not restated and is not withdrawn.

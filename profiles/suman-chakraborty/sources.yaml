@@ -340,3 +340,23 @@
   excerpt: "if one Region goes down"
   original: true
   confidence: high
+- id: S35
+  url: "https://x.com/itsmesumanc/status/1865743779845861403"
+  author: "Suman Chakraborty"
+  published: "2024-12-08"
+  researched: "2026-12-18"
+  type: x_post
+  description: "He says he has a talk on simplifying MLOps operations with buildpacks at the first KubeCon in India. A talk he says he is giving. The post does not state a new role. The stored text cuts off at the link. Not promoted."
+  excerpt: "I do have a talk around Simplifying #MLOps operation with @buildpacks_io"
+  original: true
+  confidence: high
+- id: S36
+  url: "https://x.com/itsmesumanc/status/1865097895017398280"
+  author: "Suman Chakraborty"
+  published: "2024-12-06"
+  researched: "2026-12-18"
+  type: x_post
+  description: "He shares Amazon EKS Auto Mode and says it gives a dev and ml team more flexibility, with HPA and VPA enabled automatically. His comment on Amazon's feature. He does not say he built it. Not a new role. Not promoted."
+  excerpt: "this puts dev/ml team more flexibility"
+  original: true
+  confidence: high
