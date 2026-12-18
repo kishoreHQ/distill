@@ -8,7 +8,7 @@ other_identities: ["https://namastedev.com", "https://github.com/akshaymarch7", 
 website: "http://namastedev.com"
 organization: "NamasteDev"
 role: "Founder / teacher"
-research_date: 2026-12-17
+research_date: 2026-12-18
 confidence: "high"
 account_type: "person"
 primary_domain: "content-creation"
@@ -25,12 +25,14 @@ status: "verified"
 - **Confidence:** high.
 
 ## B. Expertise map
+- **2026-12-18.** Skydive, which he says passed Google reCAPTCHA [S35]. Not a course price. The free open-source line is not restated.
 - **2026-12-16.** Skydive, which he says wrote a post for him [S32]. Not a course price.
 - **Primary:** developer education for Indian students/early-career engineers (JavaScript, React, Node, DSA, frontend system design, now AI) [S16].
 - **Secondary:** building an edtech business on a YouTube audience (NamasteDev, sales/coupons) [S12][S16]; commentary on AI and engineering careers [S2][S3][S9].
 - **Projects:** teaching repos (netflix-gpt, devTinder), recent RAG/video-AI repos [S17].
 
 ## C. Core philosophy
+- **2026-12-18.** Before, a free open-source SkyDive alternative was already out, and he did not say he built it [S34]. After, he does not restate that line. He says he asked Skydive to prove it is not a robot and it passed Google reCAPTCHA [S35] (https://x.com/akshaymarch7/status/2133580652968833160). He says when it got stuck it opened a YouTube video [S36] (https://x.com/akshaymarch7/status/2133581374863094017). He says millions of websites rely on reCAPTCHA [S37] (https://x.com/akshaymarch7/status/2133586503611871736). Those sentences are his. This file does not record a method. The free open-source line is not restated and is not withdrawn. [observed statement]
 - **2026-12-17.** He says a free open-source SkyDive alternative is already out and that AI can ship massive software overnight [S34] (https://x.com/akshaymarch7/status/2133192029475914201). He does not say he built it. [observed statement]
 - **2026-12-16.** Before, Jarvis is here and he stated no method [S30]. After, he says Skydive is writing the post on his behalf [S32] (https://x.com/akshaymarch7/status/2132740022847865000). He says his team told him it is illegal to use bots on IRCTC, and he asks how true that is [S33] (https://x.com/akshaymarch7/status/2132800261152539063). This file does not answer that question and does not record a method. The password question is not restated. [observed statement]
 - **2026-12-15.** Before, he asked how to share passwords with AI agents and stated no method [S28]. After, he does not restate that question or the hiring-system line. He says SkyDive is fast [S29] (https://x.com/akshaymarch7/status/2132590944193228880). He says Jarvis is here [S30] (https://x.com/akshaymarch7/status/2132572574106477006). He says we are getting closer [S31] (https://x.com/akshaymarch7/status/2132575032811667883). Thin. No method. [observed statement]
@@ -48,6 +50,8 @@ status: "verified"
 - **Monetization:** low-price, lifetime-access courses with seasonal discounts [S12].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-18.** Skydive, which he says passed Google reCAPTCHA [S35] (https://x.com/akshaymarch7/status/2133580652968833160). The YouTube line is his claim [S36] (https://x.com/akshaymarch7/status/2133581374863094017). This file does not record a method. The free open-source alternative is not restated.
+- **Voice, 2026-12-18.** He says millions of websites rely on reCAPTCHA and he is not sure how that will be dealt with [S37] (https://x.com/akshaymarch7/status/2133586503611871736). Not a method.
 - **Tools, 2026-12-16.** Skydive wrote the post, his claim [S32] (https://x.com/akshaymarch7/status/2132740022847865000). The IRCTC question is not a method [S33].
 - **Tools, 2026-12-15.** SkyDive, a speed line [S29] (https://x.com/akshaymarch7/status/2132590944193228880). Jarvis is here [S30]. Getting closer [S31]. No method. The password question is not restated.
 - **Voice, 2026-12-14.** A question, and no method in the post [S28] (https://x.com/akshaymarch7/status/2132022077431693510).
@@ -93,6 +97,7 @@ status: "verified"
 - **Conflicts of interest:** sells courses; career-anxiety posts can funnel to sales [S12][S13].
 
 ## H. Practical applications for Kishore
+- **2026-12-18.** The reCAPTCHA pass [S35] (https://x.com/akshaymarch7/status/2133580652968833160) and the YouTube-video line [S36] (https://x.com/akshaymarch7/status/2133581374863094017) are his claims. They are not a runbook and not income. The free open-source SkyDive line [S34] is not restated and is not withdrawn.
 - **2026-12-16.** Before, Jarvis is here and there was no method [S30]. After, Skydive is the demo [S32]. Do not treat the IRCTC question as a task to copy [S33].
 - **2026-12-15.** SkyDive, Jarvis, and getting closer are thin lines [S29][S30][S31] (https://x.com/akshaymarch7/status/2132590944193228880). No method. The hiring-system line and the password question are not restated.
 - **2026-12-14.** The password question has no method in the post [S28]. It is not a guide.
@@ -102,6 +107,7 @@ status: "verified"
 - **Board eligibility:** creator (education audience → product), startup (edtech business on audience). Not ai-engineering advisor (commentary > demonstrated AI systems).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-18.** Before, a free open-source SkyDive alternative, and he does not say he built it [S34]. After, that line is not restated and is not withdrawn. He says Skydive passed Google reCAPTCHA [S35] (https://x.com/akshaymarch7/status/2133580652968833160). This file does not record a method.
 - **2026-12-17.** A free open-source SkyDive alternative, and he does not say he built it [S34].
 - **2026-12-16.** Before, thin SkyDive lines and no method [S30]. After, Skydive is writing the post, his claim [S32]. The password question is not restated.
 - **2026-12-15.** Before, a password question with no method [S28]. After, that question and the hiring line are not restated. SkyDive is fast, Jarvis is here, and we are getting closer [S29][S30][S31] (https://x.com/akshaymarch7/status/2132590944193228880). Thin. No method.
@@ -117,6 +123,7 @@ status: "verified"
 - **2026-11-28.** Before, the profile's content notes did not state a hiring metric. After, the metric he states is quality of the work, not how much of the diff an AI wrote [S23].
 
 ## Changelog
+- **2026-12-18.** He asked Skydive to prove it is not a robot and it passed Google reCAPTCHA [S35] (https://x.com/akshaymarch7/status/2133580652968833160). He says it opened a YouTube video when stuck [S36] (https://x.com/akshaymarch7/status/2133581374863094017). Millions of sites rely on reCAPTCHA, his line [S37] (https://x.com/akshaymarch7/status/2133586503611871736). Not a method. The free open-source SkyDive line is not restated and is not withdrawn.
 - **2026-12-17.** A free open-source SkyDive alternative is already out, and he says AI can ship massive software overnight [S34] (https://x.com/akshaymarch7/status/2133192029475914201). He does not say he built it.
 - **2026-12-16.** Skydive is writing the post, his claim [S32] (https://x.com/akshaymarch7/status/2132740022847865000). His team said IRCTC bots are illegal, and he asks how true that is [S33] (https://x.com/akshaymarch7/status/2132800261152539063). Not a method. The password question is not restated.
 - **2026-12-15.** SkyDive is fast [S29] (https://x.com/akshaymarch7/status/2132590944193228880). Jarvis is here [S30] (https://x.com/akshaymarch7/status/2132572574106477006). We are getting closer [S31] (https://x.com/akshaymarch7/status/2132575032811667883). Thin. The hiring line and the password question are not restated. No method.

@@ -552,3 +552,53 @@
   excerpt: doesn't make sure that you're actually solving a problem
   original: true
   confidence: high
+- id: S56
+  url: https://x.com/lennysan/status/2133693576567738752
+  author: Lenny Rachitsky
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says Theo's feedback on Gemini changed the trajectory of their training runs, per post-training lead Melvin Johnson, and he quotes that guest on watching the Theo video. The quote is the guest's, as Lenny posts it. No dollar figure. The clip was not fetched.
+  excerpt: "The moment the Theo video came out, I knew it was going to be brutal"
+  original: true
+  confidence: high
+- id: S57
+  url: https://x.com/lennysan/status/2133625121156046989
+  author: Lenny Rachitsky
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He tells his own newsletter origin story and names Lee Jacobs as his second believer. He recalls thinking there was no way to make a living doing the newsletter. That is his past doubt, not an MRR and not a current revenue figure. Lee's advice, as Lenny recalls it, was to lean into the writing.
+  excerpt: "there's no way to make a living doing this"
+  original: true
+  confidence: high
+- id: S58
+  url: https://x.com/lennysan/status/2133658674816270829
+  author: Lenny Rachitsky
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He posts PM'ing these days with an image that was not read. The text names no guest and states no figure.
+  excerpt: "PM'ing these days"
+  original: true
+  confidence: high
+- id: S59
+  url: https://x.com/lennysan/status/2133664918750793816
+  author: Lenny Rachitsky
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He replies Good answer Neon. The text names no guest and states no figure.
+  excerpt: "Good answer Neon."
+  original: true
+  confidence: high
+- id: S60
+  url: https://x.com/lennysan/status/2133629038317240459
+  author: Lenny Rachitsky
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says 100%. It names no guest. It is not the earlier 100% free price.
+  excerpt: "100%"
+  original: true
+  confidence: high

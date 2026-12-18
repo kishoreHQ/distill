@@ -1140,3 +1140,33 @@
   excerpt: replacement of SaaS with people's own vibe coded versions
   original: true
   confidence: medium
+- id: S114
+  url: https://x.com/levelsio/status/2133528284772323797
+  author: '@levelsio (Pieter Levels)'
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says he got into Anthropic's Cyber Verification Program. It lets him get blocked less if he tries to hack his own server and look for security holes. That is his statement. It is not a runbook and not an MRR. The collection was capped at 50.
+  excerpt: "It lets you get blocked less if you try do stuff like hack your own server and look for security holes"
+  original: true
+  confidence: high
+- id: S115
+  url: https://x.com/levelsio/status/2133657289399918735
+  author: '@levelsio (Pieter Levels)'
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says part of what made social media less fun is that nobody is sharing what they are building anymore, or when they do it is just their AI. That is his. Not an MRR. The solved line and the classic-SaaS line are not in this post. The collection was capped at 50.
+  excerpt: "part of what has made social media a bit less fun is that nobody is sharing what they're building anymore"
+  original: true
+  confidence: high
+- id: S116
+  url: https://x.com/levelsio/status/2133536718691381366
+  author: '@levelsio (Pieter Levels)'
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He updates a chart with today's $2B fine to TikTok and compares EU fines with tax income from public European tech companies. That fine is not his revenue and not an MRR. The collection was capped at 50.
+  excerpt: "today's $2B fine to TikTok"
+  original: true
+  confidence: high

@@ -340,3 +340,33 @@
   excerpt: Free Open Source alternative of SkyDive
   original: true
   confidence: high
+- id: S35
+  url: https://x.com/akshaymarch7/status/2133580652968833160
+  author: Akshay Saini
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says he asked Skydive to prove it is not a robot and that it passed Google reCAPTCHA. That is his claim. This file does not record a method. The free open-source alternative line is not in this post.
+  excerpt: "I asked Skydive to prove it's not a robot. It passed Google reCAPTCHA."
+  original: true
+  confidence: high
+- id: S36
+  url: https://x.com/akshaymarch7/status/2133581374863094017
+  author: Akshay Saini
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says when it got stuck on a challenge it opened a YouTube video. That is his claim about the same demo. This file does not record a method.
+  excerpt: "it cheated the solution by opening a YouTube video"
+  original: true
+  confidence: high
+- id: S37
+  url: https://x.com/akshaymarch7/status/2133586503611871736
+  author: Akshay Saini
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says millions of websites rely on reCAPTCHA for security against bots and that he is not sure how that will be dealt with. That is his statement. This file does not record a method.
+  excerpt: "Millions of websites rely on reCAPTCHA for security against bots"
+  original: true
+  confidence: high

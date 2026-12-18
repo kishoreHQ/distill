@@ -8,7 +8,7 @@ other_identities: ["https://juliangoldie.com", "https://www.skool.com/ai-seo-wit
 website: "https://juliangoldie.com"
 organization: "Goldie Agency Limited (self-described)"
 role: "Founder (self-described)"
-research_date: 2026-12-17
+research_date: 2026-12-18
 confidence: "medium"
 account_type: "person"
 primary_domain: "content-creation"
@@ -27,12 +27,14 @@ status: "verified"
 - **Confidence:** high that the account is the same person as juliangoldie.com (site links back to @JulianGoldieSEO [S17]); **low-medium** on business-result claims.
 
 ## B. Expertise map
+- **2026-12-18.** OpenBot, a free app he names, where one agent checks another [S134]. A 0-to-423 click line is his traffic, not income [S135]. The join links are prompts. Capped at 50.
 - **2026-12-16.** Hermes Agent, which he says is free and open source from Nous Research [S130]. The join links are his prompts. Capped at 50.
 - **Primary:** SEO and link-building services, increasingly "AI SEO / GEO / AEO" [S16][S17].
 - **Secondary:** audience-to-community funnels (free community → paid community → agency/software) [S17]; AI-agent "business OS" demos (Hermes Agent, Obsidian MCP) [S9][S10].
 - **Products:** Polar Rank (AI SEO SaaS, $99/mo after trial) [S16], Backlink Gameplan service, paid communities, book "Link Building Mastery" [S17].
 
 ## C. Core philosophy (supported)
+- **2026-12-18.** Before, the no-income line was not in the capped window and was not withdrawn, and charge-a-monthly-fee was a prompt [S131]. After, the no-income / no-guarantee line is still not in this window and is not withdrawn. He names a free app, OpenBot, and says one agent checked another's work and sent it back 3 times [S134] (https://x.com/JulianGoldieSEO/status/2133565376973930806). He says an SEO tab went from 0 clicks a day to 423 clicks a day [S135] (https://x.com/JulianGoldieSEO/status/2133610675490447714). Those clicks are his. They are not income. A bonus says make money with AI or your money back [S136] (https://x.com/JulianGoldieSEO/status/2133661057998532623). That is a hook. It is not the no-income line and not an opportunity. A Gemini line says a sensitive email still needs approval [S137] (https://x.com/JulianGoldieSEO/status/2133631238506430466). The page was not fetched. Those prompts are not opportunities. The collection was capped at 50. [observed statement]
 - **2026-12-17.** The no-income line is not in this capped window and is not withdrawn. He says a Gemini agent checks before emailing outside the company [S132] (https://x.com/JulianGoldieSEO/status/2133306168940560623). A 76-to-23 turn cut is his summary of a page that was not fetched [S133]. Those prompts are not opportunities. [observed statement]
 - **2026-12-16.** Before, free AEO and a $49 or $299 boardroom were prompts, and the no-income line was not in that window and was not withdrawn [S128][S123]. After, the no-income line is again not in this window and is not withdrawn. He says Hermes is free and open source, made by Nous Research [S130] (https://x.com/JulianGoldieSEO/status/2132931198322135363). He says charge a monthly fee, not a one-off [S131] (https://x.com/JulianGoldieSEO/status/2132860735252308468). Those are prompts. Not opportunities. The collection was capped at 50. [observed statement]
 - **2026-12-15.** Before, he said no AI can promise you income [S123], and a $39 a month sale was an earlier price [S121]. After, this window does not contain "guarantee", "no income", or "not a promise". The prior no-income line is not restated and is not withdrawn. He posts free AEO trainings [S126] (https://x.com/JulianGoldieSEO/status/2132581402290069547), says he is leaking Grok Bot workflows [S127] (https://x.com/JulianGoldieSEO/status/2132460600865477099), and lists AI Profit Boardroom at $49 a month or $299 a year [S128] (https://x.com/JulianGoldieSEO/status/2132453407630000293). Those prices are his. He says SEO gurus are selling AEO for $8k/month, and a site went from 20 Google clicks a day to 1,387 [S129] (https://x.com/JulianGoldieSEO/status/2132315638228304026). That 20-to-1,387 line may repeat an older figure [S81]. Those figures are his. Those prompts are not opportunities. The collection was capped at 50. [observed statement]
@@ -60,6 +62,8 @@ status: "verified"
 - **AI agents:** human approval gate before agents build/publish [S9]; shared notes vault as agent context [S10].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-18.** OpenBot, free to download, his demo, and one agent checked another [S134] (https://x.com/JulianGoldieSEO/status/2133565376973930806). An SEO tab at 0 to 423 clicks a day, his traffic [S135] (https://x.com/JulianGoldieSEO/status/2133610675490447714). Gemini still needs approval before a sensitive email [S137] (https://x.com/JulianGoldieSEO/status/2133631238506430466). Not opportunities. Capped at 50.
+- **Voice, 2026-12-18.** Make money with AI or your money back is a hook [S136] (https://x.com/JulianGoldieSEO/status/2133661057998532623). It is not the no-income line. The no-income / no-guarantee line is not in this window and is not withdrawn.
 - **Tools, 2026-12-16.** Hermes levels, his lesson, and he says it is free and open source [S130] (https://x.com/JulianGoldieSEO/status/2132931198322135363). Not an opportunity.
 - **Tools, 2026-12-15.** Free AEO trainings [S126] (https://x.com/JulianGoldieSEO/status/2132581402290069547). He says he is leaking Grok Bot workflows [S127] (https://x.com/JulianGoldieSEO/status/2132460600865477099). AI Profit Boardroom at $49 a month or $299 a year, his price [S128] (https://x.com/JulianGoldieSEO/status/2132453407630000293). An $8k/month guru line and a 20-to-1,387 click line are his, and the click line may repeat an older count [S129][S81]. Those prompts are not opportunities. Capped at 50. The no-income line is not restated and is not withdrawn.
 - **Voice, 2026-12-14.** Numbered hustles next to his own no-promise line [S123][S125] (https://x.com/JulianGoldieSEO/status/2132134705751380124). Capped at 50. Not opportunities.
@@ -135,6 +139,7 @@ status: "verified"
 - **Disagreement with others:** contrasts with evidence-first technical advisors (e.g., Pavan Belagatti, Neo Kim) who teach mechanisms rather than income claims.
 
 ## H. Practical applications for Kishore
+- **2026-12-18.** The make-money hook [S136] (https://x.com/JulianGoldieSEO/status/2133661057998532623) and the 0-to-423 clicks line [S135] (https://x.com/JulianGoldieSEO/status/2133610675490447714) are his. They are not a runbook and not income. Those prompts are not opportunities. The no-income line is not in this window and is not withdrawn. Capped at 50.
 - **2026-12-16.** Before, the boardroom prices were prompts [S128]. After, Hermes-is-free is his description of someone else's project [S130], and charge-a-monthly-fee is his prompt [S131] (https://x.com/JulianGoldieSEO/status/2132860735252308468). Not an opportunity. Capped at 50.
 - **2026-12-15.** The $49 and $299 [S128] (https://x.com/JulianGoldieSEO/status/2132453407630000293) are his prices. The $8k/month and the 20-to-1,387 clicks [S129] are his. They may repeat an older click count [S81]. Those prompts are not opportunities and not a plan. The prior no-income line is not restated and is not withdrawn.
 - **2026-12-14.** The no-promise line is in this capped window [S123]. The member dollar stories are not a plan.
@@ -157,6 +162,7 @@ status: "verified"
 - **Board eligibility:** creator (distribution/funnel tactics), automation (agent-based SEO ops). Excluded from master/startup: business claims not independently verifiable.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-18.** Before, the no-income line was absent and not withdrawn [S131]. After, it is still absent and not withdrawn. OpenBot and a 0-to-423 click line are new prompts [S134][S135] (https://x.com/JulianGoldieSEO/status/2133610675490447714). The money-back line is a hook, not an opportunity [S136] (https://x.com/JulianGoldieSEO/status/2133661057998532623). Capped at 50.
 - **2026-12-17.** Capped at 50. A human check before outside email, his summary [S132]. 76 turns to 23, his summary [S133]. The no-income line is not withdrawn.
 - **2026-12-16.** Before, the no-income line was not in the window [S123]. After, it is still absent and not withdrawn. New prompts name Hermes and a monthly fee [S130][S131]. Capped at 50.
 - **2026-12-15.** Before, no AI can promise income [S123]. After, this window does not contain "guarantee", "no income", or "not a promise". The prior no-income line is not restated and is not withdrawn. Boardroom at $49 a month or $299 a year, his price [S128] (https://x.com/JulianGoldieSEO/status/2132453407630000293). Capped at 50. Not opportunities.
@@ -184,6 +190,7 @@ status: "verified"
 - **2026-11-29.** Before, he listed faceless accounts as hype [S27] and also told people to skip SaaS and client work and build a faceless page [S28]. After, a reply says SaaS is not going anywhere [S32], a thread says Google cares about the best answer rather than the faceless setup [S33], and the income list still includes a faceless channel [S35]. The disclaimer is repeated [S34]. The conflict is not resolved. The 90-day claim [S36] sits next to that disclaimer.
 
 ## Changelog
+- **2026-12-18.** Capped at 50. The no-income / no-guarantee line is not in this window and is not withdrawn. OpenBot, one agent checked another 3 times [S134] (https://x.com/JulianGoldieSEO/status/2133565376973930806). 0 clicks a day to 423, his traffic, not income [S135] (https://x.com/JulianGoldieSEO/status/2133610675490447714). Make money with AI or your money back is a hook, not an opportunity [S136] (https://x.com/JulianGoldieSEO/status/2133661057998532623). A sensitive email still needs approval [S137] (https://x.com/JulianGoldieSEO/status/2133631238506430466). Those prompts are not opportunities.
 - **2026-12-17.** Capped at 50. The no-income line is not in this window and is not withdrawn. A Gemini agent checks before emailing anyone outside the company, his summary [S132] (https://x.com/JulianGoldieSEO/status/2133306168940560623). He says work fell from 76 turns to 23 [S133] (https://x.com/JulianGoldieSEO/status/2133251557001216287). The page was not fetched. Those prompts are not opportunities.
 - **2026-12-16.** Capped at 50. The no-income line is not in this window and is not withdrawn. Hermes is free and open source, his description [S130] (https://x.com/JulianGoldieSEO/status/2132931198322135363). Charge a monthly fee, his prompt [S131] (https://x.com/JulianGoldieSEO/status/2132860735252308468). Not an opportunity.
 - **2026-12-15.** Capped at 50. This window does not contain "guarantee", "no income", or "not a promise". The prior no-income line is not restated and is not withdrawn. Free AEO trainings [S126] (https://x.com/JulianGoldieSEO/status/2132581402290069547). He says he is leaking Grok Bot workflows [S127] (https://x.com/JulianGoldieSEO/status/2132460600865477099). AI Profit Boardroom at $49 a month or $299 a year [S128] (https://x.com/JulianGoldieSEO/status/2132453407630000293). SEO gurus at $8k/month and 20 to 1,387 Google clicks, his figures, and the click line may repeat an older count [S129] (https://x.com/JulianGoldieSEO/status/2132315638228304026). Those prompts are not opportunities.

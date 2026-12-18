@@ -674,3 +674,23 @@
   excerpt: the issue is from meta side not reeldrop
   original: true
   confidence: medium
+- id: S68
+  url: https://x.com/techie_piyush/status/2133472263152484849
+  author: Piyush Sachdeva
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says he crossed 1800+ users for his little saas in the past 4 months. The product is not named. The image was not read. That count is his. It is not a dollar MRR. The $1100 line is not in this post. The send-it-yourself gate is not in this post.
+  excerpt: "crossed 1800+ users for my little saas in past 4 months"
+  original: true
+  confidence: high
+- id: S69
+  url: https://x.com/techie_piyush/status/2133642769365373236
+  author: Piyush Sachdeva
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He posts another lifetime deal and says Instagram creators are loving it. The product is not named. No dollar is in the text. The images were not read. Not an MRR. ReelDrop is not named in this post.
+  excerpt: "Another lifetime deal"
+  original: true
+  confidence: high

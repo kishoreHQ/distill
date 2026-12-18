@@ -8,7 +8,7 @@ other_identities: [https://levels.io, https://github.com/levelsio, https://readm
 website: https://levels.io
 organization: Solo founder (Nomads.com, Remote OK, Photo AI, Interior AI, Hoodmaps)
 role: Solo bootstrapped founder / developer
-research_date: 2026-12-17
+research_date: 2026-12-18
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -28,6 +28,7 @@ status: verified
 - Research date: 2026-11-24. Confidence: high (identity unambiguous, large first-party long-form archive).
 
 ## B. Expertise map
+- **2026-12-18.** Anthropic's Cyber Verification Program, his enrollment, so he is blocked less when he hacks his own server [S114]. No new product name and no MRR. Capped at 50.
 - **2026-12-16.** No new product name. ChartMogul is the source of a chart a friend generated [S110]. Not his stack and not his MRR.
 - **2026-12-14.** Not the build anymore: audience, distribution, network effects, capital [S104]. No MRR.
 - **Primary:** bootstrapped solo SaaS / indie hacking — idea → ship → monetize with zero staff [S2][S4][S8].
@@ -38,6 +39,7 @@ status: verified
 - **Communities:** indie hackers / build-in-public X, digital nomads.
 
 ## C. Core philosophy
+- **2026-12-18.** Before, he quoted that classic SaaS is under pressure [S112] and a reply listed vibe-coded replacements of SaaS [S113], and he stated no MRR. After, he still states no MRR. He says he got into Anthropic's Cyber Verification Program so he is blocked less when hacking his own server [S114] (https://x.com/levelsio/status/2133528284772323797). He says part of what made social media less fun is that nobody shares what they are building, or when they do it is just their AI [S115] (https://x.com/levelsio/status/2133657289399918735). A chart's $2B TikTok fine is not his revenue [S116] (https://x.com/levelsio/status/2133536718691381366). The solved line, the classic-SaaS line, the distribution line, the AGI-labs line, and the vibe-coded line are not restated and are not withdrawn. The collection was capped at 50. [observed statement]
 - **2026-12-17.** Before, under $300k ARR growth is down 90% in a friend's ChartMogul export, and he stated no MRR [S110]. After, he still states no MRR. He says AGI labs will eat a large part of the US economy [S111] (https://x.com/levelsio/status/2133117962756497885). He quotes a line that classic SaaS is under pressure [S112] (https://x.com/levelsio/status/2133095850306146620). A reply lists vibe-coded replacements of SaaS [S113] (https://x.com/levelsio/status/2133084557033558164). The pages and parents were not fetched. The solved line and the distribution line are not restated and are not withdrawn. The collection was capped at 50. [observed statement]
 - **2026-12-16.** Before, the hard part was audience, distribution, network effects, and capital, and he stated no MRR [S104]. After, he still states no MRR. He posts ChartMogul median ARR growth, data a friend generated, and says under $300k ARR growth is down 90% and that AGI labs are wiping out the bottom of the market [S110] (https://x.com/levelsio/status/2132911055483621612). The ChartMogul page was not fetched. That is his reading, not his MRR. This window does not restate software solved or work becomes distribution. Those lines are not withdrawn. The collection was capped at 50. [observed statement]
 - **2026-12-15.** Before, the hard part was audience, distribution, network effects, and capital, and he stated no MRR [S104]. After, the product lines are absent. This window does not restate MRR, Stripe, "software solved", or "work becomes distribution". The rows are mostly Portugal and politics [S108][S109]. A reply says he paid $2,500 to host a meetup for 4 hours [S107] (https://x.com/levelsio/status/2132482773764182315). That payment is not an MRR. No new MRR. The solved line is not restated and is not withdrawn. The collection was capped at 50. [observed statement]
@@ -67,6 +69,8 @@ status: verified
 - **AI and markets (2026 view):** most SaaS cannot survive general AI from big labs; "riches in the niches" no longer a moat — and he says he is unsure even of survivors [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-18.** Anthropic Cyber Verification Program, which he says blocks him less when he hacks his own server [S114] (https://x.com/levelsio/status/2133528284772323797). Not a runbook. No new MRR. Capped at 50.
+- **Voice, 2026-12-18.** He says social media is less fun because nobody shares what they are building, or when they do it is just their AI [S115] (https://x.com/levelsio/status/2133657289399918735). The solved line and the classic-SaaS line are not restated. The $2B TikTok fine is not his revenue [S116] (https://x.com/levelsio/status/2133536718691381366).
 - **Tools, 2026-12-16.** ChartMogul growth bands are a friend's export, his reading [S110] (https://x.com/levelsio/status/2132911055483621612). Not his MRR. Capped at 50.
 - **Voice, 2026-12-15.** The product lines are absent. The rows are mostly Portugal and politics [S108][S109]. A $2,500 meetup payment is not an MRR [S107] (https://x.com/levelsio/status/2132482773764182315). No new MRR. Capped at 50.
 - **Voice, 2026-12-14.** Blunt and short. The build is no longer the hard part, in his words [S104] (https://x.com/levelsio/status/2131999562726584710). No new MRR.
@@ -171,6 +175,7 @@ status: verified
 - Large share of X output is non-business (politics/Europe, travel, fitness) — low signal for this project.
 
 ## H. Practical applications for Kishore
+- **2026-12-18.** The Cyber Verification Program note [S114] (https://x.com/levelsio/status/2133528284772323797) is his enrollment. It is not a runbook and not income. The $2B TikTok fine [S116] (https://x.com/levelsio/status/2133536718691381366) is not his revenue. No new MRR. The solved line and the classic-SaaS line are not restated and are not withdrawn. Capped at 50.
 - **2026-12-16.** Before, audience, distribution, network effects, and capital, and no MRR [S104]. After, a small-SaaS growth chart is his reading of a friend's ChartMogul export [S110] (https://x.com/levelsio/status/2132911055483621612). Not a target. No new MRR. Capped at 50.
 - **2026-12-15.** The $2,500 meetup payment [S107] (https://x.com/levelsio/status/2132482773764182315) is not an MRR and not a forecast. This window does not restate MRR, Stripe, "software solved", or "work becomes distribution". The solved line is not restated and is not withdrawn.
 - **2026-12-14.** Audience and distribution are his reading of what is left [S104]. No MRR is stated. That is not a forecast.
@@ -194,6 +199,7 @@ status: verified
 - **Board eligibility:** master (long track record in solo leverage), startup (core expertise), automation (zero-employee ops). Not ai-engineering (uses AI tools but no AI-systems depth shown) nor creator (huge audience, but no teachable creator method was extracted here).
 
 ## I. Profile evolution
+- **2026-12-18.** Before, classic SaaS under pressure was a quote and he stated no MRR [S112]. After, still no MRR. The new lines are the Cyber Verification Program [S114] (https://x.com/levelsio/status/2133528284772323797) and that sharing what you are building has faded [S115] (https://x.com/levelsio/status/2133657289399918735). The solved line and the classic-SaaS line are not restated and are not withdrawn. Capped at 50.
 - **2026-12-17.** No new MRR. AGI labs and the US economy, his reply [S111]. Classic SaaS under pressure is a quote [S112]. Vibe-coded replacement is one cause he lists [S113]. Capped at 50. The solved line is not withdrawn.
 - **2026-12-16.** Before, no MRR and the hard part was distribution [S104]. After, under $300k ARR growth is down 90% in the chart he posted [S110]. Not his MRR. The solved line is not restated and is not withdrawn. Capped at 50.
 - **2026-12-15.** Before, audience, distribution, network effects, and capital, and no MRR [S104]. After, those product lines are absent. No new MRR. A $2,500 meetup payment is not an MRR [S107] (https://x.com/levelsio/status/2132482773764182315). The solved line is not restated and is not withdrawn. Capped at 50.
@@ -223,6 +229,7 @@ status: verified
 - **2026-11-29.** Before, the handoff to X had no receipt [S31], and the false-positive line was 4 on about 4000 [S26]. After, the count is 5 and the stated rate is 0.01% [S32], without a new denominator. He clarifies that he is not against automation [S33]. What "that" was in [S31] is still not defined by these posts. No receipt is in this window.
 
 ## Changelog
+- **2026-12-18.** Capped at 50. No new MRR. He got into Anthropic's Cyber Verification Program so he is blocked less when hacking his own server [S114] (https://x.com/levelsio/status/2133528284772323797). Social media is less fun, he says, because nobody shares what they are building, or it is just their AI [S115] (https://x.com/levelsio/status/2133657289399918735). A $2B TikTok fine is not his revenue [S116] (https://x.com/levelsio/status/2133536718691381366). The solved line and the classic-SaaS line are not restated and are not withdrawn.
 - **2026-12-17.** Capped at 50. No new MRR. AGI labs will eat a large part of the US economy, his reply [S111] (https://x.com/levelsio/status/2133117962756497885). Classic SaaS is under pressure, a quote whose page was not fetched [S112] (https://x.com/levelsio/status/2133095850306146620). A reply lists vibe-coded replacements of SaaS [S113] (https://x.com/levelsio/status/2133084557033558164). The solved line and the distribution line are not restated and are not withdrawn.
 - **2026-12-16.** Capped at 50. No new MRR. ChartMogul median growth, his reading of a friend's export: under $300k ARR, growth is down 90%, and he says AGI labs are wiping out the bottom [S110] (https://x.com/levelsio/status/2132911055483621612). The solved line and the distribution line are not restated and are not withdrawn.
 - **2026-12-15.** Capped at 50. No new MRR. This window does not restate MRR, Stripe, "software solved", or "work becomes distribution". A $2,500 meetup for 4 hours is not an MRR [S107] (https://x.com/levelsio/status/2132482773764182315). The solved line is not restated and is not withdrawn.

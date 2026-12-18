@@ -8,7 +8,7 @@ other_identities: [https://www.lennysnewsletter.com, https://linktr.ee/lennyspod
 website: https://www.lennysnewsletter.com
 organization: Lenny's Newsletter / Lenny's Podcast
 role: Author and podcast host (newsletter + podcast)
-research_date: 2026-12-17
+research_date: 2026-12-18
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -25,12 +25,14 @@ status: verified
 - Confidence: high.
 
 ## B. Expertise map
+- **2026-12-18.** He relays Melvin Johnson on a Theo video and Gemini training [S56]. His own newsletter story names Lee Jacobs and states no revenue [S57]. "PM'ing these days" names no guest [S58].
 - Primary: product management, growth, startup strategy - mostly as curator/interviewer of operators [S2][S3].
 - Secondary: building a media business (paid newsletter + podcast + workshops + bundles) [S2][S9]; creator productivity (saying no) [S10].
 - Communities: product managers, founders, growth leaders; AI-native product teams.
 - Note: Much of his content transmits guests' ideas (Atlassian, Google Labs, Linear). Those are labelled as guest statements.
 
 ## C. Core philosophy
+- **2026-12-18.** Before, he relayed Melvin Johnson on Gemini Neon design and Jeff Patton on solving a problem [S54][S55]. After, he says Theo's feedback changed Gemini training runs, per post-training lead Melvin Johnson, and he quotes that guest [S56] (https://x.com/lennysan/status/2133693576567738752). That quote is the guest's, as Lenny posts it. No dollar figure is in that post. A long post is his own newsletter story and names Lee Jacobs as the second believer [S57] (https://x.com/lennysan/status/2133625121156046989). He recalls thinking there was no way to make a living doing the newsletter. That is his past doubt, not an MRR. "PM'ing these days" names no guest [S58] (https://x.com/lennysan/status/2133658674816270829). "Good answer Neon." names no guest [S59] (https://x.com/lennysan/status/2133664918750793816). A reply of "100%" names no guest and is not the free-price line [S60] (https://x.com/lennysan/status/2133629038317240459). The other short replies name no guest. The 100% free line is not restated and is not withdrawn. [observed statement]
 - **2026-12-17.** He relays that the top criticism of Gemini Neon is design [S54] (https://x.com/lennysan/status/2133292217649488037) and a Patton line that AI does not check you are solving a problem [S55] (https://x.com/lennysan/status/2133273133457317916). Those sentences are the guests', as he posts them. [observed statement]
 - **2026-12-16.** Before, a guest line was his relay and not his revenue [S50]. After, he says Google was called cooked and then shipped Gemini Neon, quoting other people. His own takeaway from the head of post-training is that Neon traded raw capability for better feel [S53] (https://x.com/lennysan/status/2132912978735583475). The episode was not fetched. That feel line is the guest's, as Lenny states it. [observed statement]
 - **2026-12-15.** Before, three short replies named no guest and did not restate a free price [S49]. After, he relays Jeff Patton. "AI is letting us do dumb things, faster." [S51] (https://x.com/lennysan/status/2132530603992207470). Most people live in a "third-world product culture." Customers do not care about the company's metrics [S50] (https://x.com/lennysan/status/2132552453736354266) [S52] (https://x.com/lennysan/status/2132604045495877824). Those lines are the guest's, as Lenny states them. The episode was not transcribed. Not Lenny's revenue. [observed statement]
@@ -57,6 +59,7 @@ status: verified
 - Monetization: Paid subscription + bundled perks + workshops + jobs [S2][S9].
 
 ## D. Distilled knowledge
+- **Voice, 2026-12-18.** He relays Melvin Johnson on Theo's Gemini feedback [S56] (https://x.com/lennysan/status/2133693576567738752). The quote is the guest's. His own story names Lee Jacobs and states no revenue [S57] (https://x.com/lennysan/status/2133625121156046989). "PM'ing these days" names no guest [S58] (https://x.com/lennysan/status/2133658674816270829).
 - **Tools, 2026-12-16.** Gemini Neon, feel over raw capability, a guest's line as he relays it [S53] (https://x.com/lennysan/status/2132912978735583475). The episode was not fetched.
 - **Voice, 2026-12-15.** He relays Jeff Patton. The dumb-things line [S51], the third-world product culture line, and the metrics line [S50][S52] are the guest's, as Lenny states them. The episode was not transcribed. Not his revenue.
 - **Tools, 2026-12-13.** No new tool. No guest is named [S49] (https://x.com/lennysan/status/2131859028288606658).
@@ -128,6 +131,7 @@ status: verified
 - Conflicts: sponsors, paid bundle partners (Product Pass), workshop partner Maven - promotional posts interleaved [S2][S9].
 
 ## H. Practical applications for Kishore
+- **2026-12-18.** The training-run sentence [S56] (https://x.com/lennysan/status/2133693576567738752) is Melvin Johnson's, as Lenny posts it. It is not a runbook and not income. The newsletter story [S57] (https://x.com/lennysan/status/2133625121156046989) states no revenue. "PM'ing these days" [S58] (https://x.com/lennysan/status/2133658674816270829) names no guest.
 - **2026-12-16.** Before, he relayed a guest [S50]. After, the feel-versus-capability trade is again a guest's line [S53]. Not a build instruction.
 - **2026-12-15.** The Jeff Patton lines [S50][S51][S52] are the guest's, as Lenny states them. The episode was not transcribed. They are not Lenny's revenue and not a guest dollar to treat as his.
 - **2026-12-11.** Do not invent the three FDE attributes. The image was not read [S44] (https://x.com/lennysan/status/2131076383552213111).
@@ -147,6 +151,7 @@ status: verified
 - Board eligibility: startup (frameworks), creator (proven newsletter/podcast business), master (synthesizes many operators; skeptic voice on hype).
 
 ## I. Profile evolution
+- **2026-12-18.** Before, Neon design was Melvin's criticism, relayed [S54]. After, Theo's feedback changed Gemini training, per Melvin Johnson, and the quote is the guest's [S56] (https://x.com/lennysan/status/2133693576567738752). His newsletter story names Lee Jacobs and states no revenue [S57] (https://x.com/lennysan/status/2133625121156046989). Short posts name no guest [S58] (https://x.com/lennysan/status/2133658674816270829). The 100% free line is not restated and is not withdrawn.
 - **2026-12-17.** Design is the criticism of Gemini Neon, relayed [S54]. Solving a problem is still the guest's point [S55].
 - **2026-12-16.** Before, a relay [S50]. After, Neon traded raw capability for feel, the guest's point as Lenny writes it [S53].
 - **2026-12-15.** Before, no guest [S49]. After, he relays Jeff Patton [S50][S51] (https://x.com/lennysan/status/2132552453736354266). Those lines are the guest's. The episode was not transcribed. Not his revenue.
@@ -171,6 +176,7 @@ status: verified
 - **2026-11-29.** No stance change. The reminder [S15] cannot be quoted as a lesson because the parent was not fetched.
 
 ## Changelog
+- **2026-12-18.** Theo's Gemini feedback changed training runs, per Melvin Johnson, and the quote is the guest's [S56] (https://x.com/lennysan/status/2133693576567738752). No dollar figure. His newsletter story names Lee Jacobs and states no revenue [S57] (https://x.com/lennysan/status/2133625121156046989). "PM'ing these days" names no guest [S58] (https://x.com/lennysan/status/2133658674816270829). "Good answer Neon." names no guest [S59] (https://x.com/lennysan/status/2133664918750793816). A "100%" reply is not the free-price line [S60] (https://x.com/lennysan/status/2133629038317240459). The 100% free line is not restated and is not withdrawn.
 - **2026-12-17.** The number-one criticism of Gemini Neon is design, relayed from Melvin Johnson [S54] (https://x.com/lennysan/status/2133292217649488037). Jeff Patton, as Lenny quotes him, says AI does not make sure you are solving a problem [S55] (https://x.com/lennysan/status/2133273133457317916).
 - **2026-12-16.** Neon traded raw capability for better feel, a guest's line as he states it [S53] (https://x.com/lennysan/status/2132912978735583475). The episode was not fetched.
 - **2026-12-15.** He relays Jeff Patton. "AI is letting us do dumb things, faster." [S51] (https://x.com/lennysan/status/2132530603992207470). Third-world product culture, and customers do not care about the company's metrics [S50] (https://x.com/lennysan/status/2132552453736354266) [S52] (https://x.com/lennysan/status/2132604045495877824). Those lines are the guest's, as Lenny states them. The episode was not transcribed. Not his revenue.
