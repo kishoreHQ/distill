@@ -1346,3 +1346,33 @@
   excerpt: Introducing Perplexity Guardian
   original: true
   confidence: high
+- id: S135
+  url: https://x.com/AravSrinivas/status/2133618590335094924
+  author: Aravind Srinivas
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says Perplexity is now a coding agent. In the 1st week of December, 80% of PRs were created with Perplexity. Over 6 months merged PRs grew 3.7x, and 2.6x from people outside engineering. In the last 3 months incidents fell 11% and the revert rate dropped more than 55%. Those figures are his. They rewrote the harness in Code Mode. Rolling out on the Mac app and CLI, with browser, Windows, and enterprise support coming soon. Employer product. Not a procedure.
+  excerpt: In the 1st week of December, 80% of our PRs were created with Perplexity.
+  original: true
+  confidence: high
+- id: S136
+  url: https://x.com/AravSrinivas/status/2133620236817457204
+  author: Aravind Srinivas
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says they rewrote the Perplexity harness from scratch to adapt to Code Mode and surpassed all other harnesses for software engineering. That comparison is his. The research blog was not fetched. Not a procedure.
+  excerpt: surpassed all other harnesses for software engineering
+  original: true
+  confidence: high
+- id: S137
+  url: https://x.com/AravSrinivas/status/2133666417740300761
+  author: Aravind Srinivas
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says a blog about their harness beats other harnesses even with the exact same model. That claim is his. The blog was not fetched. Not a procedure.
+  excerpt: beats other harnesses even with the exact same model
+  original: true
+  confidence: high

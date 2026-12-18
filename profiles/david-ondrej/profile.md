@@ -8,7 +8,7 @@ other_identities: [https://github.com/davidondrej, https://www.youtube.com/@Davi
 website: https://www.cloudroom.dev
 organization: Cloudroom
 role: Founder (self-described "founder of Cloudroom" on GitHub)
-research_date: 2026-12-17
+research_date: 2026-12-18
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -25,6 +25,7 @@ status: verified
 - Confidence high (X ↔ GitHub ↔ website consistent).
 
 ## B. Expertise map
+- **2026-12-18.** He says Director made every other AI agent obsolete, and that it is open-source, free, and orchestrates agents [S72] (https://x.com/DavidOndrej1/status/2133568283508932710). He says DeepSeek V4.1 Flash 1214 UNCENSORED is one of the most popular models on Cloudroom, his line [S73] (https://x.com/DavidOndrej1/status/2133563139119816920). No new Cloudroom number. Neon-is-best is not restated.
 - **2026-12-16.** Cursor CLI, which he ranks worst [S69]. No new Cloudroom number.
 - **Primary:** agentic coding workflows and harnesses; builds Cloudroom (cloud sandboxes for any harness) [S2][S7].
 - **Secondary:** AI-education content and paid community [S4][S6]; AI SaaS founding (claims $70K ARR in <1 month for Cloudroom, self-reported) [S4].
@@ -32,6 +33,7 @@ status: verified
 - **Projects:** Cloudroom (~1.8K★), skills (~4.4K★), superbot (self-hosted assistant), autogit [S2][S3].
 
 ## C. Core philosophy
+- **2026-12-18.** Before, a reply said Neon is the best [S70]. After, this window does not restate Neon-is-best. That line is not withdrawn. He says Director just made every other AI agent obsolete, and that it is open-source, free, and orchestrates agents [S72] (https://x.com/DavidOndrej1/status/2133568283508932710). That is his product claim. The page was not fetched. He says the new DeepSeek V4.1 Flash 1214 UNCENSORED is one of the most popular models on Cloudroom right now [S73] (https://x.com/DavidOndrej1/status/2133563139119816920). That popularity line is his. Not a revenue figure. The link was not fetched. A reply asks for a new open-source model, something near the frontier [S74] (https://x.com/DavidOndrej1/status/2133547230502302062). The parent was not fetched. The never-says-no ad is not restated and is not withdrawn. [observed statement]
 - **2026-12-17.** A reply says Neon is the best [S70] (https://x.com/DavidOndrej1/status/2133161851580219881). Another says Windows users do not spend money [S71] (https://x.com/DavidOndrej1/status/2133161955154387246). The parents were not fetched. The never-says-no ad is not restated and is not withdrawn. [observed statement]
 - **2026-12-16.** Before, Astra was his Director agent and Cloudroom was growing with no number [S66][S68]. The never-says-no line was not withdrawn [S16]. After, he does not restate the Director schedule or a Cloudroom number. He says Cursor CLI is the worst CLI to work with [S69] (https://x.com/DavidOndrej1/status/2132882203919192193). The never-says-no line is not restated and is not withdrawn. [observed statement]
 - **2026-12-15.** Before, he said one of the worst frictions with Antigravity, and the image was not read [S65]. After, he does not restate that line. It is not withdrawn. He says he made GPT 6.3 Astra his Director agent, that it runs every 15 minutes, and that it uses less than 1% of his weekly limit [S66] (https://x.com/DavidOndrej1/status/2132416561428254848). Those figures are his. Not a procedure. He complains that US bare-metal requires support email or a $250/mo spend cap, and he asks for a Hetzner of America [S67] (https://x.com/DavidOndrej1/status/2132546457932537927). That is not a product metric. He says Cloudroom is growing fast, with no number [S68] (https://x.com/DavidOndrej1/status/2132422888862912928). The never-says-no ad is not restated and is not withdrawn. [observed statement]
@@ -59,6 +61,8 @@ status: verified
 - **Entrepreneurship/monetization:** distribution ≥50% of time; master one channel where your customer lives [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-18.** Director, which he says made every other AI agent obsolete, open-source and free, and that it orchestrates agents [S72] (https://x.com/DavidOndrej1/status/2133568283508932710). The page was not fetched. DeepSeek V4.1 Flash 1214 UNCENSORED, his popularity line on Cloudroom [S73] (https://x.com/DavidOndrej1/status/2133563139119816920). Not a procedure. Neon-is-best is not restated and is not withdrawn.
+- **Voice, 2026-12-18.** Director just made every other AI agent obsolete, his line [S72].
 - **Tools, 2026-12-16.** Cursor CLI is the worst CLI, his line [S69] (https://x.com/DavidOndrej1/status/2132882203919192193). The never-says-no line is not restated and is not withdrawn.
 - **Tools, 2026-12-15.** GPT 6.3 Astra is his Director agent, running every 15 minutes and using less than 1% of his weekly limit [S66] (https://x.com/DavidOndrej1/status/2132416561428254848). Those figures are his. Not a procedure. Cloudroom is growing fast, his line, with no number [S68] (https://x.com/DavidOndrej1/status/2132422888862912928).
 - **Voice, 2026-12-15.** US bare-metal requires support email or a $250/mo spend cap, his complaint, and he asks for a Hetzner of America [S67] (https://x.com/DavidOndrej1/status/2132546457932537927). Not a product metric. The never-says-no ad is not restated.
@@ -139,6 +143,7 @@ status: verified
 - **Conflicts of interest:** sells a paid community promoted in videos [S4][S6]; discount/affiliate promos [S12]; promotes his own Cloudroom.
 
 ## H. Practical applications for Kishore
+- **2026-12-18.** The Director-obsolete line [S72] (https://x.com/DavidOndrej1/status/2133568283508932710) is his product pitch. It is not a runbook and not a reason to drop a harness. The DeepSeek popularity line [S73] (https://x.com/DavidOndrej1/status/2133563139119816920) is his and is not a setup. Neon-is-best is not restated and is not withdrawn. The never-says-no ad is not withdrawn.
 - **2026-12-16.** Before, the never-says-no line was an ad [S16] and Cloudroom had no number [S68]. After, the never-says-no line is not restated and is not withdrawn. The new line is that Cursor CLI is the worst to build on [S69]. Not a control to copy.
 - **2026-12-15.** The 15-minute Director run and the under-1% weekly limit are his [S66]. They are not a runbook. The $250/mo bare-metal complaint [S67] is not a product metric. The never-says-no ad is not restated and is not withdrawn.
 - **2026-12-11.** Director is a free-agent promo [S60] (https://x.com/DavidOndrej1/status/2130755835739386045). The page was not fetched. Do not treat it as a runbook.
@@ -159,6 +164,7 @@ status: verified
 - **Board eligibility:** ai-engineering (harness tooling), creator (large YouTube education business, self-reported). Not startup (revenue unverified), not master.
 
 ## I. Profile evolution
+- **2026-12-18.** Before, Neon is the best, his reply [S70]. After, this window does not restate that line. It is not withdrawn. Director made every other agent obsolete, his claim [S72] (https://x.com/DavidOndrej1/status/2133568283508932710). The never-says-no ad is not withdrawn.
 - **2026-12-17.** Neon is the best, his reply [S70]. Windows users do not spend money, his reply [S71]. The never-says-no ad is not withdrawn.
 - **2026-12-16.** Before, Astra was the Director agent [S66]. After, Cursor CLI is the worst CLI, his words [S69]. The never-says-no line is not withdrawn [S16].
 - **2026-12-15.** Before, one of the worst frictions with Antigravity, image not read [S65]. After, that line is not restated and is not withdrawn. He made GPT 6.3 Astra his Director agent, runs every 15 minutes, under 1% of his weekly limit, his figures [S66] (https://x.com/DavidOndrej1/status/2132416561428254848). The never-says-no ad is not restated and is not withdrawn.
@@ -187,6 +193,7 @@ status: verified
 - **2026-11-29.** Before, he said frontier models are refusing [S20] and that he is focused on Cloudroom [S22], and the never-says-no ad [S16] was still up. After, the new claim is a 9x multi-account line and a verdict that OpenAI is losing [S23]. The sandbox line is repeated [S24]. The never-says-no ad is not withdrawn.
 
 ## Changelog
+- **2026-12-18.** Neon-is-best is not restated and is not withdrawn [S70]. Director just made every other AI agent obsolete, open-source, free, and orchestrates agents, his claim [S72] (https://x.com/DavidOndrej1/status/2133568283508932710). The page was not fetched. DeepSeek V4.1 Flash 1214 UNCENSORED is one of the most popular models on Cloudroom, his line [S73] (https://x.com/DavidOndrej1/status/2133563139119816920). Not a revenue figure. A reply asks for a new open-source model near the frontier [S74] (https://x.com/DavidOndrej1/status/2133547230502302062). The parent was not fetched. The never-says-no ad is not withdrawn.
 - **2026-12-17.** Neon is the best, his reply [S70] (https://x.com/DavidOndrej1/status/2133161851580219881). Windows users do not spend money, his reply [S71] (https://x.com/DavidOndrej1/status/2133161955154387246). The parents were not fetched. The never-says-no ad is not restated and is not withdrawn.
 - **2026-12-16.** Cursor CLI is the worst CLI to work with, his line [S69] (https://x.com/DavidOndrej1/status/2132882203919192193). The never-says-no line is not restated and is not withdrawn. No new Cloudroom number.
 - **2026-12-15.** GPT 6.3 Astra is his Director agent, every 15 minutes, under 1% of his weekly limit, his figures [S66] (https://x.com/DavidOndrej1/status/2132416561428254848). Not a procedure. US bare-metal needs support email or a $250/mo spend cap, and he asks for a Hetzner of America [S67] (https://x.com/DavidOndrej1/status/2132546457932537927). Not a product metric. Cloudroom is growing fast, no number [S68] (https://x.com/DavidOndrej1/status/2132422888862912928). The never-says-no ad is not restated and is not withdrawn.

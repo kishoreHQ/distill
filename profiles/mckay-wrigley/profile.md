@@ -8,7 +8,7 @@ other_identities: ["https://github.com/mckaywrigley", "https://www.mckaywrigley.
 website: "https://www.mckaywrigley.com"
 organization: "Takeoff AI (renamed MagicLearn per third-party source)"
 role: "Founder"
-research_date: 2026-12-17
+research_date: 2026-12-18
 confidence: "high"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -27,6 +27,7 @@ status: "verified"
 - **Research date:** 2026-11-24. **Confidence:** high (identity cross-linked X↔GitHub↔site).
 
 ## B. Expertise map
+- **2026-12-18.** Current focus is a split he states. Codex handles code-level verification and review, and Skydive acts as a stand-in for human QA [S45] (https://x.com/mckaywrigley/status/2133358271524376971). Skydive has custom instructions [S46] (https://x.com/mckaywrigley/status/2133406406212759600). Before, Skydive was the interface for a coordinator agent [S44]. That line is not restated. The parent posts were not fetched.
 - **2026-12-15.** OpenAI Skydive is the most impressive tech demo he has ever seen [S40]. The /goal anti-pattern and the AGI-smell line are not restated.
 - **2026-12-14.** Astra has the strongest AGI smell, his ranking [S35]. /goal is an anti-pattern [S36]. Astra is additive to Neon, Fable, and Opus [S38].
 - **Primary:** AI-assisted software building and teaching it (Cursor, Claude Code, Codex, agent SDKs) [S5][S6][S7][S12].
@@ -37,6 +38,7 @@ status: "verified"
 - **Communities:** AI builders/vibe-coders, Cursor/Claude Code users.
 
 ## C. Core philosophy
+- **2026-12-18.** Before, he said Skydive is the interface for a coordinator agent and that it coordinates a Codex session [S44]. After, that line is not restated and is not withdrawn. A reply says for him Codex handles code-level verification and review, and Skydive acts as a stand-in for human QA [S45] (https://x.com/mckaywrigley/status/2133358271524376971). The parent was not fetched. Another reply says Skydive has custom instructions you can set, in the settings tab in ChatGPT or Codex [S46] (https://x.com/mckaywrigley/status/2133406406212759600). The parent was not fetched. The /goal anti-pattern is not restated and is not withdrawn. [observed statement]
 - **2026-12-17.** He says Skydive is the interface for a coordinator agent and that it coordinates a Codex session [S44] (https://x.com/mckaywrigley/status/2133349386956804372). The /goal anti-pattern is not restated. [observed statement]
 - **2026-12-15.** Before, GPT 6.3 Astra had the strongest AGI smell, and /goal was an anti-pattern [S35][S36]. After, those lines are not restated and are not withdrawn. He says OpenAI Skydive is the most impressive tech demo he has ever seen, and he thinks computers just changed forever [S40] (https://x.com/mckaywrigley/status/2132553126859391464). That ranking is his. He says the singularity is singularity-ing [S41] (https://x.com/mckaywrigley/status/2132553888528269702). He says there are categorically new software experiences and a new startup category [S42] (https://x.com/mckaywrigley/status/2132554298521448466). He says a major streamer getting excited about building with AI means more builders [S43] (https://x.com/mckaywrigley/status/2132543874057060796). The lab warning is not withdrawn. [observed statement]
 - **2026-12-14.** Before, he had no new rows on 2026-12-13, and the standing caution was that there was too little data to correlate a chart [S34]. After, he says GPT 6.3 Astra has by far the strongest AGI smell, and that collaborating with it feels warm and human [S35] (https://x.com/mckaywrigley/status/2132146535282675872). That ranking is his. He says /goal and similar modes are an anti-pattern, and that a model of sufficient intelligence should keep working until done without a mode being turned on [S36] (https://x.com/mckaywrigley/status/2132149054268494005). He describes a JSON flag the model must check every turn, and says the trick feels silly [S37] (https://x.com/mckaywrigley/status/2132149888674890147). That hack is not copied here. He says Fable is a tad more creative and Astra is more capable with creative tools, and that mixing them is good, while Opus and Neon still cook [S39] (https://x.com/mckaywrigley/status/2132150284118012230). Neon usage is not replaced, and Astra is purely additive [S38] (https://x.com/mckaywrigley/status/2132157791662112942). The warning about competing with the labs is not restated and is not withdrawn. [observed statement]
@@ -49,6 +51,8 @@ status: "verified"
 - **Monetization:** education + open-source credibility; early-customer pre-sales (raised $20k from customers before building out) [S1].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-18.** Codex for code-level verification and review, and Skydive as a stand-in for human QA [S45] (https://x.com/mckaywrigley/status/2133358271524376971). Custom instructions for Skydive, in the settings tab in ChatGPT or Codex [S46] (https://x.com/mckaywrigley/status/2133406406212759600). The parents were not fetched. Not a procedure. The coordinator-interface line [S44] is not withdrawn.
+- **Voice, 2026-12-18.** Skydive acts as a stand-in for human QA, his wording [S45].
 - **Tools, 2026-12-17.** Skydive as a coordinator over a Codex session [S44].
 - **Tools, 2026-12-15.** No new tool he says he shipped. OpenAI Skydive is a demo he ranks first [S40] (https://x.com/mckaywrigley/status/2132553126859391464). The /goal line is not restated.
 - **Voice, 2026-12-15.** Computers just changed forever, his line [S40]. The singularity is singularity-ing [S41] (https://x.com/mckaywrigley/status/2132553888528269702). More eyes means more builders [S43] (https://x.com/mckaywrigley/status/2132543874057060796). The lab warning is not in this window.
@@ -107,6 +111,7 @@ status: "verified"
 - **Differs from others:** more maximalist than pragmatic voices (e.g. Pavan Belagatti's governance-first "software factory" framing).
 
 ## H. Practical applications for Kishore
+- **2026-12-18.** The Codex-versus-Skydive split [S45] (https://x.com/mckaywrigley/status/2133358271524376971) is his reply, and the parent was not fetched. It is not a runbook and it does not replace a human merge gate. Custom instructions [S46] (https://x.com/mckaywrigley/status/2133406406212759600) are a settings note, not steps copied here. The coordinator-interface line is not withdrawn.
 - **2026-12-15.** The Skydive ranking and the forever line are his taste [S40]. They are not a forecast. The /goal anti-pattern and the AGI-smell line are not restated and are not withdrawn. The lab warning is not withdrawn.
 - **2026-12-14.** The AGI-smell line and the /goal objection are his taste [S35][S36]. They do not withdraw the warning about competing with the labs, and they are not a forecast.
 - **2026-12-05.** The too-little-data reply [S34] is his caution about a chart that was not fetched. It does not withdraw the warning about competing with the labs.
@@ -118,6 +123,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (hands-on AI coding practice), creator (demo-driven audience growth), startup (customer pre-sales, edu business), master (frontier-capability outlook; weight as optimistic outlier).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-18.** Before, Skydive coordinates Codex [S44]. After, that line is not restated and is not withdrawn. Codex handles code-level verification and review, and Skydive stands in for human QA, his reply [S45] (https://x.com/mckaywrigley/status/2133358271524376971). The parent was not fetched. Skydive has custom instructions [S46].
 - **2026-12-17.** Skydive coordinates Codex, his line [S44]. The /goal line is not restated.
 - **2026-12-15.** Before, Astra had the strongest AGI smell and /goal was an anti-pattern [S35][S36]. After, those lines are not restated and are not withdrawn. OpenAI Skydive is the most impressive tech demo he has ever seen, his ranking [S40] (https://x.com/mckaywrigley/status/2132553126859391464). The lab warning is not withdrawn.
 - **2026-12-14.** Before, the last new line was too little data to correlate [S34]. After, Astra is additive and has the strongest AGI smell, his ranking [S35][S38] (https://x.com/mckaywrigley/status/2132146535282675872). /goal is an anti-pattern [S36] (https://x.com/mckaywrigley/status/2132149054268494005). The lab warning is not withdrawn.
@@ -131,6 +137,7 @@ status: "verified"
 - **2026-11-29.** Before, the standing lines were not to compete with the labs [S9] and a joke about approving a diff unread [S17]. After, he praises Neon [S25] and records that others find it slow [S26]. Those taste notes do not withdraw [S9] or adopt the joke.
 
 ## Changelog
+- **2026-12-18.** Codex handles code-level verification and review, and Skydive acts as a stand-in for human QA, his reply [S45] (https://x.com/mckaywrigley/status/2133358271524376971). Skydive has custom instructions, settings tab in ChatGPT or Codex [S46] (https://x.com/mckaywrigley/status/2133406406212759600). The parents were not fetched. Not a procedure. The coordinator-interface line is not withdrawn. The /goal anti-pattern is not restated and is not withdrawn.
 - **2026-12-17.** Skydive is the interface for a coordinator agent, and it coordinates a Codex session, his line [S44] (https://x.com/mckaywrigley/status/2133349386956804372). The /goal anti-pattern is not restated.
 - **2026-12-15.** OpenAI Skydive is the most impressive tech demo he has ever seen, and computers just changed forever, his lines [S40] (https://x.com/mckaywrigley/status/2132553126859391464). The singularity is singularity-ing [S41] (https://x.com/mckaywrigley/status/2132553888528269702). A new startup category [S42] (https://x.com/mckaywrigley/status/2132554298521448466). More builders [S43] (https://x.com/mckaywrigley/status/2132543874057060796). The /goal anti-pattern and the AGI-smell line are not restated and are not withdrawn. The lab warning is not withdrawn.
 - **2026-12-14.** Astra has the strongest AGI smell, his ranking, and is additive to Neon, Fable, and Opus [S35][S38] (https://x.com/mckaywrigley/status/2132146535282675872). /goal is an anti-pattern [S36] (https://x.com/mckaywrigley/status/2132149054268494005). The lab warning is not withdrawn.

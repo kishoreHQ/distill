@@ -716,3 +716,33 @@
   excerpt: Windows users don't spend money.
   original: true
   confidence: medium
+- id: S72
+  url: https://x.com/DavidOndrej1/status/2133568283508932710
+  author: David Ondrej
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says Director just made every other AI agent obsolete, and that it is open-source, free, and orchestrates agents. That is his product claim. The page was not fetched. Not a procedure. Neon-is-best is not in this post. The never-says-no ad is not in this post.
+  excerpt: Director just made every other AI agent obsolete
+  original: true
+  confidence: high
+- id: S73
+  url: https://x.com/DavidOndrej1/status/2133563139119816920
+  author: David Ondrej
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says the new DeepSeek V4.1 Flash 1214 UNCENSORED is one of the most popular models on Cloudroom right now. That popularity line is his. Not a revenue figure. The link was not fetched. Neon-is-best is not restated.
+  excerpt: DeepSeek V4.1 Flash 1214 UNCENSORED is one of the most popular models on Cloudroom
+  original: true
+  confidence: high
+- id: S74
+  url: https://x.com/DavidOndrej1/status/2133547230502302062
+  author: David Ondrej
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply asks for a new open-source model, something near the frontier. That request is his. The parent was not fetched. It does not restate Neon-is-best and does not withdraw the never-says-no ad.
+  excerpt: give us a new open-source model
+  original: true
+  confidence: high
