@@ -406,3 +406,43 @@
   excerpt: Our power users, supporters and friends.
   original: true
   confidence: high
+- id: S41
+  url: "https://x.com/Ozacle23/status/2133486798852792463"
+  author: "Ojasvika (Oz)"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "She says if agentic hardware is going to be made, it is most certainly not coming from the big labs. A stance. The post states no surname and names no product she built. Not promoted."
+  excerpt: "if agentic hardware is going to be made - it’s most certainly not coming from the big labs."
+  original: true
+  confidence: high
+- id: S42
+  url: "https://x.com/Ozacle23/status/2133539336868225090"
+  author: "Ojasvika (Oz)"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "A follow-up says she meant that their products are ngmi. Their products. The post states no surname and names no product she built. Not promoted."
+  excerpt: "i meant that their products are ngmi"
+  original: true
+  confidence: high
+- id: S43
+  url: "https://x.com/Ozacle23/status/2133477742343753766"
+  author: "Ojasvika (Oz)"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "A reply to aryanvij02 says she really loves turnstone. A compliment in a reply. She does not say she built it. No surname. Not promoted."
+  excerpt: "really love turnstone!"
+  original: true
+  confidence: high
+- id: S44
+  url: "https://x.com/Ozacle23/status/1970747980589236327"
+  author: "Ojasvika (Oz)"
+  published: "2025-09-24"
+  researched: "2026-12-18"
+  type: x_post
+  description: "A deepen reply says intuition over A/B testing sometimes, and that it helps build magical experiences. The greater-than sign is stored as an HTML entity. No surname, no employer, and no product she says she built. Not promoted."
+  excerpt: "Intuition &gt; A/B testing sometimes"
+  original: true
+  confidence: high

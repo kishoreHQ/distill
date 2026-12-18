@@ -8,7 +8,7 @@ other_identities: [https://linktr.ee/techfusionist, http://t3pacademy.gumroad.co
 website: https://linktr.ee/techfusionist
 organization:            # "Tech Fusionist" brand; no company verified
 role:                    # not verified
-research_date: 2026-12-17
+research_date: 2026-12-18
 confidence: medium
 account_type: person
 primary_domain: content-creation
@@ -28,6 +28,7 @@ status: partial
 - Real name appears only in X display name; employer/role not verified. Confidence: medium.
 
 ## B. Expertise map
+- **2026-12-18.** Not promoted. The collection was capped at 50. Guide and ebook sales in this window are not a named-product MRR [S95] (https://x.com/techyoutbe/status/2133626696574370240). A free playbook is a promo [S97] (https://x.com/techyoutbe/status/2133640685534453922).
 - **2026-12-16.** Linux and Azure visual playbooks, his products for sale or free slots [S89][S90].
 - **2026-12-14.** A 2027 DevOps skill list and a 49K sales/downloads line [S84][S85]. The product is not named. He stays partial.
 - Primary: technical content creation - visual cheat sheets/infographics for Cloud, DevOps, AI, security [S1][S7].
@@ -35,6 +36,7 @@ status: partial
 - Technical depth: not established from evidence; content is mostly summaries/visuals. 47 of 75 sampled posts have <80 characters of text (image/link posts).
 
 ## C. Core philosophy
+- **2026-12-18.** Before, a playbook promo did not promote him [S92]. After, he says he published 125+ tech ebooks for free and made close to $9.9K with about 50K sales/downloads [S95] (https://x.com/techyoutbe/status/2133626696574370240). That figure is his. It is not a named-product MRR. He also says $1,000+ and 5,498 downloads this month on his visual guides [S96] (https://x.com/techyoutbe/status/2133507361025536323). A free Nutanix visual-notes playbook is a promo [S97] (https://x.com/techyoutbe/status/2133640685534453922). He reacts to a GPT-6.3 ASTRA demo that predicted the number on a die hidden under a cup [S94] (https://x.com/techyoutbe/status/2133492260293709999). That demo is someone else's. After 15+ years in IT, he says knowing when to say no is underrated, including not migrating every workload to Kubernetes [S98] (https://x.com/techyoutbe/status/2133630911313047967). The 15+ years matches experience already recorded [S90]. The sentence cuts off. Capped at 50. Not promoted. [observed statement]
 - **2026-12-17.** He says discovery is an underestimated phase of a server migration [S91] (https://x.com/techyoutbe/status/2133072129667289593). A 9-in-10 vibe-coder line is attributed to a report that was not fetched [S93]. [observed statement]
 - **2026-12-16.** Before, free copies did not promote him. After, he offers a Linux for DevOps playbook with FREE 101 slots [S89] (https://x.com/techyoutbe/status/2132906942486167821) and an Azure playbook at 50 percent off for 10 slots. He says certifications cannot answer trade-off questions [S90] (https://x.com/techyoutbe/status/2132911590211248499). The 15+ years and 30+ certifications are his. Not an MRR. Capped at 50. Not promoted.
 - **2026-12-15.** Before, a 49K sales/downloads line was not an MRR and did not promote him [S84]. After, he says he created a 48-page Cybersecurity from Scratch Visual Playbook, with real incidents, real lessons, and hands-on labs [S87] (https://x.com/techyoutbe/status/2132427002129092740). A promo. The labs and incident steps are not copied here. Not an MRR. A quip says it is Claude's turn and that he was expecting a much bigger launch [S88] (https://x.com/techyoutbe/status/2132535144179536165). The free-copy line is not restated and is not withdrawn. This window does not repeat a price. He stays partial. Not promoted. Research status stays partial. [observed statement]
@@ -62,6 +64,7 @@ status: partial
 - Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-18.** ASTRA is a demo he is reacting to [S94] (https://x.com/techyoutbe/status/2133492260293709999). The Nutanix notes are a free playbook [S97] (https://x.com/techyoutbe/status/2133640685534453922). A video inspired him to try Skydive [S99] (https://x.com/techyoutbe/status/2133513477591609717). A line about a Skydive competitor in two days does not say he built it [S100] (https://x.com/techyoutbe/status/2133657740337885375).
 - **Tools, 2026-12-17.** An AI System Design Visual Playbook he says he completed [S92] (https://x.com/techyoutbe/status/2133116332229189928). The page was not fetched. Not a procedure.
 - **Tools, 2026-12-16.** Trade-offs over certificates, his line [S90] (https://x.com/techyoutbe/status/2132911590211248499). The free-slot post is a promo [S89].
 - **Tools, 2026-12-15.** Cybersecurity from Scratch Visual Playbook, 48 pages, his count, a promo [S87] (https://x.com/techyoutbe/status/2132427002129092740). Labs are not copied here. Not an MRR. A Claude-launch quip [S88]. Not promoted.
@@ -151,6 +154,7 @@ status: partial
 - Board eligibility: creator (format and distribution evidence only). Not advisor-grade for engineering.
 
 ## I. Profile evolution
+- **2026-12-18.** Not promoted. Capped at 50. Ebook sales are not a named-product MRR [S95] (https://x.com/techyoutbe/status/2133626696574370240). The die-under-a-cup line is someone else's ASTRA demo [S94] (https://x.com/techyoutbe/status/2133492260293709999).
 - **2026-12-17.** Not promoted. Discovery questions [S91]. Playbook promo [S92]. A cited 9-in-10 line [S93]. Deepen back to 2025-08-22 does not promote him.
 - **2026-12-16.** Still partial. Free slots and a sale [S89]. Capped at 50.
 - **2026-12-15.** Before, 49K sales/downloads, not an MRR [S84]. After, a 48-page Cybersecurity from Scratch Visual Playbook, a promo [S87] (https://x.com/techyoutbe/status/2132427002129092740). Not an MRR. The free-copy line is not restated and is not withdrawn. Not promoted.
@@ -176,6 +180,7 @@ status: partial
 - **2026-11-29.** No stance change from the credit line [S14] or the Kubernetes slogans [S9][S10]. A deepen pass with until_id 1961450944572608780 returned no older posts. He is not promoted on that basis. Research status stays partial.
 
 ## Changelog
+- **2026-12-18.** Not promoted. Capped at 50. Close to $9.9K with about 50K sales/downloads of ebooks, his figure, not a named-product MRR [S95] (https://x.com/techyoutbe/status/2133626696574370240). $1,000+ and 5,498 downloads this month on visual guides [S96] (https://x.com/techyoutbe/status/2133507361025536323). Free Nutanix playbook [S97] (https://x.com/techyoutbe/status/2133640685534453922). GPT-6.3 ASTRA die-under-a-cup is a demo he is reacting to [S94] (https://x.com/techyoutbe/status/2133492260293709999). Knowing when to say no [S98] (https://x.com/techyoutbe/status/2133630911313047967). Skydive is a trial [S99] (https://x.com/techyoutbe/status/2133513477591609717). A competitor line does not say he built it [S100] (https://x.com/techyoutbe/status/2133657740337885375).
 - **2026-12-17.** Not promoted. Discovery is an underestimated migration phase, his line [S91] (https://x.com/techyoutbe/status/2133072129667289593). He completed an AI System Design Visual Playbook, his counts [S92] (https://x.com/techyoutbe/status/2133116332229189928). Nearly 9 in 10 vibe coders are solopreneurs, attributed to a report that was not fetched [S93] (https://x.com/techyoutbe/status/2133242543727112236). A deepen back to 2025-08-22 is diagrams, Git commands, and a free interview guide. Not an MRR.
 - **2026-12-16.** Capped at 50. Not promoted. FREE 101 slots for a Linux playbook [S89] (https://x.com/techyoutbe/status/2132906942486167821). Certifications do not answer trade-off questions, his line [S90] (https://x.com/techyoutbe/status/2132911590211248499). Not an MRR.
 - **2026-12-15.** 48-page Cybersecurity from Scratch Visual Playbook, a promo, labs not copied, not an MRR [S87] (https://x.com/techyoutbe/status/2132427002129092740). Claude-launch quip [S88] (https://x.com/techyoutbe/status/2132535144179536165). The free-copy line is not restated and is not withdrawn. He stays partial. Not promoted.

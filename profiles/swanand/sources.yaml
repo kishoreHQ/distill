@@ -419,3 +419,23 @@
   excerpt: Pricing is something you only learn after a bunch of flops.
   original: true
   confidence: high
+- id: S43
+  url: "https://x.com/_swanand/status/2133426867223011714"
+  author: "Swanand"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "He thanks Randall Munroe for a piece on the sound of the internet. Randall Munroe is the person he thanks. The post states no surname. Not promoted."
+  excerpt: "Thanks Randall Munroe for this delight"
+  original: true
+  confidence: high
+- id: S44
+  url: "https://x.com/_swanand/status/2133434823662563774"
+  author: "Swanand"
+  published: "2026-12-17"
+  researched: "2026-12-18"
+  type: x_post
+  description: "A reply says a word may be the Marathi word मुदत and that the े matra is spurious. A language note. It does not state his surname. Not promoted."
+  excerpt: "Perhaps it's the Marathi word मुदत and the े matra is spurious"
+  original: true
+  confidence: high
