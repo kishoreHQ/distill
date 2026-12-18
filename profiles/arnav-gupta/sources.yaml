@@ -2687,3 +2687,43 @@
   excerpt: Do not make apps in React Native.
   original: true
   confidence: high
+- id: R-125
+  url: https://x.com/championswimmer/status/2133591751365382445
+  author: Arnav Gupta
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says engineers who work at Anthropic, and who see how fast code is written, looked at the Messages API. He says that API exists only after Anthropic and is barely over 2 years old, and the thought was that a migration would take 2 years. The post cuts off at and. Those engineers' employer is not his job title. Not promoted. The daily collection was not capped.
+  excerpt: it will take 2 years to migrate this
+  original: true
+  confidence: high
+- id: R-126
+  url: https://x.com/championswimmer/status/2133592222293749857
+  author: Arnav Gupta
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says there is no world in which those people thought this would take 2 years, and that it would not have taken 2 years without AI, written by hand by one developer. That is the claim he makes. It is not a job title. Not promoted.
+  excerpt: it would not have taken 2 years without using AI and writing the code by hand
+  original: true
+  confidence: high
+- id: R-127
+  url: https://x.com/championswimmer/status/2133598935281439205
+  author: Arnav Gupta
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says putting off work for a smarter later version of yourself is tech debt, and that the debt is credit from a smarter model of the future. The spelling in the post is his. Not a job title. The in-company pull-request prediction is not in this post.
+  excerpt: Your debt is a credit given to you be someone else
+  original: true
+  confidence: high
+- id: R-128
+  url: https://x.com/championswimmer/status/2133688940121006240
+  author: Arnav Gupta
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says he is bullish that not only code will be branched and merged back to main, but an entire production environment will be too. He says the vision will take time to finesse and for users to adapt. He does not name a job title. This does not close the Meta gap. Not promoted. The daily collection was not capped.
+  excerpt: you will do that with your entire production environment
+  original: true
+  confidence: high

@@ -527,3 +527,43 @@
   excerpt: Cosmo is a phone, not another app.
   original: true
   confidence: high
+- id: S53
+  url: https://x.com/heynavtoor/status/2133563199014453608
+  author: Nav Toor
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He retells a 1995 Jeff Bezos fundraising story. The post says about 60 investors, roughly $50,000 each, about 40 said no, and Amazon needed $1 million. The text cuts off at So he started looking for. Those figures are the retelling, not his revenue.
+  excerpt: asking for roughly $50,000 each.
+  original: true
+  confidence: medium
+- id: S54
+  url: https://x.com/heynavtoor/status/2133671012533449056
+  author: Nav Toor
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: He says he handed an intern an overflowing inbox, the brief before every meeting, receipt tracking, and cancelling unused subscriptions. He says he texts it and it does it, and that there is no new app. That account is his. It is not a revenue figure and not a runbook.
+  excerpt: I text it. It does it. No new app.
+  original: true
+  confidence: high
+- id: S55
+  url: https://x.com/heynavtoor/status/2133555479725109702
+  author: Nav Toor
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says using your own product is the best proof. That stance is his. The parent was not fetched. Not a revenue figure.
+  excerpt: using your own product is the best proof
+  original: true
+  confidence: medium
+- id: S56
+  url: https://x.com/heynavtoor/status/2133671090144846227
+  author: Nav Toor
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: A reply says inbox first was his move and that he highly recommends starting there. That stance is his. The parent was not fetched. Not a revenue figure.
+  excerpt: Inbox first was my move
+  original: true
+  confidence: medium
