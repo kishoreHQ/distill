@@ -1372,3 +1372,83 @@
   excerpt: the biggest sqlite dbs (100gb+) are taking
   original: true
   confidence: high
+- id: S138
+  url: https://x.com/theo/status/2133461491462611238
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "He says he ranked all the frontier models right now. That ranking is his. The collection was capped at 50. This does not settle telemetry."
+  excerpt: "I ranked all the frontier models right now."
+  original: true
+  confidence: high
+- id: S139
+  url: https://x.com/theo/status/2133489952323514786
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "He says the ranking is his list, based on how useful the models are to him right now. The collection was capped at 50. This does not settle telemetry."
+  excerpt: "this is MY list based on how useful the models are to ME"
+  original: true
+  confidence: high
+- id: S140
+  url: https://x.com/theo/status/2133558165719630118
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "He says T3 Code is growing faster and that they overtook OpenRouter for raw token throughput two weeks ago. Those figures are his. The collection was capped at 50. This does not settle telemetry."
+  excerpt: "overtook OpenRouter for raw token throughput two weeks ago"
+  original: true
+  confidence: high
+- id: S141
+  url: https://x.com/theo/status/2133559340636446929
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "He says that unlike OpenRouter they make $0 off these tokens. That figure is his, not a revenue disclosure. The collection was capped at 50. This does not settle telemetry."
+  excerpt: "we make $0 off these tokens"
+  original: true
+  confidence: high
+- id: S142
+  url: https://x.com/theo/status/2133463273525895371
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "He says merge conflicts used to be his go-to test for new models, and that they solved it mid last year with GPT-5. That account is his. The collection was capped at 50. This does not settle telemetry."
+  excerpt: "merge conflicts used to be my go-to test for new models"
+  original: true
+  confidence: high
+- id: S143
+  url: https://x.com/theo/status/2133456611503178003
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "He says Anthropic regional restrictions are one of the strongest arguments for open weight models. That is his. The line that open weight models are far behind frontier is not restated. The collection was capped at 50. This does not settle telemetry."
+  excerpt: "Anthropic’s regional restrictions are one of the strongest arguments for open weight models."
+  original: true
+  confidence: high
+- id: S144
+  url: https://x.com/theo/status/2133454832736645604
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "He says Anthropic bans of entire countries have affected his team. He quotes a line that people in China have a stronger need for open weight models and writes that he fully agrees. That agreement is his. The collection was capped at 50. This does not settle telemetry."
+  excerpt: "I fully agree here"
+  original: true
+  confidence: high
+- id: S145
+  url: https://x.com/theo/status/2133690911708295283
+  author: "Theo Browne (Theo - t3.gg)"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "He says the T3 Code mobile app feels impossibly fast now. That is his reaction. The collection was capped at 50. This does not settle telemetry."
+  excerpt: "T3 Code mobile app feels impossibly fast now."
+  original: true
+  confidence: high

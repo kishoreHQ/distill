@@ -1093,3 +1093,43 @@
   excerpt: That brings it down to $13.68.
   original: true
   confidence: high
+- id: S109
+  url: https://x.com/HiTw93/status/2133574037477474524
+  author: "Tw93"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "He tells why he built Yado. Local SigLIP 2, no photo upload, pair once by cable then Wi-Fi, and 48 updates in over 7 weeks, each named after a bird. Those counts are his. Code YADOLOVE stacks an extra discount on the early bird price. That sentence states no dollar amount. This window was not capped."
+  excerpt: "code YADOLOVE stacks an extra discount on top of the early bird price"
+  original: true
+  confidence: high
+- id: S110
+  url: https://x.com/HiTw93/status/2133490298940731642
+  author: "Tw93"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "He writes Yado 上面的遥控功能 and describes a Mac mirrored to a TV, used from a phone, which he says suits AI coding. That English line is our reading of the Chinese. No price is in the post. This window was not capped."
+  excerpt: "Yado 上面的遥控功能"
+  original: true
+  confidence: high
+- id: S111
+  url: https://x.com/HiTw93/status/2133509703821099179
+  author: "Tw93"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "He writes 如无必要，勿增实体的基本要求 and that he wants to 增加一些灵性的东西. He also writes 也不一定完全对. No price is in the post. This file does not turn those clauses into a dollar amount. This window was not capped."
+  excerpt: "如无必要，勿增实体的基本要求"
+  original: true
+  confidence: high
+- id: S112
+  url: https://x.com/HiTw93/status/2133538665758601621
+  author: "Tw93"
+  published: '2026-12-17'
+  researched: '2026-12-18'
+  type: x_post
+  description: "He writes 还在孵化中 and 一个 多 agent coding的小工具. This file's reading is a small multi-agent coding tool still incubating. The post does not name it and does not say Swift. No price is in the post. This window was not capped."
+  excerpt: "一个 多 agent coding的小工具"
+  original: true
+  confidence: high
