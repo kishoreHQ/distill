@@ -8,7 +8,7 @@ other_identities: [https://www.linkedin.com/in/schakraborty007, http://topmate.i
 website:
 organization: Platform9 Systems
 role: Solutions Architect (per X bio and KubeCon India 2026 speaker bio)
-research_date: 2026-12-18
+research_date: 2026-12-19
 confidence: high
 account_type: person
 primary_domain: automation
@@ -20,12 +20,14 @@ status: partial
 # Suman Chakraborty (@itsmesumanc)
 
 ## A. Identity
+- **2026-12-19.** Not promoted. He says he is CKAD re-certified [S37] (https://x.com/itsmesumanc/status/2133793678477201710). That matches the Kubernetes role already recorded.
 - **2026-12-16.** One joke about an Azure regional fallback during an outage [S34] (https://x.com/itsmesumanc/status/2132698737403380222). It matches the cloud role already recorded. Not promoted. [observed statement]
 - X @itsmesumanc (id 16391036, since 2008), ~1.2k followers; Solutions Architect at Platform9, ex-VMware, ex-SAP [S1].
 - Confirmed by CNCF KubeCon India 2026 schedule speaker bio [S2] and a third-party KubeCon India 2025 recap [S3]. LinkedIn (seen only via search snippet): Kolkata, ~16 yrs experience, ~42k followers [S4].
 - Confidence: high on identity; content depth partial.
 
 ## B. Expertise map
+- **2026-12-19.** CKAD re-certified, his line [S37]. Not promoted.
 - **2026-12-18.** Not promoted. Twenty-one older posts, back to 2024-11-19. A buildpacks talk is a session he says he is giving [S35] (https://x.com/itsmesumanc/status/1865743779845861403). These posts do not state a new role.
 - Primary: Kubernetes platform engineering / cloud-native operations (API server performance, multi-cluster add-ons, checkpointing, VMware migration) [S2][S3][S7][S8].
 - Secondary: AI infrastructure governance (MCP certification, AI cost governance with agentgateway) [S4][S5].
@@ -33,6 +35,7 @@ status: partial
 - Communities: CNCF India (KubeCon India, KCD Delhi, Cloud Native Kolkata), conference speaker.
 
 ## C. Core philosophy
+- **2026-12-19.** Before, a buildpacks talk matched the role already recorded [S35]. After, he says he is CKAD re-certified and back in the Kubestronaut club [S37] (https://x.com/itsmesumanc/status/2133793678477201710). The Credly page was not fetched. Not promoted. Research status stays partial. [observed statement]
 - **2026-12-18.** Before, an outage joke did not promote him [S34]. After, this window is deepen only, 21 posts back to 2024-11-19. He says he has a talk on simplifying MLOps operations with buildpacks [S35] (https://x.com/itsmesumanc/status/1865743779845861403). That matches the KubeCon India session already listed [S33]. He shares Amazon EKS Auto Mode and says it gives a dev and ml team more flexibility [S36] (https://x.com/itsmesumanc/status/1865097895017398280). He does not say he built it. The other rows are travel, greetings, and a community day. No sentence states a new role. Not promoted. [observed statement]
 - **2026-12-16.** Before, deepen rows were talk listings and he was not promoted [S33]. After, he jokes that Azure's other region is the fallback [S34]. No new principle. Not promoted.
 - **2026-12-15.** Before, a 2027 sandbox prediction did not promote him [S30]. After, two daily rows. He is waiting for an Azure patch for the outage [S31] (https://x.com/itsmesumanc/status/2132347619087425544). He says a WhatsApp outage is not just one person [S32] (https://x.com/itsmesumanc/status/2132345185166340303). Neither is a procedure. A deepen pass added 25 older posts, back to 2024-12-11. They are mostly links and KubeCon India listings, including his buildpacks session [S33] (https://x.com/itsmesumanc/status/1867653720491827387). The deepen is history and does not promote him. The sample is still talks and links, not a fuller verified essay. Research status stays partial. Not promoted. [observed statement]
@@ -49,6 +52,8 @@ status: partial
 - Little opinion content on X; mostly event announcements, certifications, news shares, and some personal/national commentary. Operational philosophy inferred from talk abstracts: move beyond defaults, measure (audit logs, latency metrics) before tuning [S2]. Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-19.** CKAD re-certification, his line [S37]. Not a method. Not promoted.
+- **Voice, 2026-12-19.** Back in the Kubestronaut club [S37].
 - **Tools, 2026-12-18.** buildpacks, in a talk he says he is giving [S35] (https://x.com/itsmesumanc/status/1865743779845861403). Amazon EKS Auto Mode is a feature he comments on [S36] (https://x.com/itsmesumanc/status/1865097895017398280).
 - **Tools, 2026-12-16.** An outage joke, not a design [S34].
 - **Tools, 2026-12-15.** No new tool he says he built. Daily rows are an Azure wait [S31] and a WhatsApp line [S32]. The deepen names a buildpacks session at KubeCon India [S33] (https://x.com/itsmesumanc/status/1867653720491827387). History. Not a method. Not promoted.
@@ -78,6 +83,7 @@ status: partial
 - Steps: enable audit logs -> dashboard apiserver latency by verb/user agent -> identify noisy controllers -> configure APF FlowSchemas -> fix heavy LIST clients. Complexity: high; for large clusters only.
 
 ## F. Evidence summary
+- **2026-12-19 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 278 rows. Not promoted.
 - **2026-12-16 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 255 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z. Not promoted.
 - **2026-12-15 refresh.** Appended 27 posts (2 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 254 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Deepen oldest 2024-12-11. The deepen is history and does not promote him. Research status stays partial.
 - **2026-12-12 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 227 rows. Window 2026-12-10T22:20:00Z to 2026-12-12T00:23:28.237Z.
@@ -102,6 +108,7 @@ status: partial
 - No monetization/startup evidence.
 
 ## H. Practical applications for Kishore
+- **2026-12-19.** The CKAD line [S37] does not promote him.
 - **2026-12-16.** No new practice to copy [S34]. Stays partial.
 - **2026-12-15.** Do not turn the Azure wait [S31] (https://x.com/itsmesumanc/status/2132347619087425544) or the WhatsApp line [S32] (https://x.com/itsmesumanc/status/2132345185166340303) into a procedure. The buildpacks listing [S33] is history. He is not promoted. Research status stays partial.
 - **2026-12-11.** Do not turn the headline [S28] (https://x.com/itsmesumanc/status/2130570214614106528) into a method. He is not promoted.
@@ -116,6 +123,7 @@ status: partial
 - Board eligibility: automation (infra/platform ops). Not creator/startup/master (insufficient evidence).
 
 ## I. Profile evolution
+- **2026-12-19.** Before, a buildpacks talk [S35]. After, CKAD re-certified [S37]. Not promoted.
 - **2026-12-18.** Still partial. Not promoted. Deepen only, back to 2024-11-19. The buildpacks sentence is a talk [S35] (https://x.com/itsmesumanc/status/1865743779845861403). No new role.
 - **2026-12-16.** Still partial. One outage joke [S34].
 - **2026-12-15.** Before, a sandbox prediction, not promoted [S30]. After, daily rows are outage quips [S31][S32]. Deepen back to 2024-12-11 is links and a KubeCon India buildpacks listing [S33] (https://x.com/itsmesumanc/status/1867653720491827387). The deepen is history and does not promote him. Research status stays partial.
@@ -134,6 +142,7 @@ status: partial
 - **2026-11-28.** Two short replies, a health note to a community member (https://x.com/itsmesumanc/status/2126363594455671170) and a congratulations. No section A–H change. Research status stays partial.
 
 ## Changelog
+- **2026-12-19.** Not promoted. CKAD re-certified, back in the Kubestronaut club [S37] (https://x.com/itsmesumanc/status/2133793678477201710). The Credly page was not fetched. Research status stays partial.
 - **2026-12-18.** Not promoted. Deepen only, 21 posts back to 2024-11-19. A talk on simplifying MLOps with buildpacks [S35] (https://x.com/itsmesumanc/status/1865743779845861403). EKS Auto Mode is a share [S36] (https://x.com/itsmesumanc/status/1865097895017398280). No new role in these words.
 - **2026-12-16.** Not promoted. Azure fallback joke during an outage [S34] (https://x.com/itsmesumanc/status/2132698737403380222). No new role.
 - **2026-12-15.** Not promoted. Azure patch wait [S31] (https://x.com/itsmesumanc/status/2132347619087425544). WhatsApp line [S32] (https://x.com/itsmesumanc/status/2132345185166340303). Deepen is history back to 2024-12-11, mostly links and a buildpacks talk listing [S33] (https://x.com/itsmesumanc/status/1867653720491827387). Research status stays partial.

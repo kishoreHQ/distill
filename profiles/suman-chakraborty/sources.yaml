@@ -360,3 +360,13 @@
   excerpt: "this puts dev/ml team more flexibility"
   original: true
   confidence: high
+- id: S37
+  url: https://x.com/itsmesumanc/status/2133793678477201710
+  author: Suman Chakraborty
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says he is CKAD re-certified and back in the Kubestronaut club. The Credly page was not fetched. Not promoted."
+  excerpt: "CKAD re-certified"
+  original: true
+  confidence: high

@@ -912,3 +912,53 @@
   excerpt: Seems like your coding agents need no skills anymore.
   original: true
   confidence: high
+- id: S92
+  url: https://x.com/Saboo_Shubham_/status/2133765971722862673
+  author: Shubham Saboo
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says he built his own Grok Bot using Gemini 4 Neon and Google ADK and made it 100% open source. He states 30+ PRs a week on Awesome LLM Apps and 150k GitHub stars. An AI team on Gemini 4 Neon tests them before Monday. Those counts are his. The Sunday-night sentence cuts off. Not a procedure."
+  excerpt: "I built my own Grok Bot using Gemini 4 Neon and Google ADK."
+  original: true
+  confidence: high
+- id: S93
+  url: https://x.com/Saboo_Shubham_/status/2133769544368054336
+  author: Shubham Saboo
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says the agents clone and test each PR, then he reviews the report and changes before merging. It is a first pass, not a substitute for human review and tests. The parent was not fetched."
+  excerpt: "The agents clone and test each PR, then I review the report and changes before merging."
+  original: true
+  confidence: high
+- id: S94
+  url: https://x.com/Saboo_Shubham_/status/2133964234459676903
+  author: Shubham Saboo
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He introduces Gemini Helium for coding, computer use, and parallel subagents. He states a 1M context window, 5 thinking levels, automatic video processing, and $1.50 input / $7.50 output per 1M tokens plus a free tier. Those prices are his. Employer product. Try it in Antigravity."
+  excerpt: "Introducing Gemini Helium, built for coding, computer use, and parallel subagents."
+  original: true
+  confidence: high
+- id: S95
+  url: https://x.com/Saboo_Shubham_/status/2133993208287997964
+  author: Shubham Saboo
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says to think of this as an executor or worker model that replaces Hydrogen for everyday tasks. The parent was not fetched. Our reading is that this refers to Helium. Employer product."
+  excerpt: "think of this as an executor model (or worker model) this replaces hydrogen for everyday tasks"
+  original: true
+  confidence: medium
+- id: S96
+  url: https://x.com/Saboo_Shubham_/status/2133993880244888007
+  author: Shubham Saboo
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply writes GOOGLE > ANTHROPIC > OPENAI and says they are just getting started. That ranking is his. The parent was not fetched. Employer employee."
+  excerpt: "GOOGLE > ANTHROPIC > OPENAI"
+  original: true
+  confidence: medium

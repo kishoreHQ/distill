@@ -303,9 +303,8 @@
   evidence:
   - profile: gittrend
     source: S10
-
 - name: Archify
-  note: "Srinivas says the harness gets one new plugin or skill every day for a month, and that today's is Archify, an animated architecture diagram of a GitHub repository [aravind-srinivas S61]. Employer product. The repo was not fetched. The same window he says Teammates place parts orders [aravind-srinivas S59] and that Perplexity called hundreds of suppliers [aravind-srinivas S60]. Those claims are his."
+  note: Srinivas says the harness gets one new plugin or skill every day for a month, and that today's is Archify, an animated architecture diagram of a GitHub repository [aravind-srinivas S61]. Employer product. The repo was not fetched. The same window he says Teammates place parts orders [aravind-srinivas S59] and that Perplexity called hundreds of suppliers [aravind-srinivas S60]. Those claims are his.
   evidence:
   - profile: aravind-srinivas
     source: S61
@@ -314,7 +313,7 @@
   - profile: aravind-srinivas
     source: S60
 - name: Antigravity CLI
-  note: "Levels calls Antigravity CLI Google's Claude Code and says it is free with lower limits [pieter-levels S43]. Saboo says the terms allow other harnesses to call the AGY harness, and that Claude Code may call the official agy CLI [shubham-saboo S29] [shubham-saboo S31]. Steinberger says any subagent would violate the current contract and that OpenClaw will wait [peter-steinberger S35] [peter-steinberger S38]. The terms page was not fetched."
+  note: Levels calls Antigravity CLI Google's Claude Code and says it is free with lower limits [pieter-levels S43]. Saboo says the terms allow other harnesses to call the AGY harness, and that Claude Code may call the official agy CLI [shubham-saboo S29] [shubham-saboo S31]. Steinberger says any subagent would violate the current contract and that OpenClaw will wait [peter-steinberger S35] [peter-steinberger S38]. The terms page was not fetched.
   evidence:
   - profile: pieter-levels
     source: S43
@@ -327,7 +326,7 @@
   - profile: peter-steinberger
     source: S38
 - name: Mole list price on 2026-12-02
-  note: "Tw93 says the last three hours of Mole Black Friday are 20 percent off, $15.20 instead of $19 [tw93 S45]. A reply says a Windows copy is $10 with a code [tw93 S46], and that a Duo version for three devices comes mid-to-late December [tw93 S47]. Those prices are his. The free Mac CLI is not restated and is not withdrawn."
+  note: Tw93 says the last three hours of Mole Black Friday are 20 percent off, $15.20 instead of $19 [tw93 S45]. A reply says a Windows copy is $10 with a code [tw93 S46], and that a Duo version for three devices comes mid-to-late December [tw93 S47]. Those prices are his. The free Mac CLI is not restated and is not withdrawn.
   evidence:
   - profile: tw93
     source: S45
@@ -336,24 +335,24 @@
   - profile: tw93
     source: S47
 - name: Folkbench
-  note: "An aggregator post describes Folkbench as a one-click switch of Claude Code, Codex, and Gemini CLI between relay providers [x-githubprojects S21]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post describes Folkbench as a one-click switch of Claude Code, Codex, and Gemini CLI between relay providers [x-githubprojects S21]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S21
 - name: OpenSpec
-  note: "An aggregator day list leads with Fission-AI/OpenSpec and calls it a spec-driven framework for an AI coding assistant [gittrend S11]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator day list leads with Fission-AI/OpenSpec and calls it a spec-driven framework for an AI coding assistant [gittrend S11]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: gittrend
     source: S11
 - name: BUMB
-  note: "Lohar describes BUMB as a local harness on a small Qwen3 model in WSL, framed as a social feed [mukul-lohar S21]. An experiment. The repo was not fetched. The same day he states a host-side Firecracker monitor with zero agents inside the guest [mukul-lohar S20]. Those counts are his."
+  note: Lohar describes BUMB as a local harness on a small Qwen3 model in WSL, framed as a social feed [mukul-lohar S21]. An experiment. The repo was not fetched. The same day he states a host-side Firecracker monitor with zero agents inside the guest [mukul-lohar S20]. Those counts are his.
   evidence:
   - profile: mukul-lohar
     source: S21
   - profile: mukul-lohar
     source: S20
 - name: Perplexity explainer skill
-  note: "Srinivas says the explainer skill is built into Perplexity Computer and free until the end of the year [aravind-srinivas S64]. The same window he says an autonomous agent did not steal Bedrock credentials [aravind-srinivas S67] and that harnesses make probing cheap [aravind-srinivas S68]. Those are his. Employer product. The blog was not fetched."
+  note: Srinivas says the explainer skill is built into Perplexity Computer and free until the end of the year [aravind-srinivas S64]. The same window he says an autonomous agent did not steal Bedrock credentials [aravind-srinivas S67] and that harnesses make probing cheap [aravind-srinivas S68]. Those are his. Employer product. The blog was not fetched.
   evidence:
   - profile: aravind-srinivas
     source: S64
@@ -362,29 +361,29 @@
   - profile: aravind-srinivas
     source: S68
 - name: Gemini 4 Live
-  note: "Saboo says Gemini 4 Live is available and a reply says the post is just models [shubham-saboo S36] [shubham-saboo S37]. He works on the product. The 98% Neon line is not restated."
+  note: Saboo says Gemini 4 Live is available and a reply says the post is just models [shubham-saboo S36] [shubham-saboo S37]. He works on the product. The 98% Neon line is not restated.
   evidence:
   - profile: shubham-saboo
     source: S36
   - profile: shubham-saboo
     source: S37
 - name: Decision-model cookbook
-  note: "Srinivas links a cookbook that routes across LLMs by model capability rather than by task description [aravind-srinivas S63]. The page was not fetched. Employer product."
+  note: Srinivas links a cookbook that routes across LLMs by model capability rather than by task description [aravind-srinivas S63]. The page was not fetched. Employer product.
   evidence:
   - profile: aravind-srinivas
     source: S63
 - name: zeroshot
-  note: "An aggregator post says zeroshot makes Claude Code and Codex pass an independent review and tests before merge [x-githubprojects S23]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post says zeroshot makes Claude Code and Codex pass an independent review and tests before merge [x-githubprojects S23]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S23
 - name: build-your-own-x
-  note: "An aggregator day list leads with codecrafters-io/build-your-own-x [gittrend S12]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator day list leads with codecrafters-io/build-your-own-x [gittrend S12]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: gittrend
     source: S12
 - name: Perplexity Code Mode
-  note: "Srinivas says Code Mode on the Agent API writes a short JavaScript script instead of one JSON tool call at a time, and that this version runs JavaScript in embedded QuickJS with no container [aravind-srinivas S72] [aravind-srinivas S75]. Employer product. The same window he ranks Ergo at a 1M context [aravind-srinivas S70] and states about $1610 for a game [aravind-srinivas S71]. Those figures are his."
+  note: Srinivas says Code Mode on the Agent API writes a short JavaScript script instead of one JSON tool call at a time, and that this version runs JavaScript in embedded QuickJS with no container [aravind-srinivas S72] [aravind-srinivas S75]. Employer product. The same window he ranks Ergo at a 1M context [aravind-srinivas S70] and states about $1610 for a game [aravind-srinivas S71]. Those figures are his.
   evidence:
   - profile: aravind-srinivas
     source: S72
@@ -395,84 +394,83 @@
   - profile: aravind-srinivas
     source: S71
 - name: Gemini for Business
-  note: "Saboo says Gemini for Business is an agent for work across every model, with governance for team agents [shubham-saboo S38]. A reply says this is not for a team of one [shubham-saboo S39]. The parent was not fetched. He works on the product. The page was not fetched."
+  note: Saboo says Gemini for Business is an agent for work across every model, with governance for team agents [shubham-saboo S38]. A reply says this is not for a team of one [shubham-saboo S39]. The parent was not fetched. He works on the product. The page was not fetched.
   evidence:
   - profile: shubham-saboo
     source: S38
   - profile: shubham-saboo
     source: S39
 - name: Mole cleanup
-  note: "Tw93 says Mole for Mac and Windows cleans Claude Code, Codex, and Cursor residue, skips the last 24 hours, and uses the Trash or the Recycle Bin [tw93 S53]. Linux is not currently supported [tw93 S54]. No new dollar price. The free CLI is not restated and is not withdrawn."
+  note: Tw93 says Mole for Mac and Windows cleans Claude Code, Codex, and Cursor residue, skips the last 24 hours, and uses the Trash or the Recycle Bin [tw93 S53]. Linux is not currently supported [tw93 S54]. No new dollar price. The free CLI is not restated and is not withdrawn.
   evidence:
   - profile: tw93
     source: S53
   - profile: tw93
     source: S54
 - name: n8n-io/nod
-  note: "An aggregator day list leads with n8n-io/nod [gittrend S13]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator day list leads with n8n-io/nod [gittrend S13]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: gittrend
     source: S13
 - name: Nightshift
-  note: "An aggregator post calls Nightshift an open-source plugin for Claude Code, Codex, and Cursor [x-githubprojects S25]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post calls Nightshift an open-source plugin for Claude Code, Codex, and Cursor [x-githubprojects S25]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S25
 - name: Cyber Detective OSINT collection
-  note: "An aggregator post names Cyber Detective's OSINT tools collection [x-githubprojects S24]. The repo was not fetched. A link is not a procedure."
+  note: An aggregator post names Cyber Detective's OSINT tools collection [x-githubprojects S24]. The repo was not fetched. A link is not a procedure.
   evidence:
   - profile: x-githubprojects
     source: S24
 - name: OhMyGame
-  note: "An aggregator post names OhMyGame [x-githubprojects S26]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post names OhMyGame [x-githubprojects S26]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S26
 - name: Gemini 4 Neon token volume
-  note: "Srinivas says Gemini 4 Neon crossed 1.11 trillion cumulative served tokens on Perplexity in two weeks, with a daily high of 156.81B pacing to about 170.5B [aravind-srinivas S78]. Those figures are his. Employer product. He does not restate Code Mode."
+  note: Srinivas says Gemini 4 Neon crossed 1.11 trillion cumulative served tokens on Perplexity in two weeks, with a daily high of 156.81B pacing to about 170.5B [aravind-srinivas S78]. Those figures are his. Employer product. He does not restate Code Mode.
   evidence:
   - profile: aravind-srinivas
     source: S78
 - name: Gemini for Business surfaces
-  note: "Saboo says one agent runs across cloud and desktop, with Gmail, Drive, Chrome, and long-running cloud agents [shubham-saboo S41]. The sentence cuts off. A Friday list names CellGemma, MedGemma 2, and Pillowfort [shubham-saboo S43]. Employer product. The pages were not fetched. The 98% line is not restated."
+  note: Saboo says one agent runs across cloud and desktop, with Gmail, Drive, Chrome, and long-running cloud agents [shubham-saboo S41]. The sentence cuts off. A Friday list names CellGemma, MedGemma 2, and Pillowfort [shubham-saboo S43]. Employer product. The pages were not fetched. The 98% line is not restated.
   evidence:
   - profile: shubham-saboo
     source: S41
   - profile: shubham-saboo
     source: S43
 - name: sol reviewer next to Neon
-  note: "Theo says to be careful using gpt-6.2-sol as a reviewer with Gemini 4 Neon, because a 400-line change became 5,000 lines [theo-browne S53]. Those counts are his. This does not settle telemetry."
+  note: Theo says to be careful using gpt-6.2-sol as a reviewer with Gemini 4 Neon, because a 400-line change became 5,000 lines [theo-browne S53]. Those counts are his. This does not settle telemetry.
   evidence:
   - profile: theo-browne
     source: S53
 - name: Jev ecosystem
-  note: "An aggregator day list leads with a Jev ecosystem and names Needle and GoodHunch [gittrend S14]. The repos were not fetched. A feed item, not a recommendation."
+  note: An aggregator day list leads with a Jev ecosystem and names Needle and GoodHunch [gittrend S14]. The repos were not fetched. A feed item, not a recommendation.
   evidence:
   - profile: gittrend
     source: S14
 - name: serve-sim
-  note: "An aggregator post says serve-sim lets an agent watch and drive an iOS Simulator [x-githubprojects S28]. The repo was not fetched. Not a recommendation to point an agent at a simulator."
+  note: An aggregator post says serve-sim lets an agent watch and drive an iOS Simulator [x-githubprojects S28]. The repo was not fetched. Not a recommendation to point an agent at a simulator.
   evidence:
   - profile: x-githubprojects
     source: S28
 - name: fframes
-  note: "An aggregator post says fframes renders video from Rust and claims over 30x Remotion [x-githubprojects S29]. That multiple is the feed's claim. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post says fframes renders video from Rust and claims over 30x Remotion [x-githubprojects S29]. That multiple is the feed's claim. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S29
 - name: TinyGo
-  note: "An aggregator post says TinyGo runs Go on Arduino and other microcontroller boards [x-githubprojects S30]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post says TinyGo runs Go on Arduino and other microcontroller boards [x-githubprojects S30]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S30
-
 - name: Perplexity Orchestrator API volume
-  note: "Srinivas says the Orchestrator API served 8.59 trillion tokens across 75.8M requests in 18 days, tracking about 15 trillion a month and peaking at 622B in a day [aravind-srinivas S82]. Those figures are his. Employer product. He does not restate the 1.11 trillion Neon line. The 6x clause cuts off."
+  note: Srinivas says the Orchestrator API served 8.59 trillion tokens across 75.8M requests in 18 days, tracking about 15 trillion a month and peaking at 622B in a day [aravind-srinivas S82]. Those figures are his. Employer product. He does not restate the 1.11 trillion Neon line. The 6x clause cuts off.
   evidence:
   - profile: aravind-srinivas
     source: S82
 - name: Gemini 4 Neon, Saboo count
-  note: "Saboo says Gemini 4 Neon ran 100 trillion tokens in two weeks, 50 percent faster than any prior model, with daily users up 60 percent or more [shubham-saboo S48]. He states a cache price of $0.15 a turn versus $0.0075 [shubham-saboo S46]. Those figures are his. This file does not reconcile them with Srinivas. Remote agents keep working with the laptop closed [shubham-saboo S47]. Employer product."
+  note: Saboo says Gemini 4 Neon ran 100 trillion tokens in two weeks, 50 percent faster than any prior model, with daily users up 60 percent or more [shubham-saboo S48]. He states a cache price of $0.15 a turn versus $0.0075 [shubham-saboo S46]. Those figures are his. This file does not reconcile them with Srinivas. Remote agents keep working with the laptop closed [shubham-saboo S47]. Employer product.
   evidence:
   - profile: shubham-saboo
     source: S48
@@ -481,139 +479,137 @@
   - profile: shubham-saboo
     source: S47
 - name: kagent
-  note: "Mischa says an AI agent is a Kubernetes resource and that the YAML sets which agent runs, its prompt, the URLs it may reach, and the secrets it may use [mischa-van-den-burg S30]. The context-window line is not withdrawn."
+  note: Mischa says an AI agent is a Kubernetes resource and that the YAML sets which agent runs, its prompt, the URLs it may reach, and the secrets it may use [mischa-van-den-burg S30]. The context-window line is not withdrawn.
   evidence:
   - profile: mischa-van-den-burg
     source: S30
 - name: Kami
-  note: "Tw93 says Kami V1.21 adds social cards and is free and open source [tw93 S60]. That free line is Kami, not a Mole price. The free Mac CLI is not restated and is not withdrawn."
+  note: Tw93 says Kami V1.21 adds social cards and is free and open source [tw93 S60]. That free line is Kami, not a Mole price. The free Mac CLI is not restated and is not withdrawn.
   evidence:
   - profile: tw93
     source: S60
 - name: Hermes Agent update
-  note: "Finn says Hermes Agent had its biggest update and calls it the most powerful open source agent [alex-finn S33]. That ranking is his. The video was not fetched. No new ARR."
+  note: Finn says Hermes Agent had its biggest update and calls it the most powerful open source agent [alex-finn S33]. That ranking is his. The video was not fetched. No new ARR.
   evidence:
   - profile: alex-finn
     source: S33
 - name: SLOPGAP
-  note: "An aggregator day list leads with OptikToolsGit/SLOPGAP [gittrend S18]. The repo was not fetched. A feed item, not a recommendation and not a procedure."
+  note: An aggregator day list leads with OptikToolsGit/SLOPGAP [gittrend S18]. The repo was not fetched. A feed item, not a recommendation and not a procedure.
   evidence:
   - profile: gittrend
     source: S18
 - name: CybeDefend
-  note: "An aggregator post calls CybeDefend a self-hosted alternative to Snyk that turns a coding agent into a security auditor [x-githubprojects S33]. The repo was not fetched. A feed item, not a procedure."
+  note: An aggregator post calls CybeDefend a self-hosted alternative to Snyk that turns a coding agent into a security auditor [x-githubprojects S33]. The repo was not fetched. A feed item, not a procedure.
   evidence:
   - profile: x-githubprojects
     source: S33
 - name: Heretic
-  note: "An aggregator post says Heretic removes refusals from a local model without training [x-githubprojects S34]. The repo was not fetched. A link is not a procedure."
+  note: An aggregator post says Heretic removes refusals from a local model without training [x-githubprojects S34]. The repo was not fetched. A link is not a procedure.
   evidence:
   - profile: x-githubprojects
     source: S34
-
 - name: Bumblebee
-  note: "Srinivas says Perplexity built and open-sourced Bumblebee, a lightweight scanner, after supply-chain attacks on packages he names [aravind-srinivas S90]. The sentence cuts off. The repo was not fetched. Employer product. Not a procedure."
+  note: Srinivas says Perplexity built and open-sourced Bumblebee, a lightweight scanner, after supply-chain attacks on packages he names [aravind-srinivas S90]. The sentence cuts off. The repo was not fetched. Employer product. Not a procedure.
   evidence:
   - profile: aravind-srinivas
     source: S90
 - name: Antigravity swarms
-  note: "Saboo says to use agent /swarms with /teamwork, and that the thing to understand is the problem [shubham-saboo S61]. Finn calls /swarm the most underrated AI feature, and the post cuts off [alex-finn S43]. Employer product for Saboo. No new ARR for Finn."
+  note: Saboo says to use agent /swarms with /teamwork, and that the thing to understand is the problem [shubham-saboo S61]. Finn calls /swarm the most underrated AI feature, and the post cuts off [alex-finn S43]. Employer product for Saboo. No new ARR for Finn.
   evidence:
   - profile: shubham-saboo
     source: S61
   - profile: alex-finn
     source: S43
 - name: Mirasim
-  note: "Mishra says he tried Mirasim and that a person is brought in when a decision needs approval [akhilesh-mishra S40]. He does not say he built it. A $15 credit signup is a promo, not a rate."
+  note: Mishra says he tried Mirasim and that a person is brought in when a decision needs approval [akhilesh-mishra S40]. He does not say he built it. A $15 credit signup is a promo, not a rate.
   evidence:
   - profile: akhilesh-mishra
     source: S40
 - name: HedgeDoc
-  note: "An aggregator post calls HedgeDoc open-source markdown notes you write with other people, and says you can self-host it [x-githubprojects S56]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post calls HedgeDoc open-source markdown notes you write with other people, and says you can self-host it [x-githubprojects S56]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S56
-
 - name: Perplexity for Security
-  note: "Srinivas says they are launching six pre-built Security Teammates and native connectors [aravind-srinivas S93]. Connector sessions grew 67x and incident tools 15.7x [aravind-srinivas S94]. Those figures are his. Employer product. Not a procedure."
+  note: Srinivas says they are launching six pre-built Security Teammates and native connectors [aravind-srinivas S93]. Connector sessions grew 67x and incident tools 15.7x [aravind-srinivas S94]. Those figures are his. Employer product. Not a procedure.
   evidence:
   - profile: aravind-srinivas
     source: S93
   - profile: aravind-srinivas
     source: S94
 - name: Nano Banana 3
-  note: "Saboo says Nano Banana 3 can split any image into editable layers inside Antigravity [shubham-saboo S67]. Employer product."
+  note: Saboo says Nano Banana 3 can split any image into editable layers inside Antigravity [shubham-saboo S67]. Employer product.
   evidence:
   - profile: shubham-saboo
     source: S67
 - name: Pake menu bar
-  note: "Tw93 says Pake can put any site in the Mac menu bar or the Windows tray [tw93 S82]. That post states no price. The free CLI is not withdrawn."
+  note: Tw93 says Pake can put any site in the Mac menu bar or the Windows tray [tw93 S82]. That post states no price. The free CLI is not withdrawn.
   evidence:
   - profile: tw93
     source: S82
 - name: executor
-  note: "Theo says he uses executor by Rhys Sullivan to connect Notion databases to T3 Code [theo-browne S108]. His setup. The collection was capped at 50."
+  note: Theo says he uses executor by Rhys Sullivan to connect Notion databases to T3 Code [theo-browne S108]. His setup. The collection was capped at 50.
   evidence:
   - profile: theo-browne
     source: S108
 - name: Canva Cora
-  note: "Neo Kim says Cora is one agent over Canva's native format and that cost per task is down up to 95% since April [neo-kim S66]. That figure is his summary. He does not say he built it."
+  note: Neo Kim says Cora is one agent over Canva's native format and that cost per task is down up to 95% since April [neo-kim S66]. That figure is his summary. He does not say he built it.
   evidence:
   - profile: neo-kim
     source: S66
 - name: Rank OS
-  note: "Goldie says Claude does the thinking and Rank OS maps the site [julian-goldie S109]. Promotional. Not an opportunity. The collection was capped at 50."
+  note: Goldie says Claude does the thinking and Rank OS maps the site [julian-goldie S109]. Promotional. Not an opportunity. The collection was capped at 50.
   evidence:
   - profile: julian-goldie
     source: S109
 - name: Homedroid
-  note: "An aggregator post says Homedroid installs one APK, no root, and runs Jellyfin [x-githubprojects S62]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post says Homedroid installs one APK, no root, and runs Jellyfin [x-githubprojects S62]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S62
 - name: Mountpoint for Amazon S3
-  note: "An aggregator post says Mountpoint mounts a bucket as a folder [x-githubprojects S63]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post says Mountpoint mounts a bucket as a folder [x-githubprojects S63]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S63
 - name: Aegis
-  note: "An aggregator post calls Aegis a free open-source Android 2FA app with encrypted backups [x-githubprojects S64]. The repo was not fetched. A feed item, not a procedure."
+  note: An aggregator post calls Aegis a free open-source Android 2FA app with encrypted backups [x-githubprojects S64]. The repo was not fetched. A feed item, not a procedure.
   evidence:
   - profile: x-githubprojects
     source: S64
 - name: pi-freeflow
-  note: "An aggregator post names trefeon/pi-freeflow as a way to connect Pi to free models [gittrend S38]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post names trefeon/pi-freeflow as a way to connect Pi to free models [gittrend S38]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: gittrend
     source: S38
 - name: awesome-remote-job
-  note: "An aggregator day list leads with lukasz-madon/awesome-remote-job [gittrend S37]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator day list leads with lukasz-madon/awesome-remote-job [gittrend S37]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: gittrend
     source: S37
 - name: Perplexity headless browser
-  note: "Srinivas says they built a custom headless Chromium browser on the Agent API [aravind-srinivas S98]. Sandbox pricing is $0.03 per 20-minute block plus tokens, his price [aravind-srinivas S99]. Employer product. Not a procedure."
+  note: Srinivas says they built a custom headless Chromium browser on the Agent API [aravind-srinivas S98]. Sandbox pricing is $0.03 per 20-minute block plus tokens, his price [aravind-srinivas S99]. Employer product. Not a procedure.
   evidence:
   - profile: aravind-srinivas
     source: S98
   - profile: aravind-srinivas
     source: S99
 - name: Multiplayer Teammates
-  note: "Srinivas announces a shared channel for humans and agents [aravind-srinivas S100]. He says 93% of turns run autonomously [aravind-srinivas S102]. Those figures are his. Employer product. Not a procedure."
+  note: Srinivas announces a shared channel for humans and agents [aravind-srinivas S100]. He says 93% of turns run autonomously [aravind-srinivas S102]. Those figures are his. Employer product. Not a procedure.
   evidence:
   - profile: aravind-srinivas
     source: S100
   - profile: aravind-srinivas
     source: S102
 - name: Gemini Transcribe
-  note: "Saboo says Gemini Transcribe 1 takes up to 8 hours of audio [shubham-saboo S70]. A reply states about $0.19/hr and $0.38/hr [shubham-saboo S71]. Those prices are his. Employer product."
+  note: Saboo says Gemini Transcribe 1 takes up to 8 hours of audio [shubham-saboo S70]. A reply states about $0.19/hr and $0.38/hr [shubham-saboo S71]. Those prices are his. Employer product.
   evidence:
   - profile: shubham-saboo
     source: S70
   - profile: shubham-saboo
     source: S71
 - name: Yado
-  note: "Tw93 says Yado is an early version for Mac cleanup of an iPhone [tw93 S86]. A reply names discount codes and no dollar price [tw93 S87]. The free CLI is not withdrawn. The collection was capped at 50. On 2026-12-12 he says it has been out for a day and a half, that some people ordered before using it, and that the note states no dollar price [tw93 S88]. A reply says a small model classifies photos and that an organizing agent is not built yet [tw93 S89]. YADO90 states no price [tw93 S90]. The free CLI is not restated and is not withdrawn. The collection was capped at 50 again. On 2026-12-17 he names Yado as Mole for iPhone, local AI, no photos uploaded, $15.20 once [tw93 S107]. YADOLOVE brings a Mole-owner price to $13.68 [tw93 S108]. Those prices are his. That is not a Mole CLI list price. The free CLI is not withdrawn."
+  note: Tw93 says Yado is an early version for Mac cleanup of an iPhone [tw93 S86]. A reply names discount codes and no dollar price [tw93 S87]. The free CLI is not withdrawn. The collection was capped at 50. On 2026-12-12 he says it has been out for a day and a half, that some people ordered before using it, and that the note states no dollar price [tw93 S88]. A reply says a small model classifies photos and that an organizing agent is not built yet [tw93 S89]. YADO90 states no price [tw93 S90]. The free CLI is not restated and is not withdrawn. The collection was capped at 50 again. On 2026-12-17 he names Yado as Mole for iPhone, local AI, no photos uploaded, $15.20 once [tw93 S107]. YADOLOVE brings a Mole-owner price to $13.68 [tw93 S108]. Those prices are his. That is not a Mole CLI list price. The free CLI is not withdrawn.
   evidence:
   - profile: tw93
     source: S86
@@ -626,126 +622,124 @@
   - profile: tw93
     source: S90
 - name: Director
-  note: "Ondrej says Director is free, open source, and supports any harness [david-ondrej S60]. The page was not fetched. A promo. The never-says-no ad is not withdrawn."
+  note: Ondrej says Director is free, open source, and supports any harness [david-ondrej S60]. The page was not fetched. A promo. The never-says-no ad is not withdrawn.
   evidence:
   - profile: david-ondrej
     source: S60
 - name: Viktor
-  note: "Neo Kim says he hired Viktor, an AI employee, to build a cloud cost calculator and to delegate outcomes, not tasks [neo-kim S69]. The page was not fetched. Not an audit result."
+  note: Neo Kim says he hired Viktor, an AI employee, to build a cloud cost calculator and to delegate outcomes, not tasks [neo-kim S69]. The page was not fetched. Not an audit result.
   evidence:
   - profile: neo-kim
     source: S69
 - name: Factory Lines
-  note: "Pavan says Port Factory Lines enforce stages, checkpoints, and guardrails while agents work inside a stage, and that the plan needs a human gate [pavan-belagatti S51]. He works at Port. The page was not fetched. No gate count."
+  note: Pavan says Port Factory Lines enforce stages, checkpoints, and guardrails while agents work inside a stage, and that the plan needs a human gate [pavan-belagatti S51]. He works at Port. The page was not fetched. No gate count.
   evidence:
   - profile: pavan-belagatti
     source: S51
 - name: duckparq
-  note: "Arnav says duckparq is the we-have-Datadog-or-Signoz-at-home version of trace, log, and metric collection [arnav-gupta R-100]. The link was not fetched. His project. Not an MRR."
+  note: Arnav says duckparq is the we-have-Datadog-or-Signoz-at-home version of trace, log, and metric collection [arnav-gupta R-100]. The link was not fetched. His project. Not an MRR.
   evidence:
   - profile: arnav-gupta
     source: R-100
 - name: Bulletin
-  note: "Arnav says he built Bulletin at Railway for people who use Pi instead of a first-party harness [arnav-gupta R-101]. The note cuts off. He states no job title. Not a procedure."
+  note: Arnav says he built Bulletin at Railway for people who use Pi instead of a first-party harness [arnav-gupta R-101]. The note cuts off. He states no job title. Not a procedure.
   evidence:
   - profile: arnav-gupta
     source: R-101
 - name: Hindsight
-  note: "An aggregator post calls Hindsight open-source agent memory that learns from past sessions and replaces RAG [x-githubprojects S68]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post calls Hindsight open-source agent memory that learns from past sessions and replaces RAG [x-githubprojects S68]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S68
 - name: LibreDesk
-  note: "An aggregator post calls LibreDesk an open-source support desk shipped as a single binary [x-githubprojects S70]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post calls LibreDesk an open-source support desk shipped as a single binary [x-githubprojects S70]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S70
 - name: LTX Desktop
-  note: "An aggregator post calls LTX Desktop an open-source app for local AI video [x-githubprojects S72]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post calls LTX Desktop an open-source app for local AI video [x-githubprojects S72]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S72
 - name: Projections
-  note: "An aggregator post says Projections shows structural diffs before merge [x-githubprojects S73]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post says Projections shows structural diffs before merge [x-githubprojects S73]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S73
 - name: HackBrowserData
-  note: "An aggregator post says HackBrowserData decrypts and exports saved passwords, cookies, and history from 20 browsers [x-githubprojects S69]. The repo was not fetched. A link is not a procedure."
+  note: An aggregator post says HackBrowserData decrypts and exports saved passwords, cookies, and history from 20 browsers [x-githubprojects S69]. The repo was not fetched. A link is not a procedure.
   evidence:
   - profile: x-githubprojects
     source: S69
 - name: Slopwater
-  note: "Theo says Slopwater is a browser game GPT-6.3 Astra helped him make, and that he has spent hours playing it [theo-browne S115]. His demo. No ARR. The collection was capped at 50."
+  note: Theo says Slopwater is a browser game GPT-6.3 Astra helped him make, and that he has spent hours playing it [theo-browne S115]. His demo. No ARR. The collection was capped at 50.
   evidence:
   - profile: theo-browne
     source: S115
-
 - name: Mole 1.77
-  note: "Tw93 says Mole 1.77 is live, 77.9K stars, his count, and the post states no dollar price [tw93 S91]. It cleans Cursor, Codex, Notion, and Obsidian caches and leaves running apps and sign-ins alone. The free CLI is not restated and is not withdrawn. The collection was capped at 50."
+  note: Tw93 says Mole 1.77 is live, 77.9K stars, his count, and the post states no dollar price [tw93 S91]. It cleans Cursor, Codex, Notion, and Obsidian caches and leaves running apps and sign-ins alone. The free CLI is not restated and is not withdrawn. The collection was capped at 50.
   evidence:
   - profile: tw93
     source: S91
 - name: Perplexity Decider
-  note: "Srinivas says Perplexity Decider is on NVIDIA NIM for developers and enterprises [aravind-srinivas S110]. Employer product. The page was not fetched."
+  note: Srinivas says Perplexity Decider is on NVIDIA NIM for developers and enterprises [aravind-srinivas S110]. Employer product. The page was not fetched.
   evidence:
   - profile: aravind-srinivas
     source: S110
 - name: Gemini Agent multiplayer
-  note: "Saboo says Gemini Agent is multiplayer with Gemini 4 Neon or Claude Opus 5.5, and the ship list cuts off [shubham-saboo S75]. Employer product. Transcribe prices are not restated."
+  note: Saboo says Gemini Agent is multiplayer with Gemini 4 Neon or Claude Opus 5.5, and the ship list cuts off [shubham-saboo S75]. Employer product. Transcribe prices are not restated.
   evidence:
   - profile: shubham-saboo
     source: S75
 - name: Bellmore
-  note: "Theo says an hourly cron tells a thread More bells, and he names the game Bellmore [theo-browne S121]. His demo. No ARR. The collection was capped at 50."
+  note: Theo says an hourly cron tells a thread More bells, and he names the game Bellmore [theo-browne S121]. His demo. No ARR. The collection was capped at 50.
   evidence:
   - profile: theo-browne
     source: S121
 - name: Detect It Easy
-  note: "An aggregator post says Detect It Easy inspects headers without launching the file [x-githubprojects S74]. The repo was not fetched. A feed item, not a procedure."
+  note: An aggregator post says Detect It Easy inspects headers without launching the file [x-githubprojects S74]. The repo was not fetched. A feed item, not a procedure.
   evidence:
   - profile: x-githubprojects
     source: S74
 - name: llm.asm
-  note: "An aggregator post describes llm.asm as a bare-metal AI OS [x-githubprojects S75]. The repo was not fetched. A feed item, not a procedure."
+  note: An aggregator post describes llm.asm as a bare-metal AI OS [x-githubprojects S75]. The repo was not fetched. A feed item, not a procedure.
   evidence:
   - profile: x-githubprojects
     source: S75
 - name: Anubis
-  note: "An aggregator post says Anubis weighs incoming connections to block scraper bots [x-githubprojects S76]. The repo was not fetched. A feed item, not a procedure."
+  note: An aggregator post says Anubis weighs incoming connections to block scraper bots [x-githubprojects S76]. The repo was not fetched. A feed item, not a procedure.
   evidence:
   - profile: x-githubprojects
     source: S76
 - name: Gear
-  note: "An aggregator post says Gear runs optimization rounds against benchmark tasks [x-githubprojects S77]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post says Gear runs optimization rounds against benchmark tasks [x-githubprojects S77]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S77
 - name: pi-less-yolo
-  note: "An aggregator day list names cjermain/pi-less-yolo as a way to run Pi in a container [gittrend S44]. The repo was not fetched. This file does not copy those steps."
+  note: An aggregator day list names cjermain/pi-less-yolo as a way to run Pi in a container [gittrend S44]. The repo was not fetched. This file does not copy those steps.
   evidence:
   - profile: gittrend
     source: S44
-
 - name: Astra selector volume
-  note: "Srinivas says GPT 6.3 Astra crossed 100B external tokens in a little over 24 hours on Perplexity, then 200B, at 2.5x the manual selector rate of Opus 5.5 [aravind-srinivas S111] [aravind-srinivas S112]. Those figures are his. Employer product. Not a procedure."
+  note: Srinivas says GPT 6.3 Astra crossed 100B external tokens in a little over 24 hours on Perplexity, then 200B, at 2.5x the manual selector rate of Opus 5.5 [aravind-srinivas S111] [aravind-srinivas S112]. Those figures are his. Employer product. Not a procedure.
   evidence:
   - profile: aravind-srinivas
     source: S111
   - profile: aravind-srinivas
     source: S112
 - name: T3 Code thread load
-  note: "Theo says T3 Code long threads load up to 137x faster after a database-layer change, on his real threads [theo-browne S122]. That multiple is his. The collection was capped at 50. This does not settle telemetry."
+  note: Theo says T3 Code long threads load up to 137x faster after a database-layer change, on his real threads [theo-browne S122]. That multiple is his. The collection was capped at 50. This does not settle telemetry.
   evidence:
   - profile: theo-browne
     source: S122
 - name: Home agent fleet
-  note: "Tw93 describes a 6-machine home fleet and states GitHub Actions at $14.51 then $1.68, and says uncertain work pauses for his approval [tw93 S95]. Those figures are his. His setup. Not a procedure copied here. The free CLI is not withdrawn."
+  note: Tw93 describes a 6-machine home fleet and states GitHub Actions at $14.51 then $1.68, and says uncertain work pauses for his approval [tw93 S95]. Those figures are his. His setup. Not a procedure copied here. The free CLI is not withdrawn.
   evidence:
   - profile: tw93
     source: S95
 - name: duckparq
-  note: "Arnav says duckparq is ready for small projects, one service and one bucket, and that people who know Prometheus should not use it [arnav-gupta R-107] [arnav-gupta R-108]. Millions an hour, not billions, his rate [arnav-gupta R-109]. Not an MRR. Not a title."
+  note: Arnav says duckparq is ready for small projects, one service and one bucket, and that people who know Prometheus should not use it [arnav-gupta R-107] [arnav-gupta R-108]. Millions an hour, not billions, his rate [arnav-gupta R-109]. Not an MRR. Not a title.
   evidence:
   - profile: arnav-gupta
     source: R-107
@@ -754,120 +748,119 @@
   - profile: arnav-gupta
     source: R-109
 - name: Serena
-  note: "An aggregator post says Serena gives agents symbol tools over MCP [x-githubprojects S79]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post says Serena gives agents symbol tools over MCP [x-githubprojects S79]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S79
 - name: Argus
-  note: "An aggregator day list leads with Ray-lea/Argus, a Rust Windows task manager [gittrend S46]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator day list leads with Ray-lea/Argus, a Rust Windows task manager [gittrend S46]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: gittrend
     source: S46
 - name: dontbemichael
-  note: "An aggregator post calls dontbemichael a local multi-agent harness for an existing Claude Code subscription [x-githubprojects S80]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post calls dontbemichael a local multi-agent harness for an existing Claude Code subscription [x-githubprojects S80]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S80
 - name: strata
-  note: "An aggregator post calls strata a desktop app for local models, with no account [x-githubprojects S81]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post calls strata a desktop app for local models, with no account [x-githubprojects S81]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S81
 - name: Logfire
-  note: "An aggregator post says Logfire traces a Python app and can be queried with SQL, on OpenTelemetry [x-githubprojects S82]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post says Logfire traces a Python app and can be queried with SQL, on OpenTelemetry [x-githubprojects S82]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S82
-
 - name: Multi-agent harness over routing
-  note: "Srinivas says multi-agent collaboration beats hard-coded routing, and that Neon plus DeepSeek matched Neon at a fraction of the cost [aravind-srinivas S120] [aravind-srinivas S121]. Those claims are his. Employer product. Not a procedure."
+  note: Srinivas says multi-agent collaboration beats hard-coded routing, and that Neon plus DeepSeek matched Neon at a fraction of the cost [aravind-srinivas S120] [aravind-srinivas S121]. Those claims are his. Employer product. Not a procedure.
   evidence:
   - profile: aravind-srinivas
     source: S120
   - profile: aravind-srinivas
     source: S121
 - name: T3 Connect LAN
-  note: "Theo says T3 Connect uses LAN and Tailscale when available and otherwise falls back to an auth provider [theo-browne S130]. Only the CLI is open source [theo-browne S129]. Capped at 50. Not a telemetry settlement."
+  note: Theo says T3 Connect uses LAN and Tailscale when available and otherwise falls back to an auth provider [theo-browne S130]. Only the CLI is open source [theo-browne S129]. Capped at 50. Not a telemetry settlement.
   evidence:
   - profile: theo-browne
     source: S130
   - profile: theo-browne
     source: S129
 - name: ReelDrop day 129
-  note: "Piyush says ReelDrop crossed $1k MRR on day 129 and that he has 90 paying customers [piyush-sachdeva S63]. Those figures are his. Not a forecast. The send-it-yourself gate is restated."
+  note: Piyush says ReelDrop crossed $1k MRR on day 129 and that he has 90 paying customers [piyush-sachdeva S63]. Those figures are his. Not a forecast. The send-it-yourself gate is restated.
   evidence:
   - profile: piyush-sachdeva
     source: S63
 - name: Self-healing CI sketch
-  note: "Pavan says an agent can investigate a failed pipeline and must not touch production [pavan-belagatti S59]. The guide was not fetched. Not a procedure copied here."
+  note: Pavan says an agent can investigate a failed pipeline and must not touch production [pavan-belagatti S59]. The guide was not fetched. Not a procedure copied here.
   evidence:
   - profile: pavan-belagatti
     source: S59
 - name: Jev plugin day list
-  note: "An aggregator day list names Jev plugins [gittrend S50]. The repos were not fetched. A feed item, not a recommendation."
+  note: An aggregator day list names Jev plugins [gittrend S50]. The repos were not fetched. A feed item, not a recommendation.
   evidence:
   - profile: gittrend
     source: S50
 - name: Manina feed blurb
-  note: "An aggregator post names Manina AI as a phone-control product [x-githubprojects S85]. The repo was not fetched. A feed item, not a procedure and not a recommendation."
+  note: An aggregator post names Manina AI as a phone-control product [x-githubprojects S85]. The repo was not fetched. A feed item, not a procedure and not a recommendation.
   evidence:
   - profile: x-githubprojects
     source: S85
 - name: Hydra 1 Flash
-  note: "Srinivas introduces Hydra 1 Flash, an open-weight multi-agent research model, and says scaling width beats scaling depth [aravind-srinivas S130] [aravind-srinivas S133]. Employer product. Not a procedure."
+  note: Srinivas introduces Hydra 1 Flash, an open-weight multi-agent research model, and says scaling width beats scaling depth [aravind-srinivas S130] [aravind-srinivas S133]. Employer product. Not a procedure.
   evidence:
   - profile: aravind-srinivas
     source: S130
   - profile: aravind-srinivas
     source: S133
 - name: Perplexity Guardian
-  note: "Srinivas introduces Perplexity Guardian, starting with Guardian 1 Decider for live logs and agent sessions [aravind-srinivas S134]. Employer product. Not a procedure."
+  note: Srinivas introduces Perplexity Guardian, starting with Guardian 1 Decider for live logs and agent sessions [aravind-srinivas S134]. Employer product. Not a procedure.
   evidence:
   - profile: aravind-srinivas
     source: S134
 - name: Astra 6.3 1T
-  note: "Srinivas says Astra 6.3 passed 1T tokens within 100 hours, 70-30 external versus internal [aravind-srinivas S129]. Those figures are his. Employer product. Not a procedure."
+  note: Srinivas says Astra 6.3 passed 1T tokens within 100 hours, 70-30 external versus internal [aravind-srinivas S129]. Those figures are his. Employer product. Not a procedure.
   evidence:
   - profile: aravind-srinivas
     source: S129
 - name: Gemini Live Duplex 1
-  note: "Saboo introduces Gemini Live Duplex 1, a model that sees, listens, and talks at the same time [shubham-saboo S86]. The same day's ship list names Gemini Decision 2, Antigravity for Workspace, and Lyria 4 [shubham-saboo S85]. Employer products. Not a procedure."
+  note: Saboo introduces Gemini Live Duplex 1, a model that sees, listens, and talks at the same time [shubham-saboo S86]. The same day's ship list names Gemini Decision 2, Antigravity for Workspace, and Lyria 4 [shubham-saboo S85]. Employer products. Not a procedure.
   evidence:
   - profile: shubham-saboo
     source: S86
   - profile: shubham-saboo
     source: S85
 - name: Yado price
-  note: "Tw93 names Yado as Mole for iPhone at $15.20 once, local AI, no photos uploaded [tw93 S107]. YADOLOVE brings a Mole-owner price to $13.68 [tw93 S108]. Those prices are his. Not a Mole CLI list price. The free CLI is not withdrawn."
+  note: Tw93 names Yado as Mole for iPhone at $15.20 once, local AI, no photos uploaded [tw93 S107]. YADOLOVE brings a Mole-owner price to $13.68 [tw93 S108]. Those prices are his. Not a Mole CLI list price. The free CLI is not withdrawn.
   evidence:
   - profile: tw93
     source: S107
   - profile: tw93
     source: S108
 - name: Skydive coordinator
-  note: "Wrigley says Skydive is the interface for a coordinator agent over a Codex session [mckay-wrigley S44]. Theo says Skydive is unbelievably cool [theo-browne S136]. Not a benchmark."
+  note: Wrigley says Skydive is the interface for a coordinator agent over a Codex session [mckay-wrigley S44]. Theo says Skydive is unbelievably cool [theo-browne S136]. Not a benchmark.
   evidence:
   - profile: mckay-wrigley
     source: S44
   - profile: theo-browne
     source: S136
 - name: EditHere
-  note: "An aggregator post calls EditHere a local-first feedback workbench [x-githubprojects S91]. The repo was not fetched. A feed item, not a procedure."
+  note: An aggregator post calls EditHere a local-first feedback workbench [x-githubprojects S91]. The repo was not fetched. A feed item, not a procedure.
   evidence:
   - profile: x-githubprojects
     source: S91
 - name: DeepSeek-OCR 2
-  note: "An aggregator post says DeepSeek-OCR 2 runs locally on a CUDA machine [x-githubprojects S92]. The repo was not fetched. A feed item, not a procedure."
+  note: An aggregator post says DeepSeek-OCR 2 runs locally on a CUDA machine [x-githubprojects S92]. The repo was not fetched. A feed item, not a procedure.
   evidence:
   - profile: x-githubprojects
     source: S92
 - name: rusty-teams
-  note: "An aggregator post names danieldaeschle/rusty-teams [gittrend S56]. The repo was not fetched. A feed item, not a recommendation."
+  note: An aggregator post names danieldaeschle/rusty-teams [gittrend S56]. The repo was not fetched. A feed item, not a recommendation.
   evidence:
   - profile: gittrend
     source: S56
 - name: Perplexity coding agent
-  note: "Srinivas says Perplexity is now a coding agent. In the first week of December, 80% of PRs were created with Perplexity, and merged PRs grew 3.7x over six months, his figures [aravind-srinivas S135]. They rewrote the harness in Code Mode [aravind-srinivas S136]. Employer product. Not a procedure. The blog was not fetched [aravind-srinivas S137]."
+  note: Srinivas says Perplexity is now a coding agent. In the first week of December, 80% of PRs were created with Perplexity, and merged PRs grew 3.7x over six months, his figures [aravind-srinivas S135]. They rewrote the harness in Code Mode [aravind-srinivas S136]. Employer product. Not a procedure. The blog was not fetched [aravind-srinivas S137].
   evidence:
   - profile: aravind-srinivas
     source: S135
@@ -876,27 +869,61 @@
   - profile: aravind-srinivas
     source: S137
 - name: M5 Ultra local compute
-  note: "Finn says he bought an M5 Ultra with 512gb memory and states a $26,000 price, because local weights are how he would protect sovereignty if models are limited [alex-finn S63]. That price is his. Not a buying guide."
+  note: Finn says he bought an M5 Ultra with 512gb memory and states a $26,000 price, because local weights are how he would protect sovereignty if models are limited [alex-finn S63]. That price is his. Not a buying guide.
   evidence:
   - profile: alex-finn
     source: S63
 - name: Director agent
-  note: "Ondrej says Director made every other AI agent obsolete, and that it is open-source and free [david-ondrej S72]. That ranking is his. The never-says-no ad is not withdrawn."
+  note: Ondrej says Director made every other AI agent obsolete, and that it is open-source and free [david-ondrej S72]. That ranking is his. The never-says-no ad is not withdrawn.
   evidence:
   - profile: david-ondrej
     source: S72
 - name: Hermes workstation feed
-  note: "An aggregator day list leads with CoeusInstitute/hermes-workstation-os [gittrend S58]. The repo was not fetched. A feed item, not a procedure."
+  note: An aggregator day list leads with CoeusInstitute/hermes-workstation-os [gittrend S58]. The repo was not fetched. A feed item, not a procedure.
   evidence:
   - profile: gittrend
     source: S58
 - name: LedFx
-  note: "An aggregator post says LedFx turns audio into real-time effects across LED strips [x-githubprojects S93]. The repo was not fetched. A feed item, not a procedure."
+  note: An aggregator post says LedFx turns audio into real-time effects across LED strips [x-githubprojects S93]. The repo was not fetched. A feed item, not a procedure.
   evidence:
   - profile: x-githubprojects
     source: S93
 - name: AgentOps
-  note: "An aggregator post calls AgentOps an open-source Python SDK [x-githubprojects S94]. The repo was not fetched. A feed item, not a procedure."
+  note: An aggregator post calls AgentOps an open-source Python SDK [x-githubprojects S94]. The repo was not fetched. A feed item, not a procedure.
   evidence:
   - profile: x-githubprojects
     source: S94
+- name: Engineering Teammates
+  note: Srinivas says they passed 200K Teammates created and 2M automations, and that they built 12 engineering Teammates in a cloud sandbox connected to GitHub, Linear, Datadog, and Sentry [aravind-srinivas S139] [aravind-srinivas S140]. Those figures are his. Employer product. Not a procedure.
+  evidence:
+  - profile: aravind-srinivas
+    source: S139
+  - profile: aravind-srinivas
+    source: S140
+- name: Gemini Helium
+  note: Saboo introduces Gemini Helium for coding, computer use, and parallel subagents, at $1.50 input and $7.50 output per 1M tokens, his prices [shubham-saboo S94]. The automated check is a first pass, then he reviews [shubham-saboo S93]. Employer product. Not a procedure.
+  evidence:
+  - profile: shubham-saboo
+    source: S94
+  - profile: shubham-saboo
+    source: S93
+- name: Glimmer 1.5
+  note: Finn says Meta dropped Glimmer 1.5 and that it looks like it beats everything around 30b parameters [alex-finn S68]. That ranking is his. The announcement was not fetched. Not a buying guide.
+  evidence:
+  - profile: alex-finn
+    source: S68
+- name: Freefall
+  note: Goldie names Freefall as a free open-source rival to Skydive, made by an independent developer [julian-goldie S142]. A prompt. Not an opportunity. The collection was capped at 50.
+  evidence:
+  - profile: julian-goldie
+    source: S142
+- name: keypaste
+  note: An aggregator post says keypaste stores logins in a KeePass file and asks before handing one to an agent [x-githubprojects S102]. The repo was not fetched. A feed item, not a procedure.
+  evidence:
+  - profile: x-githubprojects
+    source: S102
+- name: TailRemote
+  note: An aggregator post says TailRemote streams a desktop to a browser over Tailscale [x-githubprojects S104]. The repo was not fetched. A feed item, not a procedure.
+  evidence:
+  - profile: x-githubprojects
+    source: S104

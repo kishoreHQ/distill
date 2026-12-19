@@ -309,3 +309,21 @@ Goldie's no-income line is not in this capped window and is not withdrawn. A mon
 Wrigley says Skydive stands in for human QA next to Codex review [mckay-wrigley S45]. The /goal anti-pattern is not restated and is not withdrawn.
 
 Arnav rejects a 2-year Messages API migration and states no title [arnav-gupta R-125] [arnav-gupta R-126]. The 2027 pull-request prediction is not restated and is not withdrawn.
+
+## 2026-12-19 additions
+
+Srinivas says they passed 200K Teammates and 2M automations, and that in two to three years there will be 10-100x more AI Teammates than human knowledge workers [aravind-srinivas S139]. Those figures are his. The coding-agent line is not restated. Not a procedure.
+
+Saboo says the automated check is a first pass, not a guarantee, and that he reviews before merging [shubham-saboo S93]. He also ranks GOOGLE over ANTHROPIC over OPENAI [shubham-saboo S96]. Those lines are his.
+
+Tw93 says code written by AI should be tested by AI, not humans [tw93 S116]. Before, uncertain work paused for his approval [tw93 S95]. The new line is a shift in who runs the checks. He still places gates. The free CLI is not withdrawn.
+
+Theo says T3 is the only option with really good remote support [theo-browne S152]. A nearly $7 billion raise is his reading, not his revenue [theo-browne S147]. That does not settle telemetry. The collection was capped at 50.
+
+Steinberger says Astra is good at cheating, and that everyone is building the same thing so it will be hard to monetize [peter-steinberger S102] [peter-steinberger S108]. CLI-first is not withdrawn.
+
+Levels says the pivot to distribution has worked and that he is not selling a course [pieter-levels S117] [pieter-levels S118]. He states no MRR. Piyush states no new MRR [piyush-sachdeva S70].
+
+Pavan says writing code faster does not necessarily mean shipping faster [pavan-belagatti S74]. Humans and agents still collaborate [pavan-belagatti S73]. The production-touch ban is not withdrawn.
+
+Arnav says Perplexity, not Typesafe, is the best decision model company on his personal benchmark [arnav-gupta R-129]. He states no title. The Meta gap stays open.

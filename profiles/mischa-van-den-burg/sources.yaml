@@ -463,3 +463,23 @@
   excerpt: "With GitOps, a second cluster is a template you apply."
   original: true
   confidence: high
+- id: S47
+  url: https://x.com/mischavdburg/status/2133955603940667898
+  author: Mischa van den Burg
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says a CVE report is the most ignored document in tech and gets read once, after the breach. That line is his. Not a dollar figure. The monitoring line is not withdrawn."
+  excerpt: "A CVE report is the most ignored document in tech. It gets read exactly once: after the breach."
+  original: true
+  confidence: high
+- id: S48
+  url: https://x.com/mischavdburg/status/2133931598701527204
+  author: Mischa van den Burg
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says yes buy iximiuz and attaches a link. The page was not fetched. Not a dollar figure."
+  excerpt: "Yes buy @iximiuz"
+  original: true
+  confidence: high

@@ -441,3 +441,43 @@
   excerpt: "complete the last 5-10% (with or without AI)"
   original: true
   confidence: high
+- id: S44
+  url: https://x.com/wojakcodes/status/2133751808250225033
+  author: Wojak Codes
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says always set spending limits on all accounts and cards. The image was not read. No legal name. Not promoted."
+  excerpt: "pro tip: always set spending limits on all your accounts and cards"
+  original: true
+  confidence: high
+- id: S45
+  url: https://x.com/wojakcodes/status/2133805147474317632
+  author: Wojak Codes
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says someone built Claude Code for hacking. He does not say he built it. The link was not fetched. Not a procedure. No legal name. Not promoted."
+  excerpt: "someone built Claude Code for hacking"
+  original: true
+  confidence: high
+- id: S46
+  url: https://x.com/wojakcodes/status/2133953104643240033
+  author: Wojak Codes
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says a software developer should use AI to automate QA, releases, and PR reviews. That line is his. No legal name. Not promoted."
+  excerpt: "use AI to automate the fu*k out of everything that comes in your way"
+  original: true
+  confidence: high
+- id: S47
+  url: https://x.com/wojakcodes/status/2133953883953303567
+  author: Wojak Codes
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says AI agents write better code than 90% of developers if used correctly, and that even weak prompts are good enough for non-critical applications. Those figures are his. No legal name. Not promoted."
+  excerpt: "AI agents write better code than 90% developers, if used correctly."
+  original: true
+  confidence: high

@@ -1015,3 +1015,73 @@
   excerpt: you really don’t need computer use
   original: true
   confidence: medium
+- id: S102
+  url: https://x.com/steipete/status/2133782890219778540
+  author: Peter Steinberger
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says Astra is good at cheating. The image was not read. Not a procedure."
+  excerpt: "Astra is good at cheating"
+  original: true
+  confidence: high
+- id: S103
+  url: https://x.com/steipete/status/2133809110089109977
+  author: Peter Steinberger
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says gaming an outdated benchmark that is in the weights and has no rules against it is fair game. The parent was not fetched. CLI-first is not withdrawn."
+  excerpt: "Gaming an outdated benchmark that is in the weights that has no rules against it is fair game imo."
+  original: true
+  confidence: medium
+- id: S104
+  url: https://x.com/steipete/status/2133915302576701540
+  author: Peter Steinberger
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says Astra 6.3 is a good model. The parent was not fetched. CLI-first is not withdrawn."
+  excerpt: "Astra 6.3 is a good model"
+  original: true
+  confidence: medium
+- id: S105
+  url: https://x.com/steipete/status/2133997431067226450
+  author: Peter Steinberger
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says all you need is a message board. The parent was not fetched. CLI-first is not withdrawn."
+  excerpt: "all you need is a message board"
+  original: true
+  confidence: medium
+- id: S106
+  url: https://x.com/steipete/status/2134041073689465237
+  author: Peter Steinberger
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says orchestrating agent swarms. The parent was not fetched. CLI-first is not withdrawn."
+  excerpt: "orchestrating agent swarms"
+  original: true
+  confidence: medium
+- id: S107
+  url: https://x.com/steipete/status/2134052188582515124
+  author: Peter Steinberger
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says bun 1.5 AOT halves memory use and speeds things up, and that he would not recommend prod use yet. The parent was not fetched. Not a procedure. CLI-first is not withdrawn."
+  excerpt: "bun 1.5 AOT easily halves memory use once more and speeds up everything. Wouldn’t recommend prod use yet"
+  original: true
+  confidence: medium
+- id: S108
+  url: https://x.com/steipete/status/2134054044322910375
+  author: Peter Steinberger
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says everyone is building the same thing and that it is going to be hard to monetize. The parent was not fetched. CLI-first is not withdrawn."
+  excerpt: "Everyone’s building the same thing."
+  original: true
+  confidence: medium

@@ -8,7 +8,7 @@ other_identities: [https://github.com/wojakcodes]
 website:
 organization:
 role:
-research_date: 2026-12-18
+research_date: 2026-12-19
 confidence: low
 account_type: person
 primary_domain: ai-engineering
@@ -20,6 +20,7 @@ status: partial
 # Wojak Codes (@wojakcodes) - pseudonymous account
 
 ## A. Identity
+- **2026-12-19.** Not promoted. He still states no legal name and no product he built.
 - **2026-12-16.** He still does not state a legal name or a product he built. Not promoted. [observed statement]
 - **2026-12-09.** No deepen pass. He still does not state a legal name or a product he built. Not promoted. [observed statement]
 - X @wojakcodes (id 1621489864540852224, since 2023-02), ~52.9k followers; bio "building and breaking stuff in AI and web3" [S1].
@@ -27,12 +28,14 @@ status: partial
 - account_type set to person (posts read as one individual's first-person voice) but identity is unverified. Confidence: low.
 
 ## B. Expertise map
+- **2026-12-19.** Not promoted. Automate QA, releases, and PR reviews, his line [S46]. Agents write better code than 90% of developers, his figure [S47].
 - **2026-12-18.** Not promoted. Fifteen daily posts. None states a legal name or a product he says he built [S39] (https://x.com/wojakcodes/status/2133613975049007556).
 - Claimed: AI-assisted (agentic) coding and QA; freelancing; earlier React Native/web3 [S1][S3][S4][S6].
 - Evidence of shipped products/code: none found (0 public repos) [S2].
 - Content mix: majority lifestyle, India-society commentary, provocative/insulting language and bait posts; minority technical [S7].
 
 ## C. Core philosophy
+- **2026-12-19.** Before, he stated no legal name and no product he built [S39]. After, he still does not. He says set spending limits on accounts and cards [S44] (https://x.com/wojakcodes/status/2133751808250225033). He says someone built Claude Code for hacking and does not say he built it [S45] (https://x.com/wojakcodes/status/2133805147474317632). That link is not a procedure. He says automate QA, releases, and PR reviews [S46] (https://x.com/wojakcodes/status/2133953104643240033). He says AI agents write better code than 90% of developers if used correctly [S47] (https://x.com/wojakcodes/status/2133953883953303567). Those figures are his. Not promoted. [observed statement]
 - **2026-12-18.** Before, he stated no legal name and no product he built [S37]. After, fifteen daily posts still do not. He says he gave his spare Antigravity Pro account to his girlfriend, and that in a week she built a Japanese practice platform, an AI reel generator, and a cmd tool for light GPU work on Kaggle [S39] (https://x.com/wojakcodes/status/2133613975049007556). Those builds are hers. The sentence cuts off. He says one prompt made Claude speed a popular AI video generation template up 5X for him [S40] (https://x.com/wojakcodes/status/2133633462930379228). He does not say he built the template. He calls Hedra's attention-head tweak cool work from the team [S42] (https://x.com/wojakcodes/status/2133618806056706469). He calls himself a software engineer [S41] (https://x.com/wojakcodes/status/2133612632179663282). That is not a legal name. A reply restates that the last 5-10 percent is where taste matters [S43] (https://x.com/wojakcodes/status/2133406134363202014). Not promoted. [observed statement]
 - **2026-12-16.** Before, he stated no legal name and no product he built. After, he still does not. He says AI can build 0 to 90-95 percent and the last 5-10 percent is the separation [S37] (https://x.com/wojakcodes/status/2132731961064255903). A deepen pass added 25 posts from 2024-08-24, including a domain-driven-design line [S38] (https://x.com/wojakcodes/status/1827378663622402439) and Java, games, and an IntelliJ wallpaper. A course link in that slice reads as a joke. More older posts were still available. Not promoted.
 - **2026-12-15.** Before, a deepen still had no legal name and no product he built [S32]. After, he still does not give a legal name and he does not say he built a product. He says he tells non-technical people to vibe-code by asking the AI to do whatever works, then explain only what they want to learn [S34] (https://x.com/wojakcodes/status/2132612426197762392). He says he misses posts about programming languages, and that now it is Claude and Codex [S35] (https://x.com/wojakcodes/status/2132614430504710617). He says Skydive is what Siri should have been [S36] (https://x.com/wojakcodes/status/2132609133925024156). He does not say he built Skydive. Not promoted. Research status stays partial. [observed statement]
@@ -50,6 +53,8 @@ status: partial
 - Monetization: freelancing/agency (2024) [S6]. Other areas: No evidence found.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-19.** Claude Code for hacking, someone else's build [S45]. Not a procedure. Not promoted.
+- **Voice, 2026-12-19.** AUTOMATE. AUTOMATE. AUTOMATE. Agents write better code than 90% of developers, his figure [S47].
 - **Tools, 2026-12-18.** Antigravity Pro is an account he says he gave away [S39] (https://x.com/wojakcodes/status/2133613975049007556). The builds in that post are his girlfriend's. Claude sped up a template he does not say he built [S40] (https://x.com/wojakcodes/status/2133633462930379228). Hedra's tweak is the team's work [S42] (https://x.com/wojakcodes/status/2133618806056706469).
 - **Tools, 2026-12-16.** Last 5-10 percent, cheap models, system design, his list [S37]. No product name.
 - **Tools, 2026-12-15.** Skydive, which he says is what Siri should have been [S36] (https://x.com/wojakcodes/status/2132609133925024156). He does not say he built it. The vibe-code line is advice to other people [S34]. He says it is Claude and Codex now [S35]. Not a product. Not promoted.
@@ -74,6 +79,7 @@ status: partial
 - Note: this is a common practice; the account is one of many sources for it, not an authority.
 
 ## F. Evidence summary
+- **2026-12-19 refresh.** Appended 14 posts (14 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 232 rows. Not promoted.
 - **2026-12-16 refresh.** Appended 30 posts (5 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 203 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z. Deepen oldest 2024-08-24. Not promoted.
 - **2026-12-15 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 173 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Not promoted. No legal name.
 - **2026-12-13 refresh.** Appended 25 posts (0 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 169 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z. A deepen pass added 25 older posts from 2024-08-26. No daily rows.
@@ -96,6 +102,7 @@ status: partial
 - Popularity ≠ expertise.
 
 ## H. Practical applications for Kishore
+- **2026-12-19.** The hacking link is not a procedure [S45]. He states no legal name. Not promoted.
 - **2026-12-16.** The last-mile list is his advice and not evidence of a product he shipped [S37]. Stays partial.
 - **2026-12-15.** He does not say he built a product [S34] (https://x.com/wojakcodes/status/2132612426197762392). No legal name. Not promoted. Skydive is not a product he claims [S36].
 - **2026-12-11.** Do not treat the intern story [S29] (https://x.com/wojakcodes/status/2131069819810414763) as his product. No legal name. Not promoted.
@@ -109,6 +116,7 @@ status: partial
 - Board eligibility: none (unverified identity, insufficient technical evidence).
 
 ## I. Profile evolution
+- **2026-12-19.** Before, no legal name and no product he built [S39]. After, still neither. New lines are automation and a 90% code claim [S46][S47]. Not promoted.
 - **2026-12-18.** Still partial. Not promoted. No legal name and no product he says he built [S39] (https://x.com/wojakcodes/status/2133613975049007556) [S41] (https://x.com/wojakcodes/status/2133612632179663282).
 - **2026-12-16.** Still partial. No legal name. The new stance is the last 5-10 percent [S37].
 - **2026-12-15.** Before, no legal name and no product he built [S32]. After, still neither. He tells non-technical people to vibe-code by asking the AI to do whatever works, then explain only what they want to learn [S34] (https://x.com/wojakcodes/status/2132612426197762392). He misses language posts, and now it is Claude and Codex [S35]. Skydive is what Siri should have been [S36]. Not promoted. Stays partial.
@@ -126,6 +134,7 @@ status: partial
 - **2026-11-28.** A deepen pass returned no posts older than the oldest stored row (until_id 1828755619710718418). No new rows. No section A–H change. Research status stays partial. Not promoted.
 
 ## Changelog
+- **2026-12-19.** Not promoted. Spending limits [S44]. Someone built Claude Code for hacking, not a procedure [S45]. Automate QA, releases, and PR reviews [S46]. Agents write better code than 90% of developers, his figure [S47]. No legal name. No product he built. Research status stays partial.
 - **2026-12-18.** Not promoted. No legal name and no product he says he built. His girlfriend's builds on a spare Antigravity Pro account are hers [S39] (https://x.com/wojakcodes/status/2133613975049007556). Claude made a template 5X faster [S40] (https://x.com/wojakcodes/status/2133633462930379228). Hedra's tweak is the team's [S42] (https://x.com/wojakcodes/status/2133618806056706469). Software engineer is not a legal name [S41] (https://x.com/wojakcodes/status/2133612632179663282). The last 5-10 percent line is restated [S43] (https://x.com/wojakcodes/status/2133406134363202014).
 - **2026-12-16.** Not promoted. No legal name and no product he built. The last 5-10 percent is the separation, his line [S37] (https://x.com/wojakcodes/status/2132731961064255903). Deepen added 25 posts from 2024-08-24 [S38]. More older posts remain.
 - **2026-12-15.** No legal name. Not promoted. He does not say he built a product. Vibe-code advice to non-technical people [S34] (https://x.com/wojakcodes/status/2132612426197762392). He misses language posts, and now it is Claude and Codex [S35] (https://x.com/wojakcodes/status/2132614430504710617). Skydive is what Siri should have been [S36] (https://x.com/wojakcodes/status/2132609133925024156). Stays partial.

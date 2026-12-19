@@ -8,7 +8,7 @@ other_identities: ["https://github.com/pavanbelagatti", "https://www.youtube.com
 website: "https://www.youtube.com/@pavanbelagatti"
 organization: "Port (port.io)"
 role: "Agentic Engineering Advocate / Developer Advocate"
-research_date: 2026-12-18
+research_date: 2026-12-19
 confidence: "high"
 account_type: "person"
 primary_domain: "ai-engineering"
@@ -25,6 +25,7 @@ status: "verified"
 - **Location:** Bengaluru (LinkedIn summary [S16]). **Confidence:** high.
 
 ## B. Expertise map
+- **2026-12-19.** AI software factories, with governance from day one [S71] (https://x.com/Pavan_Belagatti/status/2133799596942147652). Writing faster is not shipping faster [S74]. He works at Port.
 - **2026-12-18.** A hypothetical Jira-ticket walkthrough of an AI software factory [S65]. Human approval stays on critical changes [S66][S67]. He works at Port. No gate count.
 - **2026-12-17.** The focus line is an AI software factory, not only assistants or CI/CD automation [S63] (https://x.com/Pavan_Belagatti/status/2133190604880539952). He still works at Port.
 - **2026-12-16.** AI software factory, three layers in a separate post, and the human gate stays on agent code [S61]. He works at Port.
@@ -35,6 +36,7 @@ status: "verified"
 - **Communities:** Bengaluru AI meetups ("Build with AI"), DevRel/DevOps audiences.
 
 ## C. Core philosophy
+- **2026-12-19.** Before, a factory walkthrough was hypothetical and humans stayed on critical changes [S65][S66]. After, humans-stay is not withdrawn. He says scaling a factory is about keeping agents aligned, with a context lake, an AI registry, and guardrails from day one [S71] (https://x.com/Pavan_Belagatti/status/2133799596942147652). He says teams should reuse certified AI assets across SDLCs [S72] (https://x.com/Pavan_Belagatti/status/2133801665400909965). He says humans and AI agents collaborate across the lifecycle [S73] (https://x.com/Pavan_Belagatti/status/2133803450362139077). He says writing code faster does not necessarily mean shipping faster [S74] (https://x.com/Pavan_Belagatti/status/2133813562846109739). He names three factory layers, and the layers are not in the stored text [S75] (https://x.com/Pavan_Belagatti/status/2133954518236958943). The production-touch ban is not restated and is not withdrawn. No gate count. He works at Port. [observed statement]
 - **2026-12-18.** Before, he said write specs before code [S64] (https://x.com/Pavan_Belagatti/status/2133086364333736072), and the production-touch ban was not restated and was not withdrawn [S59]. After, he does not restate the specs line or the production ban. Neither is withdrawn. He describes a hypothetical Jira ticket to add discount code support. Agents open a PR, and policy gates plus human approval clear the change for existing CI/CD [S65] (https://x.com/Pavan_Belagatti/status/2133438084058624477). He says the real implementation will not be this simple. This is his example, not a procedure to copy. He says human approvals remain important for critical changes [S66] (https://x.com/Pavan_Belagatti/status/2133425860942393733). The aim is not to replace devs. Zero-touch is not the intended idea. Growing companies should place devs at critical stages [S67] (https://x.com/Pavan_Belagatti/status/2133428730215235771). A reply says some parts can be handed over slowly [S70] (https://x.com/Pavan_Belagatti/status/2133427740028399761). Humans-stay is restated for critical stages. No gate count. He says he uses Port for path tracing [S68] (https://x.com/Pavan_Belagatti/status/2133428977465545172). A context layer like Port can reduce upto 80% of token cost, his claim and his spelling [S69] (https://x.com/Pavan_Belagatti/status/2133426580974407860). That percent is his. Not a rate. He works at Port. [observed statement]
 - **2026-12-17.** Before, the same approval gates apply to agent code [S61] and the agent must not touch production [S59]. After, he does not restate the production ban. He says write specs before code [S64] (https://x.com/Pavan_Belagatti/status/2133086364333736072). No gate count. The production ban is not withdrawn. [observed statement]
 - **2026-12-16.** Before, a developer was still required at critical stages and the agent must not touch production [S59]. After, he says humans should not define the workflows in the first place, and the sentence cuts off [S60] (https://x.com/Pavan_Belagatti/status/2132759023879639500). The same CI/CD checks, security policies, and approval gates should apply to agent-written code [S61] (https://x.com/Pavan_Belagatti/status/2132760015136329987). The human takeover resolves the immediate bug [S62] (https://x.com/Pavan_Belagatti/status/2132833963496632569). The production-touch ban is not restated in these sentences and is not withdrawn. No gate count. He works at Port. [observed statement]
@@ -63,6 +65,8 @@ status: "verified"
 - **Careers:** devs should move to building agents/workflows, FDE-type roles [S9].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-19.** Context lake, AI registry, guardrails from day one [S71]. Certified AI assets across SDLCs [S72]. Not a procedure. He works at Port.
+- **Voice, 2026-12-19.** Writing code faster doesn't necessarily mean shipping software faster [S74].
 - **Tools, 2026-12-18.** The example names a Jira ticket, policy gates, human approval, and existing CI/CD [S65] (https://x.com/Pavan_Belagatti/status/2133438084058624477). His example, not a procedure. He uses Port for path tracing [S68] (https://x.com/Pavan_Belagatti/status/2133428977465545172). The 80% line is his claim about Port [S69]. No gate count.
 - **Tools, 2026-12-17.** Specs before code [S64]. The factory post names orchestration rather than a new vendor [S63]. The page was not fetched. Not a procedure.
 - **Tools, 2026-12-16.** Do not prescribe every workflow step, his reply, sentence cut off [S60] (https://x.com/Pavan_Belagatti/status/2132759023879639500). Approval gates stay [S61]. No gate count.
@@ -106,6 +110,7 @@ status: "verified"
 - **Cost:** low. **Complexity:** medium. **Metric:** change-failure rate.
 
 ## F. Evidence summary
+- **2026-12-19 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 212 rows.
 - **2026-12-16 refresh.** Appended 15 posts (15 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 188 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z. No gate count [S61].
 - **2026-12-15 refresh.** Appended 1 posts (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 173 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. No gate count. Humans-stay is restated. The hands-on guide was not fetched.
 - **2026-12-14 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 172 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. No gate count.
@@ -137,6 +142,7 @@ status: "verified"
 - **Provocative framings** ("DevOps is dead") [S6] are marketing hooks; his substantive position is "agentic DevOps augments DevOps" [S6][S7].
 
 ## H. Practical applications for Kishore
+- **2026-12-19.** The factory lines [S71][S73] keep humans in the lifecycle. No gate count. The production-touch ban is not withdrawn. Not a signed pilot.
 - **2026-12-18.** The Jira discount-code walkthrough [S65] (https://x.com/Pavan_Belagatti/status/2133438084058624477) is his example. It is not a runbook. Humans-stay for critical changes is restated [S66] (https://x.com/Pavan_Belagatti/status/2133425860942393733) [S67] (https://x.com/Pavan_Belagatti/status/2133428730215235771). The production-touch ban [S59] is not restated and is not withdrawn. Specs before code [S64] is not restated and is not withdrawn. No gate count. The 80% token line [S69] (https://x.com/Pavan_Belagatti/status/2133426580974407860) is his claim about Port, and he works at Port. Not a rate.
 - **2026-12-16.** Before, a developer stayed at critical stages [S59]. After, the same approval gates apply to agent code [S61] (https://x.com/Pavan_Belagatti/status/2132760015136329987), and a human takeover still fixes the immediate bug [S62]. The cut-off line says not to prescribe every step [S60]. No gate count.
 - **2026-12-15.** Keep the agent off production and escalate after a retry limit [S59] (https://x.com/Pavan_Belagatti/status/2132506242329505974). Humans-stay is restated. No fixed gate count. The hands-on guide was not fetched. Not a procedure. He works at Port. That is a conflict. Not a rate.
@@ -158,6 +164,7 @@ status: "verified"
 - **Board eligibility:** ai-engineering (harness/factory/RAG), automation (SDLC automation with human gates). Not creator (low engagement) or startup (no venture evidence).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-19.** Before, humans stayed on critical changes [S66]. After, humans and agents collaborate [S73], and writing faster is not shipping faster [S74]. No gate count.
 - **2026-12-18.** Before, specs before code [S64], and the production ban was not restated and not withdrawn. After, neither line is restated and neither is withdrawn. The new post is a hypothetical Jira-ticket factory with human approval [S65] (https://x.com/Pavan_Belagatti/status/2133438084058624477). He still wants humans on critical changes [S66] (https://x.com/Pavan_Belagatti/status/2133425860942393733). No gate count.
 - **2026-12-17.** Software factory over assistants and CI/CD automation [S63]. Specs before code [S64]. The production ban is not restated and is not withdrawn.
 - **2026-12-16.** Before, the agent must not touch production [S59]. After, gates stay [S61] and humans should not define every workflow [S60]. The production ban is not restated and is not withdrawn.
@@ -185,6 +192,7 @@ status: "verified"
 - **2026-11-29.** Before, the curve ended at guardrails and evaluations [S22], and a hiring line was truncated [S23]. After, the new sentence is agentic engineering reshaping the SDLC [S24]. The file names are missing, so this does not replace [S22].
 
 ## Changelog
+- **2026-12-19.** Scaling a factory is about keeping agents aligned, with governance from day one [S71] (https://x.com/Pavan_Belagatti/status/2133799596942147652). Reuse certified AI assets [S72]. Humans and agents collaborate [S73]. Writing faster is not shipping faster [S74]. Three factory layers, unnamed in the stored text [S75]. The production-touch ban is not withdrawn. No gate count. He works at Port.
 - **2026-12-18.** A hypothetical Jira ticket for discount-code support, policy gates plus human approval, existing CI/CD [S65] (https://x.com/Pavan_Belagatti/status/2133438084058624477). His example, not a procedure. Human approvals stay important for critical changes [S66] (https://x.com/Pavan_Belagatti/status/2133425860942393733). Not to replace devs. Zero-touch is not the intended idea [S67] (https://x.com/Pavan_Belagatti/status/2133428730215235771). Some parts can be handed over slowly [S70] (https://x.com/Pavan_Belagatti/status/2133427740028399761). Specs before code and the production-touch ban are not restated and are not withdrawn. No gate count. He uses Port [S68]. Upto 80% token cost is his claim [S69]. Not a rate. He works at Port.
 - **2026-12-17.** The next opportunity is an AI software factory, not only coding assistants or CI/CD automation [S63] (https://x.com/Pavan_Belagatti/status/2133190604880539952). He writes specs before code [S64] (https://x.com/Pavan_Belagatti/status/2133086364333736072). The production-touch ban is not restated and is not withdrawn. No gate count.
 - **2026-12-16.** Humans should not define the workflows, sentence cut off [S60] (https://x.com/Pavan_Belagatti/status/2132759023879639500). The same approval gates apply to agent code [S61] (https://x.com/Pavan_Belagatti/status/2132760015136329987). Human takeover resolves the immediate bug [S62]. No gate count. The production-touch ban is not restated and is not withdrawn. He works at Port.

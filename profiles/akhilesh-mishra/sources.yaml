@@ -685,3 +685,33 @@
   excerpt: I joined sojern team.
   original: true
   confidence: medium
+- id: S69
+  url: https://x.com/livingdevops/status/2133809782960373998
+  author: Akhilesh Mishra
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says Linux gives one tree from /, with configs in /etc. The stored text cuts off at logs. A teaching post. Not a rate. He still sells a bootcamp."
+  excerpt: "So Linux gives you one tree. Everything starts from /."
+  original: true
+  confidence: high
+- id: S70
+  url: https://x.com/livingdevops/status/2133955137567908221
+  author: Akhilesh Mishra
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says evolution says unused abilities are lost, and that AI might be making people lose the ability to think. That reading is his. Not a rate."
+  excerpt: "AI might be making us lose the ability to think."
+  original: true
+  confidence: high
+- id: S71
+  url: https://x.com/livingdevops/status/2133890596083519780
+  author: Akhilesh Mishra
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He lists a path from underpaid system admin through DevOps, Python, and Kubernetes, and says he changed his salary 2.5x. That multiple is his. The stored text cuts off. Not a current rate. He still sells a bootcamp."
+  excerpt: "I changed my salary (2.5x)"
+  original: true
+  confidence: high

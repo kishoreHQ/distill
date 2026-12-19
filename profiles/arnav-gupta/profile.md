@@ -8,7 +8,7 @@ other_identities: [https://arnav.tech, https://linktr.ee/championswimmer, https:
 website: http://arnav.tech
 organization: "First-person posts on 2026-11-24 say Railway. PROFILE.json said Railway. The bundle README timeline still ends at Meta. See section A."
 role: "Engineer; ex EM/PM/founder (wording of PROFILE.json summary)"
-research_date: 2026-12-18
+research_date: 2026-12-19
 confidence: medium
 account_type: person
 primary_domain: ai-engineering
@@ -22,6 +22,7 @@ status: partial
 Converted from `extra/arnav-gupta/` on the 2026-11-24 import. That import did not add facts that were not in the extra bundle. 144 evidence rows were copied into `sources.yaml`. 57 of them are X status URLs and were stored in `posts.jsonl` as the short quote only. The bundle's `state/sync.json` says 200 X posts were read; those full posts are not in the archive. Lines marked 2026-11-25 cite the official-API rows appended after that import.
 
 ## A. Identity
+- **2026-12-19.** Not promoted. A we-reply about bringing a subscription does not name the employer [R-130] (https://x.com/championswimmer/status/2133930589644341356). Fruit-named models internally do not name the employer [R-134]. The Meta gap stays open.
 - **2026-12-17.** Not promoted. A billing note says they use method 3 at work and does not name the employer [R-121] (https://x.com/championswimmer/status/2133227123703775695). The Meta gap stays open. The daily collection was capped at 50. A deepen back to 2018-11-26 is history.
 - **2026-12-16.** He does not state a job title. A Meta One checkout failure mentions friends in other teams and an Instagram verified subscription [R-119] (https://x.com/championswimmer/status/2132945695581594017). That is not a title. The Meta-versus-Railway gap stays open. Not promoted. [observed statement]
 - **2026-12-09.** A deepen pass added 25 older posts, back to 2018-12-09 (id 1071861061811351552) [R-93] (https://x.com/championswimmer/status/1071861061811351552). They are Vue, Coding Blocks, and personal history [R-92] (https://x.com/championswimmer/status/1072514439394537473). They do not name a current employer. A new reply says my Railway badge [R-85] (https://x.com/championswimmer/status/2130350358035931531) and another says we are generous about template commission on a Railway reply [R-86] (https://x.com/championswimmer/status/2130414194541654111). He also talks about Meta internal chat [R-87] (https://x.com/championswimmer/status/2130419358312575214) and a Mattermost server outside Meta during SEVs [R-88] (https://x.com/championswimmer/status/2130426209406419167). He does not say I work at Railway or I work at Meta. The README timeline that ends at Meta is not retracted. The gap stays open. Not promoted. [observed statement]
@@ -34,6 +35,7 @@ Converted from `extra/arnav-gupta/` on the 2026-11-24 import. That import did no
 - Gap: Hotstar appears in the PROFILE.json summary and does not appear in the skill README timeline.
 
 ## B. Expertise map
+- **2026-12-19.** A personal skill-picking benchmark ranks Perplexity Decider first, his result [R-129] (https://x.com/championswimmer/status/2133733648994066636). He states no title. Not promoted.
 - **2026-12-18.** He reads an Anthropic Messages API migration estimate and rejects the 2-year figure [R-125][R-126]. Not a title. He stays partial.
 - **2026-12-16.** Single-binary plus object store, his preference if people self-host analytics [R-118]. Not a product he says he shipped this window.
 - **2026-12-15.** People insure the wrong single point of failure, his line [R-113]. A $200/month token budget and a $10/month budget are different worlds, his amounts [R-114]. No title. He stays partial. duckparq is not restated.
@@ -44,6 +46,7 @@ Converted from `extra/arnav-gupta/` on the 2026-11-24 import. That import did no
 - Gap: no list of communities he runs was in PROFILE.json. The skill README mentions teaching and talks; see [O-TCH-2].
 
 ## C. Core philosophy
+- **2026-12-19.** Before, he rejected a 2-year Messages API migration and stated no title [R-125][R-126]. After, he still states no title. He says Perplexity is the best decision model company, not Typesafe, on a personal skill-picking benchmark [R-129] (https://x.com/championswimmer/status/2133733648994066636). The results page was not fetched. A reply says Neon finishes the job [R-133] (https://x.com/championswimmer/status/2134011997410775383). He states 30B Muse credits, his figure [R-132]. A we-reply does not name the employer [R-130]. The Meta gap stays open. Not promoted. [observed statement]
 - **2026-12-18.** Before, he thinks in-company pull requests die in 2027 [R-120] (https://x.com/championswimmer/status/2133015673374683186). After, he does not restate that line. It is not withdrawn. He says engineers who work at Anthropic looked at the Messages API, which he says exists only after Anthropic and is barely over 2 years old, and the thought was a 2-year migration [R-125] (https://x.com/championswimmer/status/2133591751365382445). The post cuts off after that. He says there is no world in which they thought it would take 2 years, and that one developer writing the code by hand, without AI, would not have taken 2 years either [R-126] (https://x.com/championswimmer/status/2133592222293749857). That is the claim he makes. It is not his job title. He says tech debt is work put off for a smarter model of the future, and the post spells be [R-127] (https://x.com/championswimmer/status/2133598935281439205). He is bullish that an entire production environment will be branched and merged, not only code [R-128] (https://x.com/championswimmer/status/2133688940121006240). He names no job title. The Meta gap stays open. Not promoted. The daily collection was not capped. [observed statement]
 - **2026-12-17.** Before, he does not believe wholesale saas-is-dead theories [R-118]. After, he does not restate that line. He thinks in-company pull requests die in 2027 [R-120] (https://x.com/championswimmer/status/2133015673374683186). He says some Claude features align to Anthropic's revenue [R-122] (https://x.com/championswimmer/status/2133268990877196771). AI is also an entertainment product, his line [R-123]. Not a title. [observed statement]
 - **2026-12-16.** Before, he stated no title, and he wrote that people insure the wrong single point of failure [R-113]. After, he still states no title. He does not believe wholesale saas-is-dead theories, and he expects tiny analytics stacks to be a single binary plus object storage rather than ClickHouse, Kafka, and ZooKeeper [R-118] (https://x.com/championswimmer/status/2132835576126624219). A Meta One subscription failed silently [R-119]. Not an MRR. duckparq is not restated and is not withdrawn. Not promoted. The missing 200-post file is still missing. [observed statement]
@@ -73,6 +76,8 @@ Converted from `extra/arnav-gupta/` on the 2026-11-24 import. That import did no
 - Monetization of attention: the evidence includes "skill-selling pied pipers" as a criticism [O-AI-6] [observed statement]. No price list for a product of his was in the extra bundle.
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-19.** Perplexity Decider on a personal skill-picking benchmark, his result [R-129]. Neon finishes the job, his reply [R-133]. He states no title. Not a procedure.
+- **Voice, 2026-12-19.** Idea poor, token rich, his line next to 30B Muse credits [R-132].
 - **Tools, 2026-12-18.** The Messages API is the object of his reading, not a product he says he owns, and not a title [R-125] (https://x.com/championswimmer/status/2133591751365382445). The production-environment line names no vendor [R-128] (https://x.com/championswimmer/status/2133688940121006240).
 - **Tools, 2026-12-17.** Antigravity payment channels, and method 3 at work, employer unnamed [R-121]. Not a stack endorsement.
 - **Tools, 2026-12-16.** He rejects wholesale saas-is-dead and names a modular single-binary stack [R-118] (https://x.com/championswimmer/status/2132835576126624219). Not a title.
@@ -118,6 +123,7 @@ Converted from `extra/arnav-gupta/` on the 2026-11-24 import. That import did no
 - Success metric: no evidence found.
 
 ## F. Evidence summary
+- **2026-12-19 refresh.** Appended 13 posts (13 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 684 rows. He states no title. Not promoted.
 - **2026-12-16 refresh.** Appended 14 posts (14 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 606 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z. No title [R-119]. Not promoted.
 - **2026-12-15 refresh.** Appended 19 posts (19 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 592 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. The new lead is a single-point-of-failure line. No title. Not promoted. 2018 history is not in this batch.
 - **2026-12-14 refresh.** Appended 43 posts (18 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 573 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. Deepen oldest is 2018-12-03. This window was not capped. No title. Not promoted.
@@ -153,6 +159,7 @@ Converted from `extra/arnav-gupta/` on the 2026-11-24 import. That import did no
 - Weakness for this repo: employer wording disagrees inside the bundle (section A). Status stays partial.
 
 ## H. Practical applications for Kishore
+- **2026-12-19.** The Decider ranking is his personal benchmark [R-129]. He states no title. The Meta gap stays open. Not promoted.
 - **2026-12-18.** The 2-year Messages API line [R-125] (https://x.com/championswimmer/status/2133591751365382445) [R-126] (https://x.com/championswimmer/status/2133592222293749857) is his reading of other engineers. It is not a migration runbook and not a title. The production-environment sentence [R-128] (https://x.com/championswimmer/status/2133688940121006240) is his forecast, not a procedure. The pull-request prediction [R-120] is not restated and is not withdrawn. Not promoted. The Meta gap stays open.
 - **2026-12-16.** Before, no title [R-113]. After, the usable line is the rejection of a ClickHouse-style jungle for a tiny analytics stack [R-118]. That is his architecture preference, not a title and not an MRR. The Meta checkout states no title [R-119].
 - **2026-12-15.** The $200/month and $10/month budgets are his [R-114]. They are not income and not a title. The market-cap comparisons [R-117] are not a title. duckparq is not restated. He stays partial. The Meta gap stays open.
@@ -176,6 +183,7 @@ Kishore, in the research spec, is a Linux/DevOps-capable engineer in India who w
 - Board eligibility: ai-engineering, because the 2025–2026 evidence is dense on harnesses. He has not joined a board. See the disclaimer on every file under `boards/`.
 
 ## I. Profile evolution
+- **2026-12-19.** Before, he rejected a Messages API migration and stated no title [R-125]. After, he still states no title. The new line is a Decider benchmark [R-129]. The Meta gap stays open.
 - **2026-12-18.** Not promoted. Before, in-company pull requests die in 2027 [R-120]. After, that prediction is not restated and is not withdrawn. The new claim is about Anthropic engineers and a 2-year Messages API migration he does not believe [R-125] (https://x.com/championswimmer/status/2133591751365382445) [R-126] (https://x.com/championswimmer/status/2133592222293749857). Not a title. The Meta gap stays open. This window was not capped.
 - **2026-12-17.** Not promoted. Pull requests inside companies in 2027, his prediction [R-120]. Method 3 at work names no employer [R-121]. Deepen back to 2018-11-26 includes a React Native warning [R-124]. The Meta gap stays open.
 - **2026-12-16.** Before, no title, and insurance for the wrong failure [R-113]. After, saas-is-dead is rejected [R-118] and a Meta subscription note states no title [R-119]. Not promoted. The Meta gap stays open.
@@ -203,6 +211,7 @@ Kishore, in the research spec, is a Linux/DevOps-capable engineer in India who w
 - **2026-11-29.** Before, the Railway-versus-Meta gap was unchanged and the Meta sentence [R-15] was truncated. After, he states 5M Railway users [R-19] and still does not retract the Meta timeline. The new stance is do not copy Google [R-20] and hold computers to being always right because they are not accountable [R-21]. Research status stays partial. The missing 200-post file is still missing. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-19.** Perplexity Decider ranks first on his personal skill-picking benchmark [R-129] (https://x.com/championswimmer/status/2133733648994066636). Neon finishes the job, his reply [R-133]. 30B Muse credits, his figure [R-132]. A we-reply does not name the employer [R-130]. Fruit-named models internally [R-134]. He states no title. The Meta gap stays open. Not promoted.
 - **2026-12-18.** Not promoted. No title. Anthropic engineers and a 2-year Messages API migration, his reading, and he says one developer by hand would not have taken 2 years [R-125] (https://x.com/championswimmer/status/2133591751365382445) [R-126] (https://x.com/championswimmer/status/2133592222293749857). Tech debt is credit from a smarter future model, and the post spells be [R-127] (https://x.com/championswimmer/status/2133598935281439205). He is bullish on branching an entire production environment [R-128] (https://x.com/championswimmer/status/2133688940121006240). The in-company pull-request prediction is not restated and is not withdrawn. The Meta gap stays open. This window was not capped.
 - **2026-12-17.** Not promoted. No title. In-company pull requests die in 2027, his prediction, and the post spells requets [R-120] (https://x.com/championswimmer/status/2133015673374683186). Antigravity method 3 at work names no employer [R-121] (https://x.com/championswimmer/status/2133227123703775695). Claude features align to Anthropic's revenue, his line [R-122] (https://x.com/championswimmer/status/2133268990877196771). AI is also entertainment [R-123] (https://x.com/championswimmer/status/2133310772294148295). A deepen back to 2018-11-26 says do not make apps in React Native [R-124] (https://x.com/championswimmer/status/1068896984315109376). The daily collection was capped at 50. The Meta gap stays open.
 - **2026-12-16.** Not promoted. No title. He does not believe wholesale saas-is-dead theories [R-118] (https://x.com/championswimmer/status/2132835576126624219). A Meta One checkout failed and he states no job [R-119] (https://x.com/championswimmer/status/2132945695581594017). The Meta gap stays open.

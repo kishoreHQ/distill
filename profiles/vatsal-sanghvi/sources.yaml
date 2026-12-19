@@ -515,3 +515,53 @@
   excerpt: "it is all about the lore, never the tokens"
   original: true
   confidence: high
+- id: S52
+  url: https://x.com/vatsal_sanghvi/status/2133818406231290288
+  author: Vatsal Sanghvi
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He states a doomsday thesis that AI will push humanity into deep loneliness, with agents talking to agents. He says it may sound exaggerated. No revenue figure. Not promoted."
+  excerpt: "my doomsday thesis is that ai will push humanity into deep loneliness"
+  original: true
+  confidence: high
+- id: S53
+  url: https://x.com/vatsal_sanghvi/status/2133864610562544041
+  author: Vatsal Sanghvi
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says he suffers from task anxiety and names token anxiety. That line is personal. No revenue figure. Not promoted."
+  excerpt: "i think i suffer from task anxiety"
+  original: true
+  confidence: high
+- id: S54
+  url: https://x.com/vatsal_sanghvi/status/2024871877123223970
+  author: Vatsal Sanghvi
+  published: '2026-02-20'
+  researched: '2026-12-19'
+  type: x_post
+  description: "Deepen row. He says interpreting data is an underrated skill because an LLM can hallucinate a story. History. No revenue figure."
+  excerpt: "being able to interpret data is such an underrated skill especially in the age of LLMs"
+  original: true
+  confidence: high
+- id: S55
+  url: https://x.com/vatsal_sanghvi/status/2025260531779846437
+  author: Vatsal Sanghvi
+  published: '2026-02-21'
+  researched: '2026-12-19'
+  type: x_post
+  description: "Deepen row. He says building a product is four parts: validate the problem, validate the solution, refine it, then scale and make money. History. No revenue figure."
+  excerpt: "building a product is a four part problem"
+  original: true
+  confidence: high
+- id: S56
+  url: https://x.com/vatsal_sanghvi/status/2027092361956954213
+  author: Vatsal Sanghvi
+  published: '2026-02-26'
+  researched: '2026-12-19'
+  type: x_post
+  description: "Deepen row. He says he is in Dubai and feeling poor, and that he has to 10x the MRR. That line states a goal, not a current MRR figure. History."
+  excerpt: "gotta 10x the MRR a fucking sap"
+  original: true
+  confidence: high

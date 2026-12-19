@@ -8,7 +8,7 @@ other_identities: [https://www.alexfinn.ai, https://www.skool.com/vibe-coding-ac
 website: https://www.alexfinn.ai
 organization: Henry Intelligent Machines (HIM); Creator Buddy
 role: Founder/CEO (self-described)
-research_date: 2026-12-18
+research_date: 2026-12-19
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -26,6 +26,7 @@ status: verified
 - Confidence high on identity; medium on business numbers (self-reported).
 
 ## B. Expertise map
+- **2026-12-19.** Glimmer 1.5, which he says beats models around 30b parameters [S68] (https://x.com/AlexFinn/status/2134053375402745878). Tech media is pessimistic, his line [S67]. No new ARR.
 - **2026-12-18.** Current focus is local compute. He says he bought an M5 Ultra with 512gb memory because local models might be banned, states a $26,000 price, and says the only way to protect sovereignty is local compute and saved weights [S63] (https://x.com/AlexFinn/status/2133627517567414325). He says he has a set of 4 M3 Ultras [S65]. A Skydive football-tape use case [S64] (https://x.com/AlexFinn/status/2133368235294966096). No new ARR. Before, Skydive was the product and he stated no ARR [S58]. The worst-it-will-ever-be line is not restated.
 - **2026-12-16.** Skydive is the product he is using [S58]. No new ARR. Capped at 50.
 - **Primary:** X audience growth and creator monetization (built ~200K followers by 2024, ~487K now) [S1][S5].
@@ -34,6 +35,7 @@ status: verified
 - **Products:** Creator Buddy, Vibe Coding Academy ($99/mo), HIM [S2][S3][S4].
 
 ## C. Core philosophy
+- **2026-12-19.** Before, local compute was how to protect sovereignty, and he stated no new ARR [S63]. After, he still states no new ARR. He says tech media is now the most angry, pessimistic sector [S67] (https://x.com/AlexFinn/status/2134024383291392221). He says Meta dropped Glimmer 1.5 and that it looks like it beats everything around 30b parameters [S68] (https://x.com/AlexFinn/status/2134053375402745878). That ranking is his. The announcement was not fetched. A reply says he does not think there is a usage issue [S69]. The local-compute line is not restated and is not withdrawn. [observed statement]
 - **2026-12-18.** Before, he said this is the worst it will ever be, and that Skydive uses a computer 20x faster than any other human [S61], and he stated no new ARR. After, he still states no ARR. The worst-it-will-ever-be line is not restated and is not withdrawn. He says he bought an M5 Ultra with 512gb memory because of talk that local models might be banned, states a $26,000 price, and says the only way to protect sovereignty is by acquiring compute and saving model weights [S63] (https://x.com/AlexFinn/status/2133627517567414325). He also states a January price of $10,000 for this Mac Studio. Those prices are his. He says he has a set of 4 M3 Ultras [S65] (https://x.com/AlexFinn/status/2133637327985705302). A reply says the M5 Ultra is pretty comparable to the sparks on dollars per gigabyte [S66] (https://x.com/AlexFinn/status/2133637139602817148). The parent was not fetched. That comparison is his. He describes Skydive breaking down football tape in real time, including formations and the impact of plays [S64] (https://x.com/AlexFinn/status/2133368235294966096). That use case is his. Not a procedure. [observed statement]
 - **2026-12-17.** Before, ChatGPT Skydive is AGI and he stated no new ARR [S58]. After, he still states no ARR. He says this is the worst it will ever be, and that Skydive uses a computer 20x faster than any other human [S61] (https://x.com/AlexFinn/status/2133285255352373435). A stopwatch reply that says confirmed 20x reads as a joke [S62] (https://x.com/AlexFinn/status/2133290992338096630). The taste line is not restated and is not withdrawn. [observed statement]
 - **2026-12-16.** Before, taste had been solved and the moat was ambition, and he stated no new ARR [S55]. After, he does not restate taste or an ARR. He says ChatGPT Skydive is AGI [S58] (https://x.com/AlexFinn/status/2132637702671700199). A reply says 40+ hours a month is worth more than the most expensive $500 plan [S59] (https://x.com/AlexFinn/status/2132650304114249742). The parent was not fetched. He says the video game industry is the single biggest AI opportunity, and the sentence cuts off [S60] (https://x.com/AlexFinn/status/2132927656756924780). That is his reading. No new ARR. The collection was capped at 50. [observed statement]
@@ -60,6 +62,8 @@ status: verified
 - **Mission:** HIM to spread AI value to people who don't use AI [S2].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-19.** Glimmer 1.5, his ranking around 30b parameters [S68]. The announcement was not fetched. No new ARR.
+- **Voice, 2026-12-19.** Tech media is the most angry, pessimistic sector [S67].
 - **Tools, 2026-12-18.** An M5 Ultra with 512gb memory, his purchase, at a $26,000 price he states [S63] (https://x.com/AlexFinn/status/2133627517567414325). A set of 4 M3 Ultras [S65] (https://x.com/AlexFinn/status/2133637327985705302). He says the M5 Ultra is pretty comparable to the sparks on dollars per gigabyte [S66] (https://x.com/AlexFinn/status/2133637139602817148). Skydive for a football-tape breakdown [S64] (https://x.com/AlexFinn/status/2133368235294966096). No new ARR. The worst-it-will-ever-be line is not restated.
 - **Voice, 2026-12-18.** The only way to protect sovereignty is local compute and saved weights, his line [S63]. Invest in local.
 - **Tools, 2026-12-16.** Skydive, which he calls AGI [S58] (https://x.com/AlexFinn/status/2132637702671700199). The $500 comparison is a reply [S59]. No new ARR.
@@ -102,6 +106,7 @@ status: verified
 - Problem: API spend/limits. Steps: run an open-weight coding model locally (or on a rented GPU), point agent runtime at it for bulk tasks, keep frontier models for hard steps. Cost: hardware is expensive ($ thousands) — for Kishore prefer rented GPU/cheap APIs. Risk: his quality claims are personal tests. Metric: $/task, success rate.
 
 ## F. Evidence summary
+- **2026-12-19 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 284 rows. No new ARR.
 - **2026-12-16 refresh.** Appended 23 posts (23 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 252 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z. The collection was capped at 50. No new ARR [S58].
 - **2026-12-15 refresh.** Appended 15 posts (15 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 229 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. No new ARR.
 - **2026-12-14 refresh.** Appended 2 posts (2 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 214 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. No new ARR.
@@ -134,6 +139,7 @@ status: verified
 - **Disagreement:** open-weights optimism [S10] vs Theo's "never so behind" [Theo S17]; urges heavy replying while levelsio campaigns against AI-generated replies.
 
 ## H. Practical applications for Kishore
+- **2026-12-19.** The Glimmer ranking [S68] is his. No new ARR. Not a buying guide.
 - **2026-12-18.** The $26,000 price and the $10,000 January price are his [S63] (https://x.com/AlexFinn/status/2133627517567414325). They are not a budget and not a runbook. Saving model weights is his sovereignty line, not steps. The sparks comparison [S66] (https://x.com/AlexFinn/status/2133637139602817148) is his and the parent was not fetched. No new ARR. The worst-it-will-ever-be line is not restated and is not withdrawn. The football-tape use case [S64] (https://x.com/AlexFinn/status/2133368235294966096) is not a coaching procedure.
 - **2026-12-16.** Before, taste was solved and there was no new ARR [S55]. After, Skydive is the focus and he states no ARR [S58] (https://x.com/AlexFinn/status/2132637702671700199). The games line cuts off [S60]. Not a plan. Capped at 50.
 - **2026-12-15.** The ambition line [S55] (https://x.com/AlexFinn/status/2132411716168302695) is his reading. It is not an ARR and not a plan. The Deepseek posts [S56][S57] are not reconciled. No new ARR. The Astra-is-greatest ranking is not restated.
@@ -156,6 +162,7 @@ status: verified
 - **Board eligibility:** creator (core), startup (audience-to-product funnel, but self-reported metrics → lower weight). Not ai-engineering (user, not builder of AI systems), not master.
 
 ## I. Profile evolution
+- **2026-12-19.** Before, local compute and a $26,000 machine [S63]. After, Glimmer 1.5 [S68]. No new ARR.
 - **2026-12-18.** No new ARR. Before, the worst it will ever be [S61]. After, that line is not restated and is not withdrawn. He bought an M5 Ultra with 512gb memory at a $26,000 price he states, for local compute and saved weights [S63] (https://x.com/AlexFinn/status/2133627517567414325). Skydive on football tape [S64] (https://x.com/AlexFinn/status/2133368235294966096).
 - **2026-12-17.** No new ARR. Worst it will ever be, his line [S61]. The 20x stopwatch reply is uncertain [S62]. The taste line is not withdrawn.
 - **2026-12-16.** Before, taste solved, no new ARR [S55]. After, Skydive is AGI, his words, and the taste line is not restated and is not withdrawn [S58]. No new ARR. Capped at 50.
@@ -185,6 +192,7 @@ status: verified
 - **2026-11-29.** Before, the newest lines were a truncated reverse prompt [S16] and a 60% off sale until Monday [S17]. After, the model line is that Neon is the best [S18], and the build line is not to rebuild what exists [S19]. The sale is not repeated here. The seven-agent demo [S14] is not withdrawn.
 
 ## Changelog
+- **2026-12-19.** Tech media is pessimistic, his line [S67] (https://x.com/AlexFinn/status/2134024383291392221). Glimmer 1.5 beats models around 30b, his ranking [S68] (https://x.com/AlexFinn/status/2134053375402745878). No new ARR. The local-compute line is not withdrawn.
 - **2026-12-18.** No new ARR. He bought an M5 Ultra with 512gb memory, states a $26,000 price, and says the only way to protect sovereignty is local compute and saved weights [S63] (https://x.com/AlexFinn/status/2133627517567414325). He also states a January price of $10,000. Those prices are his. A set of 4 M3 Ultras [S65] (https://x.com/AlexFinn/status/2133637327985705302). The M5 Ultra is pretty comparable to the sparks, his comparison [S66] (https://x.com/AlexFinn/status/2133637139602817148). The parent was not fetched. Skydive breaks down football tape in real time, his use case [S64] (https://x.com/AlexFinn/status/2133368235294966096). Not a procedure. The worst-it-will-ever-be line is not restated and is not withdrawn.
 - **2026-12-17.** No new ARR. He says this is the worst it will ever be, and that Skydive uses a computer 20x faster than any other human [S61] (https://x.com/AlexFinn/status/2133285255352373435). A stopwatch reply says confirmed 20x and reads as a joke [S62] (https://x.com/AlexFinn/status/2133290992338096630). The taste line is not restated and is not withdrawn.
 - **2026-12-16.** Capped at 50. No new ARR. He says ChatGPT Skydive is AGI [S58] (https://x.com/AlexFinn/status/2132637702671700199). A $500 plan is worth it if it saves 40+ hours, his reply [S59]. The taste line is not restated and is not withdrawn.

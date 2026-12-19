@@ -602,3 +602,43 @@
   excerpt: "100%"
   original: true
   confidence: high
+- id: S61
+  url: https://x.com/lennysan/status/2133739162960568628
+  author: Lenny Rachitsky
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He jokes that the wired move is checking your phone while playing with your kids to unblock agents. A later reply says just pay attention to your kids."
+  excerpt: "Wired: Checking your phone while playing with your kids to unblock your agents."
+  original: true
+  confidence: high
+- id: S62
+  url: https://x.com/lennysan/status/2133743464475136369
+  author: Lenny Rachitsky
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says he agrees that mass burnout is coming. The parent was not fetched."
+  excerpt: "I agree. Mass burnout coming."
+  original: true
+  confidence: medium
+- id: S63
+  url: https://x.com/lennysan/status/2133973575489257730
+  author: Lenny Rachitsky
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says he has been using Helium for a few days and it is already his favorite model for crafting podcast takeaways, over Fable, Neon, and Opus. That ranking is his."
+  excerpt: "I've been using Helium for a few days and it's already become my favorite model for crafting my podcast takeaways"
+  original: true
+  confidence: high
+- id: S64
+  url: https://x.com/lennysan/status/2133945588844744714
+  author: Lenny Rachitsky
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He asked Melvin Johnson to explain post-training in plain English. The conversation was not fetched. The explanation is the guest's if it is in the episode."
+  excerpt: "I asked @melvinjohnsonp to explain post-training in plain English"
+  original: true
+  confidence: high

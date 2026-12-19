@@ -2727,3 +2727,63 @@
   excerpt: you will do that with your entire production environment
   original: true
   confidence: high
+- id: R-129
+  url: https://x.com/championswimmer/status/2133733648994066636
+  author: Arnav Gupta
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says the best decision model company is Perplexity and not Typesafe. He ran a personal benchmark on skill picking. Perplexity Decider comes out on top. Jev is one of the fastest but worst, and the sentence cuts off. The results page was not fetched. He states no title."
+  excerpt: "the best decision model company is @perplexity_ai and not Typesafe."
+  original: true
+  confidence: high
+- id: R-130
+  url: https://x.com/championswimmer/status/2133930589644341356
+  author: Arnav Gupta
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says you can bring an OpenAI or Anthropic subscription, operate them via CLI, MCP, or API, or use their agent, with the same level of access. He writes we. He does not name the employer in this reply. The parent was not fetched. He states no title."
+  excerpt: "We are open to you bringing your OpenAI/Anthropic subscription, operating us via CLI/MCP/API, or using our agent"
+  original: true
+  confidence: medium
+- id: R-131
+  url: https://x.com/championswimmer/status/2133930793487814728
+  author: Arnav Gupta
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says they have already gone from infra as config to infra as code. He writes we. He states no title. The parent was not fetched."
+  excerpt: "We have already gone from infra as 'config' to infra as 'code'."
+  original: true
+  confidence: medium
+- id: R-132
+  url: https://x.com/championswimmer/status/2134011191638781976
+  author: Arnav Gupta
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says all 30 Muse invites have been taken and that he has 30B Muse credits. Those counts are his. He asks what to build. He states no title."
+  excerpt: "All 30 Muse invites have been taken and I have 30B Muse credits now."
+  original: true
+  confidence: high
+- id: R-133
+  url: https://x.com/championswimmer/status/2134011997410775383
+  author: Arnav Gupta
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says the GPT 6.x series is not that good at this, and that people love Neon because Neon finishes the job. The parent was not fetched. He states no title."
+  excerpt: "the reason people love Neon is because Neon also finishes the job you've set it to."
+  original: true
+  confidence: medium
+- id: R-134
+  url: https://x.com/championswimmer/status/2134052090188341604
+  author: Arnav Gupta
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says some more fruit named models internally are about to drop. He does not name the employer. He states no title. The parent was not fetched."
+  excerpt: "There are some more fruit named models internally that are about to drop."
+  original: true
+  confidence: medium

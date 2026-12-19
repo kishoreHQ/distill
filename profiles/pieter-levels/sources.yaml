@@ -1170,3 +1170,73 @@
   excerpt: "today's $2B fine to TikTok"
   original: true
   confidence: high
+- id: S117
+  url: https://x.com/levelsio/status/2133809530677117313
+  author: Pieter Levels
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says his pivot to distribution and content has worked, and that he needs to monetize it without sponsored posts on X. He thinks YouTube videos and sponsors are a way. Not an MRR."
+  excerpt: "My pivot to distribution/content has worked"
+  original: true
+  confidence: high
+- id: S118
+  url: https://x.com/levelsio/status/2133810611595468808
+  author: Pieter Levels
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says he is definitely not selling a course. The parent was not fetched. Not an MRR."
+  excerpt: "Ah no I'm definitely not selling a course :D"
+  original: true
+  confidence: medium
+- id: S119
+  url: https://x.com/levelsio/status/2133813938894872762
+  author: Pieter Levels
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says X works by being real, and that YouTube sponsorships as brought-to-you-by are more accepted. The parent was not fetched. Not an MRR."
+  excerpt: "I think X works by being real and if you start doing posts that aren't real it's not great"
+  original: true
+  confidence: medium
+- id: S120
+  url: https://x.com/levelsio/status/2133835973511516197
+  author: Pieter Levels
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says YouTube ads pay about $1 per 1000 views and sponsors can pay $500-$1000 per 1000 views. Those rates are his. Not his MRR. The parent was not fetched."
+  excerpt: "YouTube ads pay about $1 per 1000 views, sponsors can pay $500-$1000 per 1000 views!"
+  original: true
+  confidence: medium
+- id: S121
+  url: https://x.com/levelsio/status/2133913942204219679
+  author: Pieter Levels
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says SaaS revenue drops coincide with a Google algo update that prefers AI answers, and that this confirms AI cannibalizing SaaS via Google Search. That reading is his. Not his MRR."
+  excerpt: "The SaaS revenue drops do coincide with Google's algo update that prefers to give AI answers"
+  original: true
+  confidence: high
+- id: S122
+  url: https://x.com/levelsio/status/2133948034409279818
+  author: Pieter Levels
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says everything over $5M ARR is growing rapidly and the shrink is below that. That is his reading. Not his MRR. The parent was not fetched."
+  excerpt: "Everything over $5M ARR is growing rapidly"
+  original: true
+  confidence: medium
+- id: S123
+  url: https://x.com/levelsio/status/2133886208761823664
+  author: Pieter Levels
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says they pay $5K if you upload 15 videos per month, so he tries to upload a video every day. That payment is his. Not an MRR. The parent was not fetched."
+  excerpt: "only thing is they pay $5K if you upload 15 videos per month"
+  original: true
+  confidence: medium

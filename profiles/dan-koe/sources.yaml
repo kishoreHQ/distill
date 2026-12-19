@@ -321,3 +321,13 @@
   excerpt: "Stop eating like shit"
   original: true
   confidence: high
+- id: S33
+  url: https://x.com/thedankoe/status/2133959884995498338
+  author: Dan Koe
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says distraction comes from missing responsibilities, priorities, or goals important enough to force focus, and from fear of committing. The 99.9% line is not restated."
+  excerpt: "You're distracted because you don't have responsibilities, priorities, or goals so important that you have no choice but to focus on them."
+  original: true
+  confidence: high

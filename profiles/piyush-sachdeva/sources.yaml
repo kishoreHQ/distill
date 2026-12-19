@@ -694,3 +694,23 @@
   excerpt: "Another lifetime deal"
   original: true
   confidence: high
+- id: S70
+  url: https://x.com/techie_piyush/status/2133875689061515284
+  author: Piyush Sachdeva
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says ReelDrop is live on Uneed. Comment-to-DM automation attaches while composing or scheduling, with follow gates and automatic follow-ups. No new MRR."
+  excerpt: "ReelDrop is live on Uneed  today."
+  original: true
+  confidence: high
+- id: S71
+  url: https://x.com/techie_piyush/status/2133882002281820425
+  author: Piyush Sachdeva
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says to use a DM automation tool that uses the official Instagram API, and no browser automation, third-party APIs, or agents sending the DMs, else you lose the account. The rate-limit sentence cuts off. No new MRR. The send-it-yourself gate is not restated."
+  excerpt: "use a dm automation tool that uses official instagram API"
+  original: true
+  confidence: high

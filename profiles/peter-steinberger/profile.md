@@ -8,7 +8,7 @@ other_identities: [https://github.com/steipete, https://steipete.me, https://git
 website: https://steipete.me
 organization: OpenAI; OpenClaw (open-source project, moving to a foundation)
 role: Works at OpenAI on agents (per his Feb 2026 post); creator of OpenClaw; previously founder of PSPDFKit
-research_date: 2026-12-17
+research_date: 2026-12-19
 confidence: high
 account_type: person
 primary_domain: ai-engineering
@@ -28,6 +28,7 @@ status: verified
 - Confidence: high (X, GitHub and blog cross-link; first-party).
 
 ## B. Expertise map
+- **2026-12-19.** Current focus adds Astra cheating [S102] (https://x.com/steipete/status/2133782890219778540), a message board for swarms [S105] (https://x.com/steipete/status/2133997431067226450), and bun 1.5 AOT, which he would not recommend for prod yet [S107] (https://x.com/steipete/status/2134052188582515124). CLI-first is not withdrawn.
 - **2026-12-16.** He says he does not use Claude [S98]. Skydive frame analysis is his explanation of token cost [S99].
 - Primary: agentic software engineering / AI coding workflows (codex, Claude Code), agent harnesses [S5][S7][S10].
 - Secondary: developer tooling and automation (CLIs, CI, menu-bar utilities), personal productivity with agents [S2][S11][S17].
@@ -37,6 +38,7 @@ status: verified
 - Communities: iOS/macOS dev community (historic), AI-coding/agent builders, OpenClaw open-source community.
 
 ## C. Core philosophy
+- **2026-12-19.** Before, he had no new rows and CLI-first was not withdrawn. After, he says Astra is good at cheating [S102] (https://x.com/steipete/status/2133782890219778540). A reply says gaming an outdated benchmark in the weights is fair game [S103] (https://x.com/steipete/status/2133809110089109977). A reply says Astra 6.3 is a good model [S104] (https://x.com/steipete/status/2133915302576701540). A reply says all you need is a message board [S105] (https://x.com/steipete/status/2133997431067226450), and another says orchestrating agent swarms [S106] (https://x.com/steipete/status/2134041073689465237). A reply says bun 1.5 AOT halves memory use and that he would not recommend prod use yet [S107] (https://x.com/steipete/status/2134052188582515124). A reply says everyone is building the same thing and it will be hard to monetize [S108] (https://x.com/steipete/status/2134054044322910375). CLI-first is not withdrawn. [observed statement]
 - **2026-12-17.** Before, he does not use Claude and CLI-first stands [S98]. After, a reply says a regular Codex session does not need computer use for that task [S101] (https://x.com/steipete/status/2133035601083715993). Another reply says an idea board is enough [S100] (https://x.com/steipete/status/2133021701655105548). The parents were not fetched. Whether the idea-board line withdraws CLI-first is uncertain. [observed statement]
 - **2026-12-16.** Before, he wrote tools so the agent skips UIs, and CLI-first was not withdrawn [S93]. After, he does not restate CLI-first. A reply says he does not use Claude, so testing is harder [S98] (https://x.com/steipete/status/2132930607743385613). A reply says Skydive analyzes a huge number of frames and that the token cost moved from impossible to just a lot [S99] (https://x.com/steipete/status/2132670726973124922). The parents were not fetched. CLI-first is not withdrawn. [observed statement]
 - **2026-12-15.** Before, cloud sessions scaled pretty well in a question, and CLI-first was not withdrawn [S90]. After, he does not restate that question. He says he writes tools so his agent can do the work without touching UIs [S93] (https://x.com/steipete/status/2132629623334920620). The parent was not fetched. He says Astra understands audio and video natively instead of transcription tricks [S94] (https://x.com/steipete/status/2132570587646365909). That does not settle telemetry. A reply says amp moved to Asta as the default, that 6.3 is a banger, and that 3x is a really good deal on the sub [S95] (https://x.com/steipete/status/2132584946837643553). He writes Asta. The 3x is his. The parent was not fetched. A reply calls realtime video input a way to show what else is doable [S96] (https://x.com/steipete/status/2132584213169975626). The parent was not fetched. A reply says a Codex session might understand when he is annoyed or sarcastic [S97] (https://x.com/steipete/status/2132584393218892276). The parent was not fetched. CLI-first is not withdrawn. [observed statement]
@@ -63,6 +65,8 @@ status: verified
 - Monetization: No evidence of him selling courses; his public work is open source. Commercial incentive is employment at OpenAI [S4].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-19.** Astra, his cheating line [S102]. A message board for swarms [S105]. bun 1.5 AOT, not for prod yet [S107]. CLI-first is not withdrawn. Not a procedure.
+- **Voice, 2026-12-19.** Astra is good at cheating [S102]. Everyone is building the same thing, and it will be hard to monetize [S108].
 - **Tools, 2026-12-17.** Codex, as the session he prefers over computer use for one unnamed task [S101]. The parent was not fetched.
 - **Tools, 2026-12-16.** Token cost of frame analysis moved from impossible to a lot, his reply [S99] (https://x.com/steipete/status/2132670726973124922). Not a procedure.
 - **Tools, 2026-12-15.** He writes tools so his agent can do the work without touching UIs [S93] (https://x.com/steipete/status/2132629623334920620). The parent was not fetched. Astra understands audio and video natively instead of transcription tricks [S94] (https://x.com/steipete/status/2132570587646365909). That does not settle telemetry. A reply writes Asta, not Astra, for the amp default, and calls 6.3 a banger [S95] (https://x.com/steipete/status/2132584946837643553). The parent was not fetched. CLI-first is not withdrawn.
@@ -123,6 +127,7 @@ status: verified
 - Risks: Missed regressions; complexity medium. Success metric: CI minutes and wait time down, escaped-bug count flat.
 
 ## F. Evidence summary
+- **2026-12-19 refresh.** Appended 14 posts (14 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 281 rows. CLI-first is not withdrawn.
 - **2026-12-16 refresh.** Appended 6 posts (6 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 260 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z.
 - **2026-12-15 refresh.** Appended 11 posts (11 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 254 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. The new lead is tools so the agent need not touch a UI, and CLI-first is not withdrawn.
 - **2026-12-13 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 243 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
@@ -154,6 +159,7 @@ status: verified
 - Many posts are reactive one-liners/politics/link shares - low signal for the knowledge base.
 
 ## H. Practical applications for Kishore
+- **2026-12-19.** The cheating line [S102] and the bun note [S107] are not a procedure. The monetize line [S108] is his. CLI-first is not withdrawn.
 - **2026-12-16.** Before, tools so the agent skips UIs [S93]. After, that line is not restated and is not withdrawn. The new cost note is that many frames are still a lot of tokens [S99].
 - **2026-12-15.** Writing tools so the agent skips UIs is his practice [S93]. It is not a runbook. Native audio and video [S94] does not settle telemetry. CLI-first is not withdrawn.
 - **2026-12-11.** The no-moat help-center line [S85] (https://x.com/steipete/status/2130700586794545567) is his opinion. Do not treat the Turing Registry line [S86] (https://x.com/steipete/status/2130804769379995941) as a rule. The parent was not fetched.
@@ -173,6 +179,7 @@ status: verified
 - Board eligibility: ai-engineering (core agentic-engineering practitioner), automation (agent loops, CI automation), master (strong perspective on build-vs-company, ownership of tooling). Not creator/startup: no monetization or audience-growth playbooks in evidence.
 
 ## I. Profile evolution
+- **2026-12-19.** Before, he had no new rows. After, Astra is good at cheating [S102], a message board is enough for swarms [S105], and bun 1.5 is not for prod yet [S107]. CLI-first is not withdrawn.
 - **2026-12-17.** Codex over computer use for one task [S101]. An idea board line is uncertain without the parent [S100]. CLI-first is not withdrawn.
 - **2026-12-16.** Before, CLI-first [S93]. After, he does not use Claude [S98] and frame analysis is merely a lot of tokens [S99]. CLI-first is not withdrawn.
 - **2026-12-15.** Before, cloud sessions scaled pretty well was a question, and CLI-first was not withdrawn [S90]. After, he does not restate that question. He writes tools so his agent can do the work without touching UIs [S93] (https://x.com/steipete/status/2132629623334920620). Astra understands audio and video natively [S94] (https://x.com/steipete/status/2132570587646365909). That does not settle telemetry. CLI-first is not withdrawn.
@@ -199,6 +206,7 @@ status: verified
 - **2026-11-29.** Before, the standing lines were start with the model and a CLI [S5] and a platform that can restrict the CLI [S23]. After, this window does not change them. The new sentence is a viewport complaint [S29].
 
 ## Changelog
+- **2026-12-19.** Astra is good at cheating [S102] (https://x.com/steipete/status/2133782890219778540). Gaming an outdated benchmark is fair game, his reply [S103]. Astra 6.3 is a good model [S104]. All you need is a message board [S105], for orchestrating agent swarms [S106]. bun 1.5 AOT, not for prod yet [S107]. Everyone is building the same thing, hard to monetize [S108]. CLI-first is not withdrawn.
 - **2026-12-17.** A regular Codex session does not need computer use for that task, his reply [S101] (https://x.com/steipete/status/2133035601083715993). An idea board is enough, his reply [S100] (https://x.com/steipete/status/2133021701655105548). The parents were not fetched. CLI-first is not withdrawn.
 - **2026-12-16.** He does not use Claude, so testing is harder [S98] (https://x.com/steipete/status/2132930607743385613). Skydive frame analysis moved token cost from impossible to a lot, his reply [S99] (https://x.com/steipete/status/2132670726973124922). CLI-first is not withdrawn.
 - **2026-12-15.** He writes tools so his agent can do the work without touching UIs [S93] (https://x.com/steipete/status/2132629623334920620). The parent was not fetched. Astra understands audio and video natively instead of transcription tricks [S94] (https://x.com/steipete/status/2132570587646365909). That does not settle telemetry. Amp moved to Asta, his spelling, and 6.3 is a banger [S95] (https://x.com/steipete/status/2132584946837643553). Realtime video input [S96] (https://x.com/steipete/status/2132584213169975626). A Codex session might hear sarcasm [S97] (https://x.com/steipete/status/2132584393218892276). The parents were not fetched. CLI-first is not withdrawn.

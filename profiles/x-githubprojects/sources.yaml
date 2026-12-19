@@ -991,3 +991,63 @@
   excerpt: "Hugging Face just released Diffusers.js"
   original: true
   confidence: high
+- id: S100
+  url: https://x.com/GithubProjects/status/2133761677464309845
+  author: GitHub Projects Community
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "An aggregator post describes an open-source desktop Git client for reviewing changes and managing commits without the command line. The repo was not fetched. A feed item, not a procedure."
+  excerpt: "An open-source desktop Git client for reviewing changes and managing commits, branches, and merges without the command line."
+  original: true
+  confidence: high
+- id: S101
+  url: https://x.com/GithubProjects/status/2133801199283667268
+  author: GitHub Projects Community
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "An aggregator post describes a self-hostable SOC where every AI agent's reasoning is recorded. The repo was not fetched. A feed item, not a procedure."
+  excerpt: "A self-hostable soc where every ai agent's reasoning is recorded"
+  original: true
+  confidence: high
+- id: S102
+  url: https://x.com/GithubProjects/status/2133832908133777549
+  author: GitHub Projects Community
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "An aggregator post says keypaste stores logins, API keys, and project values in a KeePass file and asks before handing one to an AI agent. The repo was not fetched. A feed item, not a procedure."
+  excerpt: "keypaste stores logins, API keys and project values in a KeePass file you own, and asks you before handing one to an AI agent."
+  original: true
+  confidence: high
+- id: S103
+  url: https://x.com/GithubProjects/status/2133930287973421309
+  author: GitHub Projects Community
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "An aggregator post says Pinchflat is a self-hosted app that downloads new YouTube videos into a Plex, Jellyfin, or Kodi library. The repo was not fetched. A feed item, not a procedure."
+  excerpt: "Pinchflat is a self-hosted app that automatically downloads new YouTube videos into your Plex, Jellyfin, or Kodi library."
+  original: true
+  confidence: high
+- id: S104
+  url: https://x.com/GithubProjects/status/2133960745960571285
+  author: GitHub Projects Community
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "An aggregator post says TailRemote streams a Mac, Windows, or Linux screen to a browser over Tailscale. The repo was not fetched. A feed item, not a procedure."
+  excerpt: "TailRemote streams your Mac, Windows or Linux screen to any browser over Tailscale."
+  original: true
+  confidence: high
+- id: S105
+  url: https://x.com/GithubProjects/status/2134029188625829894
+  author: GitHub Projects Community
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "An aggregator post says ImRAD is an open-source GUI builder that generates C++ you can keep editing. The repo was not fetched. A feed item, not a procedure."
+  excerpt: "ImRAD is an open-source GUI builder that generates C++ you can keep editing, with data binding and events."
+  original: true
+  confidence: high

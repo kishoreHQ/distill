@@ -351,3 +351,13 @@
   excerpt: Claude voice input makes me wonder if learning to type on a split ortholinear Colemak layout might have been a waste of 10 months
   original: true
   confidence: high
+- id: S36
+  url: https://x.com/tom_doerr/status/2133986892127338953
+  author: Tom Dörr
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says let an LLM keep ranking the results and add the top n best as context. The parent was not fetched. He does not say he built a tool. Not a procedure."
+  excerpt: "let an LLM keep ranking the results and add the top n best as context"
+  original: true
+  confidence: medium

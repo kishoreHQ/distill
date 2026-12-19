@@ -340,3 +340,13 @@
   excerpt: Self
   original: true
   confidence: medium
+- id: S35
+  url: https://x.com/ironfisto/status/2133952302272889297
+  author: Mukul Lohar
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says no traction so shut down. The parent was not fetched. The product is not named in the reply. The bearer-token rule stands."
+  excerpt: "No traction so shut down"
+  original: true
+  confidence: medium

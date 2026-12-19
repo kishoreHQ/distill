@@ -286,3 +286,13 @@ Goldie's $39 sale is not an opportunity [julian-goldie S121]. The no-income line
 - **Yado.** An extra YADOLOVE discount states no amount [tw93 S109]. An unnamed multi-agent coding tool is still incubating [tw93 S112]. Not a Mole CLI list price. The free CLI is not withdrawn.
 - **T3 Code throughput.** Overtaken OpenRouter for raw token throughput, and $0 off those tokens, his figures [theo-browne S140] [theo-browne S141]. Capped at 50. Not a telemetry settlement.
 - **Feed items.** hermes-workstation-os [gittrend S58]. LedFx and AgentOps [x-githubprojects S93] [x-githubprojects S94]. Repos were not fetched. Not procedures.
+
+## 2026-12-19 names
+
+- **Engineering Teammates.** 200K created and 2M automations, his figures, and 12 engineering Teammates in a cloud sandbox [aravind-srinivas S139] [aravind-srinivas S140]. Employer product. Not a procedure.
+- **Gemini Helium.** Coding, computer use, and parallel subagents. $1.50 input and $7.50 output per 1M tokens, his prices [shubham-saboo S94]. A first pass still needs his review [shubham-saboo S93].
+- **Glimmer 1.5.** Finn says it looks like it beats models around 30b parameters [alex-finn S68]. That ranking is his. The announcement was not fetched.
+- **Freefall.** Goldie names it as a free open-source rival to Skydive [julian-goldie S142]. A prompt. Not an opportunity. Capped at 50.
+- **Mole bundle.** Mac plus Windows for 3 devices, no dollar price in that post [tw93 S113]. MOLEAGAIN is 10刀 for Windows [tw93 S114]. AI tests AI-written code, his rule [tw93 S116]. The free CLI is not withdrawn.
+- **minimi.** Ojasvika introduces the new minimi as an AI note-taker that finds tasks across apps [ojasvika S45]. No surname. Not promoted.
+- **Feed items.** Pi extensions and Jev apps [gittrend S65] [gittrend S68]. keypaste and TailRemote [x-githubprojects S102] [x-githubprojects S104]. Repos were not fetched. Not procedures.

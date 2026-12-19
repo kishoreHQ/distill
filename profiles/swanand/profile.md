@@ -8,7 +8,7 @@ other_identities: [https://superlinear.tech]
 website: https://superlinear.tech
 organization: Superlinear (enterprise AI services) — linked from X bio and site names him
 role: CTO (self-described in X bio; exact title at Superlinear not stated on site)
-research_date: 2026-12-18
+research_date: 2026-12-19
 confidence: medium
 account_type: person
 primary_domain: automation
@@ -20,6 +20,7 @@ status: partial
 # Swanand (@_swanand)
 
 ## A. Identity
+- **2026-12-19.** Not promoted. One daily post and 25 deepen posts. None states a surname. Deepen oldest 2024-05-17.
 - **2026-12-17.** Not promoted. The new rows do not supply a surname.
 - **2026-12-16.** These rows do not state a surname. Not promoted. [observed statement]
 - **2026-12-09.** Five rows. None states a surname. A reply says he can access Neon [S29] (https://x.com/_swanand/status/2130336315929657422). The parent was not fetched. That is not an employer. Not promoted. [observed statement]
@@ -28,6 +29,7 @@ status: partial
 - Confidence medium: no surname, no personal blog/GitHub found (the `swanand` GitHub login is unconfirmed and was not used). Status partial.
 
 ## B. Expertise map
+- **2026-12-19.** Not promoted. The daily row is a Sanskrit verse [S45]. The deepen rows are history, including a Rails capacity note [S47].
 - **2026-12-18.** Not promoted. Three daily posts. None states a surname [S43] (https://x.com/_swanand/status/2133426867223011714).
 - **Primary:** enterprise AI delivery — agentic workflows over legacy systems/documents, PoC→production [S2].
 - **Secondary:** engineering leadership/mentoring, high-scale systems (claimed EV-charging re-architecture ~1M req/min) [S2][S3]; career strategy [S5][S6].
@@ -35,6 +37,7 @@ status: partial
 - **Case studies listed (company claims):** VC-firm AI OS, LegalTech inside MS Word, six-language emergency voice agent for Bangalore police, text-to-SQL for a family office [S2].
 
 ## C. Core philosophy
+- **2026-12-19.** Before, three daily posts did not state a surname [S43]. After, they still do not. He posts a Sanskrit verse and writes Proven wrong [S45] (https://x.com/_swanand/status/2133883698332471589). The image was not read. A deepen pass added 25 older posts, back to 2024-05-17. He says no AI is ever writing his posts on his watch [S46] (https://x.com/_swanand/status/1791749744160563573). He states 20rps on 1 vcpu for a Rails app he was in charge of [S47] (https://x.com/_swanand/status/1792316493171978493). Those figures are his. He says unambiguous writing is different from unambiguous speech [S48] (https://x.com/_swanand/status/1792423094339985750). The deepen is history. No surname. Not promoted. [observed statement]
 - **2026-12-18.** Before, mapping and pricing lines stated no surname [S41][S42]. After, three daily posts still do not. He thanks Randall Munroe for a piece on the sound of the internet [S43] (https://x.com/_swanand/status/2133426867223011714). Randall Munroe is the person he thanks. A reply says a word may be the Marathi word मुदत and that the े matra is spurious [S44] (https://x.com/_swanand/status/2133434823662563774). That is a language note. Not promoted. [observed statement]
 - **2026-12-17.** Serious mapping software is built the hard way, his line, and he names OpenStreetMap and MapMyIndia [S41] (https://x.com/_swanand/status/2133131434823127087). Pricing is learned after flops, and the post states no figure [S42]. [observed statement]
 - **2026-12-16.** Before, deepen rows did not supply a surname [S39]. After, they still do not. He says chaos monkey on agents, swarms, clusters, and factories shows harnesses are in their infancy [S40] (https://x.com/_swanand/status/2132718728458735706). Not promoted.
@@ -60,6 +63,8 @@ status: partial
 - **Careers:** three paths (job ladder, free agent, equity owner); BATNA mindset [S5][S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-19.** A 2024 Rails note, 20rps on 1 vcpu, his figures [S47]. History. No surname. Not promoted.
+- **Voice, 2026-12-19.** Proven wrong [S45]. No AI is ever writing his posts, a 2024 line [S46].
 - **Tools, 2026-12-16.** Harnesses are in their infancy, his line [S40]. No surname.
 - **Voice, 2026-12-15.** He wrote it with AI in mind, and the post does not name it [S37] (https://x.com/_swanand/status/2132323209945178179). A landscape tip is history and does not supply a surname [S38]. The $100M line is about LinkedIn, not his revenue [S39]. Not promoted.
 - **Voice, 2026-12-14.** A film note [S36] (https://x.com/_swanand/status/2132009109876781201). No surname. Not promoted.
@@ -92,6 +97,7 @@ status: partial
 - **Success metric:** cycle time before/after; pilot→production rate.
 
 ## F. Evidence summary
+- **2026-12-19 refresh.** Appended 26 posts (1 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 319 rows. Deepen oldest 2024-05-17. Not promoted.
 - **2026-12-16 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 268 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z. Not promoted.
 - **2026-12-15 refresh.** Appended 34 posts (9 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 261 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Deepen oldest 2024-05-20. No surname. Not promoted.
 - **2026-12-14 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 227 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. No surname. Not promoted.
@@ -121,6 +127,7 @@ status: partial
 - **Conflict of interest:** runs/works at an AI services firm — recommendations favour bespoke enterprise builds.
 
 ## H. Practical applications for Kishore
+- **2026-12-19.** Do not treat the Rails figures [S47] as a current capacity plan. He states no surname. Not promoted.
 - **2026-12-16.** The infancy line is a caution, not a biography [S40]. Stays partial.
 - **2026-12-15.** Do not invent a title for the thing he wrote with AI in mind [S37] (https://x.com/_swanand/status/2132323209945178179). The $100M line [S39] (https://x.com/_swanand/status/1792456404034523393) is his comment about LinkedIn, not his revenue. The landscape tip [S38] does not supply a surname. He stays partial. Not promoted.
 - **2026-12-11.** Do not promote him on a writing boundary [S30] (https://x.com/_swanand/status/2130646452456353937). No surname.
@@ -137,6 +144,7 @@ status: partial
 - **Board eligibility:** automation (enterprise workflow automation perspective). Not others yet — too little first-party evidence; revisit after finding talks/blog.
 
 ## I. Profile evolution
+- **2026-12-19.** Before, rows did not supply a surname [S43]. After, they still do not. The deepen adds 2024 history, including a no-AI-writing line [S46]. Not promoted.
 - **2026-12-18.** Not promoted. No surname. He thanks Randall Munroe [S43] (https://x.com/_swanand/status/2133426867223011714).
 - **2026-12-17.** Not promoted. No surname. Mapping is the hard way [S41]. Pricing after flops [S42].
 - **2026-12-16.** Still partial. No surname. Harnesses are in their infancy [S40].
@@ -164,6 +172,7 @@ status: partial
 - **2026-11-29.** Before, the new lines were about direct speech to a model [S10]. After, these two replies do not add a principle. Research status stays partial. This window was not a deepen pass.
 
 ## Changelog
+- **2026-12-19.** Not promoted. One daily row, a Sanskrit verse and Proven wrong [S45] (https://x.com/_swanand/status/2133883698332471589). Deepen added 25 older posts back to 2024-05-17. No AI writing his posts [S46]. Rails 20rps, his figures [S47]. Unambiguous writing versus speech [S48]. No surname. Research status stays partial.
 - **2026-12-18.** Not promoted. Three daily posts state no surname. He thanks Randall Munroe [S43] (https://x.com/_swanand/status/2133426867223011714). A Marathi-word reply does not state his surname [S44] (https://x.com/_swanand/status/2133434823662563774).
 - **2026-12-17.** Not promoted. The rows do not supply a surname. Serious mapping software is built the hard way, and he names OpenStreetMap and MapMyIndia [S41] (https://x.com/_swanand/status/2133131434823127087). Pricing is learned after flops, with no figure in the text [S42] (https://x.com/_swanand/status/2133117780400705721).
 - **2026-12-16.** Not promoted. No surname. Harnesses are in their infancy if you chaos-test them, his line [S40] (https://x.com/_swanand/status/2132718728458735706).

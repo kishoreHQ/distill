@@ -8,7 +8,7 @@ other_identities: ["https://github.com/piyushsachdeva", "https://youtube.com/tec
 website: "https://www.reeldrop.io"
 organization: "Google (technical solutions, per X bio/GitHub); founder of ReelDrop"
 role: "Technical solutions at Google; founder ReelDrop + CannerAI (self-described)"
-research_date: 2026-12-18
+research_date: 2026-12-19
 confidence: "high"
 account_type: "person"
 primary_domain: "startup-building"
@@ -25,6 +25,7 @@ status: "verified"
 - **Background (self-reported):** moved India → Canada in 2017; 10-14+ years in DevOps/cloud [S5][S18]. **Confidence:** high.
 
 ## B. Expertise map
+- **2026-12-19.** ReelDrop is live on Uneed, with comment-to-DM while composing or scheduling [S70] (https://x.com/techie_piyush/status/2133875689061515284). No new MRR.
 - **2026-12-18.** 1800+ users for a little saas he does not name [S68]. No new dollar MRR. A lifetime deal names no product and no price [S69].
 - **2026-12-17.** He states $1100 MRR and does not name the product in the text [S66] (https://x.com/techie_piyush/status/2132996633101246820). The images were not read. A ReelDrop reply blames a Meta outage [S67] (https://x.com/techie_piyush/status/2133227548284960830).
 - **2026-12-14.** Lifetime and yearly deals, image not read, no dollar MRR in the text [S58].
@@ -33,6 +34,7 @@ status: "verified"
 - **Products:** ReelDrop (IG scheduler, comment→DM automation, AI captions/carousels, MCP server) [S18]; CannerAI (earlier micro-SaaS, $219 MRR in May 2026) [S9]; free LinkedIn post generator (lead tool) [S10].
 
 ## C. Core philosophy
+- **2026-12-19.** Before, a little SaaS crossed 1800+ users and he stated no new MRR [S68]. After, he still states no new MRR. He says ReelDrop is live on Uneed [S70] (https://x.com/techie_piyush/status/2133875689061515284). He says to use the official Instagram API and not browser automation or agents sending DMs [S71] (https://x.com/techie_piyush/status/2133882002281820425). The rate-limit sentence cuts off. The $1100 line and the send-it-yourself gate are not restated and are not withdrawn. [observed statement]
 - **2026-12-18.** Before, he stated $1100 MRR and did not name the product [S66], and the send-it-yourself gate was not restated. After, he states no new dollar MRR. He says he crossed 1800+ users for his little saas in the past 4 months and does not name the product [S68] (https://x.com/techie_piyush/status/2133472263152484849). He posts another lifetime deal and does not name the product or a dollar [S69] (https://x.com/techie_piyush/status/2133642769365373236). The images were not read. ReelDrop is not named in this window and is not withdrawn. The $1100 MRR line is not restated and is not withdrawn. The send-it-yourself gate is not restated and is not withdrawn. [observed statement]
 - **2026-12-17.** Before, ReelDrop crossed $1k MRR on day 129, his figure, and the send-it-yourself gate was restated [S63]. After, he states $1100 MRR and does not name the product [S66]. The send-it-yourself gate is not restated and is not withdrawn. [observed statement]
 - **2026-12-15.** Before, he did not restate a dollar MRR, and the send-it-yourself gate was not withdrawn [S58]. After, he says he is at 90 paying customers, that ReelDrop crossed $1k MRR on day 129, that the first 27 customers took 74 days, that none of it came from a sales tool, that he is a cloud engineer with a full-time job and every sale so far came from him in the evenings, and that a $9.99 plan came after a $29 customer called it costly, with 29 of the first 41 customers on it [S63] (https://x.com/techie_piyush/status/2132445516600672624). Those figures are his. Not a forecast. He says Instagram and Meta APIs are down and that it is Meta, not ReelDrop [S64][S65] (https://x.com/techie_piyush/status/2132357591300985249). The send-it-yourself gate is restated, not withdrawn. [observed statement]
@@ -59,6 +61,8 @@ status: "verified"
 - **Distribution:** SEO as moat [S17]; transparent build-in-public numbers [S1][S18].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-19.** ReelDrop on Uneed [S70]. Official Instagram API, his rule [S71]. No new MRR.
+- **Voice, 2026-12-19.** No browser automation, no third-party APIs, no agents sending the DMs [S71].
 - **Tools, 2026-12-18.** No new named tool. The 1800+ user count does not name the product [S68] (https://x.com/techie_piyush/status/2133472263152484849). The lifetime deal does not name a price [S69] (https://x.com/techie_piyush/status/2133642769365373236). No new dollar MRR. The send-it-yourself gate is not withdrawn.
 - **Tools, 2026-12-15.** ReelDrop at the figures he states, including $1k MRR on day 129 [S63] (https://x.com/techie_piyush/status/2132445516600672624). Instagram and Meta APIs down, and he says it is Meta, not ReelDrop [S64][S65] (https://x.com/techie_piyush/status/2132347754278264946). Not a forecast. The send-it-yourself gate is restated.
 - **Tools, 2026-12-14.** Vercel, AWS Lambda, SQS, SNS, MongoDB Atlas [S60] (https://x.com/techie_piyush/status/2132000210461319591). A 100-image monthly cap on the lifetime deal [S61]. Not a new MRR.
@@ -98,6 +102,7 @@ status: "verified"
 - **Steps:** use existing teaching audience (YouTube/GitHub repos) to seed first users; dogfood product on own content. **Metric:** % of first 50 customers from own audience.
 
 ## F. Evidence summary
+- **2026-12-19 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 291 rows. No new MRR.
 - **2026-12-15 refresh.** Appended 5 posts (5 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 270 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Those figures are his. Not a forecast.
 - **2026-12-14 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 265 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. No new dollar MRR in the text.
 - **2026-12-13 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 253 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
@@ -127,6 +132,7 @@ status: "verified"
 - **Conflicts of interest:** promotes ReelDrop/CannerAI and his courses (Udemy with Hitesh) [S16].
 
 ## H. Practical applications for Kishore
+- **2026-12-19.** ReelDrop on Uneed [S70] is his product note. No new MRR. The official-API rule [S71] is his. Not a forecast.
 - **2026-12-18.** The 1800+ users line [S68] (https://x.com/techie_piyush/status/2133472263152484849) names no product and no dollar. It is not a runbook and not income. No new dollar MRR. The $1100 MRR line [S66] is not restated and is not withdrawn. The send-it-yourself gate is not restated and is not withdrawn. The lifetime deal [S69] (https://x.com/techie_piyush/status/2133642769365373236) names no price.
 - **2026-12-15.** The $1k MRR, the 90 customers, the $9.99 plan, and the $29 reply [S63] (https://x.com/techie_piyush/status/2132445516600672624) are his. They are not a forecast and not an opportunity score. The API outage is his statement that it is Meta, not ReelDrop [S64][S65]. The send-it-yourself gate is restated.
 - **2026-12-14.** No new MRR is in the text [S58]. The $1k line is not restated. Startup credits are his statement [S62], not a forecast.
@@ -148,6 +154,7 @@ status: "verified"
 - **Board eligibility:** startup (live micro-SaaS metrics), creator (YouTube/teaching + IG growth tooling), automation (DM automation product).
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-19.** Before, 1800+ users and no new MRR [S68]. After, still no new MRR. ReelDrop is live on Uneed [S70].
 - **2026-12-18.** Before, $1100 MRR, product unnamed [S66]. After, no new dollar MRR. 1800+ users for a little saas he does not name [S68] (https://x.com/techie_piyush/status/2133472263152484849). ReelDrop is not named and is not withdrawn. The send-it-yourself gate is not withdrawn.
 - **2026-12-17.** $1100 MRR, product unnamed [S66]. ReelDrop trouble is Meta's, his reply [S67]. The send-it-yourself gate is not withdrawn.
 - **2026-12-15.** Before, no dollar MRR in the text [S58]. After, ReelDrop at $1k MRR on day 129, his figure [S63] (https://x.com/techie_piyush/status/2132445516600672624). The send-it-yourself gate is restated, not withdrawn.
@@ -174,6 +181,7 @@ status: "verified"
 - **2026-11-29.** Before, he said the pricing model stays the same with the ChatGPT integration [S23]. After, the sale is extended one day [S24]. No new MRR. The day-104 figure [S1] is not updated.
 
 ## Changelog
+- **2026-12-19.** ReelDrop is live on Uneed [S70] (https://x.com/techie_piyush/status/2133875689061515284). Official Instagram API, no browser automation, his rule [S71] (https://x.com/techie_piyush/status/2133882002281820425). No new MRR. The $1100 line is not restated and is not withdrawn.
 - **2026-12-18.** No new dollar MRR. He crossed 1800+ users for his little saas in the past 4 months, product unnamed, image not read [S68] (https://x.com/techie_piyush/status/2133472263152484849). Another lifetime deal names no product and no dollar [S69] (https://x.com/techie_piyush/status/2133642769365373236). ReelDrop is not named and is not withdrawn. The $1100 MRR line is not restated and is not withdrawn. The send-it-yourself gate is not restated and is not withdrawn.
 - **2026-12-17.** He states $1100 MRR and does not name the product [S66] (https://x.com/techie_piyush/status/2132996633101246820). The images were not read. That figure is his. A ReelDrop reply says the issue is from Meta, not ReelDrop [S67] (https://x.com/techie_piyush/status/2133227548284960830). The send-it-yourself gate is not restated and is not withdrawn.
 - **2026-12-15.** 90 paying customers, ReelDrop crossed $1k MRR on day 129, first 27 customers in 74 days, none from a sales tool, his figures [S63] (https://x.com/techie_piyush/status/2132445516600672624). A $9.99 plan after a $29 customer called it costly, and 29 of the first 41 on it. Those figures are his. Instagram and Meta APIs down, and he says it is Meta, not ReelDrop [S64] (https://x.com/techie_piyush/status/2132357591300985249) [S65] (https://x.com/techie_piyush/status/2132347754278264946). Not a forecast. The send-it-yourself gate is restated.

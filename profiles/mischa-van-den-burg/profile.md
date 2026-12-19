@@ -8,7 +8,7 @@ other_identities: [https://kubecraft.dev, https://roadmap.kubecraft.dev/]
 website: https://kubecraft.dev
 organization: KubeCraft (founder)
 role: Founder, KubeCraft; DevOps/Kubernetes YouTuber (self-described 120K subs)
-research_date: 2026-12-18
+research_date: 2026-12-19
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -25,6 +25,7 @@ status: verified
 - Confidence: high.
 
 ## B. Expertise map
+- **2026-12-19.** A CVE report is read after the breach, his line [S47] (https://x.com/mischavdburg/status/2133955603940667898). He points at iximiuz [S48].
 - **2026-12-18.** GitOps, his line: a second cluster is a template you apply [S46] (https://x.com/mischavdburg/status/2133593319624032430). Not a dollar figure.
 - Primary: DevOps career education business - YouTube -> lead magnet -> high-touch career program [S1][S2][S3].
 - Secondary: Kubernetes/homelab/self-hosting practice (Talos, Rancher, Hetzner) [S8][S12]; solo info-business building [S5].
@@ -32,6 +33,7 @@ status: verified
 - Communities: career-switchers into DevOps, homelab community.
 
 ## C. Core philosophy
+- **2026-12-19.** Before, a GitOps line was not a dollar figure [S46]. After, he says a CVE report is the most ignored document in tech and is read once, after the breach [S47] (https://x.com/mischavdburg/status/2133955603940667898). He says yes buy iximiuz [S48] (https://x.com/mischavdburg/status/2133931598701527204). The page was not fetched. The monitoring line is not withdrawn. [observed statement]
 - **2026-12-18.** Before, one cluster you can talk about for an hour gets you hired [S45]. The monitoring line was not restated. After, he does not restate the hiring line and does not restate the monitoring line. Those lines are not withdrawn. He says that with GitOps a second cluster is a template you apply, and that if it feels like a project the first cluster is not really in Git [S46] (https://x.com/mischavdburg/status/2133593319624032430). That is his. Not a dollar figure. Not a runbook. [observed statement]
 - **2026-12-17.** One cluster you can talk about for an hour gets you hired, his line [S45] (https://x.com/mischavdburg/status/2133230783670227134). The monitoring line is not restated. [observed statement]
 - **2026-12-16.** Before, security notes in the profile were more specific than a slogan. After, he says patch your servers and close your ports, and that everything else in security is commentary [S44] (https://x.com/mischavdburg/status/2132868373235061218). A slogan. Not a procedure. [observed statement]
@@ -60,6 +62,8 @@ status: verified
 - Infra: Self-host on cheap dedicated servers rather than cloud for his own business [S8].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-19.** iximiuz, a buy line [S48]. CVE reports, his complaint [S47]. Not a procedure.
+- **Voice, 2026-12-19.** A CVE report gets read exactly once: after the breach [S47].
 - **Tools, 2026-12-18.** GitOps, a second cluster as a template, his line [S46] (https://x.com/mischavdburg/status/2133593319624032430). Not a procedure.
 - **Voice, 2026-12-18.** The hiring line [S45] and the monitoring line [S34] are not restated and are not withdrawn. Not a dollar figure.
 - **Tools, 2026-12-16.** Patch and close ports, his slogan [S44] (https://x.com/mischavdburg/status/2132868373235061218). Not a procedure.
@@ -106,6 +110,7 @@ status: verified
 - Risks: You own ops/on-call; backups essential. Metric: monthly infra cost, uptime.
 
 ## F. Evidence summary
+- **2026-12-19 refresh.** Appended 8 posts (8 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 218 rows.
 - **2026-12-16 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 208 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z.
 - **2026-12-15 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 205 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Good money is not a dollar figure. The monitoring line is not restated and is not withdrawn.
 - **2026-12-14 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 198 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z.
@@ -137,6 +142,7 @@ status: verified
 - Risks: high-ticket coaching requires calls/coaching time - not low-maintenance.
 
 ## H. Practical applications for Kishore
+- **2026-12-19.** The CVE line [S47] is his. Not a dollar figure. The monitoring line is not withdrawn.
 - **2026-12-18.** The GitOps sentence [S46] (https://x.com/mischavdburg/status/2133593319624032430) is his. It is not a runbook. The hiring line and the monitoring line are not restated and are not withdrawn. Not a dollar figure.
 - **2026-12-16.** The line is a reminder, not a checklist to copy [S44].
 - **2026-12-15.** Good money [S41] (https://x.com/mischavdburg/status/2132541266760175941) is not a dollar figure. The 134k is his count. Managed Kubernetes is where he says you get paid [S42] (https://x.com/mischavdburg/status/2132505918512280014), and that is not a rate. The Forgejo line [S43] is not a migration procedure. The monitoring line [S34] is not restated and is not withdrawn.
@@ -157,6 +163,7 @@ status: verified
 - Board eligibility: creator (YouTube + funnel), startup (productized education business). Not ai-engineering.
 
 ## I. Profile evolution
+- **2026-12-19.** Before, a GitOps line [S46]. After, CVE reports are ignored until a breach [S47].
 - **2026-12-18.** Before, one cluster and an hour gets you hired [S45]. After, that hiring line is not restated and is not withdrawn. A second cluster is a template you apply, his GitOps line [S46] (https://x.com/mischavdburg/status/2133593319624032430). The monitoring line is not restated and is not withdrawn. Not a dollar figure.
 - **2026-12-17.** One cluster, one hour, hired [S45]. No dollar figure.
 - **2026-12-16.** The new sentence is patch and close ports [S44]. Not a procedure.
@@ -183,6 +190,7 @@ status: verified
 - **2026-11-29.** Before, the isolation note was a rootless per-project container [S16]. After, the new line is that a homelab is the most relevant experience [S19]. That is a hiring slogan, not a measured placement result. The container line is not withdrawn.
 
 ## Changelog
+- **2026-12-19.** A CVE report is the most ignored document and is read after the breach [S47] (https://x.com/mischavdburg/status/2133955603940667898). Yes buy iximiuz [S48]. The monitoring line is not withdrawn.
 - **2026-12-18.** With GitOps, a second cluster is a template you apply. If it feels like a project, the first cluster is not really in Git [S46] (https://x.com/mischavdburg/status/2133593319624032430). Not a runbook. Not a dollar figure. The hiring line and the monitoring line are not restated and are not withdrawn.
 - **2026-12-17.** Five half-built cloud services impress nobody. One cluster you can talk about for an hour gets you hired [S45] (https://x.com/mischavdburg/status/2133230783670227134). No dollar figure. The monitoring line is not restated.
 - **2026-12-16.** Patch your servers and close your ports. Everything else in security is commentary [S44] (https://x.com/mischavdburg/status/2132868373235061218). Not a procedure.

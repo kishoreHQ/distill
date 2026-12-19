@@ -567,3 +567,23 @@
   excerpt: Inbox first was my move
   original: true
   confidence: medium
+- id: S57
+  url: https://x.com/heynavtoor/status/2133814729810608236
+  author: Nav Toor
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says MiniMax M4 ranked #1 among open-weight models on Fireworks' Specialized Intelligence Index, and that on a banking support benchmark it matches GPT-6.3 Astra at 90% lower cost. Those figures are his summary. The index was not fetched. The stored text cuts off."
+  excerpt: "MiniMax M4 just ranked #1 among open-weight models on Fireworks' Specialized Intelligence Index."
+  original: true
+  confidence: high
+- id: S58
+  url: https://x.com/heynavtoor/status/2133908895332696315
+  author: Nav Toor
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says Dreamina AI put top models in one workspace and states video generation at $0.013/sec. That price is his. The page was not fetched. The stored text cuts off. A hashtag is in the post."
+  excerpt: "Video generation at just $0.013/sec."
+  original: true
+  confidence: high

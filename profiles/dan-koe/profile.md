@@ -8,7 +8,7 @@ other_identities: [https://thedankoe.com, https://thedankoe.eden.so]
 website: https://thedankoe.com
 organization:            # not verified (promotes Eden; ownership not verified)
 role: Writer/creator; publisher of The Koe Letters newsletter (self-described)
-research_date: 2026-12-16
+research_date: 2026-12-19
 confidence: high
 account_type: person
 primary_domain: content-creation
@@ -26,6 +26,7 @@ status: verified
 - Confidence: high on identity (site and X cross-link).
 
 ## B. Expertise map
+- **2026-12-19.** One post on distraction, responsibilities, and fear of committing [S33] (https://x.com/thedankoe/status/2133959884995498338).
 - Primary: content creation / one-person digital business (writing, personal brand, newsletter, info-products) [S2][S3].
 - Secondary: self-development/focus/productivity philosophy [S4][S13]; solo entrepreneurship ("control the product and price") [S14].
 - Technical: none evidenced beyond AI tool usage for creators.
@@ -33,6 +34,7 @@ status: verified
 - Communities: creator economy, "one-person business" audience.
 
 ## C. Core philosophy
+- **2026-12-19.** Before, a reply had no price, and the 99.9% line was not withdrawn [S31]. After, the 99.9% line is still not restated and is not withdrawn. He says you are distracted because you lack responsibilities, priorities, or goals important enough to force focus, and because you are afraid to commit [S33] (https://x.com/thedankoe/status/2133959884995498338). [observed statement]
 - **2026-12-16.** Before, a copycat would only boost his own article, and the 99.9 percent line was not withdrawn [S31]. After, the only new post says stop eating, sleeping, working, breathing, thinking, and treating yourself like shit [S32] (https://x.com/thedankoe/status/2132882020770480219). No price. The 99.9 percent line is not restated and is not withdrawn. [observed statement]
 - **2026-12-15.** Before, the only new post was a link with no sentence, and the 99.9 percent line stood [S30]. After, a reply says a copycat would only boost his own article [S31] (https://x.com/thedankoe/status/2132515577222881374). The parent was not fetched. The 99.9 percent line is not restated and is not withdrawn. No price. [observed statement]
 - **2026-12-14.** Before, he had no new rows on 2026-12-13, and the 99.9 percent line stood [S18]. After, the only new post is a link with no sentence [S30] (https://x.com/thedankoe/status/2132159151375876178). The 99.9 percent line is not restated and is not withdrawn. [observed statement]
@@ -54,6 +56,8 @@ status: verified
 - Monetization: Owns the funnel - free letters -> paid guides/books/software [S2].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-19.** No new tool. One post on focus [S33].
+- **Voice, 2026-12-19.** You're afraid to commit so you drown in options [S33].
 - **Tools, 2026-12-16.** No new tool. A lifestyle list [S32] (https://x.com/thedankoe/status/2132882020770480219). No price.
 - **Tools, 2026-12-15.** No new tool. A reply says a copycat would only boost his own article [S31] (https://x.com/thedankoe/status/2132515577222881374). No price. The 99.9 percent line is not withdrawn.
 - **Voice, 2026-12-09.** The new sentences are a public notebook [S27] (https://x.com/thedankoe/status/2130301382867509615) and a free case study that funnels to Eden email [S28] (https://x.com/thedankoe/status/2130350694678864380). No new tool. The $10 million is a title. The 99.9% line is not withdrawn.
@@ -96,6 +100,7 @@ status: verified
 - Success metric: email->paid conversion rate.
 
 ## F. Evidence summary
+- **2026-12-19 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 117 rows.
 - **2026-12-16 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 116 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z. No price.
 - **2026-12-15 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 115 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. No price.
 - **2026-12-14 refresh.** Appended 1 post (1 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 114 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. No new sentence.
@@ -123,6 +128,7 @@ status: verified
 - Opinion differences: Writes without AI [S12] vs AI-content automation advocates; quality-over-volume vs high-frequency posting creators.
 
 ## H. Practical applications for Kishore
+- **2026-12-19.** The focus line [S33] is his. The 99.9% line is not withdrawn.
 - **2026-12-16.** Before, a copycat reply had no price [S31]. After, a lifestyle list has no price [S32]. The 99.9 percent line is not withdrawn.
 - **2026-12-15.** The copycat reply [S31] (https://x.com/thedankoe/status/2132515577222881374) is not a price. The 99.9 percent line is not withdrawn.
 - **2026-12-09.** The notebook line [S27] (https://x.com/thedankoe/status/2130301382867509615) is his. It is not a one-week income plan. Do not treat the case-study title [S28] (https://x.com/thedankoe/status/2130350694678864380) as revenue. The 99.9% line stands.
@@ -137,6 +143,7 @@ status: verified
 - Board eligibility: creator (core: positioning, writing, funnel), master (contrarian take on AI commoditization and quality over volume). Not ai-engineering/automation (no technical evidence).
 
 ## I. Profile evolution
+- **2026-12-19.** Before, a reply with no price [S31]. After, a focus and commitment line [S33]. The 99.9% line is not withdrawn.
 - **2026-12-16.** Before, no price [S31]. After, still no price [S32]. The 99.9 percent line is not restated and is not withdrawn.
 - **2026-12-15.** Before, a link with no sentence [S30]. After, a copycat would only boost his own article [S31] (https://x.com/thedankoe/status/2132515577222881374). The parent was not fetched. The 99.9 percent line is not withdrawn. No price.
 - **2026-12-14.** The new post is a link with no sentence [S30] (https://x.com/thedankoe/status/2132159151375876178). The 99.9 percent line is not withdrawn.
@@ -158,6 +165,7 @@ status: verified
 - **2026-11-29.** Before, the warning was that 99.9% of a guru's followers do not make money [S18]. After, this post does not repeat that percent. It says the right project is found by building the wrong ones [S21]. The 99.9% line is not withdrawn.
 
 ## Changelog
+- **2026-12-19.** Distraction comes from missing responsibilities and fear of committing [S33] (https://x.com/thedankoe/status/2133959884995498338). The 99.9% line is not restated and is not withdrawn.
 - **2026-12-16.** One post. Stop eating like shit, and the rest of that list [S32] (https://x.com/thedankoe/status/2132882020770480219). No price. The 99.9 percent line is not restated and is not withdrawn.
 - **2026-12-15.** A reply says a copycat would only boost his own article [S31] (https://x.com/thedankoe/status/2132515577222881374). The parent was not fetched. The 99.9 percent line is not restated and is not withdrawn. No price.
 - **2026-12-14.** A link and no sentence [S30] (https://x.com/thedankoe/status/2132159151375876178). The 99.9 percent line is not withdrawn.

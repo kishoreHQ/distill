@@ -8,7 +8,7 @@ other_identities: [https://github.com/kingskuan]
 website: https://github.com/kingskuan/Claudebot-vibe
 organization:
 role: Aggregator account (operated by @0xKingsKuan per bio)
-research_date: 2026-12-18
+research_date: 2026-12-19
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -26,6 +26,7 @@ status: verified
 - Confidence medium (operator identity limited to handle). Account type: aggregator.
 
 ## B. Expertise map
+- **2026-12-19.** Aggregator day lists name Pi extensions [S65], Grok Bot notes [S66], agent skills [S67], and Jev apps [S68]. Feed items. Not procedures.
 - **2026-12-18.** Feed items include CoeusInstitute/hermes-workstation-os and openai/plugins [S58][S59]. Repos were not fetched. Not procedures.
 - **2026-12-17.** Feed items include rusty-teams and a Jev roundup [S56] [S57]. Repos were not fetched. Not procedures.
 - **2026-12-16.** Feed names: hyperframes [S54], Jev apps [S55]. Repos not fetched.
@@ -34,6 +35,7 @@ status: verified
 - No evidence of original expertise, products with traction, or first-party methods. Linked bot repo is small (~178★) [S5].
 
 ## C. Core philosophy
+- **2026-12-19.** This account is a signal feed. Today's lists name Pi extensions [S65] (https://x.com/GitTrend0x/status/2133819573686145429), Grok Bot notes [S66], agent skills [S67], and Jev apps [S68]. The repos were not fetched. Not procedures. [observed statement]
 - **2026-12-18.** Before, the feed named rusty-teams and iamaamir/system-one [S56][S57]. After, those names are not restated. The account is still an aggregator, and that is not withdrawn. Seven day lists. Repos were not fetched. Feed items, not procedures and not recommendations. A Hermes list leads with CoeusInstitute/hermes-workstation-os and also names meatposes/HMVB50, 4ndychu/hermes-team-admin, sjq148632-ai/vizor-hermes-suite, and Digital-Peak-AI/dgx-spark-multimodal-stack [S58] (https://x.com/GitTrend0x/status/2133411925295784044). A star-surge list leads with openai/plugins and also names shanraisshan/claude-code-best-practice, Zaneris/passenger, jamwithai/production-agentic-rag-course, and gofiber/fiber [S59] (https://x.com/GitTrend0x/status/2133359063119360274). Star counts in that post are the feed's. An X roundup leads with Uber SWE Benchmark and also names chengyongru, suraj_sharma14, techNmak, and jerryjliu0 and Atlas [S60] (https://x.com/GitTrend0x/status/2133381734691488001). Counts in that post are the feed's. A Pi list leads with icodehq/icode-dive and also names 20chan/pimux, PeasKeeper/Pi-SearXNG, ISevenDev7/pi-but-it-compacts, and ajsait/pi-lull [S61] (https://x.com/GitTrend0x/status/2133457292523721176). An Agent Skills list leads with mikutyan4/P-Accept and also names DeadInternetStudios/unslop-godot, TiElixir/blender-anything, lonely-dance-lab/viral-topic-distill, and EH-bitcoin/true-story-video [S62] (https://x.com/GitTrend0x/status/2133525330707046693). A Jev list leads with rehan-remade/open-annie and also names coderexpert123/jev-browser-wingman, AntonioCoppe/jev-harness, dfolloni82/x-filter, and cp-yu/goFate- [S63] (https://x.com/GitTrend0x/status/2133555451505648075). A Grok Bot list names irongiantXBT, 0xMortyx, coolerwave, Mhenderson550, and MinhTam_EBP [S64] (https://x.com/GitTrend0x/status/2133487746580693153). The copy lines in that post are not procedures. Dollar examples there are the feed's. [observed statement]
 - **2026-12-16.** This account is an aggregator. It names heygen-com/hyperframes [S54] (https://x.com/GitTrend0x/status/2132634362784907726) and a Jev ecosystem blurb that includes a trading app [S55] (https://x.com/GitTrend0x/status/2132830748084212010). The repos were not fetched. Not procedures. Not a person's stance. [observed statement]
 - **2026-12-15.** Seven posts are day lists in Chinese. One names Jev apps: jev-enforce, jev-lint, jev-mcp, Jevvy, and jev-harness [S50] (https://x.com/GitTrend0x/status/2132468391872958507). One names Pi plugins: pi-acp, PI Dashboard, pi-harness, and pi-chrome [S51] (https://x.com/GitTrend0x/status/2132370351682179426). One names Agent Skills [S52] (https://x.com/GitTrend0x/status/2132438087057674303). One names Hermes self-evolution plugins [S53] (https://x.com/GitTrend0x/status/2132324743885848884). Feed items, not procedures and not recommendations. The repos were not fetched. [observed statement]
@@ -56,6 +58,8 @@ status: verified
 - Not applicable — aggregator. No stable first-party beliefs extracted (posts are templated summaries).
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-19.** Pi extensions, Grok Bot notes, agent skills, and Jev apps, as feed items [S65][S66][S67][S68]. Repos not fetched. Not procedures.
+- **Voice, 2026-12-19.** Day-list hooks. Aggregator feed.
 - **Tools, 2026-12-18.** Day-list names only. Hermes plugins [S58] (https://x.com/GitTrend0x/status/2133411925295784044). openai/plugins and the star-surge names [S59]. Pi extensions [S61]. Agent Skills [S62]. Jev apps [S63]. A Grok Bot list [S64]. Repos were not fetched. Not procedures and not recommendations.
 - **Tools, 2026-12-16.** hyperframes and Jev are feed items [S54][S55]. Not procedures.
 - **Tools, 2026-12-15.** Jev apps [S50] (https://x.com/GitTrend0x/status/2132468391872958507). Pi plugins [S51]. Agent Skills [S52]. Hermes self-evolution plugins [S53]. Chinese day lists. Repos were not fetched. Not procedures and not recommendations.
@@ -90,6 +94,7 @@ status: verified
 - **Success metric:** # tools adopted/month from digest; time saved scanning.
 
 ## F. Evidence summary
+- **2026-12-19 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 214 rows.
 - **2026-12-16 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 196 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z. Aggregator.
 - **2026-12-15 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 189 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Feed items, not procedures.
 - **2026-12-14 refresh.** Appended 7 posts (7 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 182 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. Feed items, not procedures.
@@ -119,6 +124,7 @@ status: verified
 - **Do not** treat as an advisor.
 
 ## H. Practical applications for Kishore
+- **2026-12-19.** Use these as a feed, not as build instructions [S65][S68].
 - **2026-12-18.** These day lists are feed items [S58][S59][S64] (https://x.com/GitTrend0x/status/2133411925295784044). They are not a runbook. The copy lines in the Grok Bot post are not procedures. Repos were not fetched.
 - **2026-12-16.** Do not treat the feed as a build list [S54][S55]. The trading blurb is not a procedure.
 - **2026-12-11.** Do not install from this feed [S40] (https://x.com/GitTrend0x/status/2130822366888427763).
@@ -136,6 +142,7 @@ status: verified
 - **Board eligibility:** none (aggregator). Use only as an input feed for the intelligence pipeline.
 
 ## I. Profile evolution
+- **2026-12-19.** The feed continues. New names are Pi extensions and Jev apps [S65][S68].
 - **2026-12-18.** Still an aggregator. New lead names are CoeusInstitute/hermes-workstation-os [S58] (https://x.com/GitTrend0x/status/2133411925295784044) and openai/plugins [S59] (https://x.com/GitTrend0x/status/2133359063119360274). rusty-teams and iamaamir/system-one are not restated and are not withdrawn. Not procedures.
 - **2026-12-17.** Aggregator only. rusty-teams [S56]. Jev roundup [S57].
 - **2026-12-16.** Still an aggregator. New names are hyperframes and Jev [S54][S55].
@@ -160,6 +167,7 @@ status: verified
 - **2026-11-29.** Still an aggregator operated by @0xKingsKuan per the bio [S1]. No new first-person stance. The security-audit mention [S8] is not build instructions.
 
 ## Changelog
+- **2026-12-19.** Day lists name Pi extensions [S65], Grok Bot notes [S66], agent skills [S67], and Jev apps [S68]. Repos not fetched. Not procedures.
 - **2026-12-18.** Feed only. Hermes list leads with CoeusInstitute/hermes-workstation-os [S58] (https://x.com/GitTrend0x/status/2133411925295784044). Star-surge list leads with openai/plugins [S59] (https://x.com/GitTrend0x/status/2133359063119360274). X roundup leads with Uber SWE Benchmark [S60] (https://x.com/GitTrend0x/status/2133381734691488001). Pi list leads with icodehq/icode-dive [S61] (https://x.com/GitTrend0x/status/2133457292523721176). Skills list leads with mikutyan4/P-Accept [S62] (https://x.com/GitTrend0x/status/2133525330707046693). Jev list leads with rehan-remade/open-annie [S63] (https://x.com/GitTrend0x/status/2133555451505648075). Grok Bot list names irongiantXBT [S64] (https://x.com/GitTrend0x/status/2133487746580693153). Copy lines are not procedures. Repos were not fetched.
 - **2026-12-17.** Feed only. rusty-teams, repo not fetched [S56] (https://x.com/GitTrend0x/status/2132996750042448090). A Jev roundup names iamaamir/system-one [S57] (https://x.com/GitTrend0x/status/2133193140974538816). Not procedures.
 - **2026-12-16.** Aggregator. hyperframes [S54] (https://x.com/GitTrend0x/status/2132634362784907726). Jev ecosystem, including a trading app [S55] (https://x.com/GitTrend0x/status/2132830748084212010). Repos were not fetched. Not procedures.

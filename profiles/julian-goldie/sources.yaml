@@ -1382,3 +1382,83 @@
   excerpt: "Sensitive actions like sending an email still need your approval first."
   original: true
   confidence: high
+- id: S138
+  url: https://x.com/JulianGoldieSEO/status/2133912665562939628
+  author: Julian Goldie
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says Grok Bot's weekly limit is shared with other Grok apps, and names Vault and Pixel Office as ways to waste less of it. The join links are prompts. Not an opportunity. Capped at 50."
+  excerpt: "Make your Grok Bot weekly limit go further."
+  original: true
+  confidence: high
+- id: S139
+  url: https://x.com/JulianGoldieSEO/status/2133939223891943500
+  author: Julian Goldie
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says to opt out of Sakana Code data training before it reads a file, start on Read Only, and keep client data out of the folder. The page was not fetched. Not a procedure copied here. Not an opportunity."
+  excerpt: "Switch off one default setting before Sakana Code reads a single file."
+  original: true
+  confidence: high
+- id: S140
+  url: https://x.com/JulianGoldieSEO/status/2133940352679584241
+  author: Julian Goldie
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says Gemini Notebook added Immersive Audio Overviews and that chat now runs on Gemini 4 with more citations. He says web search can be turned off. The page was not fetched. Not an opportunity."
+  excerpt: "Google just upgraded Gemini Notebook with Immersive Audio Overviews"
+  original: true
+  confidence: high
+- id: S141
+  url: https://x.com/JulianGoldieSEO/status/2133988162896839026
+  author: Julian Goldie
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says Google started a core update on December 2nd and posted the rollout on the 16th, and that another core update is coming in January. Those dates are his. The Google posts were not fetched. Not an opportunity."
+  excerpt: "Google started a core update on December 2nd and didn't post that it was rolling out until the 16th."
+  original: true
+  confidence: high
+- id: S142
+  url: https://x.com/JulianGoldieSEO/status/2134003262529396911
+  author: Julian Goldie
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says ChatGPT Skydive has a free open-source rival called Freefall, made by an independent developer. He says Skydive is only for certain paid ChatGPT plans and only on the Mac. The repo was not fetched. Not an opportunity."
+  excerpt: "ChatGPT Skydive just got a free, open source rival."
+  original: true
+  confidence: high
+- id: S143
+  url: https://x.com/JulianGoldieSEO/status/2134011069421252662
+  author: Julian Goldie
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says free Hermes Agent drafts outreach, sends only what you approved, and switches itself off if emails bounce. The join links are prompts. Not an opportunity."
+  excerpt: "Wake up to your outreach already drafted, approved by you, and logged."
+  original: true
+  confidence: high
+- id: S144
+  url: https://x.com/JulianGoldieSEO/status/2134018361889595503
+  author: Julian Goldie
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says Google claims 93% fewer made-up answers, 13% faster, and over 33% faster on complex questions for Gemini Notebook. He says that is Google's claim, not his. The page was not fetched. Not an opportunity."
+  excerpt: "That's Google's claim, not mine, so test it on your own sources."
+  original: true
+  confidence: high
+- id: S145
+  url: https://x.com/JulianGoldieSEO/status/2134048560765395292
+  author: Julian Goldie
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says MiniMax M4 High Speed writes at over 200 tokens a second, and the old one did about 100. Those speeds are his. The page was not fetched. Not an opportunity."
+  excerpt: "The new High Speed version writes at over 200 tokens a second."
+  original: true
+  confidence: high

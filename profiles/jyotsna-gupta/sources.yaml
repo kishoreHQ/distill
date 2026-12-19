@@ -138,3 +138,13 @@
   excerpt: Brands wanting to go beyond the metros
   original: true
   confidence: high
+- id: S15
+  url: https://x.com/imJenal/status/2133815372415639884
+  author: Jyotsna Gupta
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says that's some serious chai connection. The parent was not fetched. No new principle."
+  excerpt: "That's some serious chai connection"
+  original: true
+  confidence: medium

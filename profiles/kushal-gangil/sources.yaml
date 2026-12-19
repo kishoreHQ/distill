@@ -1012,3 +1012,43 @@
   excerpt: "Skydive competitor in just 2 days"
   original: true
   confidence: high
+- id: S101
+  url: https://x.com/techyoutbe/status/2133748068252328380
+  author: Kushal Gangil
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says an email is just for a minor attack, and later says it was a false alert followed by a reinstating email. The images were not read. Not a procedure. Not promoted."
+  excerpt: "This email is just for minor attack"
+  original: true
+  confidence: high
+- id: S102
+  url: https://x.com/techyoutbe/status/2133838921197117667
+  author: Kushal Gangil
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He posts Understanding CI/CD with a visual. The image was not read. Not a method. Not promoted."
+  excerpt: "Understanding CI/CD (with Visual)"
+  original: true
+  confidence: high
+- id: S103
+  url: https://x.com/techyoutbe/status/2133929112570122598
+  author: Kushal Gangil
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He posts a free PDF of AWS networking and security visual notes. A promo. Not an MRR. Not promoted."
+  excerpt: "FREE PDF : AWS networking &amp; Security Visual Notes"
+  original: true
+  confidence: high
+- id: S104
+  url: https://x.com/techyoutbe/status/2134018055965639115
+  author: Kushal Gangil
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says a huge X-payout spike is because one article got 36M impressions, and a reply mentions a $10K payout. Those figures are his reading of someone else's payout. Not his MRR. The article was not fetched. Not promoted."
+  excerpt: "I just analysed this huge spike in X-Payout"
+  original: true
+  confidence: high

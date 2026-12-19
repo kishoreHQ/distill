@@ -860,3 +860,13 @@
   excerpt: Giving AI its own GPU budget for research is a crazy concept in itself.
   original: true
   confidence: medium
+- id: S86
+  url: https://x.com/systemdesignone/status/2133919317678751826
+  author: Neo Kim
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He lists 64 AI engineering concepts and the stored text cuts off at item 9. A newsletter funnel. The DevOps-only line is not restated. Not a method."
+  excerpt: "If you want to go god-mode with AI engineering, then learn these 64 concepts"
+  original: true
+  confidence: high

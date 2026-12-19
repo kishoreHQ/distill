@@ -7,7 +7,7 @@
       "id": "infra-cost-audit",
       "title": "Agent-assisted infra and vendor cost audit for a small SaaS",
       "file": "opportunities/infra-cost-audit.yaml",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-19",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -131,6 +131,18 @@
           "source": "S101",
           "url": "https://x.com/levelsio/status/2131681514052374773",
           "note": "He is summarizing Stripe SaaS data. The page was not fetched. Not an audit and not his MRR. The score stays 8."
+        },
+        {
+          "profile": "pieter-levels",
+          "source": "S117",
+          "url": "https://x.com/levelsio/status/2133809530677117313",
+          "note": "The distribution pivot has worked, his line. Not an MRR and not an audit. The score stays 8."
+        },
+        {
+          "profile": "pieter-levels",
+          "source": "S120",
+          "url": "https://x.com/levelsio/status/2133835973511516197",
+          "note": "YouTube ads about $1 per 1000 views and sponsors $500-$1000, his rates. Not a savings figure for the audit. The score stays 8."
         }
       ],
       "non_claims": [
@@ -144,7 +156,8 @@
         "His 2026-12-02 line that agents will find monitoring SaaS overpriced is a prediction. It is not a new savings figure. The fetch was capped at 75. This does not change the score.",
         "His 2026-12-03 line that software spend concentrates at AI labs cuts off and states no savings figure. This window was not capped. This does not change the score.",
         "His 2026-12-04 lines are about language, the blocklist, and post-quantum SSH. No new savings figure and no new MRR. This does not change the score.",
-        "On 2026-12-07 Levels states no new MRR. The $1 anti-spam line is not a savings figure. Suman's footprint reply states no dollar figure. This does not change the score."
+        "On 2026-12-07 Levels states no new MRR. The $1 anti-spam line is not a savings figure. Suman's footprint reply states no dollar figure. This does not change the score.",
+        "On 2026-12-19 the YouTube sponsor rates and the distribution pivot state no new savings figure and no new MRR. This does not change the score."
       ],
       "rank": 1
     },
@@ -152,7 +165,7 @@
       "id": "agentic-devops-pipeline",
       "title": "Issue-to-PR pipeline with a human gate and owner-attributable identity",
       "file": "opportunities/agentic-devops-pipeline.yaml",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-19",
       "status": "hypothesis",
       "domains": [
         "careers-cloud-devops",
@@ -450,6 +463,30 @@
           "source": "S64",
           "url": "https://x.com/Pavan_Belagatti/status/2133086364333736072",
           "note": "Write specs before code. The guide was not fetched. The production ban is not withdrawn. Score unchanged."
+        },
+        {
+          "profile": "pavan-belagatti",
+          "source": "S74",
+          "url": "https://x.com/Pavan_Belagatti/status/2133813562846109739",
+          "note": "Writing code faster does not necessarily mean shipping faster. Humans-stay is not withdrawn. No gate count. The score stays 8."
+        },
+        {
+          "profile": "pavan-belagatti",
+          "source": "S73",
+          "url": "https://x.com/Pavan_Belagatti/status/2133803450362139077",
+          "note": "Humans and AI agents collaborate across the lifecycle. The production-touch ban is not withdrawn. The score stays 8."
+        },
+        {
+          "profile": "shubham-saboo",
+          "source": "S93",
+          "url": "https://x.com/Saboo_Shubham_/status/2133769544368054336",
+          "note": "The automated check is a first pass, then he reviews before merging. Not a signed pilot. The score stays 8."
+        },
+        {
+          "profile": "tw93",
+          "source": "S116",
+          "url": "https://x.com/HiTw93/status/2133935967753097295",
+          "note": "Code written by AI should be tested by AI, not humans, his rule, with gates he still places. Not a signed customer. The score stays 8."
         }
       ],
       "non_claims": [
@@ -461,7 +498,8 @@
         "On 2026-12-02 Pavan's spec-driven line, Steinberger's contract reading, and Mukul's 30-rule monitor do not add a signed pilot. The scores stay.",
         "On 2026-12-03 Pavan's CI/CD hook and walk-back, and Arnav's review gap, do not add a signed pilot. The scores stay.",
         "On 2026-12-04 Pavan keeps humans in the SDLC and keeps CI/CD. Mukul's public reply names no object and does not withdraw the bearer-token rule. No signed pilot. The scores stay.",
-        "On 2026-12-07 the new lines still do not show a signed pilot. The human gate is not withdrawn. The scores stay."
+        "On 2026-12-07 the new lines still do not show a signed pilot. The human gate is not withdrawn. The scores stay.",
+        "On 2026-12-19 the new lines still do not show a signed pilot. The human gate is not withdrawn. The scores stay."
       ],
       "rank": 2
     },
@@ -469,7 +507,7 @@
       "id": "open-core-cli",
       "title": "Free DevOps CLI with a paid desktop app, shipped slowly",
       "file": "opportunities/open-core-cli.yaml",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-19",
       "status": "hypothesis",
       "domains": [
         "developer-tools-oss",
@@ -683,6 +721,24 @@
           "source": "S107",
           "url": "https://x.com/HiTw93/status/2133207790273638629",
           "note": "Yado, Mole for iPhone, $15.20 once, local AI, no photos uploaded. His price. Not the CLI list price."
+        },
+        {
+          "profile": "tw93",
+          "source": "S113",
+          "url": "https://x.com/HiTw93/status/2133776343905325364",
+          "note": "Mac plus Windows bundle for 3 devices. No dollar price in that post. The free CLI is not withdrawn. The score stays 8."
+        },
+        {
+          "profile": "tw93",
+          "source": "S114",
+          "url": "https://x.com/HiTw93/status/2133819805115559995",
+          "note": "MOLEAGAIN buys the Windows version for 10刀, his price. Not a new Mac list price. The score stays 8."
+        },
+        {
+          "profile": "tw93",
+          "source": "S116",
+          "url": "https://x.com/HiTw93/status/2133935967753097295",
+          "note": "8,546 tests and a rule that AI tests AI-written code. His counts. Not a new list price. The score stays 8."
         }
       ],
       "non_claims": [
@@ -694,7 +750,8 @@
         "On 2026-12-02 he states $15.20 instead of $19, and $10 for Windows with a code. Those are his prices. The free Mac CLI is not withdrawn. This does not change the score.",
         "On 2026-12-03 he does not restate those dollar prices. The Gemini price comparison is not a Mole price. He restates that the open-source CLI stays free. This does not change the score.",
         "On 2026-12-04 he does not restate $15.20, $19, or $10. The new CLI post does not say free. The free CLI is not withdrawn. This does not change the score.",
-        "On 2026-12-07 Kaku's free line is not a Mole price. No Mole dollar price is restated. The free CLI is not withdrawn. This does not change the score."
+        "On 2026-12-07 Kaku's free line is not a Mole price. No Mole dollar price is restated. The free CLI is not withdrawn. This does not change the score.",
+        "On 2026-12-19 the bundle post states no dollar price. The 10刀 line is a Windows code price, not a new Mole CLI forecast. The free CLI is not withdrawn. This does not change the score."
       ],
       "rank": 3
     },
@@ -702,7 +759,7 @@
       "id": "cited-runbook-answers",
       "title": "Cited answers over a team's own Linux and incident notes",
       "file": "opportunities/cited-runbook-answers.yaml",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-19",
       "status": "hypothesis",
       "domains": [
         "ai-engineering-agents",
@@ -802,6 +859,18 @@
           "source": "S109",
           "url": "https://x.com/AravSrinivas/status/2131877805571092747",
           "note": "Employer multiagent demo. Not a cited-answer helper. Not a procedure. The score stays 7."
+        },
+        {
+          "profile": "aravind-srinivas",
+          "source": "S139",
+          "url": "https://x.com/AravSrinivas/status/2134008238320283663",
+          "note": "200K Teammates and 2M automations are his employer figures. Not a cited-answer helper. The score stays 7."
+        },
+        {
+          "profile": "aravind-srinivas",
+          "source": "S140",
+          "url": "https://x.com/AravSrinivas/status/2134056646284366129",
+          "note": "Twelve engineering Teammates. Employer product. Not a cited-answer helper. The score stays 7."
         }
       ],
       "non_claims": [
@@ -813,7 +882,8 @@
         "On 2026-12-02 he says Teammates place parts orders and that Perplexity called hundreds of suppliers. Those are employer demos, not a runbook corpus. Lenny's Fable quote is a guest's. This does not change the score.",
         "On 2026-12-03 he says a credential-theft goal was not reached and that harnesses make probing cheap. Those are his. The blog was not fetched. They are not a runbook corpus. This does not change the score.",
         "On 2026-12-04 Code Mode, the 1M context line, and the about-$1610 game are employer product claims. They are not a runbook corpus. Lenny's injection line names no guest. This does not change the score.",
-        "On 2026-12-07 Srinivas's Teammates figures are employer volume. They are not a runbook corpus. This does not change the score."
+        "On 2026-12-07 Srinivas's Teammates figures are employer volume. They are not a runbook corpus. This does not change the score.",
+        "On 2026-12-19 the Teammates volume and the 12 engineering Teammates are employer product. They are not a runbook corpus. This does not change the score."
       ],
       "rank": 4
     },
@@ -821,7 +891,7 @@
       "id": "narrow-workflow-saas",
       "title": "One narrow workflow tool, kept beside a day job",
       "file": "opportunities/narrow-workflow-saas.yaml",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-19",
       "status": "hypothesis",
       "domains": [
         "indie-hacking",
@@ -1059,6 +1129,24 @@
           "source": "S113",
           "url": "https://x.com/levelsio/status/2133084557033558164",
           "note": "He lists vibe-coded replacement of SaaS as one cause. Parent not fetched. Not his MRR. Score unchanged."
+        },
+        {
+          "profile": "piyush-sachdeva",
+          "source": "S70",
+          "url": "https://x.com/techie_piyush/status/2133875689061515284",
+          "note": "ReelDrop is live on Uneed. No new MRR in the text. The score stays 6."
+        },
+        {
+          "profile": "piyush-sachdeva",
+          "source": "S71",
+          "url": "https://x.com/techie_piyush/status/2133882002281820425",
+          "note": "Official Instagram API, and no agents sending the DMs. No new MRR. The score stays 6."
+        },
+        {
+          "profile": "pieter-levels",
+          "source": "S117",
+          "url": "https://x.com/levelsio/status/2133809530677117313",
+          "note": "The distribution pivot has worked. He states no MRR. The score stays 6."
         }
       ],
       "non_claims": [
@@ -1071,7 +1159,8 @@
         "On 2026-12-02 the $750 line does not name the product, and the ReelDrop free-plan counts are his. The send-it-yourself gate is not withdrawn. This does not change the score.",
         "On 2026-12-03 the $800 MRR line and the 69-customer count do not name the product. They are his. This does not change the score.",
         "On 2026-12-04 the $10k ARR line and the about-$850 MRR reply do not name the product. They are his. The send-it-yourself gate is not withdrawn. This does not change the score.",
-        "On 2026-12-07 the $136 line and the $1K MRR line do not name the product. They are his. The send-it-yourself gate is not withdrawn. This does not change the score."
+        "On 2026-12-07 the $136 line and the $1K MRR line do not name the product. They are his. The send-it-yourself gate is not withdrawn. This does not change the score.",
+        "On 2026-12-19 ReelDrop on Uneed states no new MRR. Levels states no new MRR. The $1100 line is not restated and is not withdrawn. This does not change the score."
       ],
       "rank": 5
     }

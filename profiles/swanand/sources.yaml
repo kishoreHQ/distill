@@ -439,3 +439,43 @@
   excerpt: "Perhaps it's the Marathi word मुदत and the े matra is spurious"
   original: true
   confidence: high
+- id: S45
+  url: https://x.com/_swanand/status/2133883698332471589
+  author: Swanand
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He posts a Sanskrit verse and writes Proven wrong. The image was not read. No surname. Not promoted."
+  excerpt: "Proven wrong."
+  original: true
+  confidence: high
+- id: S46
+  url: https://x.com/_swanand/status/1791749744160563573
+  author: Swanand
+  published: '2024-05-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "Deepen row. He says Grammarly's AI offered to rephrase a paragraph from his ESOP Part 2 post, and that no AI is ever writing his posts on his watch. History. No surname."
+  excerpt: "No AI is ever writing my posts on my watch."
+  original: true
+  confidence: high
+- id: S47
+  url: https://x.com/_swanand/status/1792316493171978493
+  author: Swanand
+  published: '2024-05-19'
+  researched: '2026-12-19'
+  type: x_post
+  description: "Deepen row. He states 20rps for 1 vcpu at 40% util with 50-60% RAM util on 2GB, 5 threads, for a Rails app he was in charge of. Those figures are his. History. No surname."
+  excerpt: "20rps for 1 vcpu at 40% util with 50-60% RAM util (2GB). 5 threads"
+  original: true
+  confidence: high
+- id: S48
+  url: https://x.com/_swanand/status/1792423094339985750
+  author: Swanand
+  published: '2024-05-20'
+  researched: '2026-12-19'
+  type: x_post
+  description: "Deepen row. He says unambiguous writing is different from unambiguous speech, and that lossy formats like rich text are needed at minimum. The image was not read. History. No surname."
+  excerpt: "unambiguous writing is different from unambiguous speech."
+  original: true
+  confidence: high

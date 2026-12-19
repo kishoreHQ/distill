@@ -1133,3 +1133,43 @@
   excerpt: "一个 多 agent coding的小工具"
   original: true
   confidence: high
+- id: S113
+  url: https://x.com/HiTw93/status/2133776343905325364
+  author: Tw93
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says Mole is now sold as a Mac plus Windows bundle, for 3 devices of any kind. He also names a gift card. The post states no dollar price. The free CLI is not restated."
+  excerpt: "Mole 终于上线了 Mac + Windows 版本的打包购买"
+  original: true
+  confidence: high
+- id: S114
+  url: https://x.com/HiTw93/status/2133819805115559995
+  author: Tw93
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says to use MOLEAGAIN to buy the Windows version for 10刀, or wait for the payment platform to support a key upgrade. That price is his. Not a new Mac list price. The parent was not fetched."
+  excerpt: "使用 MOLEAGAIN 10刀购买Windows版本"
+  original: true
+  confidence: medium
+- id: S115
+  url: https://x.com/HiTw93/status/2133856642215334292
+  author: Tw93
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He recommends a product-innovation piece and says to watch less sensational AI media, and to tinker, create, and experiment. The page was not fetched."
+  excerpt: "一定一定要少看震惊体的 AI 自媒体"
+  original: true
+  confidence: high
+- id: S116
+  url: https://x.com/HiTw93/status/2133935967753097295
+  author: Tw93
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says Mole for Mac is at v1.25, 32 releases, 242K lines of Swift, 229K lines of test code, and 8,546 tests, a 94% test-to-production ratio. His rule is that code written by AI should be tested by AI, not humans. Those counts are his. Not a procedure copied here. No dollar price."
+  excerpt: "My rule is simple: code written by AI should be tested by AI, not humans."
+  original: true
+  confidence: high

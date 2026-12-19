@@ -8,7 +8,7 @@ other_identities: [https://ko-fi.com/githubprojects]
 website: https://ko-fi.com/githubprojects
 organization:            # unofficial; operator not identified
 role:
-research_date: 2026-12-18
+research_date: 2026-12-19
 confidence: medium
 account_type: aggregator
 primary_domain: ai-engineering
@@ -27,6 +27,7 @@ status: verified
 - Confidence: medium (account nature is clear; ownership unknown).
 
 ## B. Expertise map
+- **2026-12-19.** Feed items name a desktop Git client [S100], a self-hostable SOC [S101], keypaste [S102], Pinchflat [S103], TailRemote [S104], and ImRAD [S105]. Not procedures.
 - **2026-12-18.** Feed items include LedFx and AgentOps [S93][S94]. Repos were not fetched. Not procedures.
 - **2026-12-17.** Feed items include EditHere and DeepSeek-OCR 2 [S91] [S92]. Repos were not fetched. Not procedures.
 - **2026-12-16.** Feed names: Mercury Agent / Optimus [S89], Locally Uncensored [S90]. Repos not fetched.
@@ -35,6 +36,7 @@ status: verified
 - No first-party expertise, philosophy or products evidenced.
 
 ## C. Core philosophy
+- **2026-12-19.** This account is a signal feed. Today's blurbs name a desktop Git client [S100], a SOC that records agent reasoning [S101], keypaste [S102], Pinchflat [S103], TailRemote [S104], and ImRAD [S105]. The repos were not fetched. Not procedures. [observed statement]
 - **2026-12-18.** Before, the feed named EditHere and DeepSeek-OCR 2 [S91][S92]. After, those names are not restated. The account is still an aggregator, and that is not withdrawn. Day-list items, repos not fetched, not procedures and not recommendations: LedFx [S93] (https://x.com/GithubProjects/status/2133389228830789958), AgentOps [S94] (https://x.com/GithubProjects/status/2133479825046434277), a free C# IDE the post does not name [S95] (https://x.com/GithubProjects/status/2133540245119615435), Freefall [S96] (https://x.com/GithubProjects/status/2133606919650894204), Hatamoto [S97] (https://x.com/GithubProjects/status/2133625025202933838), Repo Wrapped [S98] (https://x.com/GithubProjects/status/2133585536304742771), and Diffusers.js, which the post says brings FLUX.3, Qwen-Image 2.1, and Wan 2.1 to WebGPU [S99] (https://x.com/GithubProjects/status/2133672334422864031). Those model names are the feed's. One row is only an explore link (https://x.com/GithubProjects/status/2133540257333461310). A follow-up says sign in with GitHub to see a 2026 story (https://x.com/GithubProjects/status/2133585549319655472). That follow-up is not given its own source id. [observed statement]
 - **2026-12-16.** This account is an aggregator. It asks whether OpenAI is copying a repo and names Mercury Agent's Optimus next to Skydive [S89] (https://x.com/GithubProjects/status/2132873642174447686). It describes Locally Uncensored as a local app that shows every diff before files change [S90] (https://x.com/GithubProjects/status/2132874759075750051). The repos were not fetched. Not procedures. The copying question is the account's, not a finding. [observed statement]
 - **2026-12-15.** Twelve posts are a feed. One names Manina AI as a phone-control product and says no jailbreak [S85] (https://x.com/GithubProjects/status/2132476886110671075). That line is still a feed blurb. The repo was not fetched. This file does not describe the hardware. One names Argus, a Windows task manager that shows which process locks a file [S86] (https://x.com/GithubProjects/status/2132385616574972057). One names Komodo, a build and deploy dashboard [S87] (https://x.com/GithubProjects/status/2132351382871285891). One describes a Rust PDF reader and does not name the product [S88] (https://x.com/GithubProjects/status/2132311117536133532). The repos were not fetched. Feed items, not procedures and not recommendations. [observed statement]
@@ -58,6 +60,8 @@ status: verified
 - No evidence found (aggregator). Implicit editorial stance: "open-source alternative to paid tool" [S6].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-19.** keypaste, TailRemote, Pinchflat, ImRAD, a Git client, and a SOC blurb [S100][S101][S102][S103][S104][S105]. Repos not fetched. Not procedures.
+- **Voice, 2026-12-19.** Explore-it-here blurbs. Aggregator feed.
 - **Tools, 2026-12-18.** Feed names only: LedFx [S93], AgentOps [S94], an unnamed free C# IDE [S95], Freefall [S96], Hatamoto [S97], Repo Wrapped [S98], and Diffusers.js [S99] (https://x.com/GithubProjects/status/2133672334422864031). Repos were not fetched. Not procedures and not recommendations.
 - **Tools, 2026-12-16.** Show the diff before the edit, the feed's description of someone else's app [S90]. Not a procedure.
 - **Tools, 2026-12-15.** Manina AI, a phone-control blurb, repo not fetched [S85] (https://x.com/GithubProjects/status/2132476886110671075). Argus, a Windows task manager that shows which process locks a file [S86]. Komodo, a build and deploy dashboard [S87]. A Rust PDF reader, product not named [S88]. Not procedures and not recommendations.
@@ -94,6 +98,7 @@ status: verified
 - Success metric: % of surfaced tools Kishore actually trials.
 
 ## F. Evidence summary
+- **2026-12-19 refresh.** Appended 13 posts (13 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 365 rows.
 - **2026-12-16 refresh.** Appended 9 posts (9 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 333 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z. Aggregator.
 - **2026-12-15 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 324 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. Feed items, not procedures.
 - **2026-12-14 refresh.** Appended 16 posts (16 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 312 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. Feed items, not procedures.
@@ -124,6 +129,7 @@ status: verified
 - Popularity ≠ expertise: large follower count does not imply vetted recommendations.
 
 ## H. Practical applications for Kishore
+- **2026-12-19.** Use these as a feed. keypaste's ask-before-handoff line is a blurb, not a procedure [S102].
 - **2026-12-18.** These posts are feed items [S93][S94][S96] (https://x.com/GithubProjects/status/2133389228830789958). They are not a runbook. The repos were not fetched.
 - **2026-12-16.** A local agent that shows diffs is a feed blurb [S90]. The repo was not fetched. Not a procedure.
 - **2026-12-15.** Manina AI is a phone-control blurb [S85] (https://x.com/GithubProjects/status/2132476886110671075). The repo was not fetched. Not a procedure and not a recommendation.
@@ -142,6 +148,7 @@ status: verified
 - Board eligibility: none (aggregator; not an expert). Signal-feed only.
 
 ## I. Profile evolution
+- **2026-12-19.** The feed continues. New names include keypaste and TailRemote [S102][S104].
 - **2026-12-18.** Still an aggregator. New names are LedFx [S93] (https://x.com/GithubProjects/status/2133389228830789958) and AgentOps [S94] (https://x.com/GithubProjects/status/2133479825046434277). EditHere and DeepSeek-OCR 2 are not restated and are not withdrawn. Not procedures.
 - **2026-12-17.** Aggregator only. EditHere [S91]. DeepSeek-OCR 2 [S92].
 - **2026-12-16.** Still an aggregator. New blurbs name Optimus and Locally Uncensored [S89][S90].
@@ -167,6 +174,7 @@ status: verified
 - **2026-11-29.** Still an aggregator. No person to put on a board. The new names do not change that.
 
 ## Changelog
+- **2026-12-19.** Feed items: desktop Git client [S100], self-hostable SOC [S101], keypaste [S102], Pinchflat [S103], TailRemote [S104], ImRAD [S105]. Repos not fetched. Not procedures.
 - **2026-12-18.** Feed only. LedFx [S93] (https://x.com/GithubProjects/status/2133389228830789958). AgentOps [S94] (https://x.com/GithubProjects/status/2133479825046434277). A free C# IDE, product not named [S95] (https://x.com/GithubProjects/status/2133540245119615435). Freefall [S96] (https://x.com/GithubProjects/status/2133606919650894204). Hatamoto [S97] (https://x.com/GithubProjects/status/2133625025202933838). Repo Wrapped [S98] (https://x.com/GithubProjects/status/2133585536304742771). Diffusers.js [S99] (https://x.com/GithubProjects/status/2133672334422864031). Not procedures. Repos were not fetched.
 - **2026-12-17.** Feed only. EditHere, a local-first feedback workbench, repo not fetched [S91] (https://x.com/GithubProjects/status/2133343945350582551). DeepSeek-OCR 2 runs locally on CUDA, repo not fetched [S92] (https://x.com/GithubProjects/status/2133238261426569468). Not procedures.
 - **2026-12-16.** Aggregator. Is OpenAI copying Mercury Agent's Optimus, the account's question [S89] (https://x.com/GithubProjects/status/2132873642174447686). Locally Uncensored shows diffs first [S90] (https://x.com/GithubProjects/status/2132874759075750051). Repos were not fetched. Not procedures.

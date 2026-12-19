@@ -692,3 +692,53 @@
   excerpt: we can hand over some parts slowly.
   original: true
   confidence: medium
+- id: S71
+  url: https://x.com/Pavan_Belagatti/status/2133799596942147652
+  author: Pavan Belagatti
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says scaling an AI software factory is about keeping agents aligned, starting with a unified context lake and AI registry, and enforcing governance and guardrails from day one. The stored text cuts off. No gate count. He works at Port."
+  excerpt: "Scaling an AI software factory isn't just about writing code faster - it's about keeping agents aligned and in control."
+  original: true
+  confidence: high
+- id: S72
+  url: https://x.com/Pavan_Belagatti/status/2133801665400909965
+  author: Pavan Belagatti
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says a software factory should support one platform where teams reuse certified AI assets across multiple SDLCs, governed from day one. The stored text cuts off. No gate count."
+  excerpt: "A software factory should support one platform where teams reuse certified AI assets across multiple SDLCs rather than building in silos."
+  original: true
+  confidence: high
+- id: S73
+  url: https://x.com/Pavan_Belagatti/status/2133803450362139077
+  author: Pavan Belagatti
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says development is moving from Waterfall to Agile to Agentic SDLC and AI Software Factories, with humans and AI agents collaborating. The stored text cuts off. Humans-stay is not withdrawn."
+  excerpt: "With Agentic SDLC, humans and AI agents collaborate across the software development lifecycle."
+  original: true
+  confidence: high
+- id: S74
+  url: https://x.com/Pavan_Belagatti/status/2133813562846109739
+  author: Pavan Belagatti
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says AI made writing code faster and added bottlenecks elsewhere, so writing faster does not necessarily mean shipping faster. The stored text cuts off."
+  excerpt: "writing code faster doesn't necessarily mean shipping software faster!"
+  original: true
+  confidence: high
+- id: S75
+  url: https://x.com/Pavan_Belagatti/status/2133954518236958943
+  author: Pavan Belagatti
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says the future of software engineering is heading towards AI software factories and names three fundamental layers. The layers are not named in the stored text. The page was not fetched. No gate count."
+  excerpt: "the future of software engineering is heading towards AI software factories."
+  original: true
+  confidence: high

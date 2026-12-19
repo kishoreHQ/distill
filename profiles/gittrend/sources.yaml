@@ -639,3 +639,43 @@
   excerpt: "irongiantXBT"
   original: true
   confidence: high
+- id: S65
+  url: https://x.com/GitTrend0x/status/2133819573686145429
+  author: GitTrend
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "An aggregator day list names Pi extensions, including a desktop workbench, voice control, and a Feishu chat hook. The repos were not fetched. A feed item, not a procedure."
+  excerpt: "Pi 扩展圈今天又燃起来了"
+  original: true
+  confidence: high
+- id: S66
+  url: https://x.com/GitTrend0x/status/2133849906880123048
+  author: GitTrend
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "An aggregator day list names Grok Bot usage notes, including a 75% to 88% quota line attributed to another account. Those figures are the feed's. Not a procedure."
+  excerpt: "Grok Bot 实战玩法又燃爆了"
+  original: true
+  confidence: high
+- id: S67
+  url: https://x.com/GitTrend0x/status/2133887702944670149
+  author: GitTrend
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "An aggregator day list names AI agent skills, including a portrait-to-3D head and a Live2D conversion. The repos were not fetched. A feed item, not a procedure."
+  excerpt: "AI Agent Skills 圈今天杀疯了"
+  original: true
+  confidence: high
+- id: S68
+  url: https://x.com/GitTrend0x/status/2133917926897897473
+  author: GitTrend
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "An aggregator day list names Jev applications, including a video editor and a Chrome-tab cleaner. The repos were not fetched. A feed item, not a procedure."
+  excerpt: "Jev 生态应用又燃爆了"
+  original: true
+  confidence: high

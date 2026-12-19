@@ -1452,3 +1452,93 @@
   excerpt: "T3 Code mobile app feels impossibly fast now."
   original: true
   confidence: high
+- id: S146
+  url: https://x.com/theo/status/2133838217850048551
+  author: Theo Browne
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says Omarchy is too focused on being a good operating system to be a shitty slop farm for agents. The parent was not fetched. Not a telemetry settlement."
+  excerpt: "Omarchy is too focused on being a good operating system to be a shitty slop farm for your agents"
+  original: true
+  confidence: medium
+- id: S147
+  url: https://x.com/theo/status/2133886065568272797
+  author: Theo Browne
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He writes that they raised almost $7 billion and that T3 Code is more valuable than he thought. The raise figure is his reading of a post that was not fetched. Not his revenue. Not a telemetry settlement."
+  excerpt: "lmao they raised almost $7 billion. T3 Code is more valuable than I thought!"
+  original: true
+  confidence: high
+- id: S148
+  url: https://x.com/theo/status/2133889699953721499
+  author: Theo Browne
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says Cohere is a super cool lab and that North Code is building heavily on top of T3 Code. The parent was not fetched. Not a telemetry settlement."
+  excerpt: "North Code, their latest product, is building heavily on top of T3 Code."
+  original: true
+  confidence: medium
+- id: S149
+  url: https://x.com/theo/status/2133910397036171334
+  author: Theo Browne
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says he will pay $10,000 if someone can do it in a week. The task is not in the stored reply. The parent was not fetched. Not a price for T3 Code."
+  excerpt: "I will pay you $10,000 if you can do it in a week."
+  original: true
+  confidence: medium
+- id: S150
+  url: https://x.com/theo/status/2134012523238314168
+  author: Theo Browne
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says this is a tad surreal and that Deepmind has been awesome to work with. The image was not read. Not a telemetry settlement."
+  excerpt: "This is a tad surreal I won’t lie. Deepmind has been awesome to work with"
+  original: true
+  confidence: high
+- id: S151
+  url: https://x.com/theo/status/2134012799789772909
+  author: Theo Browne
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says they need to fix their ACP bindings and that he is not doing anything special for Devin anymore. The parent was not fetched. Not a telemetry settlement."
+  excerpt: "They need to fix their ACP bindings. I’m not doing anything special for Devin anymore."
+  original: true
+  confidence: medium
+- id: S152
+  url: https://x.com/theo/status/2134013631289581961
+  author: Theo Browne
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says T3 is the only option with really good remote support. That ranking is his. The parent was not fetched. Not a telemetry settlement."
+  excerpt: "T3 is the only option with really good remote support sadly"
+  original: true
+  confidence: medium
+- id: S153
+  url: https://x.com/theo/status/2134022098205200423
+  author: Theo Browne
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply says Bb, Orca, and Happier have impressed him, and that T3 is far ahead on all things remote. Those rankings are his. The parent was not fetched. Not a telemetry settlement."
+  excerpt: "imo we’re far ahead on all things remote still"
+  original: true
+  confidence: medium
+- id: S154
+  url: https://x.com/theo/status/2134041906904719645
+  author: Theo Browne
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "A reply asks which harness someone was using and to run npx t3 triage for a report. The parent was not fetched. Not a procedure copied here. Not a telemetry settlement."
+  excerpt: "What harness were you using? Can you run “npx t3 triage” to get a report?"
+  original: true
+  confidence: medium

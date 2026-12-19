@@ -8,7 +8,7 @@ other_identities: [https://www.lennysnewsletter.com, https://linktr.ee/lennyspod
 website: https://www.lennysnewsletter.com
 organization: Lenny's Newsletter / Lenny's Podcast
 role: Author and podcast host (newsletter + podcast)
-research_date: 2026-12-18
+research_date: 2026-12-19
 confidence: high
 account_type: person
 primary_domain: startup-building
@@ -25,6 +25,7 @@ status: verified
 - Confidence: high.
 
 ## B. Expertise map
+- **2026-12-19.** Helium is his favorite model for podcast takeaways, over Fable, Neon, and Opus [S63] (https://x.com/lennysan/status/2133973575489257730). A post-training ask to Melvin Johnson [S64].
 - **2026-12-18.** He relays Melvin Johnson on a Theo video and Gemini training [S56]. His own newsletter story names Lee Jacobs and states no revenue [S57]. "PM'ing these days" names no guest [S58].
 - Primary: product management, growth, startup strategy - mostly as curator/interviewer of operators [S2][S3].
 - Secondary: building a media business (paid newsletter + podcast + workshops + bundles) [S2][S9]; creator productivity (saying no) [S10].
@@ -32,6 +33,7 @@ status: verified
 - Note: Much of his content transmits guests' ideas (Atlassian, Google Labs, Linear). Those are labelled as guest statements.
 
 ## C. Core philosophy
+- **2026-12-19.** Before, he relayed a training-run line that was Melvin Johnson's [S56]. After, he asks Melvin Johnson to explain post-training, and the conversation was not fetched [S64] (https://x.com/lennysan/status/2133945588844744714). He says Helium is already his favorite model for podcast takeaways, over Fable, Neon, and Opus [S63] (https://x.com/lennysan/status/2133973575489257730). That ranking is his. He jokes about unblocking agents while with kids [S61] and later says pay attention to your kids. A reply says mass burnout is coming [S62]. [observed statement]
 - **2026-12-18.** Before, he relayed Melvin Johnson on Gemini Neon design and Jeff Patton on solving a problem [S54][S55]. After, he says Theo's feedback changed Gemini training runs, per post-training lead Melvin Johnson, and he quotes that guest [S56] (https://x.com/lennysan/status/2133693576567738752). That quote is the guest's, as Lenny posts it. No dollar figure is in that post. A long post is his own newsletter story and names Lee Jacobs as the second believer [S57] (https://x.com/lennysan/status/2133625121156046989). He recalls thinking there was no way to make a living doing the newsletter. That is his past doubt, not an MRR. "PM'ing these days" names no guest [S58] (https://x.com/lennysan/status/2133658674816270829). "Good answer Neon." names no guest [S59] (https://x.com/lennysan/status/2133664918750793816). A reply of "100%" names no guest and is not the free-price line [S60] (https://x.com/lennysan/status/2133629038317240459). The other short replies name no guest. The 100% free line is not restated and is not withdrawn. [observed statement]
 - **2026-12-17.** He relays that the top criticism of Gemini Neon is design [S54] (https://x.com/lennysan/status/2133292217649488037) and a Patton line that AI does not check you are solving a problem [S55] (https://x.com/lennysan/status/2133273133457317916). Those sentences are the guests', as he posts them. [observed statement]
 - **2026-12-16.** Before, a guest line was his relay and not his revenue [S50]. After, he says Google was called cooked and then shipped Gemini Neon, quoting other people. His own takeaway from the head of post-training is that Neon traded raw capability for better feel [S53] (https://x.com/lennysan/status/2132912978735583475). The episode was not fetched. That feel line is the guest's, as Lenny states it. [observed statement]
@@ -59,6 +61,8 @@ status: verified
 - Monetization: Paid subscription + bundled perks + workshops + jobs [S2][S9].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-19.** Helium for podcast takeaways, his ranking [S63]. Not a benchmark.
+- **Voice, 2026-12-19.** Don't do this people, a reply about the agent-unblock joke. Mass burnout coming [S62].
 - **Voice, 2026-12-18.** He relays Melvin Johnson on Theo's Gemini feedback [S56] (https://x.com/lennysan/status/2133693576567738752). The quote is the guest's. His own story names Lee Jacobs and states no revenue [S57] (https://x.com/lennysan/status/2133625121156046989). "PM'ing these days" names no guest [S58] (https://x.com/lennysan/status/2133658674816270829).
 - **Tools, 2026-12-16.** Gemini Neon, feel over raw capability, a guest's line as he relays it [S53] (https://x.com/lennysan/status/2132912978735583475). The episode was not fetched.
 - **Voice, 2026-12-15.** He relays Jeff Patton. The dumb-things line [S51], the third-world product culture line, and the metrics line [S50][S52] are the guest's, as Lenny states them. The episode was not transcribed. Not his revenue.
@@ -102,6 +106,7 @@ status: verified
 - Steps: Vibe-code alpha alone -> test with 5-10 users -> only add effort/engineers when pull is measurable.
 
 ## F. Evidence summary
+- **2026-12-19 refresh.** Appended 16 posts (16 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 383 rows.
 - **2026-12-16 refresh.** Appended 14 posts (14 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 344 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z.
 - **2026-12-15 refresh.** Appended 23 posts (23 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 330 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z.
 - **2026-12-13 refresh.** Appended 3 posts (3 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 307 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z.
@@ -131,6 +136,7 @@ status: verified
 - Conflicts: sponsors, paid bundle partners (Product Pass), workshop partner Maven - promotional posts interleaved [S2][S9].
 
 ## H. Practical applications for Kishore
+- **2026-12-19.** The Helium ranking [S63] is his. The post-training conversation was not fetched [S64].
 - **2026-12-18.** The training-run sentence [S56] (https://x.com/lennysan/status/2133693576567738752) is Melvin Johnson's, as Lenny posts it. It is not a runbook and not income. The newsletter story [S57] (https://x.com/lennysan/status/2133625121156046989) states no revenue. "PM'ing these days" [S58] (https://x.com/lennysan/status/2133658674816270829) names no guest.
 - **2026-12-16.** Before, he relayed a guest [S50]. After, the feel-versus-capability trade is again a guest's line [S53]. Not a build instruction.
 - **2026-12-15.** The Jeff Patton lines [S50][S51][S52] are the guest's, as Lenny states them. The episode was not transcribed. They are not Lenny's revenue and not a guest dollar to treat as his.
@@ -151,6 +157,7 @@ status: verified
 - Board eligibility: startup (frameworks), creator (proven newsletter/podcast business), master (synthesizes many operators; skeptic voice on hype).
 
 ## I. Profile evolution
+- **2026-12-19.** Before, a guest training-run line [S56]. After, Helium for takeaways [S63] and a post-training ask [S64].
 - **2026-12-18.** Before, Neon design was Melvin's criticism, relayed [S54]. After, Theo's feedback changed Gemini training, per Melvin Johnson, and the quote is the guest's [S56] (https://x.com/lennysan/status/2133693576567738752). His newsletter story names Lee Jacobs and states no revenue [S57] (https://x.com/lennysan/status/2133625121156046989). Short posts name no guest [S58] (https://x.com/lennysan/status/2133658674816270829). The 100% free line is not restated and is not withdrawn.
 - **2026-12-17.** Design is the criticism of Gemini Neon, relayed [S54]. Solving a problem is still the guest's point [S55].
 - **2026-12-16.** Before, a relay [S50]. After, Neon traded raw capability for feel, the guest's point as Lenny writes it [S53].
@@ -176,6 +183,7 @@ status: verified
 - **2026-11-29.** No stance change. The reminder [S15] cannot be quoted as a lesson because the parent was not fetched.
 
 ## Changelog
+- **2026-12-19.** Helium is his favorite model for podcast takeaways, over Fable, Neon, and Opus [S63] (https://x.com/lennysan/status/2133973575489257730). He asked Melvin Johnson to explain post-training; the conversation was not fetched [S64]. Mass burnout coming, his reply [S62]. An agent-unblock joke [S61].
 - **2026-12-18.** Theo's Gemini feedback changed training runs, per Melvin Johnson, and the quote is the guest's [S56] (https://x.com/lennysan/status/2133693576567738752). No dollar figure. His newsletter story names Lee Jacobs and states no revenue [S57] (https://x.com/lennysan/status/2133625121156046989). "PM'ing these days" names no guest [S58] (https://x.com/lennysan/status/2133658674816270829). "Good answer Neon." names no guest [S59] (https://x.com/lennysan/status/2133664918750793816). A "100%" reply is not the free-price line [S60] (https://x.com/lennysan/status/2133629038317240459). The 100% free line is not restated and is not withdrawn.
 - **2026-12-17.** The number-one criticism of Gemini Neon is design, relayed from Melvin Johnson [S54] (https://x.com/lennysan/status/2133292217649488037). Jeff Patton, as Lenny quotes him, says AI does not make sure you are solving a problem [S55] (https://x.com/lennysan/status/2133273133457317916).
 - **2026-12-16.** Neon traded raw capability for better feel, a guest's line as he states it [S53] (https://x.com/lennysan/status/2132912978735583475). The episode was not fetched.

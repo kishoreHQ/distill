@@ -8,7 +8,7 @@ other_identities: ["https://newsletter.systemdesign.one", "https://linkedin.com/
 website: "https://newsletter.systemdesign.one"
 organization: "System Design One"
 role: "Founder / newsletter author"
-research_date: 2026-12-18
+research_date: 2026-12-19
 confidence: "medium"
 account_type: "person"
 primary_domain: "content-creation"
@@ -25,6 +25,7 @@ status: "verified"
 - **Confidence:** medium — the brand and newsletter are verified and cross-linked from X; personal background beyond that is thin (no GitHub found under `systemdesignone`).
 
 ## B. Expertise map
+- **2026-12-19.** A 64-concept AI engineering list that cuts off [S86] (https://x.com/systemdesignone/status/2133919317678751826). The DevOps-only line is not restated.
 - **2026-12-18.** A list titled system design in 99 lines cuts off at item 7 [S81]. The DevOps-only line is not restated.
 - **2026-12-14.** An agent roadmap and 17 system-design concepts [S73][S74]. The DevOps-only line is not restated.
 - **Primary:** technical education content — system design, interview prep, now AI engineering curricula [S4][S5][S16].
@@ -32,6 +33,7 @@ status: "verified"
 - **Products:** The System Design Newsletter (#205 issues by Nov 2026, guest co-authors) [S17]; free playbooks as lead magnets [S9].
 
 ## C. Core philosophy (supported)
+- **2026-12-19.** Before, a 99-line list cut off and was not a method [S81]. After, he lists 64 AI engineering concepts, and the stored text cuts off at item 9 [S86] (https://x.com/systemdesignone/status/2133919317678751826). A newsletter funnel. The DevOps-only line is not restated and is not withdrawn. [observed statement]
 - **2026-12-18.** Before, he said Axiom verified core OpenSSL paths, and he did not restate that DevOps will be the only engineering role AI will not replace [S80][S61]. After, he still does not restate that line. It is not withdrawn. He posts a list titled system design in 99 lines. The visible items name DNS, REST, indexes, GraphQL, RBAC, and WebRTC, and the text cuts off at item 7 [S81] (https://x.com/systemdesignone/status/2133556765442617563). It is a list, not a method. This file does not expand it into steps. He says Sabi gave Noema-1.5 two GPUs and two hours to make Qwen hallucinate less, and that it trained Qwen on its own [S82] (https://x.com/systemdesignone/status/2133439766792220867). The factual-accuracy sentence cuts off. He does not say he built Sabi or Noema. A reply calls giving AI its own GPU budget a crazy concept [S85] (https://x.com/systemdesignone/status/2133439133741912357). He would rather pay per token than keep GPUs running just in case [S83] (https://x.com/systemdesignone/status/2133640354175832296). A Parasail line says early AI startups can apply for up to $50K in credits [S84] (https://x.com/systemdesignone/status/2133640665859035194). That credit line is theirs, as he writes it. Not his revenue. [observed statement]
 - **2026-12-17.** He says Axiom verified core OpenSSL paths without a rewrite [S80] (https://x.com/systemdesignone/status/2133254105300685224). He does not say he built it. The DevOps-only line is not restated. [observed statement]
 - **2026-12-16.** Before, a paper list was his teaching format. After, he says agentic AI is the future and points at 10 papers [S78] (https://x.com/systemdesignone/status/2132830615833608364). The papers were not fetched. He says someone built a platform that hires AI agents as employees, and that AI will not replace your job became a joke [S79] (https://x.com/systemdesignone/status/2132885840472793528). He does not say he built that platform. [observed statement]
@@ -58,6 +60,8 @@ status: "verified"
 - **AI engineering:** AI-written code still needs systematic review/debugging; prompts as checklists [S3]; agents orchestrated around existing dev tooling (Sentry → agent → PR) [S15].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-19.** A 64-concept list, truncated [S86]. Not a method.
+- **Voice, 2026-12-19.** God-mode with AI engineering, his hook [S86].
 - **Tools, 2026-12-18.** The 99-line list names DNS, REST, indexes, GraphQL, RBAC, and WebRTC, then cuts off [S81] (https://x.com/systemdesignone/status/2133556765442617563). Not a method. Noema-1.5 is Sabi's model in his telling [S82] (https://x.com/systemdesignone/status/2133439766792220867). He does not say he built it.
 - **Tools, 2026-12-16.** Ten agent papers, unfetched [S78]. A hiring-agents platform he does not claim to have built [S79] (https://x.com/systemdesignone/status/2132885840472793528).
 - **Tools, 2026-12-15.** A list titled 7 ways to test system functionality [S75] (https://x.com/systemdesignone/status/2132471303537844263). Not a runbook. CodeRabbit Verify is a sponsor PS [S76]. The 250K+ line is his newsletter count [S77]. No new repo.
@@ -96,6 +100,7 @@ status: "verified"
 - **Steps:** paid tier with deep-dives; publish a "send this to your manager" template; target engineers at companies with L&D budgets. **Metric:** paid conversion %.
 
 ## F. Evidence summary
+- **2026-12-19 refresh.** Appended 12 posts (12 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 494 rows.
 - **2026-12-16 refresh.** Appended 16 posts (16 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 462 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z.
 - **2026-12-15 refresh.** Appended 10 posts (10 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 446 rows. Window 2026-12-13T22:19:14Z to 2026-12-15T00:19:14.392Z. This window was not capped. The DevOps-only line is not withdrawn.
 - **2026-12-14 refresh.** Appended 24 posts (24 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 436 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. This window was not capped.
@@ -128,6 +133,7 @@ status: "verified"
 - **Engagement tactics:** engagement-gated freebies [S9] and "SOFTWARE ENGINEERS ONLY" question posts.
 
 ## H. Practical applications for Kishore
+- **2026-12-19.** The 64-concept list is a funnel [S86]. Not a method. The DevOps-only line is not withdrawn.
 - **2026-12-18.** The 99-line list [S81] (https://x.com/systemdesignone/status/2133556765442617563) is a list. It is not a runbook. The DevOps-only line [S61] is not restated and is not withdrawn. The $50K credit line [S84] (https://x.com/systemdesignone/status/2133640665859035194) is Parasail's, not his revenue.
 - **2026-12-16.** The joke line is his reading of a product he does not claim [S79]. Not a hiring plan for Kishore.
 - **2026-12-15.** The testing list is not a runbook [S75] (https://x.com/systemdesignone/status/2132471303537844263). CodeRabbit Verify is a sponsor line [S76]. The DevOps-only line is not restated and is not withdrawn.
@@ -149,6 +155,7 @@ status: "verified"
 - **Board eligibility:** creator only (distribution + newsletter business). Not ai-engineering advisor: mostly curated/explanatory content.
 
 ## I. Profile evolution (2026-11-24 baseline)
+- **2026-12-19.** Before, a truncated 99-line list [S81]. After, a truncated 64-concept list [S86].
 - **2026-12-18.** Before, the DevOps-only line was not restated [S80]. After, still not restated and not withdrawn. The new post is a system-design list in 99 lines that cuts off at item 7 [S81] (https://x.com/systemdesignone/status/2133556765442617563). It is a list, not a method.
 - **2026-12-17.** OpenSSL verification is Axiom's, as he tells it [S80]. The DevOps-only line is not withdrawn.
 - **2026-12-16.** The new line is that hiring AI agents as employees is a product someone else shipped [S79]. Papers were not fetched [S78].
@@ -177,6 +184,7 @@ status: "verified"
 - **2026-11-29.** The checklist format was already his teaching shape. This window adds an explicit job-replacement question [S25] and a latency-to-shard list [S26]. Neither is a new claim that AI has replaced no jobs.
 
 ## Changelog
+- **2026-12-19.** 64 AI engineering concepts, stored text cuts off [S86] (https://x.com/systemdesignone/status/2133919317678751826). Not a method. The DevOps-only line is not restated and is not withdrawn.
 - **2026-12-18.** System design in 99 lines, visible text cuts off at item 7, not expanded into steps [S81] (https://x.com/systemdesignone/status/2133556765442617563). Sabi's Noema-1.5, 2 GPUs and 2 hours, his summary, benchmark sentence cuts off [S82] (https://x.com/systemdesignone/status/2133439766792220867). He does not say he built it. Pay per token rather than idle GPUs, his reply [S83] (https://x.com/systemdesignone/status/2133640354175832296). Up to $50K in Parasail credits is not his revenue [S84] (https://x.com/systemdesignone/status/2133640665859035194). The DevOps-only line is not restated and is not withdrawn.
 - **2026-12-17.** Axiom formally verified core OpenSSL client paths without a rewrite, his telling [S80] (https://x.com/systemdesignone/status/2133254105300685224). He does not say he built Axiom. The page was not fetched. The DevOps-only line is not restated and is not withdrawn.
 - **2026-12-16.** Agentic AI is the future, and he lists 10 papers that were not fetched [S78] (https://x.com/systemdesignone/status/2132830615833608364). Someone else built a platform that hires AI agents as employees, his reading [S79] (https://x.com/systemdesignone/status/2132885840472793528).

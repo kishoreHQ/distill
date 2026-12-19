@@ -8,7 +8,7 @@ other_identities: [https://projectminimi.com]
 website: https://projectminimi.com
 organization: minimi (@minimi_ai / @project_minimi)
 role: Founder (self-described)
-research_date: 2026-12-18
+research_date: 2026-12-19
 confidence: medium
 account_type: person
 primary_domain: startup-building
@@ -20,6 +20,7 @@ status: partial
 # Ojasvika "Oz" (@Ozacle23)
 
 ## A. Identity
+- **2026-12-19.** Not promoted. The new minimi post states no surname [S45] (https://x.com/Ozacle23/status/2133873063708311994).
 - **2026-12-17.** Not promoted. The invite names power users and states no surname [S40] (https://x.com/Ozacle23/status/2133162593179312594).
 - **2026-12-16.** These rows do not state a surname. Not promoted. [observed statement]
 - **2026-12-09.** These rows do not state a surname. The minimi larger-screen line is not restated [S22]. She reports a Jan Aushadhi price [S28] (https://x.com/Ozacle23/status/2130170693048517063). Not promoted. [observed statement]
@@ -28,6 +29,7 @@ status: partial
 - Confidence medium (founder role is self-described; product site JS-only; no long-form found). Status partial.
 
 ## B. Expertise map
+- **2026-12-19.** She introduces the new minimi as an AI note-taker that finds tasks across apps [S45]. No surname. Not promoted.
 - **2026-12-18.** Not promoted. Seven daily posts and 25 older posts back to 2025-09-19 state no surname. More older posts were still available. Agentic hardware is a stance, not a product she says she built [S41] (https://x.com/Ozacle23/status/2133486798852792463).
 - **Primary:** early-stage consumer-AI startup building in India (product, GTM, hiring) [S2][S5][S9].
 - **Secondary:** founder-led content and Instagram distribution for the product (self-reported 2.5M views/30K followers in 2 weeks) [S4].
@@ -35,6 +37,7 @@ status: partial
 - **Community:** Bangalore founder scene (hosts in-person sessions) [S5].
 
 ## C. Core philosophy
+- **2026-12-19.** Before, agentic hardware was not coming from the big labs, and she stated no surname [S41]. After, she still states no surname. She introduces the new minimi as an AI note-taker for people who context-switch all day, built for founders, operators, and product managers, and says it finds tasks hidden across apps [S45] (https://x.com/Ozacle23/status/2133873063708311994). The stored text cuts off. Not promoted. [observed statement]
 - **2026-12-18.** Before, an invite stated no surname [S40]. After, she says if agentic hardware is going to be made, it is most certainly not coming from the big labs [S41] (https://x.com/Ozacle23/status/2133486798852792463). A follow-up says she meant that their products are ngmi [S42] (https://x.com/Ozacle23/status/2133539336868225090). A reply says she loves turnstone [S43] (https://x.com/Ozacle23/status/2133477742343753766). That names someone else's product. A deepen reply says intuition over A/B testing sometimes [S44] (https://x.com/Ozacle23/status/1970747980589236327). The other older rows are replies. They state no surname, no employer, and no product she says she built. Not promoted. [observed statement]
 - **2026-12-16.** Before, a launch-video line stated no surname. After, these rows still state no surname. She says talk of the demise of clicky is stupid, and she does not define clicky [S39] (https://x.com/Ozacle23/status/2132784527064080557). A friend's Cafe Computer event is not her product. Not promoted.
 - **2026-12-14.** Before, a hero-section line and an unnamed product stated no surname [S33]. After, a cake question and a government launch-video line [S37][S38] (https://x.com/Ozacle23/status/2131981547582669301). No surname. She stays partial. Not promoted. [observed statement]
@@ -57,6 +60,8 @@ status: partial
 - **Startups:** viral fundraising stories aren't copyable playbooks [S11].
 
 ## D. Distilled knowledge
+- **Tools, 2026-12-19.** The new minimi, an AI note-taker she says they built [S45]. No surname. Not promoted.
+- **Voice, 2026-12-19.** Introducing the new minimi [S45].
 - **Tools, 2026-12-18.** Turnstone is a reply compliment, not a tool she says she shipped [S43] (https://x.com/Ozacle23/status/2133477742343753766). No surname.
 - **Tools, 2026-12-16.** No new minimi line. Clicky is undefined [S39]. No surname.
 - **Voice, 2026-12-14.** A cake question and a launch-video line [S37][S38] (https://x.com/Ozacle23/status/2131991371448037535). No surname. Not promoted.
@@ -91,6 +96,7 @@ status: partial
 - **Success metric:** onboarding completion rate; % "very disappointed" answers.
 
 ## F. Evidence summary
+- **2026-12-19 refresh.** Appended 15 posts (15 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 304 rows. Not promoted.
 - **2026-12-16 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 247 rows. Window 2026-12-14T22:12:31Z to 2026-12-16T00:15:16.046Z. Not promoted.
 - **2026-12-14 refresh.** Appended 4 posts (4 daily, 0 deepen). 0 collected ids were already stored. `posts.jsonl` now has 243 rows. Window 2026-12-12T22:19:18Z to 2026-12-14T00:22:28.138Z. No surname. Not promoted.
 - **2026-12-13 refresh.** Appended 31 posts (6 daily, 25 deepen). 0 collected ids were already stored. `posts.jsonl` now has 239 rows. Window 2026-12-11T22:20:56Z to 2026-12-13T00:23:45.939Z. A deepen pass added 25 older posts, back to 2025-09-25.
@@ -120,6 +126,7 @@ status: partial
 - **Conflict:** promotes her own product.
 
 ## H. Practical applications for Kishore
+- **2026-12-19.** The minimi launch [S45] states no surname. Not promoted.
 - **2026-12-16.** No product change to copy [S39]. Stays partial.
 - **2026-12-11.** The privacy video [S30] (https://x.com/Ozacle23/status/2131009352740082089) was not fetched. Do not promote her without a surname.
 - **2026-12-09.** Do not turn the ₹5 line [S28] (https://x.com/Ozacle23/status/2130170693048517063) into a business. She stays partial. No surname in this window.
@@ -137,6 +144,7 @@ status: partial
 - **Board eligibility:** startup (early-stage, Indian consumer-AI founder perspective) — low weight. Not others.
 
 ## I. Profile evolution
+- **2026-12-19.** Before, agentic hardware and no surname [S41]. After, a new minimi launch [S45]. Still no surname. Not promoted.
 - **2026-12-18.** Not promoted. No surname. Agentic hardware is a stance about the big labs [S41] (https://x.com/Ozacle23/status/2133486798852792463). Deepen back to 2025-09-19. More older posts were still available.
 - **2026-12-17.** Not promoted. No surname [S40].
 - **2026-12-16.** Still partial. No surname. Clicky is not defined [S39].
@@ -164,6 +172,7 @@ status: partial
 - **2026-11-29.** Before, the in-person session was already the method [S5][S12]. After, she repeats it [S14] and adds a hiring line against free work [S13]. A deepen pass with until_id 1983392670157549588 returned no older posts. She is not promoted. The surname is still not in the sources. Research status stays partial.
 
 ## Changelog
+- **2026-12-19.** Not promoted. She introduces the new minimi as an AI note-taker that finds tasks across apps [S45] (https://x.com/Ozacle23/status/2133873063708311994). No surname. Research status stays partial.
 - **2026-12-18.** Not promoted. No surname. If agentic hardware is going to be made, it is most certainly not coming from the big labs [S41] (https://x.com/Ozacle23/status/2133486798852792463). She meant their products are ngmi [S42] (https://x.com/Ozacle23/status/2133539336868225090). Turnstone is a reply [S43] (https://x.com/Ozacle23/status/2133477742343753766). Deepen back to 2025-09-19. Intuition over A/B testing sometimes [S44] (https://x.com/Ozacle23/status/1970747980589236327). More older posts were still available.
 - **2026-12-17.** Not promoted. An invite names power users, supporters, and friends and states no surname [S40] (https://x.com/Ozacle23/status/2133162593179312594). The other rows are personal.
 - **2026-12-16.** Not promoted. No surname. She rejects talk of the demise of clicky and does not define it [S39] (https://x.com/Ozacle23/status/2132784527064080557).

@@ -746,3 +746,33 @@
   excerpt: give us a new open-source model
   original: true
   confidence: high
+- id: S75
+  url: https://x.com/DavidOndrej1/status/2133911631436320951
+  author: David Ondrej
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He writes best model on planet right now and attaches a link. The model is not named in the text. The page was not fetched. The never-says-no ad is not withdrawn."
+  excerpt: "best model on planet right now"
+  original: true
+  confidence: high
+- id: S76
+  url: https://x.com/DavidOndrej1/status/2133917264500105367
+  author: David Ondrej
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He writes a dying market and attaches a link. The market is not named in the text. The page was not fetched."
+  excerpt: "a dying market"
+  original: true
+  confidence: high
+- id: S77
+  url: https://x.com/DavidOndrej1/status/2134006933765947596
+  author: David Ondrej
+  published: '2026-12-18'
+  researched: '2026-12-19'
+  type: x_post
+  description: "He says he just sent the best prompt he has ever sent and that the results are insane. The prompt is not in the text. Not a procedure."
+  excerpt: "I think I just sent the best prompt I've ever sent"
+  original: true
+  confidence: high
